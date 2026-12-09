@@ -1,0 +1,65 @@
+- uid: clients-index
+  items:
+  - uid: clients-css-customization
+  - uid: clients-codec-support
+  - uid: clients-kodi
+  - uid: clients-mopidy
+  - uid: clients-web-config
+
+- name: Administration
+  items:
+  - uid: admin-installing
+    items:
+    - name: Installing Jellyfin
+      items:
+      - uid: admin-install-synology
+  - uid: admin-building
+  - uid: admin-configuration
+  - uid: admin-migrate
+  - uid: admin-hardware-acceleration
+  - uid: admin-troubleshoot
+
+- uid: network-index
+  items:
+  - name: Reverse Proxies
+    items:
+    - uid: network-reverse-proxy-apache
+    - uid: network-reverse-proxy-caddy
+    - uid: network-reverse-proxy-haproxy
+    - uid: network-reverse-proxy-nginx
+    - uid: network-reverse-proxy-traefik
+    - uid: network-reverse-proxy-traefik2
+  - uid: network-letsencrypt
+  - uid: network-dlna
+  - uid: network-fail2ban
+
+- name: Server
+  items:
+  - name: Media
+    items:
+    - uid: server-media-books
+    - uid: server-media-comics
+    - uid: server-media-internet-radio
+    - uid: server-media-movies
+    - uid: server-media-music
+    - uid: server-media-shows
+    - uid: server-media-external-files
+  - uid: server-storage
+  - uid: server-devices
+  - uid: server-libraries
+  - uid: server-live-tv-index
+    items:
+    - uid: server-live-tv-setup-guide
+    - uid: server-live-tv-post-process
+  - uid: server-notifications
+  - uid: server-settings
+  - uid: server-quick-connect
+  - uid: server-tasks
+  - uid: server-transcoding
+  - uid: server-users-index
+    items:
+    - uid: server-users-managing
+  - uid: server-plugins-index
+    items:
+    - uid: server-plugins-open-subtitles
+    - uid: server-plugins-tvheadend

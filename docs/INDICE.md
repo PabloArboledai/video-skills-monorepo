@@ -52,6 +52,20 @@ Video suelto: Odisea Homelab #3 (Docker + Jellyfin).
 
 Total: 43 videos (42 de la playlist + 1 suelto).
 
+## Módulo Jellyfin docs + rebranding (2026-12-09)
+
+| Recurso | Dónde |
+|---|---|
+| Docs oficiales completas (176 archivos, 21/21 secciones) | [jellyfin-docs/INDICE.md](../jellyfin-docs/INDICE.md) |
+| Cobertura real y vías probadas | [jellyfin-docs/ESTADO.md](../jellyfin-docs/ESTADO.md) |
+| Referencia API (Branding, System, Library, Users, Plugins, Tasks) | [jellyfin-docs/api/README.md](../jellyfin-docs/api/README.md) |
+| Rebranding total CiverPlay | [jellyfin-rebranding/README.md](../jellyfin-rebranding/README.md) |
+| Plugins (12) y skins/temas (7+2) | [jellyfin-plugins-skins/INDICE.md](../jellyfin-plugins-skins/INDICE.md) |
+| Skills nuevas: docs-search, api-reference, rebranding-total, plugins-install | `skills/jellyfin-*/SKILL.md` |
+| MCP nuevo jellyfin-docs + MCP jellyfin (auth 12 corregida) | `mcp-servers/jellyfin-docs/`, `mcp-servers/jellyfin/` |
+| Conectividad nunca-rendirse + puente fleet-1 | [docs/CONECTIVIDAD-NUNCA-RENDIRSE.md](CONECTIVIDAD-NUNCA-RENDIRSE.md) |
+| Repo GitHub | https://github.com/PabloArboledai/video-skills-monorepo |
+
 ## Estados posibles
 - **descripción completa**: descripción verificada, sin transcripción.
 - **página verificada**: se abrió la página del video; descripción no capturada.

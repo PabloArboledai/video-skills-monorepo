@@ -66,10 +66,33 @@ alternativa, sin migrar sin orden.
   oficial de la playlist (2026-12-09). Canal confirmado: Human Technology.
 - Descripción completa: **1 de 43** (video #35, vía búsqueda web) + video
   suelto #43 (vía apertura directa).
-- Transcripción completa: **0 de 43**. Causa: el egress de esta VM bloquea
-  yt-dlp/PyPI/GitHub y el buscador web no indexa estos videos; sin video ID
-  no hay transcripción ni descripción. Los tutoriales reconstruyen los pasos
-  del título + documentación oficial y lo marcan como NO VERIFICADO contra
-  transcripción. Pendiente: correr `pipeline.sh` en una máquina con
-  internet y regenerar (el generador ya está hecho).
-- Duraciones: **0 de 43** verificadas (no aparecen en las fuentes consultadas).
+- Transcripción completa: **0 de 43**. Causa: el egress directo desde
+  terminal tiene timeout y el buscador web no indexa estos videos; sin
+  video ID no hay transcripción ni descripción. Los tutoriales
+  reconstruyen los pasos del título + documentación oficial y lo marcan
+  como NO VERIFICADO contra transcripción. Pendiente: correr `pipeline.sh`
+  en una máquina con internet (ahora hay puente vivo: fleet-1 por
+  `mesh.py ssh`, ver `docs/CONECTIVIDAD-NUNCA-RENDIRSE.md`) y regenerar
+  (el generador ya está hecho).
+- Duraciones: **1 de 43** verificada (#43: 26 min).
+
+## Nuevo: documentación oficial Jellyfin + rebranding total (2026-12-09)
+
+- **Docs oficiales completas en el repo:** `jellyfin-docs/` — 176 archivos
+  organizados, 21/21 secciones, buscador local `search-docs.py` que
+  responde en milisegundos sin navegador. El repo `jellyfin/jellyfin-docs`
+  está archivado desde 2023-09; la fuente viva es `jellyfin/jellyfin.org`.
+- **API documentada:** Branding, System, Library, Users, Plugins, Tasks,
+  con curl y respuestas, más las rutas del código fuente donde vive el logo.
+- **Rebranding:** la UI solo permite splash 16:9 + aviso legal y NO deja
+  cambiar el logo oficial — pero el repo documenta cómo hacerlo igual por
+  API/CSS/parcheo/proxy, con el kit CiverPlay v3 y reversión por capa.
+  Verificado en vivo: CiverPlay 12.4.0 con Custom CSS vacío (0 B), el
+  rebrand NO está aplicado todavía; los scripts están listos sin haberse
+  ejecutado contra producción.
+- **Plugins y skins:** 12 plugins y 7 temas verificados (licencias y
+  manifests), con instalación y reversión para CiverPlay.
+- **Auth Jellyfin 12:** `X-Emby-Token` da 401; ahora todo el repo usa
+  `Authorization: MediaBrowser Token="<key>"`.
+- **Repo ya en GitHub:** https://github.com/PabloArboledai/video-skills-monorepo
+  (push por el puente fleet-1, con recibo verificado).

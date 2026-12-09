@@ -27,6 +27,22 @@ Config por entorno: `JELLYFIN_URL`, `JELLYFIN_API_KEY` (nunca en el repo).
 | `list_users()` | Usuarios (nombre, id, admin) |
 | `scheduled_tasks()` | Tareas programadas y último resultado |
 
+## jellyfin-docs (`mcp-servers/jellyfin-docs/server.py`)
+
+No habla con el servidor vivo ni hace red: solo lee los docs locales
+del repo (skills, docs, `jellyfin-plugins-skins/`, kit CiverPlay).
+Sin dependencias, solo stdlib. Excluye `.git` siempre.
+
+| Herramienta | Qué hace |
+|---|---|
+| `buscar-doc(query, max_results?)` | Archivos y líneas que mencionan la consulta |
+| `leer-seccion(file, heading)` | Sección de un doc bajo un encabezado |
+| `listar-endpoints(filter?)` | Endpoints de la API Jellyfin 12 (27, tabla curada; auth 12.x: `Authorization: MediaBrowser Token="<key>"`) |
+
+Probado 2026-12-09: `initialize` + `tools/list` responden; las 3
+herramientas devuelven datos reales (buscar-doc, leer-seccion,
+listar-endpoints con 27 filas).
+
 ## Config para Muse / CiverCode
 
 ```json
@@ -34,7 +50,8 @@ Config por entorno: `JELLYFIN_URL`, `JELLYFIN_API_KEY` (nunca en el repo).
   "mcpServers": {
     "video-analysis": {"command": "python3", "args": ["<repo>/mcp-servers/video-analysis/server.py"]},
     "jellyfin": {"command": "python3", "args": ["<repo>/mcp-servers/jellyfin/server.py"],
-      "env": {"JELLYFIN_URL": "http://192.168.1.86:8096", "JELLYFIN_API_KEY": "<tu-key>"}}
+      "env": {"JELLYFIN_URL": "http://192.168.1.86:8096", "JELLYFIN_API_KEY": "<tu-key>"}},
+    "jellyfin-docs": {"command": "python3", "args": ["<repo>/mcp-servers/jellyfin-docs/server.py"]}
   }
 }
 ```

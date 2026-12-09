@@ -7,7 +7,7 @@ BASE="${JELLYFIN_URL:-http://192.168.1.86:8096}"
 KEY="${JELLYFIN_API_KEY:-}"
 [ -n "$KEY" ] || { echo "FALTA JELLYFIN_API_KEY"; exit 2; }
 if [ -n "${1:-}" ]; then
-  curl -fsS -X POST -H "X-Emby-Token: $KEY" "$BASE/Library/Media/Updated?libraryId=$1" -o /dev/null -w "refresh biblioteca $1: HTTP %{http_code}\n"
+  curl -fsS -X POST -H "Authorization: MediaBrowser Token=\"$KEY\"" -H "X-Emby-Token: $KEY" "$BASE/Library/Media/Updated?libraryId=$1" -o /dev/null -w "refresh biblioteca $1: HTTP %{http_code}\n"
 else
-  curl -fsS -X POST -H "X-Emby-Token: $KEY" "$BASE/Library/Refresh" -o /dev/null -w "refresh total: HTTP %{http_code}\n"
+  curl -fsS -X POST -H "Authorization: MediaBrowser Token=\"$KEY\"" -H "X-Emby-Token: $KEY" "$BASE/Library/Refresh" -o /dev/null -w "refresh total: HTTP %{http_code}\n"
 fi

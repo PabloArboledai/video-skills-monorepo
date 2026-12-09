@@ -32,6 +32,11 @@ def call(path, method="GET", body=None):
     url = BASE + path
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(url, data=data, method=method)
+    # Jellyfin 12: X-Emby-Token da 401; el header válido es
+    # Authorization: MediaBrowser Token="<key>" (verificado 2026-09-13,
+    # confirmado por el frente API 2026-12-09). Se envían ambos: el nuevo
+    # manda, el legacy queda por compatibilidad con 10.x.
+    req.add_header("Authorization", f'MediaBrowser Token="{KEY}"')
     req.add_header("X-Emby-Token", KEY)
     req.add_header("Content-Type", "application/json")
     try:

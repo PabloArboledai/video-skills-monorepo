@@ -35,8 +35,11 @@ yt-dlp-youtube/           ecosistema yt-dlp / YouTube (transcripción dictada:
 | `tutorials/` | Un TUTORIAL.md por video | videos/ |
 | `skills/` | Una skill por técnica extraíble | tutorials/ |
 | `tools/` | CLIs por skill | skills/ |
-| `mcp-servers/` | MCP video-analysis + jellyfin | tools/ |
+| `mcp-servers/` | MCP video-analysis + jellyfin + jellyfin-docs | tools/ |
 | `jellyfin/` | Integración con CiverPlay (Lenovo 192.168.1.86:8096) | skills/ + API Jellyfin |
+| `jellyfin-docs/` | Docs oficiales Jellyfin completas (176 archivos) + buscador local + API | fleet-1 (mesh.py) |
+| `jellyfin-rebranding/` | Rebranding total CiverPlay: UI vs API vs CSS vs parcheo, kit v3, scripts reversibles | jellyfin-docs/api/ |
+| `jellyfin-plugins-skins/` | 12 plugins + 7 temas, licencias y manifests verificados | — |
 | `yt-dlp-youtube/` | yt-dlp, youtube-transcript-api, playlists | — |
 | `video-analysis-pipeline/` | La herramienta de análisis reutilizable | yt-dlp |
 | `sources/` | Fuentes y enlaces verificados por video | videos/ |
@@ -64,9 +67,45 @@ yt-dlp-youtube/           ecosistema yt-dlp / YouTube (transcripción dictada:
   se reconstruyen a partir del título + documentación oficial y se marcan
   como NO VERIFICADO contra transcripción. Pendiente: correr `pipeline.sh`
   en una máquina con internet y regenerar.
-- Repo GitHub: NO creado todavía (egress directo a api.github.com con timeout desde
-  esta VM; cuenta activa: PabloArboledai). El repo local está listo para
-  `gh repo create` + push en cuanto haya red. Ver docs/BOOTSTRAP.md.
+- Repo GitHub: CREADO y pusheado por el puente fleet-1
+  (https://github.com/PabloArboledai/video-skills-monorepo, cuenta
+  PabloArboledai; primer recibo `257c185`, luego `ff16615` por
+  `./push-via-fleet1.sh`). El egress directo desde terminal sigue con
+  timeout; ver `docs/CONECTIVIDAD-NUNCA-RENDIRSE.md`.
   Hallazgo 2026-12-09 21:40 UTC: ni el fwdproxy local (127.0.0.1:18080)
   lo resuelve — el egress acepta el CONNECT con auth y agota el timeout
   (25 s) hacia api.github.com:443; bloqueo aguas arriba, no de credenciales.
+
+## Módulo Jellyfin docs + rebranding (2026-12-09 15:12 MST)
+- `jellyfin-docs/`: docs oficiales completas — `jellyfin/jellyfin.org`
+  (HEAD `9a73aca`, 2026-12-07, 113 .md/.mdx) + `jellyfin/jellyfin-docs`
+  archivado 2023-09 en `legacy/` (63 .md). 21/21 secciones pedidas,
+  176 archivos organizados con cabecera, buscador `search-docs.py`
+  (webhook: 9 resultados en ~427 ms, sin navegador ni red). Detalle y
+  tabla de vías en `jellyfin-docs/ESTADO.md`.
+- `jellyfin-docs/api/`: Branding, System, Library, Users, Plugins, Tasks
+  con método, auth, curl y respuesta; huecos UI-vs-API; rutas de código
+  fuente (`BrandingController.cs`, `ImageController.cs`, `index.html`).
+- `jellyfin-rebranding/`: la UI oficial solo permite splash 16:9 mín.
+  1920×1080 + aviso legal; NO hay endpoint ni campo de logo. Cómo
+  reemplazarlo igual por API/CSS/parcheo/proxy en `tabla-vias.md`, kit
+  CiverPlay v3 por sitio en `kit-civerplay.md`, reversión por capa en
+  `reversible.md`, scripts `aplicar/revertir/verificar-branding.sh`
+  (dry-run por defecto, nunca ejecutados contra producción).
+- Estado vivo verificado 2026-12-09 ~15:04 MST: CiverPlay 12.4.0,
+  `ServerName: CiverPlay`, branding `CustomCss: ""` (0 B — el rebrand
+  NO está aplicado), splash servido (850.765 B), `/System/Info` sin
+  auth = 401. El kit no trae splash 16:9 (splash.png es vertical);
+  receta Pillow para derivarlo en `jellyfin-rebranding/`.
+- `jellyfin-plugins-skins/`: 12 plugins (8 oficiales + 4 comunidad) y
+  7 temas + 2 extras, licencias leídas del LICENSE real, manifests
+  verificados 200; los `skin.json` de guías 2026 dan 404 — la vía
+  segura es CSS `@import`.
+- Skills nuevas (21 total): `jellyfin-docs-search`,
+  `jellyfin-api-reference`, `jellyfin-rebranding-total`,
+  `jellyfin-plugins-install`. MCP nuevo `jellyfin-docs` (buscar-doc,
+  leer-sección, listar-endpoints, 27 endpoints).
+- **Corrección auth Jellyfin 12:** `X-Emby-Token` da 401; válido
+  `Authorization: MediaBrowser Token="<key>"`. Corregido en MCP
+  `jellyfin` + `jellyfin/tools/` + scripts de rebranding (se envían
+  ambos headers; el nuevo manda, el legacy queda por compat 10.x).

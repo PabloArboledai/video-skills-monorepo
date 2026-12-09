@@ -1,0 +1,70 @@
+<!--
+Fuente: https://jellyfin.org/docs/general/server/media/books
+Descargado: 2026-12-09
+Método: git clone --depth 1 https://github.com/jellyfin/jellyfin.org.git en fleet-1 (mesh.py ssh) + tar + cat por stdout + sha256 verificado
+Estado: completo — copia íntegra del .md upstream
+Upstream: jellyfin/jellyfin.org @ 9a73aca (2026-12-07 14:05 +0100)
+-->
+---
+uid: server-media-books
+title: Books
+---
+
+# Books
+
+Books should be organized by type (Audiobooks, Books, Comics), then optionally by Author. Each book should be in their own folder.
+
+```txt
+Books
+├── Audiobooks
+│   ├── Author
+│   │   ├── Book1
+│   │   │   └── Book1.flac
+│   │   └── Book2
+│   │       └── Book2.mp3
+│   └── Book3
+│       ├── Book3.aac
+│       ├── content.opf
+│       └── cover.jpg
+├── Books
+│   └── Author
+│       ├── Book4
+│       │   └── Book4.epub
+│       ├── Book5
+│       │   └── Book5.epub
+│       ├── Book6
+│       │   ├── Book6.epub
+│       │   ├── cover.png
+│       │   └── metadata.opf
+│       └── Book7
+│           └── Book7.pdf
+└── Comics
+    ├── Plastic Man (1944)
+    │   └── Plastic Man #002 (1944).cbz
+    ├── Attack on Titan (2012)
+    │   └── Attack on Titan #001 (2012).pdf
+    └── Comic (2008)
+        ├── ComicInfo.xml
+        └── Comic #001 (2008).cbr
+```
+
+For audiobooks, most common audio extensions are supported. For other books, the following formats are supported: azw, azw3, cb7, cbr, cbt, cbz, epub, mobi, pdf, zip, rar, 7z. Read-along audiobooks are not supported by Jellyfin.
+
+## Metadata
+
+Books can use built-in online metadata providers such as GoogleBooks, ComicVine, and OpenLibrary, as well as embedded metadata from supported files.
+
+For media in audio formats, the metadata is read from the embedded tags of the audio files. FLAC files with WebP embedded images or ID3 tags might fail to play on some browsers. Enable the `Always remux flac option` in the settings if you are experiencing this problem.
+
+For books in epub format, embedded metadata can be provided. For other formats, metadata can still be provided in an external `content.opf`, `metadata.opf` or `ComicInfo.xml` file when needed. The ComicInfo (from ComicRack) and ComicBookInfo (from ComicBookLover) formats are supported for `ComicInfo.xml` files.
+
+Additionally, information about year and issue number can be provided in the file names, as seen in the example above. For comics or magazines with issues across multiple years, the year of the first issue should be used.
+
+The files above can contain info about what images to use for cover images. Alternatively, They can be provided as external image files named in a specific manner, as listed below.
+
+| Type    | Names                       |
+| ------- | --------------------------- |
+| Primary | `folder`, `poster`, `cover` |
+| Banner  | `banner`                    |
+| Logo    | `logo`                      |
+| Thumb   | `thumb`, `landscape`        |
