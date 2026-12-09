@@ -168,7 +168,7 @@ Caveats de los docs (2026-12-09): Lenovo Tailscale vigente es **100.74.186.103**
 
 | Nodo | Instance | EIP pública | IP Tailscale | Estado 9 dic |
 |---|---|---|---|---|
-| fleet-1 | i-0ef07686e3f713b2a | 18.119.47.244 | 100.83.15.66 | ✅ Relevo vigente (re-verificado 15:02 MST: github 200 0,05 s, Lenovo 200 0,17 s) |
+| fleet-1 | i-0ef07686e3f713b2a | 18.119.47.244 | 100.83.15.66 | ✅ Relevo vigente (re-verificado 15:02 MST: github 200 0,05 s, Lenovo 200 0,17 s; re-verificado 15:23 MST por frente CiverPlay agente 14a43eac: Lenovo 200 0,165 s, dominio 200 0,463 s, ServerName CiverPlay 12.4.0 — la no-respuesta de las 15:12 fue intermitencia: intento 1 colgó 90 s, intento 2 OK en ~3 s) |
 | fleet-2 | i-03428b7b564da2141 | 3.149.46.35 | 100.88.199.106 | Relevo candidato — réplica pendiente (solo orden Rubén 14:55:41 + tarea en `civerplay-todo.db`) |
 | fleet-3 | i-0fba14893768e0b18 | 3.13.126.231 | 100.96.110.125 | Relevo candidato — réplica pendiente |
 | fleet-4 | i-02ef936af17f97e57 | 3.130.94.139 | 100.127.178.37 | ⚠️ Conflicto: MEMORY.md lo registra CAÍDO desde 17:39 MST 7 dic; commit `f9dfe9eb6` (9 dic) dice que respondió. NO usar como puente hasta verificar en vivo desde fleet-1/HP One |
@@ -197,3 +197,13 @@ Réplica del patrón fleet-1 en fleet-2..5: scripts listos en `tools/connectivit
 - Chat Principal 14:48:54 afirma «AWS reparado, commit pusheado, OmniRoute arriba 13:51» sin código HTTP, comando ni log citado en ese turno: NO VERIFICADO en ese turno.
 
 Check rápido de todas las vías: `tools/connectivity/check-all-routes.sh` (solo lectura, timeouts cortos, escribe su salida en stdout; no modifica nada).
+
+### H. Registro de verificaciones (una línea por sonda, con fecha/hora)
+
+- 2026-12-09 15:23 MST, frente CiverPlay, agente 14a43eac: fleet-1
+  RE-VERIFICADO VIVO. Intento 1 (15:22, timeout 90 s) colgó sin salida
+  (exit 124); intento 2 OK en ~3 s (`FLEET1-OK`, 22:23:15 UTC); intento 3
+  Lenovo `System/Info/Public` 200 en 0,165 s, dominio 200 en 0,463 s,
+  ServerName CiverPlay 12.4.0. La sonda 15:12–15:14 sin respuesta queda
+  como intermitencia, no como caída. Detalle:
+  `docs/INTEGRACION-CIVERPLAY-2026-12-09.md` §2.
