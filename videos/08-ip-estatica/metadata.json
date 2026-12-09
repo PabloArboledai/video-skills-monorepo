@@ -2,5 +2,12 @@
   "title": "Course: Create Your Own Media Server with Jellyfin from Scratch | #8 Setting a Static IP Address",
   "channel": "Human Technology",
   "playlist_position": 8,
-  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm"
+  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
+  "chapters": [],
+  "links": [],
+  "n": 8,
+  "notes": "Confirmado en la pagina de resultados de YouTube (search_query con titulo exacto entre comillas + Human Technology): resultado #1, canal Human Technology, 1y ago, 3,259 views. browser.search no devolvio ninguna URL youtube.com/watch?v=... para este video (2 busquedas intentadas), por lo que no se pudo abrir la pagina del video ni extraer descripcion, duracion o capitulos. Titulo verificado tambien en la pagina de la playlist PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm (posicion 8).",
+  "published_approx": "1y ago",
+  "status": "sin_url_descripcion_no_disponible",
+  "views": 3259
 }

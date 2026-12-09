@@ -4,7 +4,7 @@
 - **Canal:** Human Technology
 - **Playlist:** https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm
 - **Duración:** NO VERIFICADA (no aparece en las fuentes consultadas)
-- **Vistas:** NO VERIFICADAS
+- **Vistas:** 2070
 - **Nivel:** intermedio
 - **Skill:** Skill completa: `skills/nextcloud-install/SKILL.md`
 - **Estado de la fuente:** ⚠️ Transcripción NO DISPONIBLE — el video existe en la playlist oficial (posición y título verificados 2026-12-09), pero no se obtuvo su video ID ni su descripción: el buscador web no indexa estos videos y el egress de la VM bloquea yt-dlp. Pasos reconstruidos del título + documentación oficial.
