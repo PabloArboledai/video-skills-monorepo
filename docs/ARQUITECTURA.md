@@ -49,7 +49,7 @@ yt-dlp-youtube/           ecosistema yt-dlp / YouTube (transcripción dictada:
   marca NO VERIFICADO, no se inventa.
 - **Reversible siempre:** cada cambio trae su reversión; nada toca CiverCode.
 - **Sin secretos en el repo:** API keys y contraseñas solo por entorno o bóveda.
-- **Sin red no se finge:** si el egress está bloqueado (como en la VM de Muse
+- **Sin red no se finge:** si el egress directo desde terminal tiene timeout (como en la VM de Muse
   el 2026-12-09), el pipeline se corre en una máquina con internet y el
   resultado se commitea; nunca se inventa una transcripción.
 - **Un agente = un trabajo:** skills y tools pequeñas, con `--help` y verificación.
@@ -58,13 +58,13 @@ yt-dlp-youtube/           ecosistema yt-dlp / YouTube (transcripción dictada:
 - Playlist del curso Jellyfin (Human Technology, 42 videos) + video suelto
   Docker/Jellyfin (Odisea Homelab #3): títulos y posiciones verificados en
   la página oficial de la playlist; canal confirmado (Human Technology).
-- Transcripciones: NO disponibles desde esta VM (yt-dlp sin egress; la vía
+- Transcripciones: NO disponibles desde esta VM (yt-dlp con egress directo desde terminal con timeout; la vía
   del navegador no expone video IDs ni subtítulos). Solo 1 descripción
   completa verificada (video #35, vía búsqueda web). El resto de tutoriales
   se reconstruyen a partir del título + documentación oficial y se marcan
   como NO VERIFICADO contra transcripción. Pendiente: correr `pipeline.sh`
   en una máquina con internet y regenerar.
-- Repo GitHub: NO creado todavía (egress a api.github.com bloqueado desde
+- Repo GitHub: NO creado todavía (egress directo a api.github.com con timeout desde
   esta VM; cuenta activa: PabloArboledai). El repo local está listo para
   `gh repo create` + push en cuanto haya red. Ver docs/BOOTSTRAP.md.
   Hallazgo 2026-12-09 21:40 UTC: ni el fwdproxy local (127.0.0.1:18080)

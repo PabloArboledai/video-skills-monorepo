@@ -7,7 +7,7 @@ git clone https://github.com/PabloArboledai/video-skills-monorepo.git
 cd video-skills-monorepo
 ```
 
-> Estado 2026-12-09: el repo aún NO está en GitHub (egress bloqueado desde
+> Estado 2026-12-09: el repo aún NO está en GitHub (egress directo desde terminal con timeout desde
 > la VM de Muse; `gh api user` da timeout). El contenido vive en
 > `~/workspace/video-skills-monorepo` (esta VM) listo para crear y pushear:
 > ```bash
@@ -39,7 +39,7 @@ export JELLYFIN_API_KEY='<key de admin>'   # desde la bóveda, nunca en el repo
 
 ```bash
 ./video-analysis-pipeline/pipeline.sh <URL> ./out-nuevo
-# Requiere internet: en la VM de Muse el egress está bloqueado;
+# Requiere internet: en la VM de Muse el egress directo desde terminal tiene timeout;
 # corre el pipeline en Lenovo/ASUS/HP One/fleet y commitea el resultado.
 ```
 
@@ -52,7 +52,7 @@ bash -n bootstrap/install.sh video-analysis-pipeline/pipeline.sh
 ```
 
 ## Si algo falla
-- Sin internet: nada de lo anterior descarga nada; el repo ya trae los
+- Sin egress directo desde terminal: nada de lo anterior descarga nada; el repo ya trae los
   tutoriales y skills, solo el pipeline y el `install.sh` necesitan red.
 - Sin sudo: Node/Bun/Python se pueden instalar por usuario (nvm, bun
   oficial, pip --user); el script lo intenta y avisa con WARN.

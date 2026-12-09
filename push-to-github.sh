@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # push-to-github.sh — crea el repo en GitHub (si no existe) y pushea.
 # Uso: ./push-to-github.sh
-# Requiere: gh autenticado + internet (en la VM de Muse el egress a
-# api.github.com estaba bloqueado el 2026-12-09; corre en una máquina con red
+# Requiere: gh autenticado + egress directo (en la VM de Muse el egress a
+# api.github.com daba timeout el 2026-12-09; corre en una máquina con red
 # o cuando el egress vuelva). Nunca --force, nunca secretos (escaneo previo).
 set -euo pipefail
 cd "$(dirname "$0")"

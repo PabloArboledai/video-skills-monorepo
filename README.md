@@ -40,7 +40,7 @@ cat docs/INDICE.md             # los 43 videos y sus tutoriales
 
 ## Estado
 
-- Repo GitHub: pendiente de crear (egress bloqueado desde la VM de Muse
+- Repo GitHub: pendiente de crear (egress directo desde terminal con timeout desde la VM de Muse
   el 2026-12-09; cuenta activa: PabloArboledai). Ver `docs/BOOTSTRAP.md`.
 - Transcripciones: 0/43 (mismo bloqueo; `pipeline.sh` listo para correr
   en una máquina con internet y regenerar todo).

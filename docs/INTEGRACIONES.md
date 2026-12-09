@@ -2,7 +2,7 @@
 
 Inventario 2026-12-09 (repos en `~/workspace/` y GitHub de Rubén).
 Decisión por repo: **referencia con enlace** (no submódulos, no vendored):
-el egress de esta VM está bloqueado y los submódulos no se pueden
+el egress directo desde terminal tiene timeout en esta VM y los submódulos no se pueden
 verificar/clonar ahora; además no se rompe nada existente. Cuando haya red,
 se puede pasar a submódulo lo que aquí se marca como tal.
 
