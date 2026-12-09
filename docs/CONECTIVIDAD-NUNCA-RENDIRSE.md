@@ -272,3 +272,13 @@ desde ahí (`git ls-remote origin HEAD` debe ser `a95ef88`).
 - Tutorial #44 (Kaggle GPU/TPU gratis) generado solo con descripción
   verificada, marcado como tal. Detalle con evidencia en
   `docs/PRUEBA-FRENTE-ANALISIS-2026-12-09.md`.
+
+## Push 8e9668a FALLIDO por bulk roto (2026-12-09 15:40–15:48 MST, frente análisis)
+
+- `./push-via-fleet1.sh`: bundle local OK (10.948.532 B, sha256 `0c209f33…`).
+  `bundle-part-00` llegó VACÍO (remoto `e3b0c442…` vs local `93258efd…`),
+  luego `Broken pipe` en los 3 intentos; directo rc=255, mux "no lan_ip /
+  no-password-node". "FALLO tras 3 intentos enviando bundle-part-01".
+- Directo `git ls-remote` 15 s timeout (15:49 MST). Commit `8e9668a` LOCAL,
+  push PENDIENTE. Los comandos pequeños pasaban 15:20–15:29; el canal bulk
+  se rompió ~15:40. Reintentar el push cuando la malla se recupere.

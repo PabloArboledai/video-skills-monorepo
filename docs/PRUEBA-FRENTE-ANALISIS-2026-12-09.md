@@ -87,4 +87,16 @@ nohup pasan. Anotado en el playbook (`docs/CONECTIVIDAD-NUNCA-RENDIRSE.md`).
 
 ## Push
 
-- (Se completa al pushear: `./push-via-fleet1.sh`, recibo `ls-remote == HEAD`.)
+- Commit local: `8e9668a` (8 archivos, +324/−1), sobre `20b4051`. **SIN PUSH.**
+- `./push-via-fleet1.sh` 15:40–15:48 MST: **FALLO**. Bundle local OK (10.948.532 B,
+  sha256 `0c209f33…`). Envío por trozos de 1 MB: `bundle-part-00` llegó VACÍO
+  (sha256 remoto `e3b0c442…` = archivo vacío vs local `93258efd…`), luego
+  `client_loop: send disconnect: Broken pipe` en los 3 intentos; directo
+  rc=255, fallback mux "no lan_ip / no-password-node". Mensaje final:
+  "FALLO tras 3 intentos enviando bundle-part-01", push-exit=1.
+- Directo verificado bloqueado: `git ls-remote` 15 s timeout (exit 124) 15:49 MST.
+- El commit queda LOCAL; el push queda PENDIENTE de que la malla se recupere
+  para transferencias grandes (los comandos pequeños sí pasaban a las 15:20–
+  15:29; el canal se rompió para bulk a las ~15:40). Reintentar
+  `./push-via-fleet1.sh` cuando la malla se recupere. Bundle local en
+  `~/workspace/.push-bridge/video-skills-monorepo.bundle`.
