@@ -1,0 +1,7 @@
+[15:16:51] == probe CiverPlay (solo lectura, vía fleet-1) tag=primera-corrida ==
+[15:17:36] PROBE system-public /System/Info/Public -> HTTP 200 0.339779s
+[15:18:33] PROBE branding-config /Branding/Configuration -> HTTP 200 0.140621s
+[15:19:28] PROBE branding-css /Branding/Css.css -> HTTP 200 0.035501s
+[15:20:26] PROBE splashscreen /Branding/Splashscreen?format=jpg -> HTTP 200 0.516995s
+[15:21:26] PROBE system-info-noauth /System/Info -> FALLO rc=124 out= (vía alternativa: reintentar por fleet-1; si persiste, anotar en PROGRESO.md, no rendirse)
+[15:21:26] == fin probe, log: /home/hatch/workspace/video-skills-monorepo/automation/logs/2026-12-09-1516-probe-primera-corrida.log ==
