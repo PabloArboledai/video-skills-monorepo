@@ -68,6 +68,44 @@ Horas en MST (UTC-7). Orden Rubén 15:14 MST Dec 9.
 - Probe: log `automation/logs/2026-12-09-1516-probe-primera-corrida.log` (solo lectura, vía fleet-1)
 - Fallos en probe: ver log; vía alternativa: reintentar por fleet-1 en el siguiente ciclo, no rendirse.
 
+## 2026-12-09 15:44 MST — DIAGNÓSTICO CRONS 1 MIN: por qué se coalescen (verificado con `cron.status`)
+
+- Los 3 crons `jellyfin-docs-absorber-a/b/c` (cada 1 min, REPORTANDO por orden
+  Rubén 15:21) están enabled, pero NUNCA han corrido: `last_run_at: null`,
+  `last_status: null`, `queued_runs: 1`, `next_run 15:44:50 MST`, y cada
+  corrida nueva queda en `queued` sin arrancar (verificado 15:44 MST).
+- Causa 1 — cola saturada: el scheduler tiene 1.164+ jobs; cada ocurrencia
+  de 1 min se coalescea en la siguiente antes de arrancar
+  (`scheduled_occurrence_coalesced`). Es el mismo patrón del anti-atoro
+  del 7 dic (herder-watchdog-5min coalesceado por la cola).
+- Causa 2 — el trabajo no cabe en la cadencia: cada `mesh.py ssh fleet-1`
+  tarda ~45-60 s (mux frío); un ciclo absorber+probar+pushear tarda
+  minutos, no 60 s. La cadencia de 1 min es menor que la duración real del
+  trabajo, así que SIEMPRE va a coalescear aunque la cola drene.
+- Causa 3 — `cron.add` miente: los 3 altas dieron `timed out waiting for
+  tool-extension path sync` pero SÍ se registraron; verificar siempre con
+  `cron.status` antes de re-crear para no duplicar.
+- Qué SÍ funciona para mantenerse activo cada minuto sin depender de la
+  cola saturada (orden de preferencia):
+  1. **Agente vivo**: un agente en este turno trabajando directo (como
+     este pase 15:43 MST: 3 subagentes en paralelo por fleet-1 / fleet-3-5 /
+     Lenovo + edición directa del script). No pasa por el scheduler.
+  2. **Ciclo de 30 min** (`video-skills-ciclo-30min`, ya existe): la
+     cadencia es mayor que la duración del trabajo; retoma desde
+     `automation/state.json`, no reintenta a ciegas.
+  3. **Resumen cada 6 h** (`video-skills-resumen-6h`): reporte al chat sin
+     inundar la cola.
+  4. Si se insiste en 1 min: el trabajo de cada corrida debe ser LOCAL y
+     de segundos (leer `state.json`, un solo `curl` con timeout corto),
+     NUNCA un `mesh.py ssh` dentro de una corrida de 1 min; el trabajo
+     pesado va al ciclo de 30 min.
+- Los crons a/b/c NO se borran sin orden de Rubén; quedan como están y el
+  trabajo real lo hace el agente vivo + el ciclo de 30 min.
+- Cambio aplicado en este pase: `push-via-fleet1.sh` ahora parte el bundle
+  en trozos de 256 KB (antes 1 MB) y umbral >512 KB — los trozos de 1 MB se
+  cortan siempre a los ~45 s. `bash -n` OK. Commit pendiente de push
+  (la malla está en reintento por 3 subagentes en paralelo).
+
 ## 2026-12-09 15:44 MST — ciclo-30min
 
 - Absorción: ABSORBIDO 2/100 jellyfin-docs/general/administration/backup-and-restore.md -> automation/absorbidos/001-backup-and-restore.md

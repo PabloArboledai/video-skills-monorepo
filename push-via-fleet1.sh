@@ -21,7 +21,10 @@ sha256sum "$BUNDLE"
 echo "== 2. bundle a fleet-1 por stdin del canal mesh =="
 # La ruta de la malla es intermitente: a veces el eco tarda 40 s, a veces
 # el intento de ruta falla a los ~34 s. Reintento con backoff; si el bundle
-# es grande (>2 MB) se parte en trozos de 1 MB y se reensambla en fleet-1.
+# es grande (>512 KB) se parte en trozos de 256 KB y se reensambla en fleet-1.
+# Por qué 256 KB (cambio 2026-12-09 15:44 MST): los trozos de 1 MB se cortan
+# siempre a los ~45 s (2 intentos fallidos 15:26-15:44, part-04 y part-02);
+# comandos cortos sí pasan. Trozo chico = menos tiempo expuesto al corte.
 BUNDLE_SIZE="$(stat -c %s "$BUNDLE")"
 send_stdin() { # $1 = archivo local, $2 = comando remoto
   local n=0
@@ -31,10 +34,10 @@ send_stdin() { # $1 = archivo local, $2 = comando remoto
     echo "reintento $n/3 en 15 s..."; sleep 15
   done
 }
-if [ "$BUNDLE_SIZE" -gt 2097152 ]; then
-  echo "bundle grande ($BUNDLE_SIZE B): envío por trozos de 1 MB"
+if [ "$BUNDLE_SIZE" -gt 524288 ]; then
+  echo "bundle grande ($BUNDLE_SIZE B): envío por trozos de 256 KB"
   rm -f "$HOME/workspace/.push-bridge/bundle-part-"*
-  split -b 1M -d "$BUNDLE" "$HOME/workspace/.push-bridge/bundle-part-"
+  split -b 256K -d "$BUNDLE" "$HOME/workspace/.push-bridge/bundle-part-"
   for part in "$HOME/workspace/.push-bridge/bundle-part-"*; do
     name="$(basename "$part")"
     send_stdin "$part" "cat > /home/ec2-user/$name; sha256sum /home/ec2-user/$name" || exit 1
