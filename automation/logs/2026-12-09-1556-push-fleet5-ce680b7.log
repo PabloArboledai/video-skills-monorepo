@@ -1,0 +1,8 @@
+2026-12-09 15:54-15:56 MST — PUSH POR FLEET-5, RECIBO VERIFICADO (agente vivo, pase 15:43)
+- HEAD local ce680b7fdca22cdd4756fe02fd09ba7297adacc0 ("docs: push fleet-5 256KB — RECIBO 3d6d65f en GitHub (14 commits)")
+- Bundle recreado desde HEAD: sha256 e05d931e2b5b20a46aa274990cdfc43a4c5a190ec41255d133f86331165f0ef8, 42 trozos x 256 KB
+- Envío: 42/42 OK intento 1 (15:54:53-15:55:50 MST), reensamblaje sha256 idéntico al local
+- Nota: en fleet-5 NO existía /home/ec2-user/video-skills-monorepo (sí video-skills-monorepo-alt, del agente anterior); se clonó de nuevo desde el bundle-alt y se pusheó
+- Push 15:56 MST: 3d6d65f..ce680b7 main -> main
+- RECIBO: git ls-remote origin HEAD = ce680b7fdca22cdd4756fe02fd09ba7297adacc0 == HEAD local
+- fleet-1 sigue caído (3x timeout 60 s a las 15:46-15:49 MST); fleet-5 es la vía viva (github 200). fleet-3/2/4 y hp-one: timeout 60 s en 2 rondas.
