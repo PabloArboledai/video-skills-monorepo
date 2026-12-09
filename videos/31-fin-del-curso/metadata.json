@@ -1,0 +1,11 @@
+{
+  "title": "🎬 End of Jellyfin's Course: What's Next on the Channel? | Important Announcement",
+  "channel": "Human Technology",
+  "playlist_position": 31,
+  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
+  "chapters": [],
+  "links": [],
+  "n": 31,
+  "notes": "Título exacto (con emoji 🎬) y posición 31 confirmados en la página oficial de la playlist (abierta 2026-12-09). Canal 'Human Technology' inferido por pertenencia a la misma playlist del canal (confirmado directamente solo para el video 29); no verificado en página de resultados individual. Sin URL (browser.search no lo devuelve), sin vistas/antigüedad, sin descripción ni duración. browser.open a youtube.com/results?search_query= falla sistemáticamente (error user_url_changed) en este turno.",
+  "status": "sin_url_descripcion_no_disponible"
+}

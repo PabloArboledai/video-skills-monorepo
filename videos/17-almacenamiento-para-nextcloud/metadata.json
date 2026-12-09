@@ -1,0 +1,11 @@
+{
+  "title": "Build Your Own Multimedia Server with Jellyfin from Scratch Course | #16 Storage for Nextcloud",
+  "channel": "Human Technology",
+  "playlist_position": 17,
+  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
+  "chapters": [],
+  "links": [],
+  "n": 17,
+  "notes": "Dos busquedas (titulo exacto + 'Jellyfin', y titulo + 'youtube' + playlist ID) no devolvieron ninguna URL youtube.com/watch?v= del video. La pagina de la playlist (abierta 2026-12-09) confirma que el video existe en la posicion 17 con este titulo, pero el texto extraido no incluye IDs ni URLs de los videos individuales, por lo que no se pudo abrir la pagina del video para extraer canal, duracion ni descripcion.",
+  "status": "no_encontrado_en_busqueda"
+}
