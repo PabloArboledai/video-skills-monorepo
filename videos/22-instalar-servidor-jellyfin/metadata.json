@@ -1,6 +1,11 @@
 {
-  "title": "Create Your Own Multimedia Server with Jellyfin from Scratch | #21 Jellyfin Server Installation",
+  "title": "Create Your Own Media Server with Jellyfin from Scratch | #21 Jellyfin Server Installation",
   "channel": "Human Technology",
   "playlist_position": 22,
-  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm"
+  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
+  "chapters": [],
+  "links": [],
+  "n": 22,
+  "notes": "Título y posición 22 verificados en la página oficial de la playlist (2026-12-09). Canal Human Technology por pertenencia a la playlist (confirmado directamente para los videos 5, 8-14 y 29). Sin URL (browser.search no devuelve estos videos), sin vistas, sin descripción ni duración. El agente del batch 4 no entregó archivo; este registro es el fallback honesto desde la playlist.",
+  "status": "solo_titulo_posicion"
 }
