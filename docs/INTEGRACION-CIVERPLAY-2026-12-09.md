@@ -104,3 +104,12 @@ tarea ACC-02 del frente acceso, no de este frente; queda anotada.
 Commit local (sin push, sin recibo): verificar con
 `git log --oneline -1` en `~/workspace/video-skills-monorepo` antes de
 reintentar el push cuando la malla vuelva. No se reporta como pusheado.
+
+Nota de colisión (15:33 MST): al hacer `git commit --amend` para
+actualizar este §6, el HEAD ya tenía 2 commits de otro agente encima
+del mío (automation: 9eb4abf, 0e00bca); el amend plegó mi edición §6
+dentro de su commit 12d2453 ("Registro 15:12-15:33..."). Contenido de
+ambos intacto — mi commit ea0dcaf sigue abajo con el §6 viejo, y el §6
+nuevo vive en 12d2453 — pero la atribución quedó mezclada. Este commit
+separa la constancia. Lección: nunca `--amend` sin `git log` previo
+cuando otros agentes commitean en el mismo repo.
