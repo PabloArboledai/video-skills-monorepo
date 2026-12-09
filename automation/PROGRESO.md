@@ -111,3 +111,21 @@ Horas en MST (UTC-7). Orden Rubén 15:14 MST Dec 9.
 - Absorción: ABSORBIDO 2/100 jellyfin-docs/general/administration/backup-and-restore.md -> automation/absorbidos/001-backup-and-restore.md
 - Probe: log `automation/logs/2026-12-09-1544-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
+- Corrección 15:47 MST: el probe de este ciclo NO devolvió códigos HTTP (el `mesh.py ssh` a fleet-1 no imprimió salida; log solo con inicio/fin, 15:44:10–15:46:25). "Sin fallos" = sin evidencia, no éxito verificado. Reintento en el siguiente ciclo.
+
+## 2026-12-09 15:46–15:50 MST — PUSH POR FLEET-1 CON TROZOS DE 256 KB: VÍA CAÍDA EN ESTE MOMENTO (sin recibo)
+
+- Orden: Rubén 15:43 MST Dec 9, MODO YOLO — trozos de 256 KB, reintentar hasta que salga o documentar la vía como muerta con evidencia.
+- HEAD al empezar: `7aed3b43d72dfaa54f896cfec02098f508fb038c` (cambió respecto al `8e9668a02ed9a4d958a88ca00a6e55602add8c85` del brief; se usó el HEAD nuevo).
+- Bundle recreado: `~/workspace/.push-bridge/video-skills-monorepo.bundle`, 10.949.919 B, sha256 `fddc04b51144d537f161aad9a782f6ce5c10331576bb6829f5752b3dc8cbfd09`.
+- Trozos: 42 × 256 KB en `~/workspace/.push-bridge/chunks256/` (`chunk-00` … `chunk-41`, último 202.015 B), sha256 por trozo verificados en local.
+- Probe fleet-1 (`mesh.py ssh fleet-1 'echo OK'`, timeout 60 s): 3/3 TIMEOUT, rc=124, sin salida:
+  - Intento 1: 15:46:14–15:47:14 MST (60,0 s).
+  - Intento 2: 15:47:xx–15:48:48 MST (60,2 s).
+  - Intento 3: 15:48:xx–15:49:53 MST (60,1 s).
+- Contrapueba (15:50 MST): `mesh.py ssh fleet-5 'echo OK'` → `OK`, rc=0, <1 s. La malla NO está muerta; es fleet-1 el que no responde.
+- `mesh.py status` (15:50 MST): fleet-1 = 100.83.15.66, ec2-user, llave daniela-fleet, SIN lan_ip en nodes.yaml (mismo hueco que en los fallos de 1 MB: `mux: no lan_ip in nodes.yaml / no-password-node`).
+- Decisión (regla del brief, paso 5): 3 intentos cortos sin respuesta = vía caída EN ESTE MOMENTO; no se quemaron más intentos a ciegas ni se envió ningún trozo (cero trozos transferidos; nada que reensamblar en fleet-1).
+- Contraste con 15:35–15:44 MST: entonces los comandos cortos sí pasaban (~35 s) y solo el envío sostenido de 1 MB se cortaba a ~45 s. Ahora ni el comando corto pasa: fleet-1 empeoró de "transferencia larga inestable" a "sin respuesta".
+- Estado: HEAD `7aed3b43` SOLO LOCAL. Sin recibo `ls-remote == HEAD` no hay push. Último push con recibo verificado sigue siendo `ff16615`.
+- Siguiente vía (para el próximo ciclo): reintentar cuando fleet-1 vuelva (el bundle y los 42 trozos de 256 KB ya están listos en `~/workspace/.push-bridge/`), o push por otra ruta (bastión HP One, GitHub vía Lenovo, fleet-5 como relevo si tiene salida a GitHub).
