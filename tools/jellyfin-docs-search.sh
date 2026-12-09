@@ -20,8 +20,15 @@ ROOTS=(
   "$REPO/jellyfin-docs"
   "$REPO/jellyfin-plugins-skins"
 )
+# Kit CiverPlay (fuera del repo): si existe, también se busca en él
+# (aquí vive custom.css, que el SKILL.md pone como ejemplo de --files).
+KIT="$HOME/workspace/your_files/civerplay-jellyfin-kit"
+[ -d "$KIT" ] && ROOTS+=("$KIT")
 # .git se excluye siempre: nunca se indexa ni se ejecuta nada de ahí.
-GREP_OPTS=(--exclude-dir=.git --exclude-dir=__pycache__ -I)
+# upstream/ también se excluye: son las copias prístinas de los docs
+# oficiales; indexarlas duplicaría cada resultado (search-docs.py hace
+# lo mismo con EXCLUIR={"upstream"}).
+GREP_OPTS=(--exclude-dir=.git --exclude-dir=__pycache__ --exclude-dir=upstream -I)
 
 usage() {
   cat <<'EOF'
@@ -58,7 +65,7 @@ if [ "$1" = "--files" ]; then
   for r in "${ROOTS[@]}"; do
     [ -d "$r" ] || continue
     while IFS= read -r f; do echo "$f"; found=1; done \
-      < <(find "$r" -path '*/.git' -prune -o -type f -iname "*$2*" -print 2>/dev/null)
+      < <(find "$r" -path '*/.git' -prune -o -path '*/upstream' -prune -o -type f -iname "*$2*" -print 2>/dev/null)
   done
   [ "$found" = 1 ] || { echo "Sin resultados para archivos '*$2*'."; exit 1; }
   exit 0

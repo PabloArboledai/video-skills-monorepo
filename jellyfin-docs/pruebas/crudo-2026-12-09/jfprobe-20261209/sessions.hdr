@@ -1,0 +1,12 @@
+HTTP/2 401 
+date: Wed, 09 Dec 2026 22:22:13 GMT
+content-length: 0
+content-language: en-US
+server: cloudflare
+x-response-time-ms: 1.4277
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=l0F22%2FzR4X2gtbL0KQ1c66%2BJHkusnfqsx7%2F%2FyBR1DSmwDNB844K8XmJOhoEzT6JnXCjGPCcnEzSMIqkmcM%2BHl5NvP5An5fFCNJxSK4sEEstFZ8oPDlfGii5zXDN7Cmv%2F6lqv3w%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6776845afd6cf56-CMH
+alt-svc: h3=":443"; ma=86400
+

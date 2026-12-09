@@ -1,0 +1,962 @@
+[
+  {
+    "name": "ActivityLogController.cs",
+    "path": "Jellyfin.Api/Controllers/ActivityLogController.cs",
+    "sha": "8e17dd7d53ef5ad788330226d3d6517e183993d3",
+    "size": 3600,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ActivityLogController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ActivityLogController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/8e17dd7d53ef5ad788330226d3d6517e183993d3",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ActivityLogController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ActivityLogController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/8e17dd7d53ef5ad788330226d3d6517e183993d3",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ActivityLogController.cs"
+    }
+  },
+  {
+    "name": "ApiKeyController.cs",
+    "path": "Jellyfin.Api/Controllers/ApiKeyController.cs",
+    "sha": "2fa7b649afc972c643352984c705296741db3f42",
+    "size": 3407,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ApiKeyController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ApiKeyController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/2fa7b649afc972c643352984c705296741db3f42",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ApiKeyController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ApiKeyController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/2fa7b649afc972c643352984c705296741db3f42",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ApiKeyController.cs"
+    }
+  },
+  {
+    "name": "ArtistsController.cs",
+    "path": "Jellyfin.Api/Controllers/ArtistsController.cs",
+    "sha": "fdbbace1e76fac420c743aa5a0ebd0ee46b789b5",
+    "size": 21046,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ArtistsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ArtistsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/fdbbace1e76fac420c743aa5a0ebd0ee46b789b5",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ArtistsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ArtistsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/fdbbace1e76fac420c743aa5a0ebd0ee46b789b5",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ArtistsController.cs"
+    }
+  },
+  {
+    "name": "AudioController.cs",
+    "path": "Jellyfin.Api/Controllers/AudioController.cs",
+    "sha": "77bb6ee7e7deb5629de4badbf40b8ca26cbb0acf",
+    "size": 22239,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/AudioController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/AudioController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/77bb6ee7e7deb5629de4badbf40b8ca26cbb0acf",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/AudioController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/AudioController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/77bb6ee7e7deb5629de4badbf40b8ca26cbb0acf",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/AudioController.cs"
+    }
+  },
+  {
+    "name": "BackupController.cs",
+    "path": "Jellyfin.Api/Controllers/BackupController.cs",
+    "sha": "aa908ee308d25f80bfdc781a208748b82753faaf",
+    "size": 5095,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/BackupController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/BackupController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/aa908ee308d25f80bfdc781a208748b82753faaf",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/BackupController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/BackupController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/aa908ee308d25f80bfdc781a208748b82753faaf",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/BackupController.cs"
+    }
+  },
+  {
+    "name": "BrandingController.cs",
+    "path": "Jellyfin.Api/Controllers/BrandingController.cs",
+    "sha": "1d948ff2065f7238fcd048cfc0716e0b038e1c79",
+    "size": 2430,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/BrandingController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/BrandingController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/1d948ff2065f7238fcd048cfc0716e0b038e1c79",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/BrandingController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/BrandingController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/1d948ff2065f7238fcd048cfc0716e0b038e1c79",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/BrandingController.cs"
+    }
+  },
+  {
+    "name": "ChannelsController.cs",
+    "path": "Jellyfin.Api/Controllers/ChannelsController.cs",
+    "sha": "e46ef0e31d97d5449f612c4c3975f030df484697",
+    "size": 8765,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ChannelsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ChannelsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/e46ef0e31d97d5449f612c4c3975f030df484697",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ChannelsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ChannelsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/e46ef0e31d97d5449f612c4c3975f030df484697",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ChannelsController.cs"
+    }
+  },
+  {
+    "name": "ClientLogController.cs",
+    "path": "Jellyfin.Api/Controllers/ClientLogController.cs",
+    "sha": "c213b879405318c034406c92300a05e8856d3140",
+    "size": 3080,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ClientLogController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ClientLogController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/c213b879405318c034406c92300a05e8856d3140",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ClientLogController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ClientLogController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/c213b879405318c034406c92300a05e8856d3140",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ClientLogController.cs"
+    }
+  },
+  {
+    "name": "CollectionController.cs",
+    "path": "Jellyfin.Api/Controllers/CollectionController.cs",
+    "sha": "aa2b24c1e7e7dec87a3693a05fee3587fa96714a",
+    "size": 4340,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/CollectionController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/CollectionController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/aa2b24c1e7e7dec87a3693a05fee3587fa96714a",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/CollectionController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/CollectionController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/aa2b24c1e7e7dec87a3693a05fee3587fa96714a",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/CollectionController.cs"
+    }
+  },
+  {
+    "name": "ConfigurationController.cs",
+    "path": "Jellyfin.Api/Controllers/ConfigurationController.cs",
+    "sha": "e40bb8453ca417e1dc3c55784f73cd4a2f18a240",
+    "size": 9632,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ConfigurationController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ConfigurationController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/e40bb8453ca417e1dc3c55784f73cd4a2f18a240",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ConfigurationController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ConfigurationController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/e40bb8453ca417e1dc3c55784f73cd4a2f18a240",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ConfigurationController.cs"
+    }
+  },
+  {
+    "name": "DashboardController.cs",
+    "path": "Jellyfin.Api/Controllers/DashboardController.cs",
+    "sha": "b9958867e7931e9fd72e78c23aa66d3b916700f7",
+    "size": 4310,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/DashboardController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/DashboardController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/b9958867e7931e9fd72e78c23aa66d3b916700f7",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/DashboardController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/DashboardController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/b9958867e7931e9fd72e78c23aa66d3b916700f7",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/DashboardController.cs"
+    }
+  },
+  {
+    "name": "DevicesController.cs",
+    "path": "Jellyfin.Api/Controllers/DevicesController.cs",
+    "sha": "2bbfeb40b84a67e8b7ac9f2485858e9b7892a355",
+    "size": 5357,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/DevicesController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/DevicesController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/2bbfeb40b84a67e8b7ac9f2485858e9b7892a355",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/DevicesController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/DevicesController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/2bbfeb40b84a67e8b7ac9f2485858e9b7892a355",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/DevicesController.cs"
+    }
+  },
+  {
+    "name": "DisplayPreferencesController.cs",
+    "path": "Jellyfin.Api/Controllers/DisplayPreferencesController.cs",
+    "sha": "c1287fe3f4a2a924ffa7a14aa33359a0a2e445bf",
+    "size": 11222,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/DisplayPreferencesController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/DisplayPreferencesController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/c1287fe3f4a2a924ffa7a14aa33359a0a2e445bf",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/DisplayPreferencesController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/DisplayPreferencesController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/c1287fe3f4a2a924ffa7a14aa33359a0a2e445bf",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/DisplayPreferencesController.cs"
+    }
+  },
+  {
+    "name": "DynamicHlsController.cs",
+    "path": "Jellyfin.Api/Controllers/DynamicHlsController.cs",
+    "sha": "a57cd568ce4be3774756eca757b3676aebbf0c95",
+    "size": 118314,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/DynamicHlsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/DynamicHlsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/a57cd568ce4be3774756eca757b3676aebbf0c95",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/DynamicHlsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/DynamicHlsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/a57cd568ce4be3774756eca757b3676aebbf0c95",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/DynamicHlsController.cs"
+    }
+  },
+  {
+    "name": "EnvironmentController.cs",
+    "path": "Jellyfin.Api/Controllers/EnvironmentController.cs",
+    "sha": "794ca969329f351cf96aa9c4bc99b5e9170b1982",
+    "size": 6433,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/EnvironmentController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/EnvironmentController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/794ca969329f351cf96aa9c4bc99b5e9170b1982",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/EnvironmentController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/EnvironmentController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/794ca969329f351cf96aa9c4bc99b5e9170b1982",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/EnvironmentController.cs"
+    }
+  },
+  {
+    "name": "FilterController.cs",
+    "path": "Jellyfin.Api/Controllers/FilterController.cs",
+    "sha": "e0fb231df5def25d879b23b23c98c2376cc71dee",
+    "size": 10999,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/FilterController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/FilterController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/e0fb231df5def25d879b23b23c98c2376cc71dee",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/FilterController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/FilterController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/e0fb231df5def25d879b23b23c98c2376cc71dee",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/FilterController.cs"
+    }
+  },
+  {
+    "name": "GenresController.cs",
+    "path": "Jellyfin.Api/Controllers/GenresController.cs",
+    "sha": "18a8b67be2dfee5abfd0cd7008af64265dd6704e",
+    "size": 9475,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/GenresController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/GenresController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/18a8b67be2dfee5abfd0cd7008af64265dd6704e",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/GenresController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/GenresController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/18a8b67be2dfee5abfd0cd7008af64265dd6704e",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/GenresController.cs"
+    }
+  },
+  {
+    "name": "HlsSegmentController.cs",
+    "path": "Jellyfin.Api/Controllers/HlsSegmentController.cs",
+    "sha": "c61ee45830d1a06b8a93827181be2c047e4c96cc",
+    "size": 8536,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/HlsSegmentController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/HlsSegmentController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/c61ee45830d1a06b8a93827181be2c047e4c96cc",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/HlsSegmentController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/HlsSegmentController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/c61ee45830d1a06b8a93827181be2c047e4c96cc",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/HlsSegmentController.cs"
+    }
+  },
+  {
+    "name": "ImageController.cs",
+    "path": "Jellyfin.Api/Controllers/ImageController.cs",
+    "sha": "f04d24cbcc5ff2fe289d6df19e6868c478f64e33",
+    "size": 87772,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ImageController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ImageController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/f04d24cbcc5ff2fe289d6df19e6868c478f64e33",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ImageController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ImageController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/f04d24cbcc5ff2fe289d6df19e6868c478f64e33",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ImageController.cs"
+    }
+  },
+  {
+    "name": "InstantMixController.cs",
+    "path": "Jellyfin.Api/Controllers/InstantMixController.cs",
+    "sha": "8cd79645a88187c953f42c8cc6042715e9318b94",
+    "size": 20528,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/InstantMixController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/InstantMixController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/8cd79645a88187c953f42c8cc6042715e9318b94",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/InstantMixController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/InstantMixController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/8cd79645a88187c953f42c8cc6042715e9318b94",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/InstantMixController.cs"
+    }
+  },
+  {
+    "name": "ItemLookupController.cs",
+    "path": "Jellyfin.Api/Controllers/ItemLookupController.cs",
+    "sha": "39ba5ab186eea39007c02c2e0660777f8012340c",
+    "size": 12829,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ItemLookupController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ItemLookupController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/39ba5ab186eea39007c02c2e0660777f8012340c",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ItemLookupController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ItemLookupController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/39ba5ab186eea39007c02c2e0660777f8012340c",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ItemLookupController.cs"
+    }
+  },
+  {
+    "name": "ItemRefreshController.cs",
+    "path": "Jellyfin.Api/Controllers/ItemRefreshController.cs",
+    "sha": "5fc4ad88b61a862b083bc8a6a0fcb6541f4094c7",
+    "size": 4168,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ItemRefreshController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ItemRefreshController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5fc4ad88b61a862b083bc8a6a0fcb6541f4094c7",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ItemRefreshController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ItemRefreshController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5fc4ad88b61a862b083bc8a6a0fcb6541f4094c7",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ItemRefreshController.cs"
+    }
+  },
+  {
+    "name": "ItemUpdateController.cs",
+    "path": "Jellyfin.Api/Controllers/ItemUpdateController.cs",
+    "sha": "288efebc4f6bd59bc583bff4c2057f3386b27b46",
+    "size": 21825,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ItemUpdateController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ItemUpdateController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/288efebc4f6bd59bc583bff4c2057f3386b27b46",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ItemUpdateController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ItemUpdateController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/288efebc4f6bd59bc583bff4c2057f3386b27b46",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ItemUpdateController.cs"
+    }
+  },
+  {
+    "name": "ItemsController.cs",
+    "path": "Jellyfin.Api/Controllers/ItemsController.cs",
+    "sha": "385795e9f7f3338b0c2ce9ed9a97f5d67e381ea1",
+    "size": 65470,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ItemsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ItemsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/385795e9f7f3338b0c2ce9ed9a97f5d67e381ea1",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ItemsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ItemsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/385795e9f7f3338b0c2ce9ed9a97f5d67e381ea1",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ItemsController.cs"
+    }
+  },
+  {
+    "name": "LibraryController.cs",
+    "path": "Jellyfin.Api/Controllers/LibraryController.cs",
+    "sha": "39a6fbace870783b22f41ed964e55620a96fe78b",
+    "size": 43357,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LibraryController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LibraryController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/39a6fbace870783b22f41ed964e55620a96fe78b",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/LibraryController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LibraryController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/39a6fbace870783b22f41ed964e55620a96fe78b",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LibraryController.cs"
+    }
+  },
+  {
+    "name": "LibraryStructureController.cs",
+    "path": "Jellyfin.Api/Controllers/LibraryStructureController.cs",
+    "sha": "9e6bfde085913b20cb5d1d4abc33902cc544aded",
+    "size": 19658,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LibraryStructureController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LibraryStructureController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/9e6bfde085913b20cb5d1d4abc33902cc544aded",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/LibraryStructureController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LibraryStructureController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/9e6bfde085913b20cb5d1d4abc33902cc544aded",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LibraryStructureController.cs"
+    }
+  },
+  {
+    "name": "LiveTvController.cs",
+    "path": "Jellyfin.Api/Controllers/LiveTvController.cs",
+    "sha": "e0a0d313879d010351426eba2b22e0e652273de3",
+    "size": 54340,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LiveTvController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LiveTvController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/e0a0d313879d010351426eba2b22e0e652273de3",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/LiveTvController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LiveTvController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/e0a0d313879d010351426eba2b22e0e652273de3",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LiveTvController.cs"
+    }
+  },
+  {
+    "name": "LocalizationController.cs",
+    "path": "Jellyfin.Api/Controllers/LocalizationController.cs",
+    "sha": "dd8f935dc111449659327d95a3566ac3d57e3ca1",
+    "size": 2930,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LocalizationController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LocalizationController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/dd8f935dc111449659327d95a3566ac3d57e3ca1",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/LocalizationController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LocalizationController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/dd8f935dc111449659327d95a3566ac3d57e3ca1",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LocalizationController.cs"
+    }
+  },
+  {
+    "name": "LyricsController.cs",
+    "path": "Jellyfin.Api/Controllers/LyricsController.cs",
+    "sha": "5a27b2719ea5e7ab6f1b10fcac6b38a278180233",
+    "size": 9285,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LyricsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LyricsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5a27b2719ea5e7ab6f1b10fcac6b38a278180233",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/LyricsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/LyricsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5a27b2719ea5e7ab6f1b10fcac6b38a278180233",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/LyricsController.cs"
+    }
+  },
+  {
+    "name": "MediaInfoController.cs",
+    "path": "Jellyfin.Api/Controllers/MediaInfoController.cs",
+    "sha": "aa942e76428c0711d2d0f24da5db339c1fa260c7",
+    "size": 16549,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/MediaInfoController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/MediaInfoController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/aa942e76428c0711d2d0f24da5db339c1fa260c7",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/MediaInfoController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/MediaInfoController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/aa942e76428c0711d2d0f24da5db339c1fa260c7",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/MediaInfoController.cs"
+    }
+  },
+  {
+    "name": "MediaSegmentsController.cs",
+    "path": "Jellyfin.Api/Controllers/MediaSegmentsController.cs",
+    "sha": "65565826a4e86c6960d9e4d21779b1c5b301f85d",
+    "size": 2428,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/MediaSegmentsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/MediaSegmentsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/65565826a4e86c6960d9e4d21779b1c5b301f85d",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/MediaSegmentsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/MediaSegmentsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/65565826a4e86c6960d9e4d21779b1c5b301f85d",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/MediaSegmentsController.cs"
+    }
+  },
+  {
+    "name": "MoviesController.cs",
+    "path": "Jellyfin.Api/Controllers/MoviesController.cs",
+    "sha": "a1f2fe7ce759b85e4da78b581d4f9d76214375c1",
+    "size": 3506,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/MoviesController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/MoviesController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/a1f2fe7ce759b85e4da78b581d4f9d76214375c1",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/MoviesController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/MoviesController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/a1f2fe7ce759b85e4da78b581d4f9d76214375c1",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/MoviesController.cs"
+    }
+  },
+  {
+    "name": "MusicGenresController.cs",
+    "path": "Jellyfin.Api/Controllers/MusicGenresController.cs",
+    "sha": "4ebf9148958853a662fa95556e32ee589cf7b365",
+    "size": 9351,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/MusicGenresController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/MusicGenresController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/4ebf9148958853a662fa95556e32ee589cf7b365",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/MusicGenresController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/MusicGenresController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/4ebf9148958853a662fa95556e32ee589cf7b365",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/MusicGenresController.cs"
+    }
+  },
+  {
+    "name": "PackageController.cs",
+    "path": "Jellyfin.Api/Controllers/PackageController.cs",
+    "sha": "10bcf4e717464ec2a111e664aa4587cc6e498c0d",
+    "size": 7581,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PackageController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PackageController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/10bcf4e717464ec2a111e664aa4587cc6e498c0d",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/PackageController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PackageController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/10bcf4e717464ec2a111e664aa4587cc6e498c0d",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PackageController.cs"
+    }
+  },
+  {
+    "name": "PersonsController.cs",
+    "path": "Jellyfin.Api/Controllers/PersonsController.cs",
+    "sha": "51d4081ecfc167188da50ddddea25845480d3ee6",
+    "size": 8145,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PersonsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PersonsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/51d4081ecfc167188da50ddddea25845480d3ee6",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/PersonsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PersonsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/51d4081ecfc167188da50ddddea25845480d3ee6",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PersonsController.cs"
+    }
+  },
+  {
+    "name": "PlaylistsController.cs",
+    "path": "Jellyfin.Api/Controllers/PlaylistsController.cs",
+    "sha": "9bfe0f2570d551b3f5b2702564daa46f5bc30324",
+    "size": 22024,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PlaylistsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PlaylistsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/9bfe0f2570d551b3f5b2702564daa46f5bc30324",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/PlaylistsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PlaylistsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/9bfe0f2570d551b3f5b2702564daa46f5bc30324",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PlaylistsController.cs"
+    }
+  },
+  {
+    "name": "PlaystateController.cs",
+    "path": "Jellyfin.Api/Controllers/PlaystateController.cs",
+    "sha": "4ff1eef4131d786ac709402e5df8b5d43e12406b",
+    "size": 25250,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PlaystateController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PlaystateController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/4ff1eef4131d786ac709402e5df8b5d43e12406b",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/PlaystateController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PlaystateController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/4ff1eef4131d786ac709402e5df8b5d43e12406b",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PlaystateController.cs"
+    }
+  },
+  {
+    "name": "PluginsController.cs",
+    "path": "Jellyfin.Api/Controllers/PluginsController.cs",
+    "sha": "79b8b60cb76afa2a8b55a1cf31743bfd51fde9d0",
+    "size": 10969,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PluginsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PluginsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/79b8b60cb76afa2a8b55a1cf31743bfd51fde9d0",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/PluginsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/PluginsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/79b8b60cb76afa2a8b55a1cf31743bfd51fde9d0",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/PluginsController.cs"
+    }
+  },
+  {
+    "name": "QuickConnectController.cs",
+    "path": "Jellyfin.Api/Controllers/QuickConnectController.cs",
+    "sha": "5c7b38e137a4d5741df82a98d253880b68a642ee",
+    "size": 4628,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/QuickConnectController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/QuickConnectController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5c7b38e137a4d5741df82a98d253880b68a642ee",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/QuickConnectController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/QuickConnectController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5c7b38e137a4d5741df82a98d253880b68a642ee",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/QuickConnectController.cs"
+    }
+  },
+  {
+    "name": "RemoteImageController.cs",
+    "path": "Jellyfin.Api/Controllers/RemoteImageController.cs",
+    "sha": "a476005cbc6745bb5eba70733bff5dcec20551f6",
+    "size": 6866,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/RemoteImageController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/RemoteImageController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/a476005cbc6745bb5eba70733bff5dcec20551f6",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/RemoteImageController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/RemoteImageController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/a476005cbc6745bb5eba70733bff5dcec20551f6",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/RemoteImageController.cs"
+    }
+  },
+  {
+    "name": "ScheduledTasksController.cs",
+    "path": "Jellyfin.Api/Controllers/ScheduledTasksController.cs",
+    "sha": "f122d0f5e5a07cc04788990dfe69ea2b8c3c40b1",
+    "size": 5742,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ScheduledTasksController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ScheduledTasksController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/f122d0f5e5a07cc04788990dfe69ea2b8c3c40b1",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/ScheduledTasksController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/ScheduledTasksController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/f122d0f5e5a07cc04788990dfe69ea2b8c3c40b1",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/ScheduledTasksController.cs"
+    }
+  },
+  {
+    "name": "SearchController.cs",
+    "path": "Jellyfin.Api/Controllers/SearchController.cs",
+    "sha": "b03cb88e758c42016da431edfae28e2f33a4c07f",
+    "size": 10377,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SearchController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SearchController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/b03cb88e758c42016da431edfae28e2f33a4c07f",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/SearchController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SearchController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/b03cb88e758c42016da431edfae28e2f33a4c07f",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SearchController.cs"
+    }
+  },
+  {
+    "name": "SessionController.cs",
+    "path": "Jellyfin.Api/Controllers/SessionController.cs",
+    "sha": "84c2d90fb1ae9817f5cb6f965e8d5a69332069ac",
+    "size": 18941,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SessionController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SessionController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/84c2d90fb1ae9817f5cb6f965e8d5a69332069ac",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/SessionController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SessionController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/84c2d90fb1ae9817f5cb6f965e8d5a69332069ac",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SessionController.cs"
+    }
+  },
+  {
+    "name": "StartupController.cs",
+    "path": "Jellyfin.Api/Controllers/StartupController.cs",
+    "sha": "47c8f2124140409f894fdcee370dc3672f29d0a7",
+    "size": 6816,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/StartupController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/StartupController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/47c8f2124140409f894fdcee370dc3672f29d0a7",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/StartupController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/StartupController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/47c8f2124140409f894fdcee370dc3672f29d0a7",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/StartupController.cs"
+    }
+  },
+  {
+    "name": "StudiosController.cs",
+    "path": "Jellyfin.Api/Controllers/StudiosController.cs",
+    "sha": "5bac85085917abd09069dc0c83290f5236a06c36",
+    "size": 7393,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/StudiosController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/StudiosController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5bac85085917abd09069dc0c83290f5236a06c36",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/StudiosController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/StudiosController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5bac85085917abd09069dc0c83290f5236a06c36",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/StudiosController.cs"
+    }
+  },
+  {
+    "name": "SubtitleController.cs",
+    "path": "Jellyfin.Api/Controllers/SubtitleController.cs",
+    "sha": "66e40bc28b9dd3b66034086e8bf81dea5ffb4f98",
+    "size": 28717,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SubtitleController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SubtitleController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/66e40bc28b9dd3b66034086e8bf81dea5ffb4f98",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/SubtitleController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SubtitleController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/66e40bc28b9dd3b66034086e8bf81dea5ffb4f98",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SubtitleController.cs"
+    }
+  },
+  {
+    "name": "SuggestionsController.cs",
+    "path": "Jellyfin.Api/Controllers/SuggestionsController.cs",
+    "sha": "79f2f4b123ff8e7c362af36b305499214bf1570b",
+    "size": 4975,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SuggestionsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SuggestionsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/79f2f4b123ff8e7c362af36b305499214bf1570b",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/SuggestionsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SuggestionsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/79f2f4b123ff8e7c362af36b305499214bf1570b",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SuggestionsController.cs"
+    }
+  },
+  {
+    "name": "SyncPlayController.cs",
+    "path": "Jellyfin.Api/Controllers/SyncPlayController.cs",
+    "sha": "991fb87144d7ae2cfaaef214f8fae2c9ff7772eb",
+    "size": 21307,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SyncPlayController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SyncPlayController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/991fb87144d7ae2cfaaef214f8fae2c9ff7772eb",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/SyncPlayController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SyncPlayController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/991fb87144d7ae2cfaaef214f8fae2c9ff7772eb",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SyncPlayController.cs"
+    }
+  },
+  {
+    "name": "SystemController.cs",
+    "path": "Jellyfin.Api/Controllers/SystemController.cs",
+    "sha": "450225c3713828a65d6e0b6369195568c9626619",
+    "size": 9185,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SystemController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SystemController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/450225c3713828a65d6e0b6369195568c9626619",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/SystemController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/SystemController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/450225c3713828a65d6e0b6369195568c9626619",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/SystemController.cs"
+    }
+  },
+  {
+    "name": "TimeSyncController.cs",
+    "path": "Jellyfin.Api/Controllers/TimeSyncController.cs",
+    "sha": "fe6e11f9e29d82398f58f8b760ab1af0480d910f",
+    "size": 1158,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/TimeSyncController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/TimeSyncController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/fe6e11f9e29d82398f58f8b760ab1af0480d910f",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/TimeSyncController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/TimeSyncController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/fe6e11f9e29d82398f58f8b760ab1af0480d910f",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/TimeSyncController.cs"
+    }
+  },
+  {
+    "name": "TrailersController.cs",
+    "path": "Jellyfin.Api/Controllers/TrailersController.cs",
+    "sha": "6bddd853371714a5639faee8138a9e64b4539796",
+    "size": 19838,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/TrailersController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/TrailersController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/6bddd853371714a5639faee8138a9e64b4539796",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/TrailersController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/TrailersController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/6bddd853371714a5639faee8138a9e64b4539796",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/TrailersController.cs"
+    }
+  },
+  {
+    "name": "TrickPlayController.cs",
+    "path": "Jellyfin.Api/Controllers/TrickPlayController.cs",
+    "sha": "5a7d0e0dc073b3be4646ff973759a7539dd484a2",
+    "size": 4132,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/TrickPlayController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/TrickPlayController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5a7d0e0dc073b3be4646ff973759a7539dd484a2",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/TrickPlayController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/TrickPlayController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/5a7d0e0dc073b3be4646ff973759a7539dd484a2",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/TrickPlayController.cs"
+    }
+  },
+  {
+    "name": "TvShowsController.cs",
+    "path": "Jellyfin.Api/Controllers/TvShowsController.cs",
+    "sha": "4b4d06abdef1bf8825695256c692f6c6f2aa12fb",
+    "size": 19094,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/TvShowsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/TvShowsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/4b4d06abdef1bf8825695256c692f6c6f2aa12fb",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/TvShowsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/TvShowsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/4b4d06abdef1bf8825695256c692f6c6f2aa12fb",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/TvShowsController.cs"
+    }
+  },
+  {
+    "name": "UniversalAudioController.cs",
+    "path": "Jellyfin.Api/Controllers/UniversalAudioController.cs",
+    "sha": "cdbd1ee7aa36cd2f61d130b8c07a09028384c4f9",
+    "size": 15824,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/UniversalAudioController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/UniversalAudioController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/cdbd1ee7aa36cd2f61d130b8c07a09028384c4f9",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/UniversalAudioController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/UniversalAudioController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/cdbd1ee7aa36cd2f61d130b8c07a09028384c4f9",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/UniversalAudioController.cs"
+    }
+  },
+  {
+    "name": "UserController.cs",
+    "path": "Jellyfin.Api/Controllers/UserController.cs",
+    "sha": "657bda4d15e288402ac0ece8aa7a580964eecced",
+    "size": 26136,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/UserController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/UserController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/657bda4d15e288402ac0ece8aa7a580964eecced",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/UserController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/UserController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/657bda4d15e288402ac0ece8aa7a580964eecced",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/UserController.cs"
+    }
+  },
+  {
+    "name": "UserLibraryController.cs",
+    "path": "Jellyfin.Api/Controllers/UserLibraryController.cs",
+    "sha": "da030322496d89124eb3eac22353b532c2823744",
+    "size": 28772,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/UserLibraryController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/UserLibraryController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/da030322496d89124eb3eac22353b532c2823744",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/UserLibraryController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/UserLibraryController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/da030322496d89124eb3eac22353b532c2823744",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/UserLibraryController.cs"
+    }
+  },
+  {
+    "name": "UserViewsController.cs",
+    "path": "Jellyfin.Api/Controllers/UserViewsController.cs",
+    "sha": "a934e5dbf8b74906cd54e2cfc4999d15cb593d4f",
+    "size": 6942,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/UserViewsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/UserViewsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/a934e5dbf8b74906cd54e2cfc4999d15cb593d4f",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/UserViewsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/UserViewsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/a934e5dbf8b74906cd54e2cfc4999d15cb593d4f",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/UserViewsController.cs"
+    }
+  },
+  {
+    "name": "VideoAttachmentsController.cs",
+    "path": "Jellyfin.Api/Controllers/VideoAttachmentsController.cs",
+    "sha": "2c8b452c352d60818f8a8180662d13344e596db2",
+    "size": 3120,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/VideoAttachmentsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/VideoAttachmentsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/2c8b452c352d60818f8a8180662d13344e596db2",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/VideoAttachmentsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/VideoAttachmentsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/2c8b452c352d60818f8a8180662d13344e596db2",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/VideoAttachmentsController.cs"
+    }
+  },
+  {
+    "name": "VideosController.cs",
+    "path": "Jellyfin.Api/Controllers/VideosController.cs",
+    "sha": "29a92cdb906792a095217728f783e016efc5739e",
+    "size": 34498,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/VideosController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/VideosController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/29a92cdb906792a095217728f783e016efc5739e",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/VideosController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/VideosController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/29a92cdb906792a095217728f783e016efc5739e",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/VideosController.cs"
+    }
+  },
+  {
+    "name": "YearsController.cs",
+    "path": "Jellyfin.Api/Controllers/YearsController.cs",
+    "sha": "aa6464ee7af725cc9fdb8009f1ca753eff41f281",
+    "size": 9389,
+    "url": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/YearsController.cs?ref=master",
+    "html_url": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/YearsController.cs",
+    "git_url": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/aa6464ee7af725cc9fdb8009f1ca753eff41f281",
+    "download_url": "https://raw.githubusercontent.com/jellyfin/jellyfin/master/Jellyfin.Api/Controllers/YearsController.cs",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/jellyfin/jellyfin/contents/Jellyfin.Api/Controllers/YearsController.cs?ref=master",
+      "git": "https://api.github.com/repos/jellyfin/jellyfin/git/blobs/aa6464ee7af725cc9fdb8009f1ca753eff41f281",
+      "html": "https://github.com/jellyfin/jellyfin/blob/master/Jellyfin.Api/Controllers/YearsController.cs"
+    }
+  }
+]

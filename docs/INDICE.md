@@ -58,6 +58,7 @@ Total: 43 videos (42 de la playlist + 1 suelto).
 |---|---|
 | Docs oficiales completas (176 archivos, 21/21 secciones) | [jellyfin-docs/INDICE.md](../jellyfin-docs/INDICE.md) |
 | Cobertura real y vías probadas | [jellyfin-docs/ESTADO.md](../jellyfin-docs/ESTADO.md) |
+| Pruebas 2026-12-09: auditoría 113/113=100%, 44 probes en vivo, consumible medido | [jellyfin-docs/pruebas/AUDITORIA-COBERTURA-2026-12-09.md](../jellyfin-docs/pruebas/AUDITORIA-COBERTURA-2026-12-09.md), [jellyfin-docs/pruebas/PRUEBAS-EN-VIVO-2026-12-09.md](../jellyfin-docs/pruebas/PRUEBAS-EN-VIVO-2026-12-09.md), [jellyfin-docs/pruebas/CONSUMIBLE-2026-12-09.md](../jellyfin-docs/pruebas/CONSUMIBLE-2026-12-09.md) |
 | Referencia API (Branding, System, Library, Users, Plugins, Tasks) | [jellyfin-docs/api/README.md](../jellyfin-docs/api/README.md) |
 | Rebranding total CiverPlay | [jellyfin-rebranding/README.md](../jellyfin-rebranding/README.md) |
 | Plugins (12) y skins/temas (7+2) | [jellyfin-plugins-skins/INDICE.md](../jellyfin-plugins-skins/INDICE.md) |

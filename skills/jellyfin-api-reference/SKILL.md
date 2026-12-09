@@ -39,8 +39,9 @@ Herramienta: `tools/jellyfin-api.sh`. MCP: `jellyfin` (servidor vivo) y
   repo ni en un commit**; solo por variable de entorno
   (`JELLYFIN_API_KEY`).
 - ⚠️ El MCP `jellyfin` existente del repo (`mcp-servers/jellyfin/`)
-  aún usa `X-Emby-Token`. No se tocó en este pase; revisarlo antes de
-  usarlo contra 12.4.0.
+  envía AMBOS headers: `Authorization: MediaBrowser Token="<key>"`
+  (el válido en 12.x) y `X-Emby-Token` legacy por compatibilidad con
+  10.x. Verificado en el código 2026-12-09; el header nuevo manda.
 
 ## Endpoints que más se usan (CiverPlay)
 

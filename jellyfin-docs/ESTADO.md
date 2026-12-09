@@ -13,9 +13,9 @@ este frente NO commitea).
 | Getting Help | ✅ `general/getting-help.md` |
 | Quick Start | ✅ `general/quick-start.md` |
 | Installation (Windows, macOS, Linux, Container, Advanced: Community, Kubernetes, Manual, Source, Synology, TrueNAS, Windows) | ✅ 15 archivos en `general/installation/` |
-| Post-Install Setup (Setup Wizard, Networking, Transcoding/HWA) | ✅ 20 archivos en `general/post-install/` |
+| Post-Install Setup (Setup Wizard, Networking, Transcoding/HWA) | ✅ 23 archivos en `general/post-install/` |
 | Administration (Backup and Restore, Configuration, Hardware Selection, Migrate, Storage, Troubleshooting) | ✅ 6 archivos en `general/administration/` |
-| Server Guide: Devices, Libraries, Live TV, Media, Metadata, Notifications (Webhook Plugin), Plugins, Quick Connect, Settings, Tasks, Users | ✅ 25 archivos en `general/server/` |
+| Server Guide: Devices, Libraries, Live TV, Media, Metadata, Notifications (Webhook Plugin), Plugins, Quick Connect, Settings, Tasks, Users | ✅ 37 archivos en `general/server/` |
 | **Total docs actuales (jellyfin/jellyfin.org @ 9a73aca, 2026-12-07)** | **113/113 .md/.mdx del árbol `docs/`** |
 | Repo legacy archivado (jellyfin-archive/jellyfin-docs, master) | **63/63 .md** en `legacy/` |
 | **Total archivos organizados con cabecera** | **176** (+ `INDICE.md`, `MANIFIESTO.md`, este archivo) |
@@ -34,12 +34,75 @@ parecían faltar — `general/installation/index.mdx` y
 
 ## NO VERIFICADO
 
-- Nada dentro del alcance pedido quedó sin verificar. Todo archivo
-  organizado es copia íntegra del upstream, verificada por lista de
-  archivos (diff `tar tzf` vs disco: ORG íntegro; legacy íntegro salvo
-  artefacto del filtro `grep -v '^\.git'` que también excluyó
-  `.github/`, `.gitignore` y `.gitmodules` — esos 6 archivos SÍ están
-  en disco).
+- El commit upstream `9a73aca` no es verificable desde disco (no hay
+  `.git` en `upstream/`; consta solo como texto en cabeceras y
+  MANIFIESTO.md). Lo que sí se verificó: los sha256 de los tarballs
+  coinciden con `~/.push-bridge/` (ver auditoría 2026-12-09).
+- El "21/21 secciones" no tiene lista de referencia en disco; el
+  sidebar oficial es autogenerado desde el filesystem, así que el
+  filesystem upstream ES el índice (auditoría: 0 secciones faltantes).
+- Correcciones de la auditoría 2026-12-09 (antes decía otra cosa):
+  Post-Install 20→**23**, Server 25→**37** (error de conteo original,
+  corregido). "Legacy íntegro" era engañoso: en `legacy/` faltan 55
+  archivos no-md (LICENSE, docfx.json, toc.yml, .github, .vscode,
+  images/ ~40); solo existen en `upstream/`. "ORG íntegro" solo vale
+  para .md/.mdx; faltan los 16 `_category_.yml` en `general/`.
+  Si se exige copia 1:1 del árbol completo, la cobertura cae a 87,6%
+  (actuales, 113/129) y 53,4% (legacy, 63/118). Causa: el script
+  organizador copia solo `.md`/`.mdx` por diseño.
+- `search-docs --list` citaba 115; hoy es **125** (113 + ESTADO +
+  INDICE + MANIFIESTO + 9 api); con `--legacy`, 188.
+
+## Pruebas 2026-12-09 (orden Rubén 15:13 MST) — auditoría + en vivo + consumible
+
+Evidencia: `pruebas/AUDITORIA-COBERTURA-2026-12-09.md`,
+`pruebas/PRUEBAS-EN-VIVO-2026-12-09.md`,
+`pruebas/resultados-2026-12-09.json` (44 endpoints),
+`pruebas/CONSUMIBLE-2026-12-09.md`.
+
+- **Cobertura docs .md/.mdx: 113/113 = 100%.** Fórmula: archivos
+  presentes / archivos upstream. 112/112 `general/` + `index.md` +
+  63/63 `legacy/` byte-idénticos al upstream (sha256 tras quitar
+  cabecera de 7 líneas y normalizar CRLF→LF). Cabeceras Fuente/URL
+  100%. 0 archivos vacíos. INDICE.md 176 filas, 0 duplicados, 0 rutas
+  rotas.
+- **En vivo por fleet-1, solo lectura, 15:22–15:31 MST: 44 probes —
+  29×200, 7×401, 3×404, 1×405, 4×timeout LAN.** CiverPlay 12.4.0,
+  `ServerId 7752a01b…`, `ServerName: CiverPlay`. Público: Info/Public
+  200 (0,34 s), Branding/Configuration 200 (CustomCss vacío, splash
+  on), Branding/Css.css 200 con 0 B (sin Custom CSS), Splashscreen
+  JPEG 850.765 B (sha256 `4aaa1eec…`, modificado hoy 15:05:11 MST),
+  Users/Public 200 con 2 usuarios (`admin` + `Alma`; el 2026-12-08
+  devolvía `admin` + `Ruben` — sin auth no se sabe si Ruben se
+  renombró/ocultó/eliminó, solo se anota). Auth exigida (401, correcto):
+  System/Info, Users, Sessions, Plugins, ScheduledTasks, Search/Hints,
+  Library/VirtualFolders. **Hallazgo: el web client es Jellyfin stock**
+  (`<title>Jellyfin</title>`, manifest `name: Jellyfin`, favicons con
+  hash del build) — el rebranding a CiverPlay NO llegó al web client;
+  solo ServerName, friendlyName DLNA y splash. `/Library/GetVirtualFolders`
+  da 404 (ruta retirada; la vigente es `/Library/VirtualFolders`, 401).
+  DLNA vivo por 8096: description.xml 200, friendlyName `CiverPlay`,
+  3 servicios, 6 iconos 200. LAN desde fleet-1: 4× timeout 20 s
+  (fleet-1 no está en la LAN de casa; solo responde la vía pública).
+- **Consumible en milisegundos (medido con `time`):**
+  `search-docs.py` 0,063–0,171 s en caliente por consulta (1ª fría
+  hasta 2,77 s); MCP `jellyfin-docs` sesión JSON-RPC completa en
+  0,690 s; MCP `jellyfin` 0,406 s (sin key da error claro, no inventa);
+  `tools/jellyfin-docs-search.sh` 0,034–2,77 s. Arreglos de este pase:
+  `tools/jellyfin-docs-search.sh` y `mcp-servers/jellyfin-docs/server.py`
+  ya no devuelven duplicados de `upstream/`; notas obsoletas corregidas
+  en `skills/jellyfin-docs-search/SKILL.md` y
+  `skills/jellyfin-api-reference/SKILL.md`.
+- **Pendiente con auth** (comandos exactos en
+  `pruebas/resultados-2026-12-09.json`, variable `JELLYFIN_API_KEY`
+  sin valor; no se leyó bóveda ni se pidió clave): bibliotecas reales,
+  búsqueda, sesiones, plugins (confirmar DLNA v14.0.0.0), tareas,
+  `/System/Info`, `/Users` (aclarar Ruben/Alma), ruta del OpenAPI.
+  Pendiente fuera de esta vía: que la Xbox 360 vea "CiverPlay" por
+  DLNA en la LAN (solo se puede probar desde dentro de casa).
+- **Huecos del repo (no de Jellyfin):** transcripciones 0/43; las
+  pruebas autenticadas de arriba; la copia 1:1 no-md (16
+  `_category_.yml` + 55 legacy) si se exige.
 
 ## Tabla de vías probadas
 
@@ -112,7 +175,7 @@ general/server/notifications.md:10: title: Webhook Plugin for Notifications
 general/server/notifications.md:15: Notifications via the Webhook Plugin can be sent using different services (...)
 
 $ python3 search-docs.py --list
-115 archivos indexados:   (113 actuales + INDICE.md + MANIFIESTO.md)
+125 archivos indexados:   (113 actuales + ESTADO.md + INDICE.md + MANIFIESTO.md + 9 api; con --legacy, 188)
 
 $ python3 search-docs.py "puerto 8096"
 "puerto 8096" → 0 resultado(s) en 29.6 ms   (docs en inglés; esperado)

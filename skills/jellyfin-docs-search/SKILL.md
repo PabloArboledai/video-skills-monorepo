@@ -30,17 +30,19 @@ repo, sin red). MCP: `jellyfin-docs` (`buscar-doc`, `leer-seccion`).
    la respuesta es duradera, documentarla en la skill que corresponda.
 
 ## Raíces buscadas (por defecto)
-- `skills/jellyfin-*/`, `jellyfin/skills/`, `jellyfin/docs/`
-- `docs/`, `tutorials/`, `jellyfin-plugins-skins/`
-- `jellyfin-docs/` (docs oficiales vendored — ver nota)
-- Se excluye siempre `.git` (nunca se indexa ni se ejecuta nada de ahí).
+- `skills/`, `docs/`, `tutorials/`, `jellyfin/`, `jellyfin-docs/`,
+  `jellyfin-plugins-skins/` y, si existe, el kit CiverPlay
+  (`~/workspace/your_files/civerplay-jellyfin-kit/`, donde vive
+  `custom.css`).
+- Se excluye siempre `.git` (nunca se indexa ni se ejecuta nada de ahí)
+  y `jellyfin-docs/upstream/` (copias prístinas de los docs oficiales:
+  indexarlas duplicaría cada resultado; la copia organizada es
+  `jellyfin-docs/general/`, `api/`, `legacy/`).
 
-> Nota: `jellyfin-docs/_upstream/` en este pase contiene solo un `.git`
-> sin archivos en el árbol (verificado por listado 2026-12-09). No se
-> opera sobre ese repo (ni `git log`, ni checkout, ni clon) y el
-> buscador no lo indexa. La doc oficial se consulta por
-> <https://jellyfin.org/docs/> vía `browser.search`/`browser.open`
-> mientras no haya una copia local verificada.
+> Nota: la doc oficial SÍ tiene copia local verificada desde
+> 2026-12-09: `jellyfin-docs/upstream/` (113 actuales + 63 legacy,
+> `INDICE.md` completo) y la copia organizada en `jellyfin-docs/`.
+> El buscador indexa la copia organizada, no `upstream/`.
 
 ## Verificación
 ```bash

@@ -36,7 +36,7 @@ DEFAULT_ROOTS = [
 
 ROOTS = [r for r in os.environ.get("JELLYFIN_DOCS_ROOTS", "").split(":") if r] or DEFAULT_ROOTS
 INDEXABLE = (".md", ".txt", ".css", ".sh", ".py")
-SKIP_DIRS = {".git", "__pycache__", "node_modules"}
+SKIP_DIRS = {".git", "__pycache__", "node_modules", "upstream"}  # upstream: copias prístinas, no duplicar resultados (igual que search-docs.py)
 
 # Tabla curada de la API Jellyfin 12 (fuente canónica: OpenAPI oficial
 # https://api.jellyfin.org/openapi/jellyfin-openapi-stable.json).
