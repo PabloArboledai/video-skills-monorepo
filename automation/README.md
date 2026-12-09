@@ -6,13 +6,15 @@ trabajando a los demás frentes (docs Jellyfin, rebranding, difusión,
 pruebas). No es un frente de contenido: no duplica a a84df58a
 (docs+rebranding), ca0c3b91 (difusión) ni 7f221d20 (pruebas completas).
 
-## Regla anti-atoro (dura)
+## Reporte (corrección Rubén 15:21 MST — manda sobre la regla anterior)
 
-NUNCA inundar el chat principal con handoffs cada minuto (eso ya atoró el
-principal el 7 dic con 1.139 runs en cola). La automatización trabaja en
-segundo plano, guarda resultados en archivos del repo (`automation/`),
-y solo reporta RESÚMENES (cron de 6 h). Las corridas de 1 min y 30 min
-son silenciosas en chat: su salida es `automation/PROGRESO.md` + logs.
+~~Silencio en chat~~ — CANCELADO por orden de Rubén 15:21 MST: NO en
+silencio, REPORTA TODO EL TIEMPO. A Rubén no le importa que lo inundemos:
+lo que más quiere es que nos mantengamos trabajando todo el tiempo Y que
+le estemos reportando todo el tiempo. Cada corrida de cada cron reporta
+en el chat qué absorbió/probó/construyó, con evidencia. El reporte es
+parte del trabajo, no un extra. Los resultados siguen guardándose en
+`automation/` (PROGRESO.md + logs) además de reportarse.
 
 ## El loop: crear → probar → absorber → probar
 
