@@ -6,6 +6,6 @@
   "chapters": [],
   "links": [],
   "n": 27,
-  "notes": "Título y posición 27 verificados en la página oficial de la playlist (2026-12-09). Ver notas del video 22.",
-  "status": "solo_titulo_posicion"
+  "notes": "Titulo y posicion 27 confirmados en la pagina de la playlist PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm (2026-12-09). Canal Human Technology por pertenencia a la playlist (dato del registro fallback previo; no verificado en pagina de resultados para este video en esta pasada). browser.search (titulo + 'Human Technology') no devolvio ninguna URL youtube.com/watch?v=. La pagina de resultados de YouTube no pudo abrirse porque browser.open empezo a fallar con errores transitorios de grants tras el video 22; vistas, antiguedad, descripcion, duracion y capitulos quedan sin verificar (null).",
+  "status": "sin_url_descripcion_no_disponible"
 }
