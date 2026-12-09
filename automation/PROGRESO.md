@@ -129,3 +129,25 @@ Horas en MST (UTC-7). Orden Rubén 15:14 MST Dec 9.
 - Contraste con 15:35–15:44 MST: entonces los comandos cortos sí pasaban (~35 s) y solo el envío sostenido de 1 MB se cortaba a ~45 s. Ahora ni el comando corto pasa: fleet-1 empeoró de "transferencia larga inestable" a "sin respuesta".
 - Estado: HEAD `7aed3b43` SOLO LOCAL. Sin recibo `ls-remote == HEAD` no hay push. Último push con recibo verificado sigue siendo `ff16615`.
 - Siguiente vía (para el próximo ciclo): reintentar cuando fleet-1 vuelva (el bundle y los 42 trozos de 256 KB ya están listos en `~/workspace/.push-bridge/`), o push por otra ruta (bastión HP One, GitHub vía Lenovo, fleet-5 como relevo si tiene salida a GitHub).
+
+## 2026-12-09 15:46–15:54 MST — PUSH POR FLEET-5 (VÍA ALTERNA): RECIBO VERIFICADO
+
+- Orden: Rubén 15:43 MST Dec 9 — vías alternas (fleet-3, fleet-5, HP One/bastión, Lenovo) + verificar HEAD remoto. Agente alterno; fleet-1 y `~/workspace/.push-bridge/` NO tocados (trabajo del otro agente en paralelo).
+- HEAD local al empezar: `7aed3b43d72dfaa54f896cfec02098f508fb038c` (el `8e9668a02ed9a4d958a88ca00a6e55602add8c85` del brief ya era viejo). HEAD se movió 2 veces durante el trabajo por commits del otro agente en el mismo repo (`e4aa903b` 15:46, `1e981a4` 15:48, `3d6d65f` 15:50); el bundle se recreó cada vez desde el HEAD vigente.
+- HEAD remoto verificado ANTES de pushear (vía fleet-5, `git ls-remote ... HEAD`, 15:48:29 MST): `62cc69ae871137f6a9da81931b67ba5b8debcb0d`. Ancestro del HEAD local; 14 commits por delante.
+- Tabla de vías (comando corto timeout 60 s: `mesh.py ssh <nodo> 'hostname; curl -s -o /dev/null -w "%{http_code}" https://api.github.com'`):
+  | Nodo | Ronda 1 (15:46–15:47 MST) | Ronda 2 (15:52–15:53 MST) |
+  |---|---|---|
+  | fleet-5 | OK — `daniela-fleet-5`, github 200, ~10 s | (no repetido; en uso para el push) |
+  | lenovo | OK — `Lenovo-Escritorio-CPU`, github 200, ~10 s | (no repetido; reserva) |
+  | fleet-3 | FAIL — timeout 60 s, exit 124, sin salida | FAIL — timeout 60 s, exit 124, sin salida |
+  | fleet-2 | FAIL — timeout 60 s, exit 124, sin salida | FAIL — timeout 60 s, exit 124, sin salida |
+  | fleet-4 | FAIL — timeout 60 s, exit 124, sin salida | FAIL — timeout 60 s, exit 124, sin salida |
+  | hp-one | FAIL — timeout 60 s, exit 124, sin salida | FAIL — timeout 60 s, exit 124, sin salida |
+- Bundle propio: `~/workspace/.push-bridge-alt/video-skills-monorepo.bundle` (aparte del otro agente), HEAD final `3d6d65fd2904b21d79d9f7cf89f4588e3396ec56`, 10.949.9xx B, sha256 `48b9e931d87ece1b0ee420de7e5ab6d10a5eed5efaf74bce4301fe203b380402`.
+- Trozos: 42 × 256 KB (`alt-part-00` … `alt-part-41`), sha256 por trozo en `~/workspace/.push-bridge-alt/sha256sums.txt`. Envío a fleet-5 por stdin del canal mesh: 42/42 OK en el intento 1 (15:50:51–15:51:43 MST), reensamblaje en fleet-5 (`video-skills-monorepo-alt.bundle`) con sha256 idéntico al local. Script: `~/workspace/.push-bridge-alt/send-fleet5.sh`, log `send-fleet5.log`.
+- fleet-5 verificado antes del push: git + gh presentes, `gh auth status` = logged in como PabloArboledai, sin clon previo, 16 GiB libres.
+- PUSH (15:52:26 MST, desde fleet-5, `git push origin HEAD:main`, sin --force): `62cc69a..3d6d65f HEAD -> main`.
+- RECIBO (fleet-5, `git ls-remote origin HEAD`, 15:52:26 MST): `3d6d65fd2904b21d79d9f7cf89f4588e3396ec56` == HEAD local. 14 commits ya en GitHub.
+- Nota: la sección anterior de este archivo decía "Último push con recibo sigue siendo ff16615" — queda superada por este recibo `3d6d65f`. El push por fleet-1 del otro agente seguía sin recibo a las 15:50 MST (3x timeout).
+- Estado: HEAD `3d6d65f` EN GITHUB con recibo. Este documento se commitea localmente; queda pendiente de push en el próximo ciclo (el HEAD puede haber avanzado de nuevo por el otro agente).
