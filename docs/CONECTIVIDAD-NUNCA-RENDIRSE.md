@@ -215,3 +215,35 @@ Check rápido de todas las vías: `tools/connectivity/check-all-routes.sh` (solo
   banner exchange`, fallback mux rc=2; reintento 15:28 OK, sha256
   idéntico). `mesh.py ssh lenovo` timeout 75 s a las 15:23, sin salida.
   Detalle: `docs/xbox360-jellyfin-dlna-skill-2026-12-09.md`.
+
+## Registro 2026-12-09 15:12–15:33 MST — relevo fleet-1/5/3 caído (agente ca0c3b91)
+
+Sonda `check-all-routes.sh` 15:12–15:14 MST: egress directo 6/6 timeout 8 s;
+fwdproxy vivo pero CONNECT se cuelga; git ls-remote sin salida en 10 s;
+fleet-1 sin respuesta en 60 s.
+
+Intentos de push del commit `a95ef88` ("Difusión a todos los agentes"):
+- fleet-1 vía `./push-via-fleet1.sh` ×2: directo rc=255 (Broken pipe),
+  fallback mux bastión rc=2 (sin lan_ip en nodes.yaml, no-password-node).
+- fleet-5: `hostname` OK una vez (~15:17), pero el bundle 9,1 MB por stdin
+  se rompió (Broken pipe, rc=2); el archivo quedó truncado/corrupto.
+- fleet-3: `hostname` OK una vez ("daniela-fleet-3"), pero el bundle
+  por stdin falló (banner timeout, rc=255, archivo inexistente en destino).
+- fleet-2: `proxy: EOF before headers`, `Connection closed by UNKNOWN
+  port 65535`, rc=255.
+- Chunk 1 MB crudo a fleet-3: llegó pero sha256 DISTINTO al local
+  (dea5033a… local vs acc451f1… remoto) — canal binario NO fiable en subida.
+- Chunk 1 MB en base64 a fleet-3: sin respuesta en 90 s.
+
+Patrón: comandos pequeños funcionan a veces; transferencias grandes por
+stdin se rompen siempre en este momento. NO se declara ninguna vía muerta:
+es intermitencia de la malla/transporte a las 15:15–15:33 MST.
+
+Estado: commit `a95ef88` LOCAL, sin push. Bundle en
+`~/workspace/.push-bridge/video-skills-monorepo.bundle` (sha256
+`6d9e1767…`, 9.130.633 B) + chunks 1 MB en `~/workspace/.push-bridge/chunks/`
+(`part-00`…`part-08`) listos para reintento fragmentado con verificación
+sha256 por chunk (y base64 si el binario se corrompe).
+Próximo paso: reintentar `./push-via-fleet1.sh` cuando la malla se
+recupere, o completar el envío fragmentado a fleet-3/fleet-5 y pushear
+desde ahí (`git ls-remote origin HEAD` debe ser `a95ef88`).

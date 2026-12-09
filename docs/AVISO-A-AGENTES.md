@@ -3,7 +3,7 @@
 Orden Rubén 15:09–15:12 MST Dec 9 (difusión a TODOS, sin exclusiones).
 Canónico: `~/workspace/video-skills-monorepo/docs/AVISO-A-AGENTES.md`
 GitHub: https://github.com/PabloArboledai/video-skills-monorepo
-Última actualización: 2026-12-09 15:14 MST. Agente de difusión: ca0c3b91.
+Última actualización: 2026-12-09 15:33 MST (addendum push). Agente de difusión: ca0c3b91.
 
 ## Qué hay (verificado, no inventado)
 
@@ -159,3 +159,16 @@ fleet-2..5 (tarea ACC-02 en la base de coordinación).
 - Lo no verificado va NO VERIFICADO con causa. Nada se inventa.
 - La redacción correcta: **egress directo desde terminal con timeout,
   no "sin internet"** (búsqueda web y navegador de esta VM funcionan).
+
+## Addendum 15:33 MST — push del aviso NO completado (malla caída)
+
+El commit `a95ef88` con este aviso quedó LOCAL, sin push a GitHub.
+Intentos 15:15–15:33 MST: fleet-1 ×2 (Broken pipe rc=255, mux sin
+lan_ip), fleet-5 (bundle 9,1 MB roto), fleet-3 (banner timeout),
+fleet-2 (EOF before headers), chunk 1 MB crudo con sha256 DISTINTO,
+chunk base64 sin respuesta. Detalle con evidencia en
+`docs/CONECTIVIDAD-NUNCA-RENDIRSE.md` § "Registro 2026-12-09 15:12–15:33".
+Bundle + chunks listos en `~/workspace/.push-bridge/` para reintentar
+cuando la malla se recupere. El repo en GitHub sigue en `62cc69a` /
+`be6b6c5` según el último push verificado; este aviso vive en local
+hasta que el push se complete. Reintentar con `./push-via-fleet1.sh`.

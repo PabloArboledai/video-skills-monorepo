@@ -89,9 +89,18 @@ siguiente OK en ~3 s), no caída del relevo. Anotado también en
 - No se declara fleet-1 "siempre vivo": verificado 15:23 MST, dos
   sondas seguidas sin respuesta serían la señal de réplica (ACC-02).
 
-## 6. Commit y push
+## 6. Commit y push — PUSH FALLIDO, commit local
 
 Commit en `video-skills-monorepo` (solo 2 archivos propios: este informe
 + anotación en el playbook de conectividad). Push por fleet-1 con
-`./push-via-fleet1.sh`, recibo `git ls-remote == HEAD` (ver sección de
-verificación al final del commit / informe del padre).
+`./push-via-fleet1.sh`: **FALLO tras 3 intentos** (15:24–15:31 MST,
+~405 s), se cortó enviando `bundle-part-02`: master mux falló (rc=255),
+directo falló (Broken pipe), fallback mux/bastión falló
+(`no-password-node`, `no-lan-ip`, `master no quedó vivo`).
+Reintento directo 15:32 MST: `mesh.py ssh fleet-1` timeout 60 s,
+exit 124, master fleet-1 = muerto/ausente. **Segunda sonda seguida sin
+respuesta** → según el aviso, la réplica del puente a fleet-2..5 es
+tarea ACC-02 del frente acceso, no de este frente; queda anotada.
+Commit local (sin push, sin recibo): verificar con
+`git log --oneline -1` en `~/workspace/video-skills-monorepo` antes de
+reintentar el push cuando la malla vuelva. No se reporta como pusheado.
