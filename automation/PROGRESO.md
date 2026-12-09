@@ -151,3 +151,57 @@ Horas en MST (UTC-7). Orden Rubén 15:14 MST Dec 9.
 - RECIBO (fleet-5, `git ls-remote origin HEAD`, 15:52:26 MST): `3d6d65fd2904b21d79d9f7cf89f4588e3396ec56` == HEAD local. 14 commits ya en GitHub.
 - Nota: la sección anterior de este archivo decía "Último push con recibo sigue siendo ff16615" — queda superada por este recibo `3d6d65f`. El push por fleet-1 del otro agente seguía sin recibo a las 15:50 MST (3x timeout).
 - Estado: HEAD `3d6d65f` EN GITHUB con recibo. Este documento se commitea localmente; queda pendiente de push en el próximo ciclo (el HEAD puede haber avanzado de nuevo por el otro agente).
+
+## 2026-12-09 15:43–15:55 MST — transcripciones vía IP residencial (Lenovo): 0/43 → 2/43
+
+Orden Rubén 15:43 MST. fleet-1 (AWS) NO sirve para YouTube (verificado antes:
+yt-dlp "Sign in to confirm you're not a bot", youtube-transcript-api
+RequestBlocked "IPs from cloud providers are blocked"). Sin cookies de ninguna
+cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
+
+- Vía 1 — Lenovo directo por mesh (15:46 MST): `mesh.py ssh lenovo 'hostname'`
+  → `Lenovo-Escritorio-CPU` en 0,5 s, exit 0. (Antes dio timeout 75 s; es
+  intermitente, esta vez pasó a la primera.)
+- Lenovo: Python 3.14.7, pip 26.2.2; yt-dlp NO instalado.
+  Instalación (15:49 MST): `python -m pip install --user yt-dlp
+  youtube-transcript-api` → yt-dlp 2026.12.6 + youtube-transcript-api 1.2.6,
+  exit 0 en ~17 s. OJO: `yt-dlp.exe` queda en
+  `C:\Users\Usuario\AppData\Roaming\Python\Python314\Scripts` (fuera del
+  PATH): usar siempre `python -m yt_dlp`.
+- Vía scp a Lenovo FALLA (15:50 MST): `mesh.py scp transcript_fetch.py
+  lenovo:'C:/Users/Usuario/transcript_fetch.py'` → timeout 90 s, exit 124,
+  archivo no llegó (verificado con `dir`). Coherente con lo ya documentado
+  en `jellyfin-docs/ESTADO.md`: "mesh.py scp NO funciona: banner timeout".
+  Rodeo: el fetch se hizo con `python -c` inline por el canal ssh (sin `%`
+  en el código: `divmod` en vez de módulo, para que cmd.exe no lo expanda).
+- Transcripción #35 (15:50 MST): `api.fetch('s3ad_aCwsbw', ['es','es-419','en'])`
+  → OK 79 segmentos en 3,5 s → `C:\Users\Usuario\t35.txt`.
+- Transcripción #43 (15:50 MST): `api.fetch('_byYjHgJo8U', ...)` → OK 647
+  segmentos en ~2 s → `C:\Users\Usuario\t43.txt`.
+- Bajada a esta VM por stdout (canal que SÍ funciona): `mesh.py ssh lenovo
+  'type C:\Users\Usuario\t35.txt' > videos/35-5-mejores-plugins/transcript.txt`
+  (79 líneas) y lo mismo para t43 (647 líneas). Integridad byte-exacta
+  verificada: Lenovo 3.258 / 29.777 B == local 3.258 / 29.777 B.
+- Solo 2 videos del corpus tienen video ID verificado (#35 y #43): los otros
+  41 no tienen ID en metadata.json ni en research/raw/*.json. Para los 41
+  falta enumerar la playlist con yt-dlp desde Lenovo.
+- Tutoriales regenerados con `tools/generate_tutorials.py --raw research/raw`:
+  el generador NO leía transcript.txt → se parcheó para detectar
+  `videos/<slug>/transcript.txt` y marcar "descripción completa +
+  transcripción". OJO: la regeneración completa BORRA contenido añadido a
+  mano en docs/INDICE.md (fila #44 Kaggle + sección "Módulo Jellyfin docs +
+  rebranding"), por eso INDICE.md se restauró de git y se editó a mano (solo
+  filas #35/#43, línea de conteo y "Estados posibles"). El parche del
+  generador no empeora eso (el defecto ya existía; el propio INDICE.md lo
+  advierte: falta un STANDALONE2).
+- Conteos actualizados (solo lo verificado): docs/INDICE.md "Transcripciones:
+  2/44" (#35 79 seg, #43 647 seg); jellyfin-docs/ESTADO.md "transcripciones
+  2/43"; tutorials/35 y tutorials/43 con estado "+ transcripción".
+- Listo para los 41 restantes: `automation/run-lenovo-transcripts.ps1`
+  (corre EN Lenovo: enumera la playlist con `python -m yt_dlp
+  --flat-playlist`, baja cada transcripción a
+  `C:\Users\Usuario\yt-transcripts\<id>.txt`, salta las 2 ya hechas; sin
+  secretos ni cookies). Pendiente subirlo a Lenovo (scp no funciona; vía:
+  pegarlo por mesh ssh o reintentar scp en oleada buena) y traer los .txt por
+  stdout como se hizo con #35/#43.
+- Commit local (sin push; el push lo hacen los agentes de push en paralelo).

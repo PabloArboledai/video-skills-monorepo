@@ -327,14 +327,16 @@ def load_raw():
     return data
 
 
-def render_tutorial(n, title, slug, skill, nivel, resumen, pasos, meta):
+def render_tutorial(n, title, slug, skill, nivel, resumen, pasos, meta, has_transcript=False):
     url = (meta or {}).get("url") or ""
     dur = (meta or {}).get("duration")
     views = (meta or {}).get("views")
     desc = (meta or {}).get("description")
     channel = (meta or {}).get("channel") or CHANNEL
     status = (meta or {}).get("status", "sin_datos")
-    if desc:
+    if desc and has_transcript:
+        estado = "✅ Descripción completa verificada + transcripción (videos/%s/transcript.txt)" % slug
+    elif desc:
         estado = "✅ Descripción completa verificada (sin transcripción)"
     elif url:
         estado = "⚠️ Página del video verificada; descripción no capturada"
@@ -398,12 +400,15 @@ def main():
     os.makedirs(videos_dir, exist_ok=True)
     os.makedirs(tut_dir, exist_ok=True)
     rows = []
+    n_transcripts = 0
     for (n, title, slug, skill, nivel, resumen, pasos) in VIDEOS:
         meta = raw.get(n, {})
         meta = {**{"title": title, "channel": CHANNEL, "playlist_position": n,
                    "playlist_url": PLAYLIST_URL}, **{k: v for k, v in meta.items() if v is not None}}
         d = os.path.join(videos_dir, slug)
         os.makedirs(d, exist_ok=True)
+        has_transcript = os.path.isfile(os.path.join(d, "transcript.txt"))
+        n_transcripts += 1 if has_transcript else 0
         json.dump(meta, open(os.path.join(d, "metadata.json"), "w", encoding="utf-8"),
                   ensure_ascii=False, indent=2)
         if meta.get("description"):
@@ -413,9 +418,10 @@ def main():
             f"- URL: {meta.get('url') or 'NO OBTENIDA'}\n- Playlist: {PLAYLIST_URL}\n"
             f"- Estado: {meta.get('status', 'sin_datos')}\n")
         open(os.path.join(tut_dir, f"{slug}.md"), "w", encoding="utf-8").write(
-            render_tutorial(n, title, slug, skill, nivel, resumen, pasos, meta))
-        estado = ("descripción completa" if meta.get("description") else
-                  ("página verificada" if meta.get("url") else "solo título/posición"))
+            render_tutorial(n, title, slug, skill, nivel, resumen, pasos, meta, has_transcript))
+        estado = ("descripción completa + transcripción" if (meta.get("description") and has_transcript) else
+                  ("descripción completa" if meta.get("description") else
+                  ("página verificada" if meta.get("url") else "solo título/posición")))
         rows.append((n, title, meta.get("channel") or CHANNEL,
                      meta.get("duration") or "—", meta.get("url") or "", nivel, slug, estado))
     # Video suelto: datos duros del script + vistas/antigüedad del raw si las hay
@@ -424,6 +430,8 @@ def main():
     s = {**s, "views": r43.get("views"), "published_approx": r43.get("published_approx")}
     d = os.path.join(videos_dir, s["slug"])
     os.makedirs(d, exist_ok=True)
+    has_transcript_43 = os.path.isfile(os.path.join(d, "transcript.txt"))
+    n_transcripts += 1 if has_transcript_43 else 0
     json.dump({"n": 43, "title": s["title"], "channel": s["channel"], "url": s["url"],
                "duration": s["duration"], "views": s.get("views"),
                "published_approx": s.get("published_approx"),
@@ -434,8 +442,10 @@ def main():
         render_tutorial(43, s["title"], s["slug"], s["skill"], s["nivel"], s["resumen"],
                         s["pasos"], {"url": s["url"], "channel": s["channel"],
                                      "duration": s["duration"], "views": s.get("views"),
-                                     "description": s["description"], "status": "descripcion_verificada"}))
-    rows.append((43, s["title"], s["channel"], s["duration"], s["url"], s["nivel"], s["slug"], "descripción completa"))
+                                     "description": s["description"], "status": "descripcion_verificada"},
+                        has_transcript_43))
+    rows.append((43, s["title"], s["channel"], s["duration"], s["url"], s["nivel"], s["slug"],
+                 "descripción completa + transcripción" if has_transcript_43 else "descripción completa"))
     # INDICE.md
     idx = ["# Índice maestro — videos, tutoriales y estado", "",
            "Playlist: Curso - Crea Tu Propio Servidor Multimedia con Jellyfin desde Cero",
@@ -447,8 +457,11 @@ def main():
     for (n, t, c, dur, url, niv, slug, est) in rows:
         idx.append(f"| {n} | {t} | {c} | {dur} | {niv} | [TUTORIAL](tutorials/{slug}.md) | {est} |")
     idx += ["", f"Total: {len(rows)} videos (42 de la playlist + 1 suelto).",
+            f"Transcripciones: {n_transcripts}/{len(rows)} "
+            f"(vía IP residencial Lenovo, youtube-transcript-api; 0/43 antes del 2026-12-09).",
             "",
             "## Estados posibles",
+            "- **descripción completa + transcripción**: descripción verificada y transcript.txt presente.",
             "- **descripción completa**: descripción verificada, sin transcripción.",
             "- **página verificada**: se abrió la página del video; descripción no capturada.",
             "- **solo título/posición**: título y posición verificados en la playlist oficial; sin URL ni descripción.",

@@ -7,7 +7,7 @@
 - **Vistas:** NO VERIFICADAS
 - **Nivel:** intermedio
 - **Skill:** Skill completa: `skills/jellyfin-plugins/SKILL.md`
-- **Estado de la fuente:** ✅ Descripción completa verificada (sin transcripción)
+- **Estado de la fuente:** ✅ Descripción completa verificada + transcripción (videos/35-5-mejores-plugins/transcript.txt)
 
 ## Objetivo
 

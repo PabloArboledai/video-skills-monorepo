@@ -100,7 +100,9 @@ Evidencia: `pruebas/AUDITORIA-COBERTURA-2026-12-09.md`,
   `/System/Info`, `/Users` (aclarar Ruben/Alma), ruta del OpenAPI.
   Pendiente fuera de esta vía: que la Xbox 360 vea "CiverPlay" por
   DLNA en la LAN (solo se puede probar desde dentro de casa).
-- **Huecos del repo (no de Jellyfin):** transcripciones 0/43; las
+- **Huecos del repo (no de Jellyfin):** transcripciones 2/43 (#35:
+  79 segmentos, #43: 647 segmentos; vía IP residencial Lenovo,
+  youtube-transcript-api 1.2.6, 2026-12-09 15:50 MST — antes 0/43); las
   pruebas autenticadas de arriba; la copia 1:1 no-md (16
   `_category_.yml` + 55 legacy) si se exige.
 

@@ -7,7 +7,7 @@
 - **Vistas:** 105362
 - **Nivel:** intermedio
 - **Skill:** Skill completa: `skills/jellyfin-docker-compose/SKILL.md`
-- **Estado de la fuente:** ✅ Descripción completa verificada (sin transcripción)
+- **Estado de la fuente:** ✅ Descripción completa verificada + transcripción (videos/43-docker-jellyfin-odisea-homelab/transcript.txt)
 
 ## Objetivo
 

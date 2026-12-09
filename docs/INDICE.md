@@ -41,7 +41,7 @@ Video suelto 2: Kaggle GPU/TPU gratis (Qwen 2.5, Llama 3) — #44.
 | 32 | 🔊 Optimizando tu Experiencia Musical en Jellyfin 🎵 | Human Technology | — | principiante | [TUTORIAL](tutorials/32-musica.md) | solo título/posición |
 | 33 | ¡Imprescindible! Cómo crear y gestionar usuarios en Jellyfin ⚙️ | Human Technology | — | principiante | [TUTORIAL](tutorials/33-usuarios.md) | solo título/posición |
 | 34 | 🎬 Guía de Plugins en Jellyfin: Mejora tu Transmisión Paso a Paso | Human Technology | — | intermedio | [TUTORIAL](tutorials/34-plugins-guia.md) | solo título/posición |
-| 35 | The 5 Best Must-Have Plugins for Jellyfin | Human Technology | — | intermedio | [TUTORIAL](tutorials/35-5-mejores-plugins.md) | descripción completa |
+| 35 | The 5 Best Must-Have Plugins for Jellyfin | Human Technology | — | intermedio | [TUTORIAL](tutorials/35-5-mejores-plugins.md) | descripción completa + transcripción |
 | 36 | How to Add Netflix-Style Intros to Your Jellyfin Movies and Series | Human Technology | — | intermedio | [TUTORIAL](tutorials/36-intros-netflix.md) | solo título/posición |
 | 37 | Transform Jellyfin's Appearance with CSS Themes | Complete Tutorial | Human Technology | — | intermedio | [TUTORIAL](tutorials/37-temas-css.md) | solo título/posición |
 | 38 | 🎬 La guía DEFINITIVA de PERSONALIZACION de Jellyfin | Human Technology | — | intermedio | [TUTORIAL](tutorials/38-personalizacion-definitiva.md) | solo título/posición |
@@ -49,10 +49,12 @@ Video suelto 2: Kaggle GPU/TPU gratis (Qwen 2.5, Llama 3) — #44.
 | 40 | How to Access Jellyfin from Your Phone 📱 | Human Technology | — | principiante | [TUTORIAL](tutorials/40-jellyfin-desde-el-telefono.md) | solo título/posición |
 | 41 | Access Jellyfin from anywhere with Tailscale 🌐 | No need to open ports or hassle. | Human Technology | — | intermedio | [TUTORIAL](tutorials/41-tailscale.md) | solo título/posición |
 | 42 | Jellyfin Course #13 External Hard Drive Connection | Human Technology | — | intermedio | [TUTORIAL](tutorials/42-disco-externo-13.md) | solo título/posición |
-| 43 | Crea tu propio SERVIDOR de películas en casa con DOCKER y JELLYFIN | Odisea Homelab #3 | Hector Pulido | 26 min | intermedio | [TUTORIAL](tutorials/43-docker-jellyfin-odisea-homelab.md) | descripción completa |
+| 43 | Crea tu propio SERVIDOR de películas en casa con DOCKER y JELLYFIN | Odisea Homelab #3 | Hector Pulido | 26 min | intermedio | [TUTORIAL](tutorials/43-docker-jellyfin-odisea-homelab.md) | descripción completa + transcripción |
 | 44 | Free Cloud GPU & 330 GB RAM for AI (Step-by-Step Kaggle Tutorial) | No consta en la descripción verificada | No verificada (último capítulo 4:45) | principiante | [TUTORIAL](tutorials/44-kaggle-gpu-tpu-gratis.md) | descripción completa |
 
 Total: 44 videos (42 de la playlist + 2 sueltos).
+
+Transcripciones: 2/44 — videos #35 (`videos/35-5-mejores-plugins/transcript.txt`, 79 segmentos) y #43 (`videos/43-docker-jellyfin-odisea-homelab/transcript.txt`, 647 segmentos), obtenidas 2026-12-09 15:50 MST vía IP residencial Lenovo (youtube-transcript-api 1.2.6); antes 0/43. Los otros 41 videos de la playlist aún no tienen video ID verificado: hace falta enumerar la playlist con yt-dlp desde Lenovo (ver `automation/run-lenovo-transcripts.ps1`).
 
 Nota: el #44 se añadió a mano (el generador `tools/generate_tutorials.py` es
 específico de Jellyfin; para incluirlo en re-ejecuciones hay que añadir un
@@ -74,6 +76,7 @@ STANDALONE2 y parametrizar plantilla/canal).
 | Repo GitHub | https://github.com/PabloArboledai/video-skills-monorepo |
 
 ## Estados posibles
+- **descripción completa + transcripción**: descripción verificada y `transcript.txt` presente.
 - **descripción completa**: descripción verificada, sin transcripción.
 - **página verificada**: se abrió la página del video; descripción no capturada.
 - **solo título/posición**: título y posición verificados en la playlist oficial; sin URL ni descripción.

@@ -1,0 +1,647 @@
+[00:00] Ir a ver una peli para relajarme, a ver que hay en Netflix...
+[00:04] En este video te voy a enseñar a automatizar Jellyfin, es decir, a descargar películas sin derechos de autor.
+[00:11] Sin embargo, antes de empezar, este es un video complejo de hacer.
+[00:15] No porque el tema sea difícil o haya tenido que investigar muchísimo como en otros videos que he hecho, es por YouTube.
+[00:21] Verás, cuando hablamos de este tipo de temas, YouTube se pone un poquito a tontorrón.
+[00:26] Así que tenme mucha paciencia en este video porque hablaré con muchos eufemismos y repetiré mucho lo siguiente.
+[00:33] Este programa y estos métodos no son apología a la piratería.
+[00:37] Son simplemente investigación sobre Docker, Docker Compose y cómo distintos programas se conectan entre sí.
+[00:43] No te enseñaré a descargar películas o series de manera ilegal, sino organizar y a simplificar tu librería legal de contenido digital.
+[00:51] Esto no va a servir de nada, pero bueno, ustedes me pidieron muchísimo este video, así que aquí va.
+[00:55] Esto es lo que vamos a ver hoy.
+[00:57] Es un Docker Compose.
+[00:58] Si viste el video sobre casa OS, pues ya sabrás cómo funciona más o menos.
+[01:03] Pero probablemente, pues no entiendas nada si te lo muestro así tal cual.
+[01:06] Ah, ya vamos a verlo de esta manera.
+[01:08] Y sí, ya sé que todavía no tiene mucho sentido para ti, sin embargo, vamos por partes.
+[01:13] Imagina que quieres ver una película.
+[01:15] Con este sistema, todo lo que tienes que hacer es ir a Jellyfin y las películas que tengas en cierta carpeta, en este caso le llamamos Volume, son las que vamos a poder ver utilizando una interfaz agradable, bonita, lo que sea.
+[01:31] Cabe mencionar que también existe otro software que se llama Plex que a la gente le gusta más y que sirve exactamente para lo mismo.
+[01:38] Sin embargo, Jellyfin es de código abierto y a mí me gusta más.
+[01:42] Tienes la opción de quitar Jellyfins y usar Plex o usar los dos o como prefieras.
+[01:47] Básicamente, los dos lo que hacen es que organizan todas las series en temporadas, descargan carátulas, este tipo de cosas.
+[01:54] Y tienen una interfaz web extremadamente cómoda.
+[01:57] Al otro lado de nuestro request tenemos a nosotros mismos de nuevo y tenemos a Jellyseer.
+[02:04] Que no te engañen su nombre, no es lo mismo que Jellyfin.
+[02:06] Básicamente, Jellyseer es una watchlist glorificada.
+[02:10] Aquí buscamos lo que queremos ver y eso pasa a una lista que luego es leída por estos dos software, Radar y Sonar.
+[02:18] Estos dos básicamente son lo mismo, una lista de películas y series, pero Radar se encarga de las películas y Sonar se encarga de las series.
+[02:27] Incluso pues están las series que van a salir en el futuro, bla bla bla.
+[02:31] Estos dos les envían una petición a Prowlar.
+[02:34] Prowlar tiene una lista de torrents, de seeders, de básicamente gente que comparte su contenido.
+[02:43] Y se puede descargar utilizando un software como en este caso Qubit Torrent.
+[02:49] Podrías usar Jacket u otro, pero pues básicamente ese es el flujo.
+[02:53] Tomas Jellyseer, toma tu request, se la pasa a Radar y Sonar, luego pasa a Prowlar, luego pasa a Qubit Torrent.
+[03:01] Y Qubit Torrent guarda todo lo que descargamos en el volumen.
+[03:06] En la carpeta donde están los archivos, donde son leídos por Jelly.
+[03:09] Hay opciones adicionales que no veremos hoy, como por ejemplo, LiDAR para buscar música,
+[03:16] ReDAR para buscar libros, Bazaar para buscar subtítulos,
+[03:21] o una VPN para añadir privacidad o para que la liga no se entere que tienes internet.
+[03:26] Dejaré recursos en el primer comentario, así no tienes ningún problema si quieres instalar algo extra.
+[03:31] Ahora sí, estamos listos para instalar toda nuestra compu.
+[03:34] Como te dije antes, todo está en Docker Compose, así que tenemos dos maneras principales.
+[03:39] La primera es teniendo casa OS, como en el video que subí hace un par de semanas sobre cómo hacer un homelab.
+[03:45] Si no lo has visto, de verdad no sé por qué, deberías ir a verlo.
+[03:48] Y la otra es utilizar directamente el Docker Compose.
+[03:51] Vamos primero por la versión de casa OS, que es la más sencilla.
+[03:54] Aquí tengo un casa OS, este lo acabo de crear específicamente para este video.
+[03:59] Y vamos a irnos a la App Store, vamos a darle en Custom Install,
+[04:03] y aquí arriba le vamos a decir Import.
+[04:05] Y nos vamos a traer el Docker Compose, que voy a dejarte, no sé si en la descripción o en donde te lo dejo,
+[04:12] pero por ahí te lo dejo.
+[04:13] Básicamente ahí está, le vamos a dar Submit.
+[04:15] Y pues nos da algunas recomendaciones.
+[04:18] Todo bien.
+[04:19] Vamos a ir uno por uno configurando las cosas que necesitamos.
+[04:22] Vamos a configurar primero el Qubit Torrent.
+[04:25] Tenemos que crear un Bridge.
+[04:27] Vamos a ponerlo en Qubit Torrent.
+[04:29] No importa en cuál Bridge lo pongas, en este caso lo pongo justo en este.
+[04:34] Lo importante es que todos estén en el mismo Bridge o en la misma network.
+[04:38] Voy a poner rápidamente todos y listo.
+[04:40] Ahora, puedes modificar los puertos.
+[04:43] Te recomiendo pues intentar liberar los puertos que vienen por defecto porque son muy buenos.
+[04:49] Y vamos a ver dónde vamos a guardar nuestros datos.
+[04:52] Los datos de config pues dan un poco igual.
+[04:55] Me interesa en dónde vas a guardar tus descargas, tus películas y tus series.
+[05:00] Entonces aquí yo puedo ir, buscar, bla, bla, bla.
+[05:04] Básicamente un lugar que te quede cómodo para pues tú poder poner cosas o poder quitar.
+[05:09] Eso pues lo decides.
+[05:11] Y por acá abajo fijarnos que esté el nombre correcto.
+[05:15] Debe ser aquí el mismo nombre que esto.
+[05:17] Entonces ya con esto pues creo que todos estarían bien.
+[05:20] Eh, importante que por ejemplo aquí en Radar también tengo esta de Media Movies.
+[05:27] Entonces aquí por ejemplo tienen que coincidir Media Movies.
+[05:30] Eh, Media Downloads.
+[05:33] Perdón, Data Downloads.
+[05:35] Aquí todo tiene que coincidir.
+[05:36] Y ahí está.
+[05:37] Entonces le vamos a dar Instalar.
+[05:39] Este proceso va a tardar un ratito.
+[05:41] Entonces pues ve por un cafecito o lo que sea y nos vemos luego.
+[05:43] Listo.
+[05:44] Entonces después de un buen rato, depende de qué computadora tengas, esto va a ser más rápido o más lento.
+[05:49] Lento.
+[05:50] Esta es una máquina virtual en mi clúster.
+[05:53] Así que fue extremadamente lento.
+[05:55] La próxima vez lo haré pues en una máquina más grande.
+[05:58] Pero aquí podemos ver que si le damos los tres puntos ya tenemos Ubit Torrent.
+[06:03] Nos dice que tenemos Jellyfin, tenemos Jellyseer, Prolar, Ubit Learn, Torrent, Radar y Sonar.
+[06:11] Entonces vamos a ir uno por uno configurando todo lo que necesitamos.
+[06:14] Y vamos a ir.
+[06:16] Entonces vamos a irnos a nuestra red.
+[06:20] Vamos a ir a, por ejemplo, en mi caso, casaOS.local 8096.
+[06:26] En tu caso pues puedes poner tu IP.
+[06:28] Eh, conéctate de la manera que más te guste.
+[06:31] Entonces aquí nos pregunta el idioma.
+[06:34] Eh, vamos a ponerle un usuario en una contraseña.
+[06:37] Le voy a este que es mi contraseña para probar.
+[06:39] Entonces password.
+[06:41] Ahí está.
+[06:41] Podemos ir metiendo, eh, carpetas o nuestras series o nuestras pelis.
+[06:47] Por ejemplo, en este caso.
+[06:48] Vamos a poner películas.
+[06:50] Aquí.
+[06:50] Eh, podemos ir viendo pues, por ejemplo, esto es para saber de dónde va a tomar las imágenes.
+[06:57] Eh, hay varias cosas interesantes que podemos usar aquí.
+[07:01] Vamos a darle OK y listo.
+[07:02] Y vamos a configurar las series que están por acá.
+[07:06] Shows, TV.
+[07:07] Y listo.
+[07:08] Lo mismo, revisar de dónde se van a descargar las imágenes, la sinopsis, todas las cosas.
+[07:13] Y le damos OK.
+[07:14] Entonces, le damos Next.
+[07:16] Eh, vamos a, nos pregunta qué idioma queremos.
+[07:19] Pongámosle español.
+[07:20] Y por aquí este español.
+[07:22] Vamos a ponerle el latino.
+[07:23] Y country, podemos ponerle el de nosotros.
+[07:27] Esto nos ayudará pues, para temas de tiempos y así.
+[07:30] Eh, esto podemos admitirlo o denegarlo.
+[07:34] Igual, ya sabes, si viste mi video anterior, lo que te recomiendo es.
+[07:37] Acceder mediante una VPN.
+[07:39] Entonces, esto es totalmente anecdótico.
+[07:42] Y, listo.
+[07:43] Ya con esto tendríamos nuestro Yelfin totalmente configurado.
+[07:47] Eso, únicamente el Yelfin, obviamente.
+[07:49] Entonces, si nosotros entramos, tenemos aquí nuestra media.
+[07:52] Ya sea movies o shows.
+[07:53] Y si yo me voy por acá.
+[07:55] Simplemente ahorita.
+[07:56] Eh, por ejemplo, data.
+[07:59] Me voy a media.
+[08:00] Me voy a movies.
+[08:02] Y aquí subo un archivo.
+[08:04] Obviamente, pues, voy a subir, pues, algo que no es.
+[08:07] No es una película.
+[08:08] Es simplemente uno, uno, uno de mis videos.
+[08:11] Nos van movies.
+[08:11] Eh, a veces tarda un rato.
+[08:13] Ok, si le damos aquí en los tres puntitos.
+[08:15] Nos debería refrescar, escanear todo.
+[08:18] Y, listo.
+[08:19] Y después de un rato, pues, aquí tenemos nuestro, eh, nuestro video.
+[08:24] Este es el video que estoy grabando, básicamente.
+[08:26] Eh, y ya con esto, pues, tarda un ratito en, en, en actualizarse.
+[08:31] Pero, pues, se termina actualizando a cada cierto tiempo.
+[08:33] Entonces, ya tenemos Jellyfin configurado.
+[08:35] Y ya con esto, pues, podríamos tener nuestra, eh, nuestro servidor casero con películas y todo.
+[08:42] Pero, bueno, vamos a ir un pasito más allá.
+[08:44] Vamos a utilizar, por ejemplo, radar.
+[08:47] Configurar radar.
+[08:48] Entonces, ahora hacemos lo mismo con radar.
+[08:50] Vamos a la IP de radar.
+[08:51] Ok, tuvimos un pequeño error.
+[08:53] Y voy a mostrar cómo solucionarlo y por qué sucedió.
+[08:56] Eh, miremos que algunos tienen como necesidad, por ejemplo, temas de config.
+[09:03] Por ejemplo, radar y sonar.
+[09:05] Parece que su config va al mismo lugar.
+[09:08] Eso está mal.
+[09:09] Entonces, vamos a ponerle sonar config.
+[09:12] Da igual el nombre, da igual lo que sea.
+[09:14] Simplemente que estos dos sean diferentes.
+[09:17] Radar config.
+[09:18] Y los únicos que se comparten son movie, download y series.
+[09:23] Pero el resto sí deben ser diferentes.
+[09:25] Entonces, aquí, por ejemplo, Qubit Torrent.
+[09:28] También está en la misma carpeta.
+[09:30] Entonces, hay que pasarlos.
+[09:31] Esto, pues, confía demasiado en el tema de casa OS.
+[09:35] Y aquí perdí bastante, bastante tiempo.
+[09:37] Entonces, pues, para que no cometas mis mismos errores.
+[09:40] Pues, todos estos en ubicaciones diferentes.
+[09:43] Entonces, ya con esto, ya debería funcionar.
+[09:47] Sería Jellyfin Config.
+[09:49] Y ya todos estarían listos.
+[09:51] Entonces, ya con esto, se reinicia todo.
+[09:53] Todo, se vuelve a empezar todo.
+[09:56] Creo que también se pierde lo que hicimos de Jellyfin.
+[09:59] Pero no pasa nada.
+[10:00] Ustedes aprendan de mis errores.
+[10:01] Y listo.
+[10:02] Entonces, ahorita vuelvo con vosotros.
+[10:04] Y listo.
+[10:05] Aquí ya terminé de cargar.
+[10:06] Entonces, pues, vámonos de nuevo.
+[10:08] Vámonos, por ejemplo, con radar primero.
+[10:10] Configurar radar.
+[10:11] Y veamos si ya.
+[10:12] Y efectivamente.
+[10:14] Entonces, aquí lo mismo.
+[10:15] Voy a configurar radar.
+[10:16] Sonar es exactamente igual.
+[10:19] Entonces, solamente voy a configurar radar en esta ocasión.
+[10:22] Lo mismo.
+[10:23] Mi contraseña pruebas.
+[10:25] Y listo.
+[10:25] Entonces, aquí en Authentication Method.
+[10:28] Vamos a ponerle form.
+[10:30] Porque es muchísimo más fácil.
+[10:32] Y podemos desactivar o activar Authentication Require.
+[10:37] Yo lo voy a dejar activado.
+[10:38] Porque la alternativa no es tan interesante.
+[10:41] Entonces, le damos Save.
+[10:43] Y aquí tenemos que irnos.
+[10:45] Y aquí, por ejemplo, vemos que hay algunos errores.
+[10:48] Simplemente.
+[10:49] Por ahora, lo que nos interesa es el Media Management.
+[10:53] Entonces, como radar, es el que se encarga de las series.
+[10:58] Entonces, aquí debería estar.
+[11:00] Aquí está Movies.
+[11:01] Ok.
+[11:01] Entonces, aquí simplemente le damos OK.
+[11:03] Y ya.
+[11:04] No.
+[11:05] O sea, podemos trastear con estas cosas.
+[11:07] Con estas configuraciones.
+[11:08] Pero por ahorita.
+[11:09] Pues, no.
+[11:10] No hay nada realmente que nos interese demasiado.
+[11:14] Ya con esto listo.
+[11:15] Ya podemos seguir a Sonar.
+[11:18] Que va a ser exactamente lo mismo.
+[11:20] Igual.
+[11:21] Esto me lo voy a saltar.
+[11:22] Que ya es lo mismo.
+[11:23] Aquí en Sonar.
+[11:24] En lugar de Folder Movies.
+[11:28] Vamos a poner TV Series.
+[11:30] Está TV.
+[11:31] Lo agregamos.
+[11:32] Y listo.
+[11:32] Ya lo dejamos así.
+[11:33] Vamos a veros a Prolar.
+[11:35] Que con este sí.
+[11:36] Ya empiezan cosas interesantes.
+[11:38] Entonces, nos vamos a Prolar.
+[11:40] Y es muy parecido.
+[11:41] Pues eso.
+[11:42] Y listo.
+[11:42] Entonces, aquí lo interesante de Prolar.
+[11:45] Es buscar los índices.
+[11:47] Aquí nos vamos a tardar un buen rato.
+[11:50] Porque lo que vamos a hacer es que nos vamos a Torrent.
+[11:52] Nos vamos a nuestros lenguajes.
+[11:54] En mi caso, español e inglés.
+[11:56] Vamos a seleccionar todo.
+[11:58] Español e inglés.
+[11:58] Bla, bla, bla.
+[11:59] Y está.
+[12:01] Vamos a ponerle en Privacy.
+[12:02] Public.
+[12:03] También podríamos elegir Private.
+[12:05] Pero eso suele requerir cuentas.
+[12:07] Y algunas son incluso de pago.
+[12:09] Entonces, pues.
+[12:10] Ahí, Trusting.
+[12:12] Yo por ahora me voy a quedar con esto.
+[12:14] Y en categorías.
+[12:15] Solamente me interesan Movies.
+[12:17] Y TV Shows.
+[12:18] Aquí está.
+[12:19] Entonces, me interesan solamente estas dos cosas.
+[12:22] Vamos a irnos uno por uno.
+[12:23] Y vamos a darles Test.
+[12:25] Simplemente les damos Test.
+[12:26] Nos dice que tiene protección de Cloudflare.
+[12:29] Algunos son así.
+[12:31] Otros sí nos va a permitir, pues, agregarlos.
+[12:34] Voy a agregar un par.
+[12:35] Y ahí vemos.
+[12:36] Entonces, por ejemplo, este me dejo agregarlo.
+[12:38] Voy a agregar un par.
+[12:39] Y voy con ustedes.
+[12:40] Listo.
+[12:40] Entonces, después de un rato ya tengo todos estos indexers.
+[12:44] Y es básicamente lo que necesitamos.
+[12:47] Ahora, vamos a irnos por acá.
+[12:49] Y nos vamos a quedar donde dice Downloads Clients.
+[12:54] Y vamos a agregar uno.
+[12:56] O sea, Qubit Torrent.
+[12:57] Y todavía no lo vamos a agregar.
+[12:58] Vamos a irnos a Qubit Torrent.
+[13:01] Entonces, aquí vamos a configurar.
+[13:02] Este sí es diferente.
+[13:04] Ya, Qubit Torrent es bastante diferente.
+[13:06] Entonces, aquí él nos da un password y algo por defecto.
+[13:11] Entonces, vamos a revisarlo.
+[13:12] Qubit.
+[13:13] Listo.
+[13:14] Entonces, aquí nos dice que es admin.
+[13:17] Y por el momento, pues, hay una contraseña.
+[13:20] Admin.
+[13:21] Por aquí una contraseña.
+[13:23] Que es temporal.
+[13:24] Es únicamente para esta cosa.
+[13:27] Entonces, voy a intentar copiar esta contraseña.
+[13:29] Porque cada vez que la intento copiar se me va.
+[13:31] Y listo.
+[13:32] Ahí tengo la contraseña.
+[13:33] Si le damos aquí donde dicen Tools Options.
+[13:36] Y le damos por acá por donde dice Web UI.
+[13:39] Podemos cambiar la contraseña.
+[13:41] Vamos a ponerle cambiar el password.
+[13:45] Y le damos salvar.
+[13:46] Y listo.
+[13:47] Ya él está.
+[13:48] Entonces, lo que tenemos que hacer ahora es conectar todo esto que hemos estado instalando.
+[13:54] Falta, de hecho, uno.
+[13:56] Falta Yel y Sir.
+[13:57] Pero ese lo vamos a dejar hasta el final.
+[13:59] Porque quiero primero que te familiarices con estos cuatro.
+[14:03] Que se dice rápido pero son bastantes.
+[14:05] Entonces, primero vamos a irnos a probular.
+[14:08] Y aquí ya tenemos abrir Qubit Learned Qubit Torrent.
+[14:11] Vamos a ponerle host.
+[14:13] Vamos a irnos.
+[14:14] Y el host va a ser el nombre que tiene nuestro contenedor.
+[14:17] En este caso, Qubit.
+[14:19] El puerto.
+[14:20] Es el puerto que nosotros usamos.
+[14:22] Este sería, creo que 50, 80.
+[14:25] No estoy seguro.
+[14:26] Vamos a intentarlo.
+[14:27] Y nombre y usuario.
+[14:28] En nuestro caso, editor pusimos.
+[14:31] En nuestro caso sería, topes admin.
+[14:34] Admin y la contraseña de la suerte.
+[14:37] Entonces, ahí está.
+[14:38] Intentemos hacer el test.
+[14:40] Y nos dice que se conecta perfecto.
+[14:42] Entonces, ya tenemos ProWlar y Qubit Torrent conectados.
+[14:45] Ahora vamos a conectar radar con ProWlar.
+[14:48] Ok.
+[14:49] Ahora, aquí desde ProWlar.
+[14:51] Vamos a irnos a app.
+[14:52] Y vamos a conectar.
+[14:54] Pues, en este caso, probemos con radar.
+[14:56] Vamos a decirle que full sincronización.
+[14:59] Y aquí vamos a decirle, de nuevo, vamos a irnos a casa OS.
+[15:03] Vamos a buscar radar.
+[15:05] Vamos a buscar el nombre del contenedor.
+[15:08] Y vamos a decirle radar.
+[15:09] Vamos a decirle radar server.
+[15:12] Listo.
+[15:12] Aquí en ProWlar server va ProWlar.
+[15:15] Y aquí en radar server va radar.
+[15:18] Y aquí necesitamos una API key.
+[15:20] Esta la vamos a generar aquí en radar.
+[15:23] Security o general.
+[15:25] General.
+[15:25] Y aquí está la API key.
+[15:26] Lo bueno es que aquí podemos probar que todo bien.
+[15:29] Nos dice que todo perfecto.
+[15:31] Y vamos a hacer lo mismo con sonar.
+[15:33] Sonar.
+[15:34] ProWlar.
+[15:35] Sonar.
+[15:36] Y nos vamos a ir a sonar.
+[15:38] Que fue, creo que, el primero que revisamos.
+[15:40] Entonces, aquí sonar.
+[15:42] Proveamos rápidamente.
+[15:43] Y aquí igual nos vamos a general.
+[15:46] Security.
+[15:47] API key.
+[15:48] Y ponemos la API key aquí.
+[15:49] Y entonces ya tenemos conectado estos cuatro software.
+[15:53] Libre de derechos, obviamente.
+[15:55] Vamos a irnos a radar.
+[15:57] Vamos a loggearnos.
+[15:58] Hagamos un login súper rápido.
+[16:01] Y vamos a importar una nueva película.
+[16:03] En este caso vamos a traernos BigBagBunny.
+[16:08] Vamos a traernoslo.
+[16:10] Y vamos a añadirlo.
+[16:11] Ahora, esto ya está añadido.
+[16:13] Entonces, se le empezará a buscar dentro de todos nuestros indexers.
+[16:16] Alguno que tenga BigBagBunny.
+[16:19] Esto no es instantáneo.
+[16:20] Esto tarda un ratito.
+[16:22] Sobre todo porque además tiene que descargar lo que va a traerse.
+[16:26] Sin embargo, si nosotros tenemos urgencia, urgencia, urgencia.
+[16:30] Nosotros le damos aquí donde dice Interactive Search.
+[16:33] Y él empieza a buscar.
+[16:35] Y nos va a mostrar lo que buscó.
+[16:37] Bien, esperemos.
+[16:38] Listo.
+[16:39] Entonces, después de un rato, él nos trae todas las posibles opciones.
+[16:43] Y justamente las primeras están en este idioma en Dutch.
+[16:49] La segunda está en inglés.
+[16:51] Entonces, nosotros podemos buscar aquí las que tengan las características que nos interesen.
+[16:55] Por ejemplo, traernos este.
+[16:58] Le podemos dar descargar.
+[17:00] Vamos a decirle Grab.
+[17:01] Y él inmediatamente empezará a hacer toda su parafernalia a máxima velocidad.
+[17:06] Entonces, veamos.
+[17:07] Vale.
+[17:07] Un detalle antes de descargar la app que queremos.
+[17:13] Es que también tenemos que configurar Qubit Torrent aquí en Radar.
+[17:17] Y evidentemente también en Sol.
+[17:19] Entonces, vamos a hacerlo muy rápidamente.
+[17:21] Admin.
+[17:22] Contraseña la suerte.
+[17:24] Y ya con esto deberíamos tener.
+[17:26] No.
+[17:26] Porque está en Qubit.
+[17:28] Lo agarramos.
+[17:29] Tiene que ser el nombre del container.
+[17:31] Qubit Torrent.
+[17:33] No se conecta.
+[17:35] Veamos qué puede estar pasando.
+[17:37] Va.
+[17:37] Era una cuestión con el puerto.
+[17:40] Ya.
+[17:41] Ahora sí está conectado.
+[17:42] Y vamos a hacer lo mismo para sonar.
+[17:44] Downloads Clients.
+[17:46] No era.
+[17:47] Qubit Torrent.
+[17:48] Qubit Torrent.
+[17:48] Puerto.
+[17:49] Qubit Torrent.
+[17:51] Admin.
+[17:51] Un traseña la suerte.
+[17:53] Y listo.
+[17:54] Y listo.
+[17:55] Entonces, ahora sí.
+[17:56] Ahora sí, ahora sí.
+[17:57] Nos podemos ir a Bad Bunny.
+[17:59] Buscar Interactive Search.
+[18:01] Y ahora sí, dentro de un momento, nos debería aparecer para descargar nuestra querida película sin derechos de autor.
+[18:08] Como les dije, es un proceso que tarda bastante.
+[18:09] Como les dije, es un proceso que tarda bastante.
+[18:11] Yo normalmente esto no lo hago, sino que se encarga automáticamente Radar de hacer esto.
+[18:16] Pero bien, vamos a descargar lo que necesitamos.
+[18:19] Ahí está.
+[18:20] Lo marca verdecito.
+[18:21] Eso significa que efectivamente ha empezado la descarga.
+[18:26] Esta cosa hay que tener en cuenta que entre más Peers hayan acá.
+[18:32] Esto es para Qubit Learn, Qubit Torrent.
+[18:36] Pero entre más Peers hayan, más rápida va a ir nuestra conexión.
+[18:40] Entonces, pues tendremos que esperar un ratito en caso de que queramos ver.
+[18:44] Así que, bueno, voy a esperar un rato y a ver qué pasa.
+[18:48] Listo.
+[18:48] Entonces, literalmente dije esas palabras de que esto iba a tardar un rato.
+[18:54] Y pues ya básicamente terminó.
+[18:58] Este es la...
+[19:00] Le di varias descargas.
+[19:01] O sea, le di click a estas tres.
+[19:03] Y ya pues algunas incluso terminaron.
+[19:06] Otras están a punto de terminar.
+[19:08] Entonces, ya dentro de nada, esto debería estar guardado dentro de la carpeta en donde tenemos nuestros datos de Elifin.
+[19:16] Entonces, veamos.
+[19:18] Vámonos a AppData, Media, TV Shows.
+[19:22] No está en TV Shows.
+[19:23] Obviamente, está en Movies.
+[19:24] Y aquí debería estar en un momento.
+[19:27] Listo.
+[19:28] Y literalmente un momento después.
+[19:30] Aquí me aparece la carpeta de Big Pap Bunny.
+[19:32] Y de hecho, podría verlo desde aquí, desde casa OS.
+[19:35] Pero obviamente no fue esto lo que configuramos.
+[19:37] Ni para lo que hicimos todo este mamotreto.
+[19:40] Así que vamos a irnos a Jellyfin rápidamente.
+[19:43] Listo.
+[19:43] Entonces, ya estando dentro de Jellyfin.
+[19:45] Aquí me voy a Movies.
+[19:46] Y aquí ya tengo, por fin, Big Pap Bunny.
+[19:49] Entonces, si yo le doy Play.
+[19:51] Aquí lo tengo.
+[19:52] Voy a bajar realidad.
+[19:53] Entonces, pues puedo streamear este contenido a mi teléfono o a mi televisor.
+[19:59] Todo esto, pues de manera totalmente automática.
+[20:04] Evidentemente, sí.
+[20:05] Esto es un poquito difícil de hacer.
+[20:09] Pero justamente eso es lo que nos soluciona lo de Jellyfin.
+[20:14] Entonces, vamos a entrar a Jellyfin.
+[20:16] Vamos a configurarlo.
+[20:17] Y vamos a ver que es exactamente igual de sencillo.
+[20:20] Entonces, aquí estamos.
+[20:22] Vamos a Jellyfin.
+[20:24] Configuramos Jellyfin.
+[20:25] Le vamos a dar Jellyfin.
+[20:28] La URL base va a ser Jellyfin.
+[20:31] Listo.
+[20:31] Entonces, ya con los datos configurados.
+[20:34] Seguimos.
+[20:35] Sign in.
+[20:36] Le damos sincronizar librerías.
+[20:38] Movies and shows.
+[20:39] Le damos start scanning.
+[20:42] Ya tenemos, pues, dos películas.
+[20:45] Entonces, él lo va a guardar.
+[20:48] Aquí tenemos los datos de Jellyfin.
+[20:52] Esto podemos llenarlo si queremos o si no.
+[20:55] Vamos a continuar.
+[20:56] Y vamos a añadir las configuraciones de radar y de sonar.
+[20:59] Entonces, para radar, tenemos radar.
+[21:03] Server name.
+[21:04] Vamos a ponerle radar y punto.
+[21:06] Default settings.
+[21:08] Necesitamos la API key de estos dos.
+[21:11] Entonces, vámonos a general.
+[21:13] La API key de radar.
+[21:14] Aquí está.
+[21:15] Quality profile.
+[21:16] Esto da igual.
+[21:18] Release.
+[21:19] Enable scan.
+[21:20] Y podemos hacer un test.
+[21:21] Y en caso de que todo esté bien, nos va a dejar añadir el servidor de radar.
+[21:25] Vale.
+[21:25] Parece que no funcionó porque aquí falta una R.
+[21:29] Radar.
+[21:29] Entonces, ahí está.
+[21:30] Y podemos seleccionar las calidades.
+[21:33] Los folders.
+[21:34] Y listo.
+[21:35] Ya añadimos radar.
+[21:36] Ahora hacemos lo mismo con sonar.
+[21:39] Sonar.
+[21:40] Sonar.
+[21:40] La API key de sonar.
+[21:42] Que está, obviamente, aquí en general.
+[21:45] API key.
+[21:46] Tenemos que darle test.
+[21:48] Y ahora sí seleccionamos.
+[21:49] Any.
+[21:50] TV.
+[21:50] Y listo.
+[21:51] Añadir servidor.
+[21:53] Ok.
+[21:54] Tenemos que añadirle default server.
+[21:57] Y listo.
+[21:57] Ya tenemos todo configurado.
+[21:59] Entonces, aquí podemos buscar películas que nos interesen.
+[22:03] Que estén libres de derechos de autor.
+[22:04] Entonces, por ejemplo, en mi caso.
+[22:07] Quizás no está libre de derechos de autor.
+[22:09] Pero me interesa mucho.
+[22:11] Infinity Train.
+[22:12] Que es literalmente imposible de encontrar en absolutamente ningún lugar.
+[22:17] Entonces, yo le puedo dar request.
+[22:20] Le digo qué season quiero descargar.
+[22:22] Y en caso de que quiera descargar más.
+[22:26] Pues puedo descargar más.
+[22:27] Y ya está dentro de, por ejemplo, mi sonar.
+[22:30] Está la serie puesta.
+[22:31] Y él empezará a buscar dónde podemos nosotros empezar a descargar estos capítulos.
+[22:37] Y nos van a aparecer por acá.
+[22:39] Entonces, por ejemplo, en mi caso.
+[22:42] Ya empezó a descargar la temporada 1 de Infinity Train.
+[22:46] Recordemos que es una serie.
+[22:49] Que absolutamente no se puede ver de ninguna forma.
+[22:53] Entonces, pues totalmente lícito hacer este tipo de cosas.
+[22:56] No sé si es ilegal.
+[22:57] Pero lícito es un rato.
+[22:58] Entonces, ya tenemos todo el ecosistema configurado.
+[23:01] Para, pues exactamente lo que necesitamos.
+[23:04] Que es descargar películas de manera legal.
+[23:07] Ya esto está.
+[23:08] Está configurado.
+[23:09] Está todo.
+[23:10] Así que ahora vamos a ver qué onda con el...
+[23:15] Cómo hacerlo.
+[23:16] Si no queremos tener casa a veces.
+[23:18] Sino utilizando Docker Compose.
+[23:19] Antes de eso, me gustaría muchísimo agradecer a una persona que se llama There is Only One Truth.
+[23:27] Que se ha convertido en mi primer miembro del canal.
+[23:30] Entonces, muchísimas gracias.
+[23:33] Tengo activada ya esa opción.
+[23:35] No es obligatorio.
+[23:36] Pero se agradece muchísimo.
+[23:38] Si quieren unirse a los miembros.
+[23:40] Tiene ciertas ventajas.
+[23:42] Pero, pues, hablemos después de eso.
+[23:45] Y aquí te presento mi servidor principal.
+[23:50] Es de los que más uso.
+[23:51] Sí, lo sé.
+[23:52] Tiene interfaz gráfica de Subuntu.
+[23:54] Ya sé.
+[23:55] Ya sé.
+[23:56] En realidad no es el servidor que uso para mis cosas.
+[23:58] Sino que es el servidor que uso.
+[24:00] Es más, no sé por qué me explico.
+[24:01] Porque a todo le van a encontrar problemas.
+[24:03] Pero el punto es que en esta carpeta.
+[24:06] Que curiosamente se llama Plex.
+[24:08] Tengo mi archivo dockercompose.yamado.
+[24:11] Si no tienes dockercompose instalado.
+[24:13] Yo en la descripción te voy a dejar un link.
+[24:17] Para que descargues e instales tanto docker como dockercompose.
+[24:20] Porque los vas a necesitar.
+[24:22] Y si no tienes casa o es instalado.
+[24:24] Pues probablemente no lo tengas instalado.
+[24:26] Entonces, aquí es exactamente igual.
+[24:28] Yo tengo configurado, por ejemplo, aquí mis configuraciones.
+[24:32] Los volúmenes.
+[24:34] Tengo aquí mi media.
+[24:36] Media, Héctor, Movies, bla, bla, bla, Movies.
+[24:39] Y todo lo que yo tengo que hacer para iniciar esto.
+[24:41] Es decirle dockercompose.app.
+[24:44] Porque ya tengo mi dockercompose.yamado.
+[24:47] En esta misma carpeta.
+[24:48] Y ahí empieza a generar un montón de cosas.
+[24:50] Entonces, si yo voy al navegador.
+[24:52] Y escribo, por ejemplo, localhost.
+[24:56] Localhost.
+[24:56] Y en este caso, Jellyfin.
+[24:59] Es 8096.
+[25:01] Si yo voy a 8096.
+[25:03] Me abre mi Jellyfin con mis datos.
+[25:06] Entonces, de esta manera tan sencilla.
+[25:08] Podemos utilizar dockercompose.
+[25:11] Es incluso más rápido que utilizando cazaoese.
+[25:14] Pero con cazaoese tenemos otras ventajas.
+[25:16] Ahora, hay una desventaja.
+[25:18] Y es que si cierro esto.
+[25:19] Se va a morir mi Jellyfin.
+[25:21] Entonces, lo que podemos hacer.
+[25:23] Es darle dockercompose.
+[25:26] Menos de.
+[25:27] Y ahora sí, ya.
+[25:28] Perdón.
+[25:28] Dockercompose.app.
+[25:30] Menos de.
+[25:31] Y ahora sí, ya no nos muestra nada.
+[25:33] Nosotros podemos cerrar esto.
+[25:34] Bla, bla, bla.
+[25:34] Entonces, de esta manera.
+[25:37] Podemos automatizar nuestro docker.
+[25:39] Habría obviamente que hacer el mismo proceso.
+[25:41] De configurar sonar.
+[25:43] Jellyfin, problar.
+[25:44] Qubitorrent.
+[25:45] Todo esto.
+[25:45] Entonces, ya de esta manera.
+[25:47] Has visto cómo podemos tener un equivalente.
+[25:50] A nuestro propio Netflix.
+[25:52] Sin embargo, ¿sabías que puedes tener un equivalente.
+[25:55] A tu propio chat GPT.
+[25:57] En tu propia computadora.
+[25:59] Dale click al video que se está mostrando en pantalla.
+[26:02] Ahora mismo.
+[26:02] Para que veas cómo se hace.
+[26:03] Nos vemos allá.
+[26:04] Tienes.
+[26:04] Tienes.
