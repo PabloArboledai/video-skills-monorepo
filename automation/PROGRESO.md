@@ -67,3 +67,9 @@ Horas en MST (UTC-7). Orden Rubén 15:14 MST Dec 9.
 - Absorción: ABSORBIDO 1/100 jellyfin-docs/general/about.md -> automation/absorbidos/000-about.md
 - Probe: log `automation/logs/2026-12-09-1516-probe-primera-corrida.log` (solo lectura, vía fleet-1)
 - Fallos en probe: ver log; vía alternativa: reintentar por fleet-1 en el siguiente ciclo, no rendirse.
+
+## 2026-12-09 15:44 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 2/100 jellyfin-docs/general/administration/backup-and-restore.md -> automation/absorbidos/001-backup-and-restore.md
+- Probe: log `automation/logs/2026-12-09-1544-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
