@@ -31,6 +31,17 @@ HectorPulido) y servicios opcionales de descarga/organización automática
 (trash-guides.info). Es la vía Docker del mismo objetivo que el curso
 hace en instalación nativa.
 
+## Video suelto 2: Kaggle GPU/TPU gratis (2026-12-09)
+
+**"Free Cloud GPU & 330 GB RAM for AI (Step-by-Step Kaggle Tutorial)"** —
+canal no consta en la descripción verificada. Kaggle gratis (Google): GPU
+T4 x2 (32 GB) y TPU con 330 GB RAM desde el navegador; verificación por
+teléfono; GPU vs TPU; 5 proyectos gratis (LLMs Qwen 2.5 Coder/Llama 3,
+vídeo/imágenes, Whisper, voces, fine-tuning); 4 reglas para no malgastar
+la cuota. Solo descripción verificada (sin transcripción: YouTube bloquea
+la IP de fleet-1/AWS). Prueba del frente de análisis en
+`docs/PRUEBA-FRENTE-ANALISIS-2026-12-09.md`.
+
 ## Cómo se conectan
 
 | Vía | Instalación | Para quién |

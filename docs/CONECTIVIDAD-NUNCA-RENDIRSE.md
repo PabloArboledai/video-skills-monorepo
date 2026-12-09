@@ -247,3 +247,28 @@ sha256 por chunk (y base64 si el binario se corrompe).
 Próximo paso: reintentar `./push-via-fleet1.sh` cuando la malla se
 recupere, o completar el envío fragmentado a fleet-3/fleet-5 y pushear
 desde ahí (`git ls-remote origin HEAD` debe ser `a95ef88`).
+
+## Reintento fleet-1 + YouTube bloquea IPs AWS (2026-12-09 15:20–15:31 MST, frente análisis)
+
+- fleet-1 RESPONDE de nuevo: sonda 15:20 MST `mesh.py ssh fleet-1 'curl github'` →
+  `github=200 0.119588s`, exit 0. La no-respuesta de las 15:12 MST fue transitoria;
+  NO se declara muerta. (La ruta directa sigue flappeando: banner timeout a las
+  15:23 y 15:25, con fallback mux a veces OK y a veces "no lan_ip /
+  no-password-node". Los comandos cortos y los lanzamientos con nohup pasan;
+  una llamada larga se cortó a mitad a las 15:25.)
+- yt-dlp 2025.10.14 + youtube-transcript-api 1.2.6 instalados en fleet-1
+  (`pip3 install --user`, 15:21 MST). Ojo: YTA 1.2.6 NO tiene atributo
+  `__version__` — el import sí funciona; verificar con
+  `python3 -c "import youtube_transcript_api"` sin pedir la versión.
+- Pipeline `pipeline.sh` corre entero en fleet-1 (exit 0) pero YouTube bloquea
+  la extracción desde la IP AWS de fleet-1: yt-dlp "Sign in to confirm you're
+  not a bot" y youtube-transcript-api `RequestBlocked` ("IPs from cloud
+  providers are blocked by YouTube"). Verificado con video control
+  `_byYjHgJo8U` (ya en el corpus): mismo error → bloqueo por IP, no por video.
+- Consecuencia: fleet-1 sirve para push/GitHub pero NO para extraer de
+  YouTube. Vías: IP residencial, proxy, cookies (no recomendado, riesgo de
+  baneo de cuenta) o descripción por `browser.open` (verificado: descripción
+  + capítulos del video Kaggle W7VwQeaPoN8).
+- Tutorial #44 (Kaggle GPU/TPU gratis) generado solo con descripción
+  verificada, marcado como tal. Detalle con evidencia en
+  `docs/PRUEBA-FRENTE-ANALISIS-2026-12-09.md`.

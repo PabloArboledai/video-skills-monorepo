@@ -3,6 +3,7 @@
 Playlist: Curso - Crea Tu Propio Servidor Multimedia con Jellyfin desde Cero
 (https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm) — canal Human Technology, 42 videos.
 Video suelto: Odisea Homelab #3 (Docker + Jellyfin).
+Video suelto 2: Kaggle GPU/TPU gratis (Qwen 2.5, Llama 3) — #44.
 
 | # | Video | Canal | Duración | Nivel | Tutorial | Estado |
 |---|---|---|---|---|---|---|
@@ -49,8 +50,13 @@ Video suelto: Odisea Homelab #3 (Docker + Jellyfin).
 | 41 | Access Jellyfin from anywhere with Tailscale 🌐 | No need to open ports or hassle. | Human Technology | — | intermedio | [TUTORIAL](tutorials/41-tailscale.md) | solo título/posición |
 | 42 | Jellyfin Course #13 External Hard Drive Connection | Human Technology | — | intermedio | [TUTORIAL](tutorials/42-disco-externo-13.md) | solo título/posición |
 | 43 | Crea tu propio SERVIDOR de películas en casa con DOCKER y JELLYFIN | Odisea Homelab #3 | Hector Pulido | 26 min | intermedio | [TUTORIAL](tutorials/43-docker-jellyfin-odisea-homelab.md) | descripción completa |
+| 44 | Free Cloud GPU & 330 GB RAM for AI (Step-by-Step Kaggle Tutorial) | No consta en la descripción verificada | No verificada (último capítulo 4:45) | principiante | [TUTORIAL](tutorials/44-kaggle-gpu-tpu-gratis.md) | descripción completa |
 
-Total: 43 videos (42 de la playlist + 1 suelto).
+Total: 44 videos (42 de la playlist + 2 sueltos).
+
+Nota: el #44 se añadió a mano (el generador `tools/generate_tutorials.py` es
+específico de Jellyfin; para incluirlo en re-ejecuciones hay que añadir un
+STANDALONE2 y parametrizar plantilla/canal).
 
 ## Módulo Jellyfin docs + rebranding (2026-12-09)
 
