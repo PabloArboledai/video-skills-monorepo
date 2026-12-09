@@ -6,6 +6,6 @@
   "chapters": [],
   "links": [],
   "n": 42,
-  "notes": "Título y posición 42 verificados en la página oficial de la playlist (2026-12-09). Ver notas del video 36.",
-  "status": "solo_titulo_posicion"
+  "notes": "Titulo confirmado en la lista de la playlist (posicion 42). La apertura de la pagina de resultados de YouTube fallo con error de herramienta ('query network grant') y no se reintento por instruccion del sistema; browser.search no devolvio ninguna URL youtube.com/watch?v=... Canal 'Human Technology' anotado por el metodo indicado y por ser el canal de los demas videos de la playlist, pero NO verificado directamente para este video. Sin vistas, antiguedad, descripcion, duracion, capitulos ni enlaces.",
+  "status": "sin_url_descripcion_no_disponible"
 }

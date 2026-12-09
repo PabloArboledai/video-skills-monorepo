@@ -6,6 +6,8 @@
   "chapters": [],
   "links": [],
   "n": 37,
-  "notes": "Título y posición 37 verificados en la página oficial de la playlist (2026-12-09). Ver notas del video 36.",
-  "status": "solo_titulo_posicion"
+  "notes": "Pagina de resultados de YouTube confirma titulo, canal Human Technology, 2y ago y 10,778 vistas (primer resultado). browser.search no devolvio ninguna URL youtube.com/watch?v=... para este video, por lo que no se pudo abrir la pagina del video ni extraer descripcion, duracion, capitulos o enlaces. Titulo tambien confirmado en la lista de la playlist (posicion 37).",
+  "published_approx": "2y ago",
+  "status": "sin_url_descripcion_no_disponible",
+  "views": 10778
 }
