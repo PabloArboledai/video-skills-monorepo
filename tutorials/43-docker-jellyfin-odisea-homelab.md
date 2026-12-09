@@ -1,9 +1,9 @@
 # Tutorial #43 — Crea tu propio SERVIDOR de películas en casa con DOCKER y JELLYFIN | Odisea Homelab #3
 
 - **Video:** https://youtu.be/_byYjHgJo8U
-- **Canal:** Odisea Homelab (por confirmar: el gist es de HectorPulido)
+- **Canal:** Hector Pulido
 - **Playlist:** https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm
-- **Duración:** NO VERIFICADA (no aparece en las fuentes consultadas)
+- **Duración:** 26 min
 - **Vistas:** NO VERIFICADAS
 - **Nivel:** intermedio
 - **Skill:** Skill completa: `skills/jellyfin-docker-compose/SKILL.md`
@@ -45,7 +45,7 @@ Jellyfin automatizado con Docker: contenedor + descarga y organización automát
 ## Fuentes
 
 - Playlist oficial: https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm
-- Canal: Odisea Homelab (por confirmar: el gist es de HectorPulido)
+- Canal: Hector Pulido
 
 ### Descripción del video (textual, verificada)
 

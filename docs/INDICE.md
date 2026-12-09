@@ -48,7 +48,7 @@ Video suelto: Odisea Homelab #3 (Docker + Jellyfin).
 | 40 | How to Access Jellyfin from Your Phone 📱 | Human Technology | — | principiante | [TUTORIAL](tutorials/40-jellyfin-desde-el-telefono.md) | solo título/posición |
 | 41 | Access Jellyfin from anywhere with Tailscale 🌐 | No need to open ports or hassle. | Human Technology | — | intermedio | [TUTORIAL](tutorials/41-tailscale.md) | solo título/posición |
 | 42 | Jellyfin Course #13 External Hard Drive Connection | Human Technology | — | intermedio | [TUTORIAL](tutorials/42-disco-externo-13.md) | solo título/posición |
-| 43 | Crea tu propio SERVIDOR de películas en casa con DOCKER y JELLYFIN | Odisea Homelab #3 | Odisea Homelab (por confirmar: el gist es de HectorPulido) | — | intermedio | [TUTORIAL](tutorials/43-docker-jellyfin-odisea-homelab.md) | descripción completa |
+| 43 | Crea tu propio SERVIDOR de películas en casa con DOCKER y JELLYFIN | Odisea Homelab #3 | Hector Pulido | 26 min | intermedio | [TUTORIAL](tutorials/43-docker-jellyfin-odisea-homelab.md) | descripción completa |
 
 Total: 43 videos (42 de la playlist + 1 suelto).
 

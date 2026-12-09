@@ -292,7 +292,8 @@ STANDALONE = {
     "slug": "43-docker-jellyfin-odisea-homelab", "skill": "jellyfin-docker-compose",
     "nivel": "intermedio",
     "url": "https://youtu.be/_byYjHgJo8U",
-    "channel": "Odisea Homelab (por confirmar: el gist es de HectorPulido)",
+    "channel": "Hector Pulido",
+    "duration": "26 min",
     "description": ("En este video te enseñaré a crear un servidor de Jellyfin automatizado "
                     "con DOCKER para que puedas descargar y organizar tu contenido multimedia! "
                     "Links: Grupo de Discord discord.gg/ZsUpJJc; Cómo instalar CASAOS; "
@@ -422,14 +423,15 @@ def main():
     d = os.path.join(videos_dir, s["slug"])
     os.makedirs(d, exist_ok=True)
     json.dump({"n": 43, "title": s["title"], "channel": s["channel"], "url": s["url"],
-               "description": s["description"], "source": "standalone"},
+               "duration": s["duration"], "description": s["description"], "source": "standalone"},
               open(os.path.join(d, "metadata.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     open(os.path.join(d, "descripcion.txt"), "w", encoding="utf-8").write(s["description"])
     open(os.path.join(tut_dir, f"{s['slug']}.md"), "w", encoding="utf-8").write(
         render_tutorial(43, s["title"], s["slug"], s["skill"], s["nivel"], s["resumen"],
                         s["pasos"], {"url": s["url"], "channel": s["channel"],
+                                     "duration": s["duration"],
                                      "description": s["description"], "status": "descripcion_verificada"}))
-    rows.append((43, s["title"], s["channel"], "—", s["url"], s["nivel"], s["slug"], "descripción completa"))
+    rows.append((43, s["title"], s["channel"], s["duration"], s["url"], s["nivel"], s["slug"], "descripción completa"))
     # INDICE.md
     idx = ["# Índice maestro — videos, tutoriales y estado", "",
            "Playlist: Curso - Crea Tu Propio Servidor Multimedia con Jellyfin desde Cero",

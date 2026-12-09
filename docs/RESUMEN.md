@@ -25,7 +25,7 @@ multimedia casero desde cero:
 ## Qué enseña el video suelto
 
 **"Crea tu propio SERVIDOR de películas en casa con DOCKER y JELLYFIN |
-Odisea Homelab #3"** — Jellyfin automatizado con Docker: contenedor,
+Odisea Homelab #3"** — canal **Hector Pulido**, 26 min. Jellyfin automatizado con Docker: contenedor,
 CasaOS para gestionarlo con interfaz web, Docker Compose (gist de
 HectorPulido) y servicios opcionales de descarga/organización automática
 (trash-guides.info). Es la vía Docker del mismo objetivo que el curso
