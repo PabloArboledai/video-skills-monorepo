@@ -207,3 +207,11 @@ Check rápido de todas las vías: `tools/connectivity/check-all-routes.sh` (solo
   ServerName CiverPlay 12.4.0. La sonda 15:12–15:14 sin respuesta queda
   como intermitencia, no como caída. Detalle:
   `docs/INTEGRACION-CIVERPLAY-2026-12-09.md` §2.
+- 2026-12-09 15:19–15:31 MST, frente Xbox 360, prueba skills
+  jellyfin-dlna-xbox + jellyfin-music-optimize: fleet-1 OK 15:19, 15:20,
+  15:23, 15:28 (Lenovo `System/Info/Public` 200 en 0,17 s; DLNA plugin
+  14.0.0.0 Active; MCP jellyfin por fleet-1 OK, local timeout por egress
+  muerto) y FALLÓ ~15:22 y ~15:25–15:26 (`Connection timed out during
+  banner exchange`, fallback mux rc=2; reintento 15:28 OK, sha256
+  idéntico). `mesh.py ssh lenovo` timeout 75 s a las 15:23, sin salida.
+  Detalle: `docs/xbox360-jellyfin-dlna-skill-2026-12-09.md`.
