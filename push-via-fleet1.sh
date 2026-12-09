@@ -19,8 +19,34 @@ git bundle create "$BUNDLE" HEAD
 sha256sum "$BUNDLE"
 
 echo "== 2. bundle a fleet-1 por stdin del canal mesh =="
-cat "$BUNDLE" | timeout 120 python3 "$MESH_REPO/ops/mesh/mesh.py" ssh fleet-1 \
-  'cat > /home/ec2-user/video-skills-monorepo.bundle; sha256sum /home/ec2-user/video-skills-monorepo.bundle'
+# La ruta de la malla es intermitente: a veces el eco tarda 40 s, a veces
+# el intento de ruta falla a los ~34 s. Reintento con backoff; si el bundle
+# es grande (>2 MB) se parte en trozos de 1 MB y se reensambla en fleet-1.
+BUNDLE_SIZE="$(stat -c %s "$BUNDLE")"
+send_stdin() { # $1 = archivo local, $2 = comando remoto
+  local n=0
+  until cat "$1" | timeout 240 python3 "$MESH_REPO/ops/mesh/mesh.py" ssh fleet-1 "$2"; do
+    n=$((n+1))
+    [ "$n" -ge 3 ] && { echo "FALLO tras 3 intentos enviando $1"; return 1; }
+    echo "reintento $n/3 en 15 s..."; sleep 15
+  done
+}
+if [ "$BUNDLE_SIZE" -gt 2097152 ]; then
+  echo "bundle grande ($BUNDLE_SIZE B): envío por trozos de 1 MB"
+  rm -f "$HOME/workspace/.push-bridge/bundle-part-"*
+  split -b 1M -d "$BUNDLE" "$HOME/workspace/.push-bridge/bundle-part-"
+  for part in "$HOME/workspace/.push-bridge/bundle-part-"*; do
+    name="$(basename "$part")"
+    send_stdin "$part" "cat > /home/ec2-user/$name; sha256sum /home/ec2-user/$name" || exit 1
+    sha256sum "$part"
+  done
+  timeout 240 python3 "$MESH_REPO/ops/mesh/mesh.py" ssh fleet-1 \
+    'cat /home/ec2-user/bundle-part-* > /home/ec2-user/video-skills-monorepo.bundle; sha256sum /home/ec2-user/video-skills-monorepo.bundle' || exit 1
+  sha256sum "$BUNDLE"
+else
+  send_stdin "$BUNDLE" 'cat > /home/ec2-user/video-skills-monorepo.bundle; sha256sum /home/ec2-user/video-skills-monorepo.bundle' || exit 1
+  sha256sum "$BUNDLE"
+fi
 
 echo "== 3. clone + push desde fleet-1 =="
 HEAD="$(git rev-parse HEAD)"

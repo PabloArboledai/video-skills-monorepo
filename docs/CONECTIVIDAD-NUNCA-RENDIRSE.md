@@ -51,6 +51,20 @@ recibo `257c185812f93a6c7f8c22ee3fb1ba850c96e02a HEAD` verificado con
 
 ## La misma vía para descargar docs y transcripciones
 
+## Intermitencia de la malla (2026-12-09 22:16–22:20 MST)
+
+La ruta `mesh.py ssh fleet-1` NO es estable: a las 22:01 MST el push
+completo funcionó (142 KB en segundos); a las 22:16–22:20, con el bundle
+ya en 9,1 MB por los docs, la ruta falló repetidas veces (`[route->fleet-1]
+rc=2`, `directo falló rc=255`, `Connection closed by UNKNOWN port 65535`),
+un eco trivial tardó 39,9 s, y también fallaron fleet-2 y lenovo por la
+misma vía. El `push-via-fleet1.sh` ahora reintenta 3 veces con backoff de
+15 s y, si el bundle supera 2 MB, lo parte en trozos de 1 MB y lo
+reensambla en fleet-1. Si la malla sigue caída, el reintento queda para
+cuando vuelva: el bundle y sus 9 trozos quedan en
+`~/workspace/.push-bridge/` listos para reanudar, y el commit local queda
+hecho. Nunca se da el push por perdido en el primer fallo.
+
 Todo lo que necesita egress directo (clonar `jellyfin/jellyfin-docs`,
 `wget --mirror jellyfin.org/docs`, `yt-dlp`, `youtube-transcript-api`)
 corre en fleet-1 por `mesh.py ssh fleet-1 '...'` y el resultado vuelve por
