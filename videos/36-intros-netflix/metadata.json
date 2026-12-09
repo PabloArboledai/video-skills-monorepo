@@ -2,5 +2,10 @@
   "title": "How to Add Netflix-Style Intros to Your Jellyfin Movies and Series",
   "channel": "Human Technology",
   "playlist_position": 36,
-  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm"
+  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
+  "chapters": [],
+  "links": [],
+  "n": 36,
+  "notes": "Título y posición 36 verificados en la página oficial de la playlist (2026-12-09). Canal Human Technology por pertenencia a la playlist (confirmado directamente para los videos 5, 8-14 y 29). Sin URL, sin vistas, sin descripción ni duración. El agente del batch 6 seguía corriendo a las 21:16 MST sin entregar archivo; este registro es el fallback honesto desde la playlist. Si el batch 6 entrega después, este archivo se sustituye y se regenera.",
+  "status": "solo_titulo_posicion"
 }
