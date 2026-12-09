@@ -39,6 +39,29 @@ Horas en MST (UTC-7). Orden Rubén 15:14 MST Dec 9.
 
 <!-- Cada ciclo añade aquí su sección con fecha, absorción, probe y fallos. -->
 
+## 2026-12-09 15:35–15:44 MST — PUSH FALLIDO 2 veces (commit `0e00bca` sin recibo)
+
+- Intento 1 (15:26–15:37 MST, ~11 min): `FALLO tras 3 intentos enviando
+  /home/hatch/workspace/.push-bridge/bundle-part-04`.
+- Intento 2 (15:37–15:44 MST, ~7,6 min): `FALLO tras 3 intentos enviando
+  /home/hatch/workspace/.push-bridge/bundle-part-02`.
+- Error exacto en ambos: `[route->fleet-1] rc=2 45.14s via=no-password-node`,
+  `direct-failed: rc=1 45.34s`, `mux bastion: el destino no tiene lan_ip
+  en nodes.yaml`, `solo nodos con contraseña (relay por SSHPASS/askpass)`.
+- Diagnóstico: la malla NO está muerta — entre ambos intentos un
+  `mesh.py ssh fleet-1 'echo + curl api.github.com'` pasó en ~35 s
+  (FLEET1_OK, github 200). Lo que falla es el envío SOSTENIDO de trozos
+  de 1 MB del bundle: se corta a los ~45 s. Comandos cortos pasan,
+  transferencias largas no. Es intermitencia del transporte, no de
+  credenciales ni del repo.
+- NO se reintentó una 3ª vez a ciegas: mismo síntoma 2 veces = problema
+  sistemático, no transitorio. Siguiente vía (para el próximo ciclo / cron
+  6 h): trozos más chicos en `push-via-fleet1.sh` (p. ej. 256 KB), o push
+  por otra ruta (`mux.py route`, bastión HP One, GitHub vía Lenovo).
+- Estado: commit `0e00bca` SOLO LOCAL. Sin recibo `ls-remote == HEAD`
+  no hay push. Los crons a/b/c que pusheen cada minuto van a chocar con
+  lo mismo hasta que se arregle el envío de trozos.
+
 ## 2026-12-09 15:16 MST — primera-corrida
 
 - Absorción: ABSORBIDO 1/100 jellyfin-docs/general/about.md -> automation/absorbidos/000-about.md
