@@ -67,3 +67,6 @@ yt-dlp-youtube/           ecosistema yt-dlp / YouTube (transcripción dictada:
 - Repo GitHub: NO creado todavía (egress a api.github.com bloqueado desde
   esta VM; cuenta activa: PabloArboledai). El repo local está listo para
   `gh repo create` + push en cuanto haya red. Ver docs/BOOTSTRAP.md.
+  Hallazgo 2026-12-09 21:40 UTC: ni el fwdproxy local (127.0.0.1:18080)
+  lo resuelve — el egress acepta el CONNECT con auth y agota el timeout
+  (25 s) hacia api.github.com:443; bloqueo aguas arriba, no de credenciales.

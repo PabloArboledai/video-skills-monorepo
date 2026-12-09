@@ -4,6 +4,8 @@
   "channel": "Hector Pulido",
   "url": "https://youtu.be/_byYjHgJo8U",
   "duration": "26 min",
+  "views": 105362,
+  "published_approx": "1y ago",
   "description": "En este video te enseñaré a crear un servidor de Jellyfin automatizado con DOCKER para que puedas descargar y organizar tu contenido multimedia! Links: Grupo de Discord discord.gg/ZsUpJJc; Cómo instalar CASAOS; Docker compose de Jellyfin (gist de HectorPulido); Servicios opcionales: https://trash-guides.info/",
   "source": "standalone"
 }

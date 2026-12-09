@@ -418,18 +418,22 @@ def main():
                   ("página verificada" if meta.get("url") else "solo título/posición"))
         rows.append((n, title, meta.get("channel") or CHANNEL,
                      meta.get("duration") or "—", meta.get("url") or "", nivel, slug, estado))
-    # Video suelto
+    # Video suelto: datos duros del script + vistas/antigüedad del raw si las hay
     s = STANDALONE
+    r43 = raw.get(43, {}) or {}
+    s = {**s, "views": r43.get("views"), "published_approx": r43.get("published_approx")}
     d = os.path.join(videos_dir, s["slug"])
     os.makedirs(d, exist_ok=True)
     json.dump({"n": 43, "title": s["title"], "channel": s["channel"], "url": s["url"],
-               "duration": s["duration"], "description": s["description"], "source": "standalone"},
+               "duration": s["duration"], "views": s.get("views"),
+               "published_approx": s.get("published_approx"),
+               "description": s["description"], "source": "standalone"},
               open(os.path.join(d, "metadata.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     open(os.path.join(d, "descripcion.txt"), "w", encoding="utf-8").write(s["description"])
     open(os.path.join(tut_dir, f"{s['slug']}.md"), "w", encoding="utf-8").write(
         render_tutorial(43, s["title"], s["slug"], s["skill"], s["nivel"], s["resumen"],
                         s["pasos"], {"url": s["url"], "channel": s["channel"],
-                                     "duration": s["duration"],
+                                     "duration": s["duration"], "views": s.get("views"),
                                      "description": s["description"], "status": "descripcion_verificada"}))
     rows.append((43, s["title"], s["channel"], s["duration"], s["url"], s["nivel"], s["slug"], "descripción completa"))
     # INDICE.md

@@ -4,7 +4,7 @@
 - **Canal:** Hector Pulido
 - **Playlist:** https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm
 - **Duración:** 26 min
-- **Vistas:** NO VERIFICADAS
+- **Vistas:** 105362
 - **Nivel:** intermedio
 - **Skill:** Skill completa: `skills/jellyfin-docker-compose/SKILL.md`
 - **Estado de la fuente:** ✅ Descripción completa verificada (sin transcripción)

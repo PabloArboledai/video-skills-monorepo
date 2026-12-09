@@ -37,6 +37,15 @@ pip install --user yt-dlp youtube-transcript-api
 > verificado 2026-12-09). Corre el pipeline en una máquina con internet
 > (Lenovo, ASUS, HP One, fleet AWS) o usa la vía del navegador
 > (`browser.open` sobre la URL del video, que sí devuelve descripción).
+>
+> Hallazgo 2026-12-09 21:40 UTC: el fwdproxy local (`ops/fwdproxy.py`,
+> 127.0.0.1:18080, en ejecución) tampoco resuelve el bloqueo: el proxy de
+> egress (`hatch-egress-proxy:3128`) acepta el CONNECT con auth y luego
+> agota el timeout (25 s) estableciendo el túnel a api.github.com:443
+> (verificado con `curl -v`: "Connection timed out"). El bloqueo es del
+> egress aguas arriba, no de la autenticación. 8+ hosts probados
+> (youtube, github, pypi, google, wikipedia, bing, example.com) dan el
+> mismo timeout. No es un problema de credenciales.
 
 ## Archivos
 
