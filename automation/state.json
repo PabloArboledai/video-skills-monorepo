@@ -1,9 +1,9 @@
 {
-  "absorbidos": 13,
+  "absorbidos": 14,
   "fallos": [],
-  "next_doc": 13,
+  "next_doc": 14,
   "nota": "Puntero del loop crear-probar-absorber. Lo avanza absorber-docs.py; los ciclos lo retoman. No editar a mano salvo para reanudar tras un fallo.",
   "probados": 0,
   "ultimo_head_upstream": "9a73aca",
-  "ultima_absorbida": "jellyfin-docs/general/clients/mopidy.md"
+  "ultima_absorbida": "jellyfin-docs/general/clients/web-config.md"
 }

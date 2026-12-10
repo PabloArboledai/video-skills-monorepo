@@ -364,3 +364,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
   ~9 min más en un bundle ya corrupto; sin procesos mesh restantes.
   Commit `c5b281b` queda pendiente de push; la vía alterna fleet-5 la cubre
   el job de 6 h. Log: `automation/logs/2026-12-10-0144-push-absorber-a.log`.
+
+## 2026-12-10 02:03 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 14/100 jellyfin-docs/general/clients/web-config.md -> automation/absorbidos/013-web-config.md
+- Probe: log `automation/logs/2026-12-10-0203-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
