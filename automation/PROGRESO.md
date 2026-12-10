@@ -356,3 +356,11 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Pushes por fleet-1 desde el último resumen: 3 FALLIDOS, SIN RECIBO — 20:37 MST (SIGTERM ~9,7 min, trozo 04 llegó vacío), 23:45 MST (trozos 01–02 vacíos, trozo 03 falló tras 3 intentos), 01:44 MST (trozos 00–01 vacíos en fleet-1, `client_loop: send disconnect: Broken pipe`, log `automation/logs/2026-12-10-0144-push-absorber-a.log`). Bug abierto: `push-via-fleet1.sh` NO compara sha256 por trozo — los trozos vacíos pasan desapercibidos.
 - Push de este resumen: ver abajo (por `./push-via-fleet1.sh`, HEAD `c5b281b` + este commit).
 
+- Push por fleet-1 (`./push-via-fleet1.sh`, HEAD `c5b281b`): FALLIDO, SIN RECIBO.
+  Bundle 11.004.414 B, 43 trozos de 256 KB; trozo 00 OK (sha coincidente),
+  trozo 01 LLEGÓ VACÍO a fleet-1 (remoto `e3b0c44298fc…` = hash vacío, local
+  `da5170fa…`) y el script NO compara sha por trozo (mismo bug documentado
+  20:37 MST y 23:45 MST). Proceso detenido a los ~7 min para no gastar
+  ~9 min más en un bundle ya corrupto; sin procesos mesh restantes.
+  Commit `c5b281b` queda pendiente de push; la vía alterna fleet-5 la cubre
+  el job de 6 h. Log: `automation/logs/2026-12-10-0144-push-absorber-a.log`.
