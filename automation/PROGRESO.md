@@ -469,3 +469,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Push 06:22 MST por fleet-1 (`./push-via-fleet1.sh`, builder-c): ÉXITO CON RECIBO. Bundle 11.028.463 B, 43/43 trozos sha coincidentes al 1.er intento; reensamblaje `9d9d6eb8…` == local. Push `f00f35a..5fb6455 main -> main`. RECIBO `git ls-remote origin HEAD` = `5fb645596a95707b82c87ebc368423d4806292d2` == HEAD local. Primera vez en días que fleet-1 entrega 43/43 limpios al 1.er intento — rompe la racha de trozos vacíos (20:37, 23:45, 01:44, 01:53 MST). Log: `automation/logs/2026-12-10-0622-push-builder-c.log`.
 - Commits locales por delante del remoto al escribir este resumen: 6 (`ccc86c4`, `0cd752d`, `9e87f8a`, `d562145`, `fe62100`, `ddbdda9`) + este resumen.
 - Fallos abiertos: bug `push-via-fleet1.sh` NO compara sha256 por trozo — sigue abierto (el push 06:22 salió limpio al 1.er intento, pero un trozo vacío seguiría pasando desapercibido); transcripciones 41/43 sin video ID; crons 1 min a/b/c nunca corrieron (cola saturada, `scheduled_occurrence_coalesced`, documentado 15:44 MST Dec 9).
+
+## 2026-12-10 07:53 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 27/100 jellyfin-docs/general/getting-help.md -> automation/absorbidos/026-getting-help.md
+- Probe: log `automation/logs/2026-12-10-0753-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
