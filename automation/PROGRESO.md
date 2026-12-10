@@ -333,3 +333,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Absorción: ABSORBIDO 11/100 jellyfin-docs/general/clients/jellyfin-vue.md -> automation/absorbidos/010-jellyfin-vue.md
 - Probe: log `automation/logs/2026-12-10-0050-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
+
+## 2026-12-10 01:27 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 12/100 jellyfin-docs/general/clients/kodi.md -> automation/absorbidos/011-kodi.md
+- Probe: log `automation/logs/2026-12-10-0127-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
