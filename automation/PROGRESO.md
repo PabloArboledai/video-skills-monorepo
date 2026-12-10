@@ -205,3 +205,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
   pegarlo por mesh ssh o reintentar scp en oleada buena) y traer los .txt por
   stdout como se hizo con #35/#43.
 - Commit local (sin push; el push lo hacen los agentes de push en paralelo).
+
+## 2026-12-09 19:32 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 3/100 jellyfin-docs/general/administration/configuration.md -> automation/absorbidos/002-configuration.md
+- Probe: log `automation/logs/2026-12-09-1932-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
