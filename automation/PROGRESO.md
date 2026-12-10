@@ -344,3 +344,15 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 
 - Absorción: ABSORBIDO 13/100 jellyfin-docs/general/clients/mopidy.md -> automation/absorbidos/012-mopidy.md
 - INDICE.md: tabla del loop puesta al día (filas 6–13; estaba en la 5).
+
+## 2026-12-10 01:53 MST — resumen 6h (job video-skills-resumen-6h)
+
+- Resumen desde el último resumen (20:04 MST Dec 9, recibo `fea70b2` por fleet-5).
+- Docs oficiales: 113/113 (176 archivos: 113 actuales + 63 legacy, upstream `9a73aca`); sin cambio.
+- Absorción del loop: 3/100 → 13/100 (+10): `configuration`, `hardware-selection`, `migrate`, `storage`, `troubleshooting`, `codec-support`, `css-customization`, `clients/index.mdx`, `jellyfin-vue`, `kodi`, `mopidy`. `state.json`: absorbidos 13, next_doc 13, última `.../clients/mopidy.md`.
+- Probes (vía fleet-1, UNA llamada, solo lectura): ciclos 00:23, 00:50, 01:27 MST — `/System/Info/Public` 200 (~0,25–0,34 s), `/Branding/Configuration` 200 (~0,24–0,26 s), `/Branding/Css.css` 200 (~0,03–0,25 s), `/Branding/Splashscreen?format=jpg` 200 (~0,52–0,81 s), `/System/Info` 401 (~0,12–0,15 s, 401 esperado: requiere auth). Sin fallos en los 3 ciclos.
+- Probe nuevo 23:45 MST (tester-b): `GET /swagger/index.html` → **404, 0,26 s, 0 B** — la UI de Swagger NO vive ahí en CiverPlay 12.4.0; evidencia `jellyfin-docs/pruebas/PRUEBA-swagger-2026-12-09.md`. Pendiente: `/swagger/v1/swagger.json` o confirmar que no se expone Swagger en producción.
+- Skills: 20 → 21 (+`jellyfin-server-configuration`, commit `abe2a6e` 20:01 MST). Tutoriales: 47 → 48 (+`48-configuracion-servidor-jellyfin.md`). MCP: 3, sin cambio. Transcripciones: 2/43, sin cambio (41 sin video ID, falta enumerar playlist desde Lenovo).
+- Pushes por fleet-1 desde el último resumen: 3 FALLIDOS, SIN RECIBO — 20:37 MST (SIGTERM ~9,7 min, trozo 04 llegó vacío), 23:45 MST (trozos 01–02 vacíos, trozo 03 falló tras 3 intentos), 01:44 MST (trozos 00–01 vacíos en fleet-1, `client_loop: send disconnect: Broken pipe`, log `automation/logs/2026-12-10-0144-push-absorber-a.log`). Bug abierto: `push-via-fleet1.sh` NO compara sha256 por trozo — los trozos vacíos pasan desapercibidos.
+- Push de este resumen: ver abajo (por `./push-via-fleet1.sh`, HEAD `c5b281b` + este commit).
+
