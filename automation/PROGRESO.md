@@ -339,3 +339,8 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Absorción: ABSORBIDO 12/100 jellyfin-docs/general/clients/kodi.md -> automation/absorbidos/011-kodi.md
 - Probe: log `automation/logs/2026-12-10-0127-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
+
+## 2026-12-10 01:44 MST — jellyfin-docs-absorber-a
+
+- Absorción: ABSORBIDO 13/100 jellyfin-docs/general/clients/mopidy.md -> automation/absorbidos/012-mopidy.md
+- INDICE.md: tabla del loop puesta al día (filas 6–13; estaba en la 5).

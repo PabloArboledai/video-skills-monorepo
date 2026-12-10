@@ -197,3 +197,11 @@ Descargado: 2026-12-09. Método: clon en fleet-1 + tar + sha256 (ver ESTADO.md).
 | 3 | Configuration | `general/administration/configuration.md` | `automation/absorbidos/002-configuration.md` | 2026-12-09 19:32 MST |
 | 4 | Selecting Appropriate Hardware | `general/administration/hardware-selection.md` | `automation/absorbidos/003-hardware-selection.md` | 2026-12-09 20:06 MST |
 | 5 | Migrating | `general/administration/migrate.md` | `automation/absorbidos/004-migrate.md` | 2026-12-09 20:28 MST |
+| 6 | Storage | `general/administration/storage.md` | `automation/absorbidos/005-storage.md` | 2026-12-09 20:47 MST |
+| 7 | Troubleshooting | `general/administration/troubleshooting.md` | `automation/absorbidos/006-troubleshooting.md` | 2026-12-09 21:24 MST |
+| 8 | Codec Support | `general/clients/codec-support.md` | `automation/absorbidos/007-codec-support.md` | 2026-12-09 22:28 MST |
+| 9 | CSS Customization | `general/clients/css-customization.md` | `automation/absorbidos/008-css-customization.md` | 2026-12-09 23:06 MST |
+| 10 | Clients | `general/clients/index.mdx` | `automation/absorbidos/009-index.md` | 2026-12-10 00:23 MST |
+| 11 | Jellyfin Vue | `general/clients/jellyfin-vue.md` | `automation/absorbidos/010-jellyfin-vue.md` | 2026-12-10 00:50 MST |
+| 12 | Kodi | `general/clients/kodi.md` | `automation/absorbidos/011-kodi.md` | 2026-12-10 01:27 MST |
+| 13 | Installing Mopidy Extension | `general/clients/mopidy.md` | `automation/absorbidos/012-mopidy.md` | 2026-12-10 01:44 MST |
