@@ -246,3 +246,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
   inestable para envíos sostenidos (trozos 256 KB a ~45 s c/u);
   transcripciones 41/43 sin video ID (falta enumerar playlist desde
   Lenovo).
+
+## 2026-12-09 20:06 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 4/100 jellyfin-docs/general/administration/hardware-selection.md -> automation/absorbidos/003-hardware-selection.md
+- Probe: log `automation/logs/2026-12-09-2006-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
