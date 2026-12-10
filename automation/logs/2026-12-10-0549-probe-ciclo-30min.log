@@ -1,0 +1,7 @@
+[05:49:57] == probe CiverPlay (solo lectura, vía fleet-1, UNA llamada) tag=ciclo-30min ==
+/System/Info/Public 200 0.297791s
+/Branding/Configuration 200 0.107814s
+/Branding/Css.css 200 0.243978s
+/Branding/Splashscreen?format=jpg 200 0.453666s
+/System/Info 401 0.243313s
+[05:49:59] == fin probe, log: /home/hatch/workspace/video-skills-monorepo/automation/logs/2026-12-10-0549-probe-ciclo-30min.log ==
