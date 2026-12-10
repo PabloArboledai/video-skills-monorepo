@@ -275,3 +275,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
   pendiente de push; la vía alterna fleet-5 ya demostró funcionar
   (42/42 trozos en ~35 s, recibo 20:04 MST) y la cubre el job de 6 h.
 - Log: `automation/logs/2026-12-09-2028-push-absorber-a.log`.
+
+## 2026-12-09 20:47 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 6/100 jellyfin-docs/general/administration/storage.md -> automation/absorbidos/005-storage.md
+- Probe: log `automation/logs/2026-12-09-2047-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
