@@ -438,3 +438,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Probe: log `automation/logs/2026-12-10-0623-probe-absorber-a.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
 - Push por fleet-1 (`./push-via-fleet1.sh`, 06:22 MST): ÉXITO CON RECIBO. Bundle 11.028.463 B, 43/43 trozos sha coincidentes al 1.er intento; reensamblaje `9d9d6eb8…` == local. Push `f00f35a..5fb6455 main -> main` (incluye este commit `983e09a` más `5fb6455` tester-b y `ccc86c4` absorber-a 23/100, que avanzaron el HEAD durante el envío). Recibo `git ls-remote origin HEAD` = `5fb645596a95707b82c87ebc368423d4806292d2` == HEAD local. Log: `automation/logs/2026-12-10-0622-push-builder-c.log`.
+
+## 2026-12-10 06:24 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 24/100 jellyfin-docs/general/contributing/release-procedure.md -> automation/absorbidos/023-release-procedure.md
+- Probe: log `automation/logs/2026-12-10-0624-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
