@@ -299,3 +299,16 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Absorción: ABSORBIDO 9/100 jellyfin-docs/general/clients/css-customization.md -> automation/absorbidos/008-css-customization.md
 - Probe: log `automation/logs/2026-12-09-2306-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
+
+## 2026-12-09 23:45 MST — jellyfin-docs-tester-b
+
+- Probe (UN endpoint sin probar, solo lectura, vía fleet-1):
+  `GET /swagger/index.html` → **404, 0,26 s, 0 B** (sin content-type).
+  La UI de Swagger NO vive ahí en CiverPlay (12.4.0); `/api-docs/swagger.json`
+  ya había dado 404 en fase 1. Pendiente en otra pasada: `/swagger/v1/swagger.json`
+  o confirmar que no se expone Swagger en producción.
+- Ruta fleet-1 intermitente: 1.er intento falló (directo rc=255 banner timeout,
+  fallback mux rc=2 sin lan_ip); 2.º intento OK (~33 s).
+- Evidencia: `jellyfin-docs/pruebas/PRUEBA-swagger-2026-12-09.md`;
+  cuerpo en fleet-1 `~/jfprobe-swagger-20261209/swagger-index.html` (0 B,
+  sha256 `e3b0c44298fc…` = archivo vacío).
