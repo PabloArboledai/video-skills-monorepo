@@ -258,3 +258,20 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Absorción: ABSORBIDO 5/100 jellyfin-docs/general/administration/migrate.md -> automation/absorbidos/004-migrate.md
 - Probe: log `automation/logs/2026-12-09-2027-probe-jellyfin-docs-absorber-a.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
+
+## 2026-12-09 20:37 MST — jellyfin-docs-absorber-a (push)
+
+- Push por fleet-1 (`./push-via-fleet1.sh`, HEAD `01719ac`): FALLIDO, SIN RECIBO.
+  Proceso muerto por SIGTERM durante el envío del trozo 05 (misma pared
+  ~9,7 min que el 19:46 MST). Trozos 00–03 verificados OK (sha256
+  coincidente en fleet-1 y local); trozo 04 LLEGÓ VACÍO a fleet-1
+  (remoto `e3b0c44298fc…` = hash de archivo vacío, local
+  `c2c51633bce8…`) con rc=0 — el script NO compara los dos sha256, así
+  que el reensamblaje habría fallado aunque el proceso no muriera.
+- Hallazgo nuevo: `push-via-fleet1.sh` necesita comparar sha256 por
+  trozo y reenviar el trozo corrupto (hoy solo lo imprime). Sin ese
+  cambio, un trozo vacío pasa desapercibido hasta el final.
+- Commit `01719ac` (absorción 5/100 + probe + este apunte) queda
+  pendiente de push; la vía alterna fleet-5 ya demostró funcionar
+  (42/42 trozos en ~35 s, recibo 20:04 MST) y la cubre el job de 6 h.
+- Log: `automation/logs/2026-12-09-2028-push-absorber-a.log`.
