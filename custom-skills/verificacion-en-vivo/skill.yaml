@@ -1,0 +1,5 @@
+name: "verificacion-en-vivo"
+title: "Verificación en vivo"
+description: "Verify anything live before declaring it works: real HTTP curl, port, process, log and screenshot evidence; nothing is taken for granted; double reads on replicated systems; triple evidence for deliveries (Brevo delivered event + destination mailbox + counter). Use whenever a claim of 'it works' needs proof."
+category: "Work and knowledge"
+include_in_prompt: true

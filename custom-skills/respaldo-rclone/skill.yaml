@@ -1,0 +1,5 @@
+name: "respaldo-rclone"
+title: "Respaldo (rclone / tar / S3 / Drive)"
+description: "Back up with rclone/tar/S3/Drive: double hash/size verification before deleting anything, never delete without verifying, snapshots to Drive and S3, restore checks. Use for any backup, evacuation, sync or snapshot of servers, repos or media."
+category: "Work and knowledge"
+include_in_prompt: true

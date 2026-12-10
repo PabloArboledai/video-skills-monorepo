@@ -1,0 +1,5 @@
+name: "orchestrator-ops"
+title: "Orchestrator Ops"
+description: "Coordinate agents and services without collisions: registry and heartbeats, one-writer-per-area locks, turns and windows, and real health checks with restart only after two consecutive down cycles. The orchestrator never pushes to GitHub itself."
+category: "Work and knowledge"
+include_in_prompt: true

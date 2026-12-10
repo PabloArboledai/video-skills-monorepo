@@ -1,0 +1,5 @@
+name: "despliegue-push-recibo"
+title: "Despliegue + push con recibo"
+description: "Deploy and push with a verified receipt: commit + push, verify with git ls-remote == local HEAD (and merge-base), never --force, never a URL with userinfo, secret scan before committing, GIT_EXEC_PATH bypass if the normal push fails, staging green before production. Use for any deploy or push to GitHub."
+category: "Work and knowledge"
+include_in_prompt: true

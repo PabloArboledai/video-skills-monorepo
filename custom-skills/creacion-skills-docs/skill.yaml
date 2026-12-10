@@ -1,0 +1,5 @@
+name: "creacion-skills-docs"
+title: "Creación de skills y tutoriales desde docs oficiales"
+description: "Crear skills y tutoriales desde documentación oficial: leer la documentación oficial por trozos, convertirla en una skill reutilizable con pasos verificables y un tutorial, probar la herramienta en vivo y publicarla en custom-skills con push con recibo. Use cuando hay que documentar un producto o servicio nuevo como skill reutilizable."
+category: "Work and knowledge"
+include_in_prompt: true

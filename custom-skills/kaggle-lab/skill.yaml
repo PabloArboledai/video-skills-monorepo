@@ -1,0 +1,5 @@
+name: "kaggle-lab"
+title: "Kaggle Lab"
+description: "Run the Kaggle CLI as one of the seven testing accounts (token from ~/.kaggle/testing-accounts.json passed only as a transient env var, never printed), respecting the hard Kaggle limits and the orchestrator lock on kaggle-testing."
+category: "Work and knowledge"
+include_in_prompt: true

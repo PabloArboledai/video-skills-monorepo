@@ -1,0 +1,5 @@
+name: "auditoria-crons"
+title: "Auditoría y desatoro de crons"
+description: "Auditar y desatorar crons: verificar runs en cola, corridas coalesced, watchdogs, reintentos y fallos consecutivos, clasificar cada job en MANTENER / LIMPIAR / REVISAR, y borrar solo con respaldo y evidencia. Nunca dejar un cron atorado sin registrar. Use cuando la cola de crons crece, un job no dispara o hay cientos de jobs sin revisar."
+category: "Work and knowledge"
+include_in_prompt: true

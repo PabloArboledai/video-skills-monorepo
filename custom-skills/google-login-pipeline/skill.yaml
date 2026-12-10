@@ -1,0 +1,5 @@
+name: "google-login-pipeline"
+title: "Google Login Pipeline"
+description: "Log in to Google with Playwright + CDP on ASUS (Chromium cannot run on this VM): runtime password from the sheet or vault clone, 2FA code via /tmp/2fa-<slug>.txt file consumed and deleted at once, probe-only mode that stops at the 2FA challenge. Respects the login-campaign contract and never touches an in-flight account."
+category: "Work and knowledge"
+include_in_prompt: true

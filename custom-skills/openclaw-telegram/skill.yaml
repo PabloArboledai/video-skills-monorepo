@@ -1,0 +1,7 @@
+---
+name: "openclaw-telegram"
+title: "OpenClaw Telegram"
+description: "Use @ClawKaggleBot (OpenClaw over Telegram) through its Telegram commands, CLI, MCP tools (openclaw_telegram_*) or its HTTP control server on 127.0.0.1:20132: live status, real chat turns against the OpenClaw gateway on 127.0.0.1:18789, agents, models and sessions, and start/stop (pause). Covers the real limits: no model answers today because models.probe omniroute is auth (401 invalid_api_key) and the live OmniRoute model list is empty (Kaggle kernel 56 not started), so chat returns the real 'model unavailable' error instead of inventing an answer."
+category: "Work and knowledge"
+include_in_prompt: true
+---

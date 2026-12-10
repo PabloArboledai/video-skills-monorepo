@@ -1,0 +1,5 @@
+name: "optimizacion-sistema"
+title: "Optimización del sistema"
+description: "Optimizar un servidor o el sistema de contenedores midiendo antes y después: memoria disponible, swap, load y /tmp, retirar lo que no se necesita, mover /tmp, probar Bun o Rust solo donde las pruebas pasen en verde, y revertir si algo se vuelve inestable. Use cuando un nodo va lento, se queda sin memoria o acumula procesos duplicados."
+category: "Work and knowledge"
+include_in_prompt: true

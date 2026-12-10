@@ -1,0 +1,5 @@
+name: "creacion-cuentas-masa"
+title: "Creación de cuentas en masa"
+description: "Create accounts in bulk per platform (Grok, Novita and similar): testing accounts, registration, verification, measuring blocks (captcha/egress/RAM), credential registration by path only — never values in clear text in files or reports. Use when a front needs many accounts on one platform."
+category: "Work and knowledge"
+include_in_prompt: true

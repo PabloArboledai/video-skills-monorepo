@@ -1,0 +1,5 @@
+name: "auto-refresh"
+title: "Auto-Refresh"
+description: "Keep every session and token alive (nothing may expire): check-only refresh mechanisms for rclone OAuth2, Google web sessions and API tokens, plus the refresh watcher daemon that classifies expiry, respects the login campaign, and alerts only on two consecutive failures for the same account."
+category: "Work and knowledge"
+include_in_prompt: true

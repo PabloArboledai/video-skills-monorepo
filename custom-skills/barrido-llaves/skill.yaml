@@ -1,0 +1,5 @@
+name: "barrido-llaves"
+title: "Barrido de llaves y credenciales"
+description: "Barrido y censo de llaves y credenciales: inventariar llaves por nombre y ruta (nunca valores), comparar contra la bóveda viva, rellenar huecos y actualizar el inventario. Use cuando se ordena un censo de llaves, tras un reemplazo de VM o cuando una credencial deja de funcionar y no se sabe dónde vive."
+category: "Work and knowledge"
+include_in_prompt: true

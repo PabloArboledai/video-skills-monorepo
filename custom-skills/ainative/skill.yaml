@@ -1,0 +1,5 @@
+name: "ainative"
+title: "AINative"
+description: "Use AINative with the registered API key to verify the account, create a shared project, upload files to ZeroDB Storage, register agents, create scoped Agent Keys, save credentials in the Vault, and poll Task Dispatch, without signing in through the browser. Also covers creating a complete new account end to end: signup, browser-generated password held by the Secure Vault, email-link verification, vault sign-in, and creating the API key in Developer Settings, plus the no-signup Instant DB alternative."
+category: "Work and knowledge"
+include_in_prompt: true

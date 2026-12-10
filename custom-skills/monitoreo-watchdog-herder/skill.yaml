@@ -1,0 +1,5 @@
+name: "monitoreo-watchdog-herder"
+title: "Monitoreo / watchdog / herder"
+description: "Monitor, watchdog and herd agents: light checks every 1–5 minutes (alive, silence, freshness, errors), herder relief cycles, reanimate silent agents with what was already achieved, never stop what is already running. Use when watching fronts, containers, services or agents over time."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "mesh-access"
+title: "Mesh Access"
+description: "Reach every server in the home mesh (ThinkPad, ASUS, HP One, HP CPU, Lenovo) directly over Tailscale SSH/SCP with vault credentials read at runtime, never printed: list, status, ssh, scp, whoami, test and exec-all from one CLI."
+category: "Work and knowledge"
+include_in_prompt: true

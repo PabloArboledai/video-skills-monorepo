@@ -1,0 +1,5 @@
+name: "kaggle-controls"
+title: "Kaggle Controls"
+description: "Control Rubén's Kaggle ecosystem through the Telegram bot @KaggleControlsbot, its CLI, its MCP tools (kagglecontrols_*) or its HTTP control server on 127.0.0.1:20131: Kaggle status and quota, kernel list, served models, chat and benchmark with a served model, public endpoint checks, and replication of the setup into a fresh Kaggle account. Covers the hard Kaggle limits (12 h sessions, ~30 h GPU/week, no inbound, kernel 56 queued so the model list is empty) and the rule that the bot token is only injected in memory by the main agent at startup."
+category: "Work and knowledge"
+include_in_prompt: true

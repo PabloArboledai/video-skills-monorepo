@@ -1,0 +1,5 @@
+name: "cosecha-c1-c11"
+title: "Cosecha c1–c11"
+description: "Harvest the conversations of containers c1–c11 (Muse sessions): fresh twin-state, send to the exact thread, real streaming, session/OTP handling, and KillMode — never restart muse-ctl if it would kill the live Chromes. Use when reading, capturing or messaging any c1–c11 container."
+category: "Work and knowledge"
+include_in_prompt: true

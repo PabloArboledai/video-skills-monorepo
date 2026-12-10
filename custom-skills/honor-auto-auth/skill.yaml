@@ -1,0 +1,5 @@
+name: "honor-auto-auth"
+title: "Honor Auto-Auth"
+description: "Auto-authenticate Google logins on the Honor X8 phone over wireless ADB from the ThinkPad: a daemon that unlocks the phone by PIN, taps Yes-it-is-me on Google sign-in prompts, matches the two-digit number relayed by the login side, and reads TOTP codes from Google Authenticator, with a watchdog that relaunches it. PIN lives only in ~/.config/honor-auth/unlock-pin (chmod 600) and is never written into any file, report or commit."
+category: "Work and knowledge"
+include_in_prompt: true

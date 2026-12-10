@@ -1,0 +1,5 @@
+name: "xbox360-iso-god"
+title: "Xbox 360 ISO a GOD"
+description: "Xbox 360 ISO a GOD: descargar el ISO con resume y verificación, convertir a formato GOD, verificar el GOD resultante e instalarlo en el disco Hitachi de 500 GB, y servirlo por DLNA/Jellyfin. Use cuando hay que llenar el disco de la Xbox 360 con juegos comerciales."
+category: "Work and knowledge"
+include_in_prompt: true

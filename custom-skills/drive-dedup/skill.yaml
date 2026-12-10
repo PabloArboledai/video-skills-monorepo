@@ -1,0 +1,5 @@
+name: "drive-dedup"
+title: "Drive Dedup"
+description: "Find duplicate files across Drive remotes from rclone JSONL inventories (MD5 groups plus size+name candidates), pick the canonical copy by remote priority, and report wasted bytes. Read-only by design: it never touches Drive, deletes, moves or uploads anything."
+category: "Work and knowledge"
+include_in_prompt: true

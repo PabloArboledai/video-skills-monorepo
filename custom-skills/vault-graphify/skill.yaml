@@ -1,0 +1,5 @@
+name: "vault-graphify"
+title: "Vault and Graphify"
+description: "Use the live credential vault and the credential graph safely: Infisical client by secret name (never prints values), sops/age canonical secrets file, and the Graphify graph of what each credential opens. The live Vault is read via the ThinkPad as jump host over LAN."
+category: "Work and knowledge"
+include_in_prompt: true
