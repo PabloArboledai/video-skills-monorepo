@@ -450,3 +450,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Absorción: ABSORBIDO 25/100 jellyfin-docs/general/contributing/source-tree.md -> automation/absorbidos/024-source-tree.md
 - Probe: log `automation/logs/2026-12-10-0657-probe-ciclo-30min.log` (solo lectura, vía fleet-1) — INCONCLUSO: mesh ssh sin salida HTTP (~137 s, timeout 150 s), sin códigos ni tiempos.
 - Reintento directo 07:13 MST: probe OK — /System/Info/Public 200 (0,35 s), /Branding/Configuration 200 (0,28 s), /Branding/Css.css 200 (0,04 s), /Branding/Splashscreen 200 (0,43 s), /System/Info 401 (0,13 s, esperado). Log `automation/logs/2026-12-10-0713-probe-ciclo-30min-reintento-0657.log`.
+
+## 2026-12-10 07:31 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 26/100 jellyfin-docs/general/faq.md -> automation/absorbidos/025-faq.md
+- Probe: log `automation/logs/2026-12-10-0731-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
