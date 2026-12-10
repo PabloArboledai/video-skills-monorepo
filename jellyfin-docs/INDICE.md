@@ -214,5 +214,6 @@ Descargado: 2026-12-09. Método: clon en fleet-1 + tar + sha256 (ver ESTADO.md).
 | 20 | Direct Donations | `general/contributing/direct-donations.mdx` | `automation/absorbidos/019-direct-donations.md` | 2026-12-10 04:54 MST |
 | 21 | Documentation | `general/contributing/documentation.md` | `automation/absorbidos/020-documentation.md` | 2026-12-10 05:49 MST |
 | 22 | Reporting Issues | `general/contributing/issues.md` | `automation/absorbidos/021-issues.md` | 2026-12-10 06:09 MST |
+| 23 | Jellyfin LLM/"AI" Development Policy | `general/contributing/llm-policies.md` | `automation/absorbidos/022-llm-policies.md` | 2026-12-10 06:23 MST |
 
 Convertidos a skill + tutorial (por builder-c): 7/100 Troubleshooting → `skills/jellyfin-troubleshooting/` + tutorial 49; 22/100 Reporting Issues → `skills/jellyfin-reporting-issues/` + tutorial 50 (2026-12-10 06:20 MST, probe 3×200 vía fleet-1).

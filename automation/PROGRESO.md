@@ -431,3 +431,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 
 - Probe: `GET /swagger/v1/swagger.json` → **404, 0,26 s, 0 B** (vía fleet-1, 1.er intento OK). Evidencia `jellyfin-docs/pruebas/PRUEBA-swagger-v1-2026-12-10.md`; cuerpo vacío en fleet-1 `~/jfprobe-swagger-v1/swagger-v1.json` (sha256 `e3b0c442…`, hash del vacío).
 - Conclusión: Swagger/OpenAPI NO se expone en producción por ninguna de las 3 rutas canónicas (`/api-docs/swagger.json`, `/swagger/index.html`, `/swagger/v1/swagger.json` — las tres 404). La API se documenta desde upstream, no desde el servidor vivo.
+
+## 2026-12-10 06:23 MST — jellyfin-docs-absorber-a
+
+- Absorción: ABSORBIDO 23/100 jellyfin-docs/general/contributing/llm-policies.md -> automation/absorbidos/022-llm-policies.md
+- Probe: log `automation/logs/2026-12-10-0623-probe-absorber-a.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
