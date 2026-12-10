@@ -82,3 +82,119 @@ mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
 reintento 1/3 en 15 s...
 client_loop: send disconnect: Broken pipe
 mesh: directo falló (rc=255), fallback mux.py route (bastión)
+mux: intento 1/1 fallido; reintentando
+mux: master no quedó vivo; ver /home/hatch/.ssh/mux/fleet-1.log
+mux bastion: el destino no tiene lan_ip en nodes.yaml
+mux bastion: el destino no tiene lan_ip en nodes.yaml
+mux bastion: el destino no tiene lan_ip en nodes.yaml
+mux bastion: el destino no tiene lan_ip en nodes.yaml
+mux bastion: el destino no tiene lan_ip en nodes.yaml
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+[route->fleet-1] rc=2 45.11s via=no-password-node
+    direct-failed: rc=1 45.11s
+    no-lan-ip: rc=2 0.0s
+    no-lan-ip: rc=2 0.0s
+    no-lan-ip: rc=2 0.0s
+    no-lan-ip: rc=2 0.0s
+    no-lan-ip: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+reintento 2/3 en 15 s...
+client_loop: send disconnect: Broken pipe
+mesh: directo falló (rc=255), fallback mux.py route (bastión)
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /home/ec2-user/bundle-part-05
+[route->fleet-1] rc=0 29.46s via=direct
+    direct: rc=0 29.46s
+906d6eb74ee3f9690f3f9fc66692b348e788a2e129271ade957129c96b46d390  /home/hatch/workspace/.push-bridge/bundle-part-05
+4dffd8faca4727f7f72d6c2e387f93d9706f3465745d03cd85c1d15f82102c8c  /home/ec2-user/bundle-part-06
+4dffd8faca4727f7f72d6c2e387f93d9706f3465745d03cd85c1d15f82102c8c  /home/hatch/workspace/.push-bridge/bundle-part-06
+86d4eac76329d2ed8b980a43acc603eb08840471501204bb3afb275f31e9ff6f  /home/ec2-user/bundle-part-07
+86d4eac76329d2ed8b980a43acc603eb08840471501204bb3afb275f31e9ff6f  /home/hatch/workspace/.push-bridge/bundle-part-07
+1176d9dd52a7db62b8c3a3d9407b63974ec151db5fb233c566e3d1f4ac40630b  /home/ec2-user/bundle-part-08
+1176d9dd52a7db62b8c3a3d9407b63974ec151db5fb233c566e3d1f4ac40630b  /home/hatch/workspace/.push-bridge/bundle-part-08
+2f259330520998621b2a66a28ce60f4bdd85537242e0e58528f4dcb0eee8f155  /home/ec2-user/bundle-part-09
+2f259330520998621b2a66a28ce60f4bdd85537242e0e58528f4dcb0eee8f155  /home/hatch/workspace/.push-bridge/bundle-part-09
+99f12619c7118183eedced61b9f5a6f63dc5e622bf2ef52646ecd941105742a8  /home/ec2-user/bundle-part-10
+99f12619c7118183eedced61b9f5a6f63dc5e622bf2ef52646ecd941105742a8  /home/hatch/workspace/.push-bridge/bundle-part-10
+56785afe39b8887f54b209ced70d7b558367ca10e7ded6360ea9cc7c809514fa  /home/ec2-user/bundle-part-11
+56785afe39b8887f54b209ced70d7b558367ca10e7ded6360ea9cc7c809514fa  /home/hatch/workspace/.push-bridge/bundle-part-11
+7c2fec262f57756950e9f789bba654cc5c0fbc1fdfa714b527fded33838e3cb1  /home/ec2-user/bundle-part-12
+7c2fec262f57756950e9f789bba654cc5c0fbc1fdfa714b527fded33838e3cb1  /home/hatch/workspace/.push-bridge/bundle-part-12
+77f9d5a7e4be6a1c6c1bf530c0e938be7bcd3920cbbf3d044b660efb34605d7d  /home/ec2-user/bundle-part-13
+77f9d5a7e4be6a1c6c1bf530c0e938be7bcd3920cbbf3d044b660efb34605d7d  /home/hatch/workspace/.push-bridge/bundle-part-13
+e9159a45f986942db8e07b8483252d1a85c7a4c3d32e114f210951aebcd17a53  /home/ec2-user/bundle-part-14
+e9159a45f986942db8e07b8483252d1a85c7a4c3d32e114f210951aebcd17a53  /home/hatch/workspace/.push-bridge/bundle-part-14
+bec7bcd66e98bd2fb37f041beb80d9dae5a3e33c0efce1bbd52b9634484628b9  /home/ec2-user/bundle-part-15
+bec7bcd66e98bd2fb37f041beb80d9dae5a3e33c0efce1bbd52b9634484628b9  /home/hatch/workspace/.push-bridge/bundle-part-15
+81e14b7db0b76d15e698b8045081562dba9ad3b4e3d18fcc73bf0ed96ad3c67b  /home/ec2-user/bundle-part-16
+81e14b7db0b76d15e698b8045081562dba9ad3b4e3d18fcc73bf0ed96ad3c67b  /home/hatch/workspace/.push-bridge/bundle-part-16
+f1dc8e3c48ec49a9f8121a92d6b98062db8ffaab6b430799de1566c133c49467  /home/ec2-user/bundle-part-17
+f1dc8e3c48ec49a9f8121a92d6b98062db8ffaab6b430799de1566c133c49467  /home/hatch/workspace/.push-bridge/bundle-part-17
+bc1bfb3587bc8a08486b6358ff3dcb52b6aad86a8e40f29525522695073220c6  /home/ec2-user/bundle-part-18
+bc1bfb3587bc8a08486b6358ff3dcb52b6aad86a8e40f29525522695073220c6  /home/hatch/workspace/.push-bridge/bundle-part-18
+84caa876b478931fcff15c004b40a62a6b8f7de7087620eccde77d0c07ef1b41  /home/ec2-user/bundle-part-19
+84caa876b478931fcff15c004b40a62a6b8f7de7087620eccde77d0c07ef1b41  /home/hatch/workspace/.push-bridge/bundle-part-19
+f575fdbbbebd5f7289ec747d34315d8b382d14e72d6f16311b84d9b72c80a656  /home/ec2-user/bundle-part-20
+f575fdbbbebd5f7289ec747d34315d8b382d14e72d6f16311b84d9b72c80a656  /home/hatch/workspace/.push-bridge/bundle-part-20
+0125588c50f04d3753b46a01e608e5db6c4aed56b4d5880776a1e5509e4f2405  /home/ec2-user/bundle-part-21
+0125588c50f04d3753b46a01e608e5db6c4aed56b4d5880776a1e5509e4f2405  /home/hatch/workspace/.push-bridge/bundle-part-21
+2e59ec57b80269db89aafe872bc1213680cbeac0a49f8d1875bdee4cb4ff29a5  /home/ec2-user/bundle-part-22
+2e59ec57b80269db89aafe872bc1213680cbeac0a49f8d1875bdee4cb4ff29a5  /home/hatch/workspace/.push-bridge/bundle-part-22
+2455035feaa72bd141e5667fa9b59cbbf25dc48925398009bbdc9f4cc1f52a1e  /home/ec2-user/bundle-part-23
+2455035feaa72bd141e5667fa9b59cbbf25dc48925398009bbdc9f4cc1f52a1e  /home/hatch/workspace/.push-bridge/bundle-part-23
+4932ce73e8cc84ea256a93ff83c4281364b007af90b97cfa7526b07fdb373e38  /home/ec2-user/bundle-part-24
+4932ce73e8cc84ea256a93ff83c4281364b007af90b97cfa7526b07fdb373e38  /home/hatch/workspace/.push-bridge/bundle-part-24
+e946325243fb26ae305bb0006845de4d796abcff22d1ba5fa9159a8918837eee  /home/ec2-user/bundle-part-25
+e946325243fb26ae305bb0006845de4d796abcff22d1ba5fa9159a8918837eee  /home/hatch/workspace/.push-bridge/bundle-part-25
+d7b30381b36530eb760b36435f8037642a6a1725f92f81e8ad672b281906b1fe  /home/ec2-user/bundle-part-26
+d7b30381b36530eb760b36435f8037642a6a1725f92f81e8ad672b281906b1fe  /home/hatch/workspace/.push-bridge/bundle-part-26
+1c88697afb7c6d467fbd15e0f8d6a4f5e5f9bb5e1e7a78367ba6d09cbbecc5ed  /home/ec2-user/bundle-part-27
+1c88697afb7c6d467fbd15e0f8d6a4f5e5f9bb5e1e7a78367ba6d09cbbecc5ed  /home/hatch/workspace/.push-bridge/bundle-part-27
+3fec080a79e9a65726b304273badb0e7fbabc6401fa6ed40e1769a3a905e16e8  /home/ec2-user/bundle-part-28
+3fec080a79e9a65726b304273badb0e7fbabc6401fa6ed40e1769a3a905e16e8  /home/hatch/workspace/.push-bridge/bundle-part-28
+99109ad0e1170d789d3204575234fc64c4f570f5098294096b593dcc7b9ea7ea  /home/ec2-user/bundle-part-29
+99109ad0e1170d789d3204575234fc64c4f570f5098294096b593dcc7b9ea7ea  /home/hatch/workspace/.push-bridge/bundle-part-29
+c4c103695189501d42b4a43e389e8ec476daea53c028f5df263728616c80cc26  /home/ec2-user/bundle-part-30
+c4c103695189501d42b4a43e389e8ec476daea53c028f5df263728616c80cc26  /home/hatch/workspace/.push-bridge/bundle-part-30
+7df4b96e26e84a79e902c1dff99f2e7e8754678d047ea43c2989bddbf292a724  /home/ec2-user/bundle-part-31
+7df4b96e26e84a79e902c1dff99f2e7e8754678d047ea43c2989bddbf292a724  /home/hatch/workspace/.push-bridge/bundle-part-31
+f2c431adfa288b1877d409b2b026602e3bdd4e420565a4c0f9d963c32367d671  /home/ec2-user/bundle-part-32
+f2c431adfa288b1877d409b2b026602e3bdd4e420565a4c0f9d963c32367d671  /home/hatch/workspace/.push-bridge/bundle-part-32
+d9a285f279f679adafa27554e90c5eaabee7687a94c030ffb28753fb623ffb8c  /home/ec2-user/bundle-part-33
+d9a285f279f679adafa27554e90c5eaabee7687a94c030ffb28753fb623ffb8c  /home/hatch/workspace/.push-bridge/bundle-part-33
+6a9f92b8cddb974f802abbe5c51820ddf342afde7eeb8e96db59643e378a3da7  /home/ec2-user/bundle-part-34
+6a9f92b8cddb974f802abbe5c51820ddf342afde7eeb8e96db59643e378a3da7  /home/hatch/workspace/.push-bridge/bundle-part-34
+d9cfd784b669e073cc8f3eb8c4ccd5986f7fce119f28a61b272cc7673a27821a  /home/ec2-user/bundle-part-35
+d9cfd784b669e073cc8f3eb8c4ccd5986f7fce119f28a61b272cc7673a27821a  /home/hatch/workspace/.push-bridge/bundle-part-35
+bc9c463ad2cd74149c3860d4d39002455f7c3801a9427d293a6b7e5b187f74b3  /home/ec2-user/bundle-part-36
+bc9c463ad2cd74149c3860d4d39002455f7c3801a9427d293a6b7e5b187f74b3  /home/hatch/workspace/.push-bridge/bundle-part-36
+3d4880c3ccd6d82b01ee81611a483cfb0ef43d47462a7cd8870ea9f53447ac31  /home/ec2-user/bundle-part-37
+3d4880c3ccd6d82b01ee81611a483cfb0ef43d47462a7cd8870ea9f53447ac31  /home/hatch/workspace/.push-bridge/bundle-part-37
+15cae34e08555b6a76a917a51b99f498da70f1dd5a49567cbe09afb52ef45a00  /home/ec2-user/bundle-part-38
+15cae34e08555b6a76a917a51b99f498da70f1dd5a49567cbe09afb52ef45a00  /home/hatch/workspace/.push-bridge/bundle-part-38
+2be0cd4696af94cc9f1136acf4ac58a75bcd969a41ac61b6ee17f8ad3ef38c31  /home/ec2-user/bundle-part-39
+2be0cd4696af94cc9f1136acf4ac58a75bcd969a41ac61b6ee17f8ad3ef38c31  /home/hatch/workspace/.push-bridge/bundle-part-39
+7eeddfac57a44ca155cc3a83dc7ae1db2b949ec7c8e14ee303c6b6288516f945  /home/ec2-user/bundle-part-40
+7eeddfac57a44ca155cc3a83dc7ae1db2b949ec7c8e14ee303c6b6288516f945  /home/hatch/workspace/.push-bridge/bundle-part-40
+c9c2bdc972c06bd3a2f172d739939982101239f267d9993864ef6a74609bb895  /home/ec2-user/bundle-part-41
+c9c2bdc972c06bd3a2f172d739939982101239f267d9993864ef6a74609bb895  /home/hatch/workspace/.push-bridge/bundle-part-41
+b8061f50b02771578decb01ecc09012c8d10f7665e75c04fd147885e62a343ff  /home/ec2-user/video-skills-monorepo.bundle
+4a992c391770d4663fede90ed1a078863e36ecd29bde70e7a1ed3e35a17b2e90  /home/hatch/workspace/.push-bridge/video-skills-monorepo.bundle
+== 3. clone + push desde fleet-1 ==
+fatal: too large to be a .git file: '/home/ec2-user/video-skills-monorepo.bundle'
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+fatal: unable to read tree (f00f35aa6ed628955077e8eeacbade87e4d47a42)

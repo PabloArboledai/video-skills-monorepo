@@ -354,7 +354,8 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Probe nuevo 23:45 MST (tester-b): `GET /swagger/index.html` → **404, 0,26 s, 0 B** — la UI de Swagger NO vive ahí en CiverPlay 12.4.0; evidencia `jellyfin-docs/pruebas/PRUEBA-swagger-2026-12-09.md`. Pendiente: `/swagger/v1/swagger.json` o confirmar que no se expone Swagger en producción.
 - Skills: 20 → 21 (+`jellyfin-server-configuration`, commit `abe2a6e` 20:01 MST). Tutoriales: 47 → 48 (+`48-configuracion-servidor-jellyfin.md`). MCP: 3, sin cambio. Transcripciones: 2/43, sin cambio (41 sin video ID, falta enumerar playlist desde Lenovo).
 - Pushes por fleet-1 desde el último resumen: 3 FALLIDOS, SIN RECIBO — 20:37 MST (SIGTERM ~9,7 min, trozo 04 llegó vacío), 23:45 MST (trozos 01–02 vacíos, trozo 03 falló tras 3 intentos), 01:44 MST (trozos 00–01 vacíos en fleet-1, `client_loop: send disconnect: Broken pipe`, log `automation/logs/2026-12-10-0144-push-absorber-a.log`). Bug abierto: `push-via-fleet1.sh` NO compara sha256 por trozo — los trozos vacíos pasan desapercibidos.
-- Push de este resumen: ver abajo (por `./push-via-fleet1.sh`, HEAD `c5b281b` + este commit).
+- Push de este resumen por fleet-1 (`./push-via-fleet1.sh`, 01:53–02:14 MST, ~20 min): FALLIDO, SIN RECIBO, EXIT=128. Bundle local `4a992c39…` (11.006.277 B, HEAD `870e9d9`); trozos 00, 01, 02 y 05 llegaron VACÍOS a fleet-1 (`e3b0c44298fc…` = hash vacío) y el script NO los reenvió (no compara sha por trozo: bug documentado 20:37 MST, sigue abierto); reensamblaje remoto `b8061f50…` ≠ local `4a992c39…`; paso 3 `git clone` del bundle corrupto: `fatal: too large to be a .git file` + `fatal: unable to read tree (f00f35aa…)`. Log: `automation/logs/2026-12-10-0153-push-resumen6h.log`. Durante el push el HEAD local avanzó a `f00f35a` (ciclo-30min 02:03 MST) y el absorber-a registró otro fallo fleet-1 (`0f72bc3`, trozo 01 vacío). Remoto verificado: `git ls-remote origin HEAD` = `81246b3` (el commit resumen de las 20:04 MST — alguien lo pusheó después; 16 commits locales por delante).
+- Push por fleet-5 (vía alterna, orden Rubén 15:43): ver abajo.
 
 - Push por fleet-1 (`./push-via-fleet1.sh`, HEAD `c5b281b`): FALLIDO, SIN RECIBO.
   Bundle 11.004.414 B, 43 trozos de 256 KB; trozo 00 OK (sha coincidente),
@@ -369,4 +370,10 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 
 - Absorción: ABSORBIDO 14/100 jellyfin-docs/general/clients/web-config.md -> automation/absorbidos/013-web-config.md
 - Probe: log `automation/logs/2026-12-10-0203-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
+
+## 2026-12-10 02:18 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 15/100 jellyfin-docs/general/community-standards/chat.md -> automation/absorbidos/014-chat.md
+- Probe: log `automation/logs/2026-12-10-0218-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
