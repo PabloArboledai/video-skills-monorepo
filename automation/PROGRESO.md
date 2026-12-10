@@ -312,3 +312,12 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Evidencia: `jellyfin-docs/pruebas/PRUEBA-swagger-2026-12-09.md`;
   cuerpo en fleet-1 `~/jfprobe-swagger-20261209/swagger-index.html` (0 B,
   sha256 `e3b0c44298fc…` = archivo vacío).
+- Push por fleet-1 (`./push-via-fleet1.sh`, HEAD `effcb04`): FALLIDO, SIN RECIBO.
+  Bundle 11 MB, 43 trozos de 256 KB; trozo 00 OK (sha coincidente), trozos 01
+  y 02 LLEGARON VACÍOS a fleet-1 (remoto `e3b0c44298fc…` = hash vacío, local
+  distinto) y el script NO compara sha por trozo (bug ya documentado 20:37
+  MST); trozo 03 falló tras 3 intentos de ruta (rc=255/2, ~45 s c/u).
+  Proceso completo 15,6 min, EXIT=1. Log:
+  `automation/logs/2026-12-09-2345-push-tester-b.log`.
+- Commit `effcb04` queda pendiente de push; la vía alterna fleet-5 (42/42
+  trozos en ~35 s, recibo 20:04 MST) la cubre el job de 6 h.
