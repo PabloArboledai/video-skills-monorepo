@@ -187,3 +187,13 @@ Descargado: 2026-12-09. Método: clon en fleet-1 + tar + sha256 (ver ESTADO.md).
 | Style Guides | https://github.com/jellyfin-archive/jellyfin-docs/blob/master/general/style-guides/index.md | `legacy/general/style-guides/index.md` | archivado |
 | JavaScript | https://github.com/jellyfin-archive/jellyfin-docs/blob/master/general/style-guides/javascript.md | `legacy/general/style-guides/javascript.md` | archivado |
 | Plugin API | https://github.com/jellyfin-archive/jellyfin-docs/blob/master/plugin-api/index.md | `legacy/plugin-api/index.md` | archivado |
+
+## Secciones absorbidas por el loop (automation/absorbidos/)
+
+| # | Sección | Fuente | Absorbido | Fecha |
+|---|---|---|---|---|
+| 1 | About Jellyfin | `general/about.md` | `automation/absorbidos/000-about.md` | 2026-12-09 |
+| 2 | Backup and Restore | `general/administration/backup-and-restore.md` | `automation/absorbidos/001-backup-and-restore.md` | 2026-12-09 |
+| 3 | Configuration | `general/administration/configuration.md` | `automation/absorbidos/002-configuration.md` | 2026-12-09 19:32 MST |
+| 4 | Selecting Appropriate Hardware | `general/administration/hardware-selection.md` | `automation/absorbidos/003-hardware-selection.md` | 2026-12-09 20:06 MST |
+| 5 | Migrating | `general/administration/migrate.md` | `automation/absorbidos/004-migrate.md` | 2026-12-09 20:28 MST |
