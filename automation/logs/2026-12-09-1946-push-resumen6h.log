@@ -1,0 +1,42 @@
+== 1. bundle local ==
+89e7d21754a2d88be726e114d9934cc596046327df0c13ee608d5fdf717d9aac  /home/hatch/workspace/.push-bridge/video-skills-monorepo.bundle
+== 2. bundle a fleet-1 por stdin del canal mesh ==
+bundle grande (10985437 B): envío por trozos de 256 KB
+a08fd1faa1bbd51e98ef877ebca4594a06f013819cccd50bc784fd34b9e5f705  /home/ec2-user/bundle-part-00
+a08fd1faa1bbd51e98ef877ebca4594a06f013819cccd50bc784fd34b9e5f705  /home/hatch/workspace/.push-bridge/bundle-part-00
+9ed367d164c2ea437fe61c83bdaab7644bb1621b76b0599d475bc2db5892ddc3  /home/ec2-user/bundle-part-01
+9ed367d164c2ea437fe61c83bdaab7644bb1621b76b0599d475bc2db5892ddc3  /home/hatch/workspace/.push-bridge/bundle-part-01
+880762521aebdd7d7861768502c065b64e0d6d605feea6a1423f6ea082a76f53  /home/ec2-user/bundle-part-02
+880762521aebdd7d7861768502c065b64e0d6d605feea6a1423f6ea082a76f53  /home/hatch/workspace/.push-bridge/bundle-part-02
+client_loop: send disconnect: Broken pipe
+mesh: directo falló (rc=255), fallback mux.py route (bastión)
+mux: intento 1/1 fallido; reintentando
+mux: master no quedó vivo; ver /home/hatch/.ssh/mux/fleet-1.log
+mux bastion: el destino no tiene lan_ip en nodes.yaml
+mux bastion: el destino no tiene lan_ip en nodes.yaml
+mux bastion: el destino no tiene lan_ip en nodes.yaml
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+mux bastion: solo nodos con contraseña (relay por SSHPASS/askpass)
+[route->fleet-1] rc=2 45.16s via=no-password-node
+    direct-failed: rc=1 45.16s
+    no-lan-ip: rc=2 0.0s
+    no-lan-ip: rc=2 0.0s
+    no-lan-ip: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+    no-password-node: rc=2 0.0s
+reintento 1/3 en 15 s...
+client_loop: send disconnect: Broken pipe
+mesh: directo falló (rc=255), fallback mux.py route (bastión)
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /home/ec2-user/bundle-part-03
+[route->fleet-1] rc=0 43.03s via=direct
+    direct: rc=0 43.03s
+c7822a6e939f7254eb6ccfc1b73c1b89c0116f6647ea0763687a59986472e8a4  /home/hatch/workspace/.push-bridge/bundle-part-03
+mesh: master mux falló (rc=255), reintentando directo
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /home/ec2-user/bundle-part-04
+f3e5811de818dcb286a371a37b00abaf038666b6803d603f9d653dda0b3b0b55  /home/hatch/workspace/.push-bridge/bundle-part-04
+18808364263849156e5813cd34ef97278459c5a54475a613853d0caa045fa04b  /home/ec2-user/bundle-part-05
+18808364263849156e5813cd34ef97278459c5a54475a613853d0caa045fa04b  /home/hatch/workspace/.push-bridge/bundle-part-05
+d2896a2c8e27eedc9fae2251743df0408d62b05e9fa0337bb62b64cbd22f1fcd  /home/ec2-user/bundle-part-06
+d2896a2c8e27eedc9fae2251743df0408d62b05e9fa0337bb62b64cbd22f1fcd  /home/hatch/workspace/.push-bridge/bundle-part-06

@@ -211,3 +211,38 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Absorción: ABSORBIDO 3/100 jellyfin-docs/general/administration/configuration.md -> automation/absorbidos/002-configuration.md
 - Probe: log `automation/logs/2026-12-09-1932-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
+
+## 2026-12-09 19:46–20:04 MST — resumen 6h (job video-skills-resumen-6h)
+
+- Resumen desde el último resumen (13:19 MST): docs oficiales 113/113
+  (176 archivos: 113 actuales + 63 legacy, upstream `9a73aca`); absorbidos
+  del loop 3/100 (`about`, `backup-and-restore`, `configuration`);
+  transcripciones 2/43 (#35 79 seg, #43 647 seg, vía Lenovo IP residencial);
+  skills 20 en `skills/`; tutoriales 47 (#45 backup-restore, #46 migrar,
+  #47 hardware, con skills `jellyfin-backup-restore`,
+  `jellyfin-migrate-server`, `jellyfin-hardware-selection` + tools
+  `jellyfin-backup.sh` y `jellyfin-migrate-check.sh`); MCP 3
+  (`video-analysis`, `jellyfin`, `jellyfin-docs`).
+- Probe 19:32 MST (ciclo-30min, fleet-1, UNA llamada):
+  `/System/Info/Public` 200 0,29 s, `/Branding/Configuration` 200 0,29 s,
+  `/Branding/Css.css` 200 0,30 s, `/Branding/Splashscreen?format=jpg`
+  200 0,47 s, `/System/Info` 401 0,13 s (401 esperado: requiere auth).
+- Push por fleet-1 (`./push-via-fleet1.sh`, HEAD `fea70b2`): FALLIDO por
+  muerte del proceso, no del script — SIGTERM a los ~9,7 min, 7/43 trozos
+  de 256 KB enviados (00–06 OK, 03 con 1 reintento). Sonda previa
+  `FLEET1_OK` ~48 s; el envío sostenido a ~45 s/trozo no cabe en la
+  ventana del proceso en segundo plano. Log:
+  `automation/logs/2026-12-09-1946-push-resumen6h.log`.
+- Push por fleet-5 (vía alterna, orden Rubén 15:43): ÉXITO CON RECIBO.
+  Bundle `89e7d217…` recreado para `fea70b2`, 42/42 trozos en ~35 s,
+  reensamblaje sha256 idéntico en fleet-5. Push 20:03–20:04 MST:
+  `77ee545..fea70b2 main -> main`. RECIBO `git ls-remote origin HEAD`
+  = `fea70b291db74af70e90212e8e6df0976e2289f7` == HEAD local.
+- Estado: HEAD `fea70b2` EN GITHUB con recibo. Esta sección + el log del
+  push se commitean localmente; quedan pendientes de push en el próximo
+  ciclo.
+- Fallos abiertos: crons 1 min a/b/c nunca corrieron (cola saturada,
+  `scheduled_occurrence_coalesced`, documentado 15:44 MST); fleet-1
+  inestable para envíos sostenidos (trozos 256 KB a ~45 s c/u);
+  transcripciones 41/43 sin video ID (falta enumerar playlist desde
+  Lenovo).
