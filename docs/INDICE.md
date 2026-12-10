@@ -60,6 +60,19 @@ Nota: el #44 se añadió a mano (el generador `tools/generate_tutorials.py` es
 específico de Jellyfin; para incluirlo en re-ejecuciones hay que añadir un
 STANDALONE2 y parametrizar plantilla/canal).
 
+## Tutoriales desde docs oficiales (sin video, loop crear → probar → absorber → probar)
+
+| # | Tutorial | Fuente (doc oficial) | Skill |
+|---|---|---|---|
+| 45 | [Backup y restauración](tutorials/45-backup-restore-jellyfin.md) | `general/administration/backup-and-restore.md` | `skills/jellyfin-backup-restore/` |
+| 46 | [Migrar Jellyfin](tutorials/46-migrar-jellyfin.md) | `general/administration/migrate.md` | `skills/jellyfin-migrate-server/` |
+| 47 | [Hardware](tutorials/47-hardware-jellyfin.md) | `general/administration/hardware-selection.md` | `skills/jellyfin-hardware-selection/` |
+| 48 | [Configuración del servidor](tutorials/48-configuracion-servidor-jellyfin.md) | `general/administration/configuration.md` | `skills/jellyfin-server-configuration/` |
+| 49 | [Troubleshooting](tutorials/49-troubleshooting-jellyfin.md) | `general/administration/troubleshooting.md` | `skills/jellyfin-troubleshooting/` |
+| 50 | [Reportar un bug](tutorials/50-reportar-bug-jellyfin.md) | `general/contributing/issues.md` | `skills/jellyfin-reporting-issues/` |
+
+Total tutoriales: 50 (44 de videos + 6 desde docs oficiales). Skills: 22.
+
 ## Módulo Jellyfin docs + rebranding (2026-12-09)
 
 | Recurso | Dónde |

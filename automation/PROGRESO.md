@@ -419,3 +419,10 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
 - Absorción: ABSORBIDO 22/100 jellyfin-docs/general/contributing/issues.md -> automation/absorbidos/021-issues.md
 - Probe: log `automation/logs/2026-12-10-0609-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
 - Probe: sin fallos registrados en este ciclo.
+
+## 2026-12-10 06:20 MST — jellyfin-docs-builder-c
+
+- Conversión: skill `jellyfin-reporting-issues` + tutorial 50 (`tutorials/50-reportar-bug-jellyfin.md`) desde el absorbido 22/100 `automation/absorbidos/021-issues.md` (Reporting Issues, `jellyfin-docs/general/contributing/issues.md`, upstream 9a73aca). Pasos solo del doc oficial, sin inventar nada.
+- Probe (URLs del propio doc, solo lectura, vía fleet-1, UNA llamada): `github.com/jellyfin/jellyfin/issues` 200/0,72 s/309.268 B; `.../issues/new/choose` 200/0,29 s/45.883 B; `features.jellyfin.org` 200/0,62 s/57.579 B. Evidencia: `automation/logs/2026-12-10-0620-probe-builder-c-issues-fleet1.log`.
+- Fallo registrado: egress directo desde esta VM da 000 (timeout 20 s) en las 3 URLs — la vía viva sigue siendo fleet-1. Log: `automation/logs/2026-12-10-0619-probe-builder-c-issues.log`.
+- Skills: 21 → 22. Tutoriales: 49 → 50.

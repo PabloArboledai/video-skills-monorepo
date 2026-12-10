@@ -1,0 +1,5 @@
+[06:20:26] == probe builder-c via fleet-1: URLs del doc Reporting Issues (solo lectura, UNA llamada) ==
+https://github.com/jellyfin/jellyfin/issues 200 0.715533s 309268B
+https://github.com/jellyfin/jellyfin/issues/new/choose 200 0.290909s 45883B
+https://features.jellyfin.org 200 0.621271s 57579B
+[06:20:28] == fin probe, log: automation/logs/2026-12-10-0620-probe-builder-c-issues-fleet1.log ==

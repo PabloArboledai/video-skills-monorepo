@@ -205,3 +205,14 @@ Descargado: 2026-12-09. Método: clon en fleet-1 + tar + sha256 (ver ESTADO.md).
 | 11 | Jellyfin Vue | `general/clients/jellyfin-vue.md` | `automation/absorbidos/010-jellyfin-vue.md` | 2026-12-10 00:50 MST |
 | 12 | Kodi | `general/clients/kodi.md` | `automation/absorbidos/011-kodi.md` | 2026-12-10 01:27 MST |
 | 13 | Installing Mopidy Extension | `general/clients/mopidy.md` | `automation/absorbidos/012-mopidy.md` | 2026-12-10 01:44 MST |
+| 14 | Web Config | `general/clients/web-config.md` | `automation/absorbidos/013-web-config.md` | 2026-12-10 02:03 MST |
+| 15 | Chat | `general/community-standards/chat.md` | `automation/absorbidos/014-chat.md` | 2026-12-10 02:18 MST |
+| 16 | Commercial Support | `general/community-standards/commercial-support.md` | `automation/absorbidos/015-commercial-support.md` | 2026-12-10 03:10 MST |
+| 17 | Servers | `general/community-standards/servers.md` | `automation/absorbidos/016-servers.md` | 2026-12-10 03:14 MST |
+| 18 | Branding | `general/contributing/branding.md` | `automation/absorbidos/017-branding.md` | 2026-12-10 04:01 MST |
+| 19 | Development | `general/contributing/development.md` | `automation/absorbidos/018-development.md` | 2026-12-10 04:30 MST |
+| 20 | Direct Donations | `general/contributing/direct-donations.mdx` | `automation/absorbidos/019-direct-donations.md` | 2026-12-10 04:54 MST |
+| 21 | Documentation | `general/contributing/documentation.md` | `automation/absorbidos/020-documentation.md` | 2026-12-10 05:49 MST |
+| 22 | Reporting Issues | `general/contributing/issues.md` | `automation/absorbidos/021-issues.md` | 2026-12-10 06:09 MST |
+
+Convertidos a skill + tutorial (por builder-c): 7/100 Troubleshooting → `skills/jellyfin-troubleshooting/` + tutorial 49; 22/100 Reporting Issues → `skills/jellyfin-reporting-issues/` + tutorial 50 (2026-12-10 06:20 MST, probe 3×200 vía fleet-1).

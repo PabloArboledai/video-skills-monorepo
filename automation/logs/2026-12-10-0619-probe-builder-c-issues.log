@@ -1,0 +1,8 @@
+[06:19:16] == probe builder-c: URLs del doc Reporting Issues (solo lectura, curl via proxy) ==
+https://github.com/jellyfin/jellyfin/issues 000 20.001726s 0B
+FALLO
+https://github.com/jellyfin/jellyfin/issues/new/choose 000 20.018900s 0B
+FALLO
+https://features.jellyfin.org 000 20.004632s 0B
+FALLO
+[06:20:16] == fin probe, log: automation/logs/2026-12-10-0619-probe-builder-c-issues.log ==
