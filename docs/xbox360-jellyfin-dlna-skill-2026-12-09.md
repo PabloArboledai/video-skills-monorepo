@@ -163,5 +163,15 @@ problema de música en Xbox hoy no es de ruta, es de contenido.
   y copia en el repo `docs/xbox360-jellyfin-dlna-skill-2026-12-09.md`.
 - Anotación fleet-1 15:12 + 15:19–15:31 MST en
   `docs/CONECTIVIDAD-NUNCA-RENDIRSE.md`.
-- Commit + push por `push-via-fleet1.sh` (bundle por stdin mesh),
-  recibo `git ls-remote origin HEAD == HEAD` local (ver commit).
+- Commit + push por `push-via-fleet1.sh` (bundle por stdin mesh):
+  **commit local `9eb4abf` OK (2 archivos, 175 inserciones), PUSH
+  FALLIDO 2 veces** (15:32–15:42 y 15:42–15:49 MST): el script actual
+  parte el bundle en trozos de 1 MB y los 3 intentos de envío de
+  `bundle-part-00/01` se cortan a ~45 s (`Connection timed out during
+  banner exchange`, fallback mux rc=2, `FALLO tras 3 intentos`,
+  PUSH_EXIT=1). Sonda mesh a fleet-1 15:49 MST: timeout 70 s. Otro
+  agente documentó el mismo fallo en el commit `7aed3b4` ("push 0e00bca
+  FALLIDO 2x por fleet-1, trozos 1 MB cortados a ~45 s"). Mi commit
+  `9eb4abf` **sí es ancestro del HEAD actual** (`1e981a4`), así que
+  viajará cuando cualquier push de HEAD tenga éxito. **No hay recibo
+  `ls-remote == HEAD`: no afirmar que está en GitHub.**
