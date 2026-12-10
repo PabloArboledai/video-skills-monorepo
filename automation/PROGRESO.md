@@ -321,3 +321,9 @@ cuenta ni credenciales de YouTube (prohibido, riesgo de baneo).
   `automation/logs/2026-12-09-2345-push-tester-b.log`.
 - Commit `effcb04` queda pendiente de push; la vía alterna fleet-5 (42/42
   trozos en ~35 s, recibo 20:04 MST) la cubre el job de 6 h.
+
+## 2026-12-10 00:23 MST — ciclo-30min
+
+- Absorción: ABSORBIDO 10/100 jellyfin-docs/general/clients/index.mdx -> automation/absorbidos/009-index.md
+- Probe: log `automation/logs/2026-12-10-0023-probe-ciclo-30min.log` (solo lectura, vía fleet-1)
+- Probe: sin fallos registrados en este ciclo.
