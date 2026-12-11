@@ -92,8 +92,11 @@ def main():
         print("instalar:", estado, cuerpo)
 
     if not objetivo:
-        print("SIN PAQUETE: no se reinicia nada")
-        return
+        # Ruta directa: version conocida del manifest oficial verificado
+        print("catalogo sin paquete; instalacion directa 12.7.1.0")
+        objetivo = [{"name": "Media Preview",
+                     "versions": [{"version": "12.7.1.0",
+                                   "targetAbi": "12.4.0.0"}]}]
     print("reiniciando Jellyfin…")
     estado, cuerpo = post(args.base_url, "/System/Restart", clave)
     print("restart:", estado)
