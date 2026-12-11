@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""evidencia-hover.py — hover sobre portada, fragmento reproduciéndose."""
+import argparse
+import os
+import sys
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(BASE, "..", "jellyfin-capturas"))
+from capturar import autenticar, esperar_render, enmascarar  # noqa: E402
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--base-url", default="http://127.0.0.1:8096")
+ap.add_argument("--auth-db", required=True)
+args = ap.parse_args()
+sesion = autenticar(args.base_url, args.auth_db)
+
+from playwright.sync_api import sync_playwright  # noqa: E402
+with sync_playwright() as pw:
+    nav = pw.chromium.launch(headless=True)
+    ctx = nav.new_context(viewport={"width": 1920, "height": 1080})
+    page = ctx.new_page()
+    page.goto(args.base_url + "/web/#/login", wait_until="domcontentloaded")
+    esperar_render(page, "input[type='password'], .card, form")
+    boton = page.locator("button:has-text('manual'), button:has-text('Manual')")
+    if boton.count() and boton.first.is_visible():
+        boton.first.click()
+        page.wait_for_timeout(800)
+    page.locator("input[name='username'], input#txtManualName, "
+                 "input[type='text']").first.fill(sesion["username"])
+    clave = page.locator("input[type='password']").first
+    clave.fill(sesion["password"])
+    clave.press("Enter")
+    try:
+        page.wait_for_url("**#/home**", timeout=30000)
+    except Exception:
+        page.wait_for_timeout(3000)
+    esperar_render(page, ".homeSectionsContainer .card")
+    page.wait_for_timeout(3000)
+    tarjeta = page.locator(
+        ".homeSectionsContainer .card .cardImageContainer").nth(10)
+    tarjeta.scroll_into_view_if_needed()
+    tarjeta.hover()
+    page.wait_for_timeout(6000)
+    estado = page.evaluate(
+        """() => [...document.querySelectorAll('video')].map(v => ({
+            paused: v.paused, currentTime: v.currentTime,
+            readyState: v.readyState, src: (v.currentSrc || '').slice(0, 80),
+            w: v.videoWidth, h: v.videoHeight }))""")
+    print("videos en pagina:", estado)
+    enmascarar(page)
+    ruta = os.path.join(BASE, "evidencia-preview", "hover-desktop.png")
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    page.screenshot(path=ruta)
+    print("captura:", ruta, os.path.getsize(ruta))
+    ctx.close()
+    nav.close()
