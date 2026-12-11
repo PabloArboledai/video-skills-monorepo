@@ -147,6 +147,14 @@ def esperar_render(page, selector, timeout=15000):
             timeout=5000)
     except Exception:
         pass
+    # imágenes visibles cargadas (pósters), para no capturar huecos
+    try:
+        page.wait_for_function(
+            "() => { const imgs = [...document.images].filter(i => i.offsetParent);"
+            " return imgs.length === 0 || imgs.every(i => i.complete); }",
+            timeout=15000)
+    except Exception:
+        pass
 
 
 def enmascarar(page):
