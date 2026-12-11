@@ -36,11 +36,18 @@ with sync_playwright() as pw:
         page.wait_for_timeout(3000)
     esperar_render(page, ".homeSectionsContainer .card")
     page.wait_for_timeout(3000)
-    tarjeta = page.locator(
-        ".homeSectionsContainer .card .cardImageContainer").nth(10)
-    tarjeta.scroll_into_view_if_needed()
-    tarjeta.hover()
-    page.wait_for_timeout(6000)
+    page.on("console", lambda m: print("CONSOLE", m.type, m.text[:200]))
+    for indice in [10, 14, 18]:
+        tarjeta = page.locator(
+            ".homeSectionsContainer .card .cardImageContainer").nth(indice)
+        tarjeta.scroll_into_view_if_needed()
+        tarjeta.hover()
+        page.wait_for_timeout(8000)
+        hay = page.evaluate(
+            "() => document.querySelectorAll('video').length")
+        print("tarjeta", indice, "videos:", hay, flush=True)
+        if hay:
+            break
     estado = page.evaluate(
         """() => [...document.querySelectorAll('video')].map(v => ({
             paused: v.paused, currentTime: v.currentTime,
