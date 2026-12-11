@@ -45,6 +45,11 @@ with sync_playwright() as pw:
               wait_until="domcontentloaded", timeout=60000)
     esperar_render(page, ".card .cardImageContainer")
     page.wait_for_timeout(8000)
+    print("url:", page.url)
+    print("tarjetas totales:", page.evaluate(
+        "() => document.querySelectorAll('.card').length"))
+    page.screenshot(path=os.path.join(BASE, "evidencia-preview",
+                                      "hover-antes.png"))
     print("tarjetas visibles:", page.evaluate(
         "() => [...document.querySelectorAll('.card .cardImageContainer')]"
         ".filter(c => c.offsetParent).length"))
