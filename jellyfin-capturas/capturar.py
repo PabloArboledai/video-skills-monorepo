@@ -108,7 +108,8 @@ def autenticar(base_url, ruta_db=None):
             res = api(base_url, "/Users/AuthenticateByName",
                       datos={"Username": "capturas", "Pw": clave})
             return {"token": res["AccessToken"], "user_id": res["User"]["Id"],
-                    "server_id": res.get("ServerId", "")}
+                    "server_id": res.get("ServerId", ""),
+                    "username": "capturas", "password": clave}
     usuario = os.environ.get("JELLYFIN_USER")
     clave = os.environ.get("JELLYFIN_PASSWORD")
     if not usuario or not clave:
@@ -247,6 +248,29 @@ def main():
                 page.evaluate(
                     "(c) => localStorage.setItem('jellyfin_credentials', c)",
                     json.dumps(creds))
+                # Login por UI: la inyección en localStorage no basta en
+                # el cliente 12 (verificado 2026-12-11, redirige a login).
+                if sesion.get("username"):
+                    page.goto(args.base_url + "/web/#/login",
+                              wait_until="domcontentloaded")
+                    esperar_render(page, "input[type='password'], .card, form")
+                    boton = page.locator(
+                        "button:has-text('manual'), button:has-text('Manual')")
+                    if boton.count() and boton.first.is_visible():
+                        boton.first.click()
+                        page.wait_for_timeout(800)
+                    usuario_input = page.locator(
+                        "input[name='username'], input#txtManualName, "
+                        "input[type='text']").first
+                    clave_input = page.locator("input[type='password']").first
+                    usuario_input.fill(sesion["username"])
+                    clave_input.fill(sesion["password"])
+                    clave_input.press("Enter")
+                    try:
+                        page.wait_for_url("**#/home**", timeout=30000)
+                    except Exception:
+                        page.wait_for_timeout(3000)
+                    esperar_render(page, ".homeSectionsContainer, .sectionTitle")
             for p in pantallas:
                 if p["estado"] != "publica" and not sesion:
                     manifiesto["capturas"].append({
