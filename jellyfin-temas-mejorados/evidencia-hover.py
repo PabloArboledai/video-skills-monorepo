@@ -51,9 +51,15 @@ with sync_playwright() as pw:
         ".map(c => c.className + '|' + (c.dataset.type || '') + '|' +"
         " (c.dataset.id || '').slice(0, 8))"))
     for indice in [0, 2, 4]:
-        tarjeta = page.locator(".card .cardImageContainer").nth(indice)
-        tarjeta.scroll_into_view_if_needed()
-        tarjeta.hover()
+        caja = page.evaluate(
+            "(i) => { const cs = [...document.querySelectorAll("
+            "'.card .cardImageContainer')].filter("
+            "c => c.offsetParent && c.getBoundingClientRect().top > 80);"
+            " const r = cs[i].getBoundingClientRect();"
+            " return {x: r.x + r.width / 2, y: r.y + r.height / 2}; }",
+            indice)
+        print("hover en", caja)
+        page.mouse.move(caja["x"], caja["y"])
         page.wait_for_timeout(8000)
         hay = page.evaluate(
             "() => document.querySelectorAll('video').length")
