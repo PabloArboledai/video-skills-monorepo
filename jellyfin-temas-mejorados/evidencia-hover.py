@@ -6,7 +6,7 @@ import sys
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(BASE, "..", "jellyfin-capturas"))
-from capturar import autenticar, esperar_render, enmascarar  # noqa: E402
+from capturar import api, autenticar, esperar_render, enmascarar  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--base-url", default="http://127.0.0.1:8096")
@@ -36,16 +36,22 @@ with sync_playwright() as pw:
         page.wait_for_timeout(3000)
     esperar_render(page, ".homeSectionsContainer .card")
     page.wait_for_timeout(3000)
+    vistas = api(args.base_url, f"/Users/{sesion['user_id']}/Views",
+                 token=sesion["token"])["Items"]
+    pelis = next(v for v in vistas if v.get("CollectionType") == "movies")
+    info = api(args.base_url, "/System/Info/Public")
+    page.goto(args.base_url +
+              f"/web/#/list?parentId={pelis['Id']}&serverId={info['Id']}",
+              wait_until="domcontentloaded", timeout=60000)
+    esperar_render(page, ".card .cardImageContainer")
+    page.wait_for_timeout(3000)
     page.on("console", lambda m: print("CONSOLE", m.type, m.text[:200]))
     print("atributos tarjetas:", page.evaluate(
         "() => [...document.querySelectorAll('.card')].slice(0, 20)"
         ".map(c => c.className + '|' + (c.dataset.type || '') + '|' +"
         " (c.dataset.id || '').slice(0, 8))"))
     for indice in [0, 2, 4]:
-        tarjeta = page.locator(
-            ".verticalSection .card .cardImageContainer, "
-            ".homeSectionsContainer .section2 .card .cardImageContainer"
-            ).nth(indice)
+        tarjeta = page.locator(".card .cardImageContainer").nth(indice)
         tarjeta.scroll_into_view_if_needed()
         tarjeta.hover()
         page.wait_for_timeout(8000)
