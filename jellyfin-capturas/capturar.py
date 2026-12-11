@@ -85,9 +85,11 @@ def descubrir_item(base_url, token, tipo="Movie"):
     return items[0]["Id"] if items else None
 
 
-def esperar_render(page, selector, timeout=30000):
+def esperar_render(page, selector, timeout=15000):
+    # Jellyfin web mantiene conexiones vivas (websocket/long-poll):
+    # networkidle casi nunca dispara; timeout corto y manda el selector.
     try:
-        page.wait_for_load_state("networkidle", timeout=timeout)
+        page.wait_for_load_state("networkidle", timeout=6000)
     except Exception:
         pass
     if selector:
@@ -99,7 +101,7 @@ def esperar_render(page, selector, timeout=30000):
     try:
         page.wait_for_function(
             "() => !document.querySelector('.docspinner:not(.hide)')",
-            timeout=10000)
+            timeout=5000)
     except Exception:
         pass
 
