@@ -66,7 +66,31 @@ def api(base_url, ruta, token=None, datos=None):
         return json.load(r)
 
 
-def autenticar(base_url):
+def token_desde_db(ruta_db):
+    """API key existente desde jellyfin.db local; el valor no se imprime."""
+    import sqlite3
+    con = sqlite3.connect(f"file:{ruta_db}?mode=ro", uri=True)
+    try:
+        fila = con.execute(
+            "SELECT AccessToken FROM ApiKeys WHERE AccessToken IS NOT NULL "
+            "LIMIT 1").fetchone()
+        return fila[0] if fila else None
+    finally:
+        con.close()
+
+
+def autenticar(base_url, ruta_db=None):
+    if ruta_db:
+        token = token_desde_db(ruta_db)
+        if token:
+            usuarios = api(base_url, "/Users", token=token)
+            admin = next((u for u in usuarios
+                          if (u.get("Policy") or {}).get("IsAdministrator")),
+                         usuarios[0] if usuarios else None)
+            if admin:
+                info = api(base_url, "/System/Info/Public")
+                return {"token": token, "user_id": admin["Id"],
+                        "server_id": info.get("Id", "")}
     usuario = os.environ.get("JELLYFIN_USER")
     clave = os.environ.get("JELLYFIN_PASSWORD")
     if not usuario or not clave:
@@ -134,6 +158,8 @@ def main():
     ap.add_argument("--item-id", default=None)
     ap.add_argument("--salida", default=os.path.join(BASE, "evidencia"))
     ap.add_argument("--enmascarar", action="store_true")
+    ap.add_argument("--auth-db", default=None,
+                    help="ruta a jellyfin.db para sesión con API key local")
     args = ap.parse_args()
 
     inv = cargar_rutas()
@@ -153,7 +179,7 @@ def main():
         css_skin, nombre_skin = css_de_skin(args.skin)
 
     info = api(args.base_url, "/System/Info/Public")
-    sesion = autenticar(args.base_url)
+    sesion = autenticar(args.base_url, args.auth_db)
     token_api = os.environ.get("JELLYFIN_API_KEY") or (sesion or {}).get("token")
 
     item_id = args.item_id
