@@ -44,7 +44,10 @@ with sync_playwright() as pw:
               f"/web/#/list?parentId={pelis['Id']}&serverId={info['Id']}",
               wait_until="domcontentloaded", timeout=60000)
     esperar_render(page, ".card .cardImageContainer")
-    page.wait_for_timeout(3000)
+    page.wait_for_timeout(8000)
+    print("tarjetas visibles:", page.evaluate(
+        "() => [...document.querySelectorAll('.card .cardImageContainer')]"
+        ".filter(c => c.offsetParent).length"))
     page.on("console", lambda m: print("CONSOLE", m.type, m.text[:200]))
     print("atributos tarjetas:", page.evaluate(
         "() => [...document.querySelectorAll('.card')].slice(0, 20)"
