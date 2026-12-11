@@ -63,7 +63,8 @@ def api(base_url, ruta, token=None, datos=None):
                    'MediaBrowser Client="CiverPlay Capturas", Device="headless", '
                    'DeviceId="capturas", Version="1.0"')
     with urllib.request.urlopen(req, timeout=120) as r:
-        return json.load(r)
+        cuerpo = r.read()
+        return json.loads(cuerpo) if cuerpo else {}
 
 
 def token_desde_db(ruta_db):
