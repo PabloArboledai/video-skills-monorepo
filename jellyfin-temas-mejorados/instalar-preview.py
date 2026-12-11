@@ -71,9 +71,14 @@ def main():
         print("añadir repo:", estado, cuerpo)
         time.sleep(3)
 
-    paquetes = api(args.base_url, "/Packages?packageType=UserInstalled",
-                   token=clave)
-    objetivo = [p for p in paquetes if p.get("guid") == GUID]
+    objetivo = []
+    for intento in range(18):
+        paquetes = api(args.base_url, "/Packages", token=clave)
+        objetivo = [p for p in paquetes if p.get("guid") == GUID]
+        if objetivo:
+            break
+        print("catalogo aun sin paquete, reintento", intento + 1)
+        time.sleep(10)
     print("paquete en catálogo:", bool(objetivo))
     if objetivo:
         version = objetivo[0]["versions"][0]["version"]
@@ -86,6 +91,9 @@ def main():
         estado, cuerpo = post(args.base_url, ruta, clave)
         print("instalar:", estado, cuerpo)
 
+    if not objetivo:
+        print("SIN PAQUETE: no se reinicia nada")
+        return
     print("reiniciando Jellyfin…")
     estado, cuerpo = post(args.base_url, "/System/Restart", clave)
     print("restart:", estado)
