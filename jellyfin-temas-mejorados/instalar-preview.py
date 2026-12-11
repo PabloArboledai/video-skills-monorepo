@@ -63,10 +63,10 @@ def main():
     # repositorios actuales + añadir el oficial si falta
     repos = api(args.base_url, "/Repositories", token=clave)
     print("repos:", [(r.get("Name"), r.get("Url")) for r in repos])
-    repos = [r for r in repos if "spkes" not in (r.get("Url") or "")]
-    repos.append({"Name": "Media Preview (spkesDE)", "Url": REPO_URL,
-                  "Enabled": True})
-    if True:
+    if not any((r.get("Url") or "") == REPO_URL for r in repos):
+        repos = [r for r in repos if "spkes" not in (r.get("Url") or "")]
+        repos.append({"Name": "Media Preview (spkesDE)", "Url": REPO_URL,
+                      "Enabled": True})
         estado, cuerpo = post(args.base_url, "/Repositories", clave, repos)
         print("añadir repo:", estado, cuerpo)
         time.sleep(3)
