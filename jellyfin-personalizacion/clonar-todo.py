@@ -102,7 +102,8 @@ def main():
             r = correr(["git", "pull", "--ff-only"], cwd=destino, timeout=300)
             accion = "pull" if r.returncode == 0 else "pull-fallo"
         else:
-            r = correr(["git", "clone", "--quiet", e["repo_github"], destino],
+            url_clone = e["repo_github"].split("/tree/")[0].split("/blob/")[0]
+            r = correr(["git", "clone", "--quiet", url_clone, destino],
                        timeout=900)
             accion = "clone" if r.returncode == 0 else "clone-fallo"
         if r.returncode != 0:
