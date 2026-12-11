@@ -36,23 +36,26 @@ with sync_playwright() as pw:
         page.wait_for_timeout(3000)
     esperar_render(page, ".homeSectionsContainer .card")
     page.wait_for_timeout(3000)
-    vistas = api(args.base_url, f"/Users/{sesion['user_id']}/Views",
-                 token=sesion["token"])["Items"]
-    pelis = next(v for v in vistas if v.get("CollectionType") == "movies")
+    items = api(args.base_url,
+                f"/Users/{sesion['user_id']}/Items?IncludeItemTypes=Movie"
+                "&Recursive=true&Limit=1&SortBy=DateCreated"
+                "&SortOrder=Descending", token=sesion["token"])
+    item = items["Items"][0]
     info = api(args.base_url, "/System/Info/Public")
     page.goto(args.base_url +
-              f"/web/#/list?parentId={pelis['Id']}&serverId={info['Id']}",
+              f"/web/#/details?id={item['Id']}&serverId={info['Id']}",
               wait_until="domcontentloaded", timeout=60000)
-    esperar_render(page, ".card .cardImageContainer")
-    page.wait_for_timeout(8000)
+    esperar_render(page, ".mainDetailButtons .btnPlay, .btnPlay")
+    page.wait_for_timeout(10000)
     print("url:", page.url)
-    print("tarjetas totales:", page.evaluate(
-        "() => document.querySelectorAll('.card').length"))
-    page.screenshot(path=os.path.join(BASE, "evidencia-preview",
-                                      "hover-antes.png"))
-    print("tarjetas visibles:", page.evaluate(
-        "() => [...document.querySelectorAll('.card .cardImageContainer')]"
-        ".filter(c => c.offsetParent).length"))
+    print("videos detalle:", page.evaluate(
+        "() => [...document.querySelectorAll('video')].map(v => ({"
+        "paused: v.paused, t: v.currentTime, rs: v.readyState,"
+        " w: v.videoWidth, h: v.videoHeight}))"))
+    enmascarar(page)
+    ruta = os.path.join(BASE, "evidencia-preview", "hover-detalle.png")
+    page.screenshot(path=ruta)
+    print("captura detalle:", ruta, os.path.getsize(ruta))
     page.on("console", lambda m: print("CONSOLE", m.type, m.text[:200]))
     print("atributos tarjetas:", page.evaluate(
         "() => [...document.querySelectorAll('.card')].slice(0, 20)"
@@ -63,9 +66,13 @@ with sync_playwright() as pw:
             "(i) => { const cs = [...document.querySelectorAll("
             "'.card .cardImageContainer')].filter("
             "c => c.offsetParent && c.getBoundingClientRect().top > 80);"
+            " if (!cs[i]) return null;"
             " const r = cs[i].getBoundingClientRect();"
             " return {x: r.x + r.width / 2, y: r.y + r.height / 2}; }",
             indice)
+        if not caja:
+            print("sin tarjeta visible", indice)
+            continue
         print("hover en", caja)
         page.mouse.move(caja["x"], caja["y"])
         page.wait_for_timeout(8000)
