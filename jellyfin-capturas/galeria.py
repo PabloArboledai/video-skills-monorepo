@@ -50,7 +50,7 @@ def main():
             alto = int(im.height * ancho_mini / im.width)
             minis.append((estilo, im.resize((ancho_mini, alto))))
         alto_mini = max(im.height for _, im in minis)
-        cols = 3
+        cols = 4 if len(minis) > 12 else 3
         filas = (len(minis) + cols - 1) // cols
         etiqueta = 28
         hoja = Image.new("RGB", (cols * ancho_mini, filas * (alto_mini + etiqueta)),
