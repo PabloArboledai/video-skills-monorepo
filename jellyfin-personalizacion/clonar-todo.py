@@ -87,6 +87,10 @@ def main():
     for e in entradas:
         if args.limite and hechos >= args.limite:
             break
+        previo = inventario.get(e["id"], {})
+        if previo.get("estado") == "ok" and os.path.isdir(
+                os.path.join(args.destino, e["id"], ".git")):
+            continue  # ya clonado: reanudar sin re-hacer
         libre = shutil.disk_usage(args.destino).free
         if libre / 1e9 < args.min_libre_gb:
             print(f"PARADA por disco: {libre/1e9:.1f} GB libres < "
