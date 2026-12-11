@@ -133,7 +133,7 @@ def main():
                 os.makedirs(carpeta, exist_ok=True)
                 page.goto(args.base_url + "/web/#/home",
                           wait_until="domcontentloaded", timeout=60000)
-                esperar_render(page, ".homeSectionsContainer, .sectionTitle")
+                esperar_render(page, ".homeSectionsContainer .card, .sectionTitle")
                 if e["css_import"]:
                     page.add_style_tag(content=e["css_import"])
                     page.wait_for_timeout(1500)
