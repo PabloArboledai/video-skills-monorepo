@@ -57,11 +57,11 @@ def api(base_url, ruta, token=None, datos=None):
     if datos:
         req.data = json.dumps(datos).encode()
         req.add_header("Content-Type", "application/json")
+    cabecera = ('MediaBrowser Client="CiverPlay Capturas", Device="headless", '
+                'DeviceId="capturas", Version="1.0"')
     if token:
-        req.add_header("Authorization", f'MediaBrowser Token="{token}"')
-    req.add_header("X-Emby-Authorization",
-                   'MediaBrowser Client="CiverPlay Capturas", Device="headless", '
-                   'DeviceId="capturas", Version="1.0"')
+        cabecera += f', Token="{token}"'
+    req.add_header("Authorization", cabecera)
     with urllib.request.urlopen(req, timeout=120) as r:
         cuerpo = r.read()
         return json.loads(cuerpo) if cuerpo else {}

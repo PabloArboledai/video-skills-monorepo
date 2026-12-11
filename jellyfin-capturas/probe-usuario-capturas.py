@@ -24,11 +24,11 @@ def llamar(ruta, token=None, datos=None):
     if datos is not None:
         req.data = json.dumps(datos).encode()
         req.add_header("Content-Type", "application/json")
-    req.add_header("X-Emby-Authorization",
-                   'MediaBrowser Client="probe", Device="probe", '
-                   'DeviceId="probe", Version="1.0"')
+    cabecera = ('MediaBrowser Client="probe", Device="probe", '
+                'DeviceId="probe", Version="1.0"')
     if token:
-        req.add_header("Authorization", f'MediaBrowser Token="{token}"')
+        cabecera += f', Token="{token}"'
+    req.add_header("Authorization", cabecera)
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             cuerpo = r.read()
