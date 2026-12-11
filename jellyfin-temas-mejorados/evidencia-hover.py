@@ -42,7 +42,7 @@ with sync_playwright() as pw:
                 "&SortOrder=Descending&Fields=Path", token=sesion["token"])
     item = next(i for i in items["Items"]
                 if not (i.get("Path") or "").endswith(".strm"))
-    print("pelicula:", item.get("Name"), item.get("Path", "")[-40:])
+    print("pelicula id:", item["Id"])
     info = api(args.base_url, "/System/Info/Public")
     page.goto(args.base_url +
               f"/web/#/details?id={item['Id']}&serverId={info['Id']}",
