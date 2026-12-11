@@ -1,0 +1,241 @@
+{
+ "ultrachromic": {
+  "peticiones_cadena": 15,
+  "bytes_cadena": 30227,
+  "ms_descarga_cadena": 2514,
+  "bytes_mejorado": 30614,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css",
+    "bytes": 1267,
+    "ms": 194
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/jf_font.css",
+    "bytes": 251,
+    "ms": 121
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
+    "bytes": 1250,
+    "ms": 191
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fixes.css",
+    "bytes": 2553,
+    "ms": 169
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/base.css",
+    "bytes": 5044,
+    "ms": 121
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/rounding.css",
+    "bytes": 2702,
+    "ms": 223
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/smallercast.css",
+    "bytes": 4064,
+    "ms": 121
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/episodelist/episodes_compactlist.css",
+    "bytes": 1061,
+    "ms": 116
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/header/header_transparent-dashboard.css",
+    "bytes": 617,
+    "ms": 188
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/login/login_minimalistic.css",
+    "bytes": 626,
+    "ms": 188
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fields/fields_border.css",
+    "bytes": 1580,
+    "ms": 191
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/cornerindicator/indicator_corner.css",
+    "bytes": 697,
+    "ms": 173
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/type/dark.css",
+    "bytes": 7210,
+    "ms": 200
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/titlepage/title_simple.css",
+    "bytes": 950,
+    "ms": 188
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/overlayprogress.css",
+    "bytes": 355,
+    "ms": 121
+   }
+  ]
+ },
+ "monochromic": {
+  "peticiones_cadena": 15,
+  "bytes_cadena": 30227,
+  "ms_descarga_cadena": 2506,
+  "bytes_mejorado": 30629,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css",
+    "bytes": 1267,
+    "ms": 126
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/jf_font.css",
+    "bytes": 251,
+    "ms": 118
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
+    "bytes": 1250,
+    "ms": 178
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fixes.css",
+    "bytes": 2553,
+    "ms": 136
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/base.css",
+    "bytes": 5044,
+    "ms": 193
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/rounding.css",
+    "bytes": 2702,
+    "ms": 119
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/smallercast.css",
+    "bytes": 4064,
+    "ms": 215
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/episodelist/episodes_compactlist.css",
+    "bytes": 1061,
+    "ms": 132
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/header/header_transparent-dashboard.css",
+    "bytes": 617,
+    "ms": 224
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/login/login_minimalistic.css",
+    "bytes": 626,
+    "ms": 219
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fields/fields_border.css",
+    "bytes": 1580,
+    "ms": 180
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/cornerindicator/indicator_corner.css",
+    "bytes": 697,
+    "ms": 119
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/type/dark.css",
+    "bytes": 7210,
+    "ms": 173
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/titlepage/title_simple.css",
+    "bytes": 950,
+    "ms": 190
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/overlayprogress.css",
+    "bytes": 355,
+    "ms": 176
+   }
+  ]
+ },
+ "elegantfin": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 82959,
+  "ms_descarga_cadena": 421,
+  "bytes_mejorado": 84489,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css",
+    "bytes": 78810,
+    "ms": 223
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
+    "bytes": 4149,
+    "ms": 197
+   }
+  ]
+ },
+ "netfin": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 132058,
+  "ms_descarga_cadena": 728,
+  "bytes_mejorado": 133452,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/ya0903/NetFin@main/netfin.css",
+    "bytes": 129908,
+    "ms": 543
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap",
+    "bytes": 2150,
+    "ms": 184
+   }
+  ]
+ },
+ "netflin": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 164349,
+  "ms_descarga_cadena": 371,
+  "bytes_mejorado": 165815,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css",
+    "bytes": 162994,
+    "ms": 183
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap",
+    "bytes": 1355,
+    "ms": 187
+   }
+  ]
+ },
+ "jellyflix-prayag17": {
+  "peticiones_cadena": 1,
+  "bytes_cadena": 45373,
+  "ms_descarga_cadena": 132,
+  "bytes_mejorado": 47003,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@latest/default.css",
+    "bytes": 45373,
+    "ms": 132
+   }
+  ]
+ }
+}

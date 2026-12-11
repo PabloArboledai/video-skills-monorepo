@@ -1,0 +1,38 @@
+{
+ "ultrachromic": {
+  "original-desktop-1920": 8333,
+  "mejorado-desktop-1920": 6642,
+  "original-mobile-390": 7742,
+  "mejorado-mobile-390": 6548
+ },
+ "monochromic": {
+  "original-desktop-1920": 6692,
+  "mejorado-desktop-1920": 6540,
+  "original-mobile-390": 6543,
+  "mejorado-mobile-390": 6574
+ },
+ "elegantfin": {
+  "original-desktop-1920": 7146,
+  "mejorado-desktop-1920": 6573,
+  "original-mobile-390": 7099,
+  "mejorado-mobile-390": 6578
+ },
+ "netfin": {
+  "original-desktop-1920": 7027,
+  "mejorado-desktop-1920": 6566,
+  "original-mobile-390": 7135,
+  "mejorado-mobile-390": 6585
+ },
+ "netflin": {
+  "original-desktop-1920": 7207,
+  "mejorado-desktop-1920": 7019,
+  "original-mobile-390": 7441,
+  "mejorado-mobile-390": 6577
+ },
+ "jellyflix-prayag17": {
+  "original-desktop-1920": 6614,
+  "mejorado-desktop-1920": 6724,
+  "original-mobile-390": 6918,
+  "mejorado-mobile-390": 6558
+ }
+}
