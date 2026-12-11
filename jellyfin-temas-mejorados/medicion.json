@@ -2,19 +2,19 @@
  "ultrachromic": {
   "peticiones_cadena": 15,
   "bytes_cadena": 30227,
-  "ms_descarga_cadena": 2514,
-  "bytes_mejorado": 30614,
+  "ms_descarga_cadena": 11569,
+  "bytes_mejorado": 31887,
   "peticiones_mejorado": 1,
   "archivos": [
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css",
     "bytes": 1267,
-    "ms": 194
+    "ms": 2060
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/jf_font.css",
     "bytes": 251,
-    "ms": 121
+    "ms": 831
    },
    {
     "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
@@ -24,217 +24,217 @@
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fixes.css",
     "bytes": 2553,
-    "ms": 169
+    "ms": 474
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/base.css",
     "bytes": 5044,
-    "ms": 121
+    "ms": 440
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/rounding.css",
     "bytes": 2702,
-    "ms": 223
+    "ms": 659
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/smallercast.css",
     "bytes": 4064,
-    "ms": 121
+    "ms": 886
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/episodelist/episodes_compactlist.css",
     "bytes": 1061,
-    "ms": 116
+    "ms": 536
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/header/header_transparent-dashboard.css",
     "bytes": 617,
-    "ms": 188
+    "ms": 656
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/login/login_minimalistic.css",
     "bytes": 626,
-    "ms": 188
+    "ms": 663
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fields/fields_border.css",
     "bytes": 1580,
-    "ms": 191
+    "ms": 732
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/cornerindicator/indicator_corner.css",
     "bytes": 697,
-    "ms": 173
+    "ms": 739
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/type/dark.css",
     "bytes": 7210,
-    "ms": 200
+    "ms": 715
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/titlepage/title_simple.css",
     "bytes": 950,
-    "ms": 188
+    "ms": 457
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/overlayprogress.css",
     "bytes": 355,
-    "ms": 121
+    "ms": 1521
    }
   ]
  },
  "monochromic": {
   "peticiones_cadena": 15,
   "bytes_cadena": 30227,
-  "ms_descarga_cadena": 2506,
-  "bytes_mejorado": 30629,
+  "ms_descarga_cadena": 1836,
+  "bytes_mejorado": 31902,
   "peticiones_mejorado": 1,
   "archivos": [
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css",
     "bytes": 1267,
-    "ms": 126
+    "ms": 112
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/jf_font.css",
     "bytes": 251,
-    "ms": 118
+    "ms": 111
    },
    {
     "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
     "bytes": 1250,
-    "ms": 178
+    "ms": 186
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fixes.css",
     "bytes": 2553,
-    "ms": 136
+    "ms": 109
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/base.css",
     "bytes": 5044,
-    "ms": 193
+    "ms": 114
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/rounding.css",
     "bytes": 2702,
-    "ms": 119
+    "ms": 118
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/smallercast.css",
     "bytes": 4064,
-    "ms": 215
+    "ms": 123
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/episodelist/episodes_compactlist.css",
     "bytes": 1061,
-    "ms": 132
+    "ms": 113
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/header/header_transparent-dashboard.css",
     "bytes": 617,
-    "ms": 224
+    "ms": 121
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/login/login_minimalistic.css",
     "bytes": 626,
-    "ms": 219
+    "ms": 127
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fields/fields_border.css",
     "bytes": 1580,
-    "ms": 180
+    "ms": 113
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/cornerindicator/indicator_corner.css",
     "bytes": 697,
-    "ms": 119
+    "ms": 111
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/type/dark.css",
     "bytes": 7210,
-    "ms": 173
+    "ms": 137
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/titlepage/title_simple.css",
     "bytes": 950,
-    "ms": 190
+    "ms": 112
    },
    {
     "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/overlayprogress.css",
     "bytes": 355,
-    "ms": 176
+    "ms": 121
    }
   ]
  },
  "elegantfin": {
   "peticiones_cadena": 2,
   "bytes_cadena": 82959,
-  "ms_descarga_cadena": 421,
-  "bytes_mejorado": 84489,
+  "ms_descarga_cadena": 661,
+  "bytes_mejorado": 85762,
   "peticiones_mejorado": 1,
   "archivos": [
    {
     "url": "https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css",
     "bytes": 78810,
-    "ms": 223
+    "ms": 479
    },
    {
     "url": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
     "bytes": 4149,
-    "ms": 197
+    "ms": 181
    }
   ]
  },
  "netfin": {
   "peticiones_cadena": 2,
   "bytes_cadena": 132058,
-  "ms_descarga_cadena": 728,
-  "bytes_mejorado": 133452,
+  "ms_descarga_cadena": 358,
+  "bytes_mejorado": 134725,
   "peticiones_mejorado": 1,
   "archivos": [
    {
     "url": "https://cdn.jsdelivr.net/gh/ya0903/NetFin@main/netfin.css",
     "bytes": 129908,
-    "ms": 543
+    "ms": 179
    },
    {
     "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap",
     "bytes": 2150,
-    "ms": 184
+    "ms": 178
    }
   ]
  },
  "netflin": {
   "peticiones_cadena": 2,
   "bytes_cadena": 164349,
-  "ms_descarga_cadena": 371,
-  "bytes_mejorado": 165815,
+  "ms_descarga_cadena": 376,
+  "bytes_mejorado": 167088,
   "peticiones_mejorado": 1,
   "archivos": [
    {
     "url": "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css",
     "bytes": 162994,
-    "ms": 183
+    "ms": 193
    },
    {
     "url": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap",
     "bytes": 1355,
-    "ms": 187
+    "ms": 182
    }
   ]
  },
  "jellyflix-prayag17": {
   "peticiones_cadena": 1,
   "bytes_cadena": 45373,
-  "ms_descarga_cadena": 132,
-  "bytes_mejorado": 47003,
+  "ms_descarga_cadena": 664,
+  "bytes_mejorado": 48276,
   "peticiones_mejorado": 1,
   "archivos": [
    {
     "url": "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@latest/default.css",
     "bytes": 45373,
-    "ms": 132
+    "ms": 664
    }
   ]
  }

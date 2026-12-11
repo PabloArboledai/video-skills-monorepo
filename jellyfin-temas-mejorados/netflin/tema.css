@@ -2,7 +2,7 @@
  * Autor original: ahza-code | Licencia: ver repo | Repo: https://github.com/ahza-code/Netflin
  * Origen CSS: https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css
  * Cambios nuestros: cadena @import resuelta en un solo archivo local (sin CDN), capa UX CiverPlay al final.
- * Generado: 2026-12-11T14:14:18 */
+ * Generado: 2026-12-11T14:26:48 */
 /**
  * Minified by jsDelivr using clean-css v5.3.3.
  * Original file: /gh/ahza-code/Netflin@1.2.5/Theme/Netflin.css
@@ -82,6 +82,30 @@
 /* Menos movimiento si el usuario lo pide */
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
+}
+/* Detalle estilo Netflix (orden Rubén 2026-12-11 12:07): Play GRANDE
+   blanco con texto, protagonista y primero; familia sin explicación */
+.mainDetailButtons { display: flex; flex-wrap: wrap; gap: .6em; align-items: center; }
+.mainDetailButtons .btnPlay, .mainDetailButtons .btnResume {
+  background: #fff !important; color: #000 !important;
+  font-size: 1.35em !important; font-weight: 700;
+  padding: .55em 1.5em !important; border-radius: 6px !important;
+  min-height: 56px; order: -1;
+}
+.mainDetailButtons .btnPlay::after { content: " Reproducir"; }
+.mainDetailButtons .btnResume::after { content: " Reanudar"; }
+.mainDetailButtons .btnPlay .material-icons,
+.mainDetailButtons .btnResume .material-icons { font-size: 1.5em; }
+.mainDetailButtons .emby-button:not(.btnPlay):not(.btnResume) {
+  background: rgba(109,109,110,.7) !important; color: #fff !important;
+  border-radius: 6px !important; min-height: 48px; padding: .4em 1.1em !important;
+}
+.detailPageContent .itemName, .detailLogo { font-size: 2.6em; }
+.detailPageContent .overview { font-size: 1.1em; line-height: 1.5; max-width: 42em; }
+@media (max-width: 700px) {
+  .mainDetailButtons .btnPlay, .mainDetailButtons .btnResume {
+    width: 100%; justify-content: center; font-size: 1.5em !important;
+  }
 }
 /* OSD del reproductor: controles grandes y legibles */
 .videoOsdBottom .emby-button { min-width: 48px; min-height: 48px; }
