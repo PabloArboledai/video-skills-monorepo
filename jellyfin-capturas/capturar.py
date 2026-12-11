@@ -62,7 +62,7 @@ def api(base_url, ruta, token=None, datos=None):
     req.add_header("X-Emby-Authorization",
                    'MediaBrowser Client="CiverPlay Capturas", Device="headless", '
                    'DeviceId="capturas", Version="1.0"')
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=120) as r:
         return json.load(r)
 
 
@@ -103,7 +103,7 @@ def autenticar(base_url, ruta_db=None):
 
 def descubrir_item(base_url, token, tipo="Movie"):
     q = (f"/Items?IncludeItemTypes={tipo}&Recursive=true&Limit=1"
-         "&Fields=Path&SortBy=SortName")
+         "&SortBy=SortName&EnableImages=false&EnableUserData=false")
     res = api(base_url, q, token=token)
     items = res.get("Items") or []
     return items[0]["Id"] if items else None
