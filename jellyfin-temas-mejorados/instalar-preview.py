@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
 from capturar import api  # noqa: E402
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-REPO_URL = "https://jellyfin.spkes.dev"
+REPO_URL = "https://jellyfin.spkes.dev/manifest.json"
 GUID = "2c2ee6c1-bcd7-48e4-a7e8-e6b4d77d3df2"
 
 
@@ -63,9 +63,10 @@ def main():
     # repositorios actuales + añadir el oficial si falta
     repos = api(args.base_url, "/Repositories", token=clave)
     print("repos:", [(r.get("Name"), r.get("Url")) for r in repos])
-    if not any(REPO_URL in (r.get("Url") or "") for r in repos):
-        repos.append({"Name": "Media Preview (spkesDE)", "Url": REPO_URL,
-                      "Enabled": True})
+    repos = [r for r in repos if "spkes" not in (r.get("Url") or "")]
+    repos.append({"Name": "Media Preview (spkesDE)", "Url": REPO_URL,
+                  "Enabled": True})
+    if True:
         estado, cuerpo = post(args.base_url, "/Repositories", clave, repos)
         print("añadir repo:", estado, cuerpo)
         time.sleep(3)
