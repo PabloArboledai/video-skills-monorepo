@@ -37,9 +37,15 @@ with sync_playwright() as pw:
     esperar_render(page, ".homeSectionsContainer .card")
     page.wait_for_timeout(3000)
     page.on("console", lambda m: print("CONSOLE", m.type, m.text[:200]))
+    print("atributos tarjetas:", page.evaluate(
+        "() => [...document.querySelectorAll('.card')].slice(0, 20)"
+        ".map(c => c.className + '|' + (c.dataset.type || '') + '|' +"
+        " (c.dataset.id || '').slice(0, 8))"))
     for indice in [0, 2, 4]:
         tarjeta = page.locator(
-            ".card[data-type='Movie'] .cardImageContainer").nth(indice)
+            ".verticalSection .card .cardImageContainer, "
+            ".homeSectionsContainer .section2 .card .cardImageContainer"
+            ).nth(indice)
         tarjeta.scroll_into_view_if_needed()
         tarjeta.hover()
         page.wait_for_timeout(8000)
