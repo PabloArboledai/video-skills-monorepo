@@ -37,9 +37,9 @@ with sync_playwright() as pw:
     esperar_render(page, ".homeSectionsContainer .card")
     page.wait_for_timeout(3000)
     page.on("console", lambda m: print("CONSOLE", m.type, m.text[:200]))
-    for indice in [10, 14, 18]:
+    for indice in [0, 2, 4]:
         tarjeta = page.locator(
-            ".homeSectionsContainer .card .cardImageContainer").nth(indice)
+            ".card[data-type='Movie'] .cardImageContainer").nth(indice)
         tarjeta.scroll_into_view_if_needed()
         tarjeta.hover()
         page.wait_for_timeout(8000)
