@@ -26,7 +26,14 @@ if [ "$BASE" = "$HEAD_LOCAL" ]; then
 fi
 
 echo "== 2. bundle $BASE..HEAD =="
-git bundle create "$BRIDGE/update.bundle" "$BASE..HEAD"
+if git cat-file -e "$BASE" 2>/dev/null; then
+  git bundle create "$BRIDGE/update.bundle" "$BASE..HEAD"
+else
+  # La base de GitHub no existe en local (commit hecho en Lenovo):
+  # bundle desde el ancestro local conocido; en Lenovo se hace merge.
+  echo "base no local, bundle ${BASE_LOCAL:-HEAD~1}..HEAD"
+  git bundle create "$BRIDGE/update.bundle" "${BASE_LOCAL:-HEAD~1}..HEAD"
+fi
 sha256sum "$BRIDGE/update.bundle"
 ls -l "$BRIDGE/update.bundle"
 
@@ -35,7 +42,7 @@ $MESH ssh lenovo "python -c \"import sys;open(r'C:\Users\Usuario\update.bundle',
 $MESH ssh lenovo "python -c \"import hashlib;print(hashlib.sha256(open(r'C:\Users\Usuario\update.bundle','rb').read()).hexdigest())\"" 2>&1 | tail -n 1
 
 echo "== 4. fetch + push desde Lenovo =="
-$MESH ssh lenovo "cd /d C:\Users\Usuario\video-skills-monorepo && git fetch C:\Users\Usuario\update.bundle HEAD && git merge --ff-only FETCH_HEAD && git push origin main" 2>&1 | tail -n 6
+$MESH ssh lenovo "cd /d C:\Users\Usuario\video-skills-monorepo && git fetch C:\Users\Usuario\update.bundle HEAD && git merge --no-edit FETCH_HEAD && git push origin main" 2>&1 | tail -n 6
 
 echo "== RECIBO =="
 RECIBO=$($MESH ssh lenovo "cd /d C:\Users\Usuario\video-skills-monorepo && git ls-remote origin HEAD" 2>&1 | tail -n 1)
@@ -43,6 +50,8 @@ echo "$RECIBO"
 echo "== HEAD local: $HEAD_LOCAL =="
 if echo "$RECIBO" | grep -q "$HEAD_LOCAL"; then
   echo "RECIBO OK: GitHub HEAD == HEAD local"
+elif $MESH ssh lenovo "cd /d C:\Users\Usuario\video-skills-monorepo && git merge-base --is-ancestor $HEAD_LOCAL origin/main && echo CONTIENE" 2>&1 | grep -q CONTIENE; then
+  echo "RECIBO OK: GitHub contiene HEAD local (merge en Lenovo)"
 else
   echo "RECIBO NO COINCIDE"
   exit 1
