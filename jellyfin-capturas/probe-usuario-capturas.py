@@ -60,3 +60,15 @@ estado, auth = llamar("/Users/AuthenticateByName",
                       datos={"Username": "capturas", "Pw": clave})
 print("AuthenticateByName", estado,
       "token presente:" , bool(isinstance(auth, dict) and auth.get("AccessToken")))
+
+estado, detalle = llamar(f"/Users/{cap['Id']}", token=TOKEN)
+pol = detalle.get("Policy") or {}
+print("policy capturas:", {k: pol.get(k) for k in
+      ("IsAdministrator", "IsHidden", "IsDisabled", "EnableAllFolders")})
+print("HasPassword:", detalle.get("HasPassword"),
+      "HasConfiguredPassword:", detalle.get("HasConfiguredPassword"))
+for datos in ({"Username": "capturas", "Pw": clave},
+              {"Username": "capturas", "Password": clave}):
+    estado, auth = llamar("/Users/AuthenticateByName", datos=datos)
+    print("login con", list(datos.keys()), estado,
+          auth if estado >= 400 else "OK")
