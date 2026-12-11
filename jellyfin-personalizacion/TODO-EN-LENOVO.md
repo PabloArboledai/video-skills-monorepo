@@ -34,6 +34,24 @@ Lenovo, subido al monorepo. Estado medido en vivo.
   (12.4.0). Playwright 1.62 + Chromium en
   `D:\Users\Usuario\BrowserLab\Hablame\ms-playwright`.
 
+## Consumo inmediato y actualización (orden 11:31 MST)
+
+- **Servidor local del catálogo:** `http://127.0.0.1:18797` en Lenovo
+  (tarea programada `CiverPlayCatalogo`, arranca al iniciar sesión,
+  solo lectura). Página índice + API: `/api/estado`, `/api/resumen`,
+  `/api/buscar?q=`, `/api/entrada/<id>`, `/api/css/<id>`, `/tabla`,
+  `/enciclopedia`. Verificado en vivo 2026-12-11 12:03 MST.
+- **Actualizar todo con un comando** (en Lenovo):
+  `python jellyfin-personalizacion\actualizar-todo.py --push`
+  Hace pull del monorepo, pull de los 240 clones, re-descarga fuentes
+  awesome-jellyfin, regenera base/tabla/enciclopedia, escribe
+  `estado.json` (fecha, commit, conteos, qué cambió) y con `--push`
+  commitea y pushea con recibo. `--capturas` re-captura pantallas
+  públicas. Si hay divergencia, reporta en vez de sobrescribir.
+- **Doble copia siempre:** GitHub canónico con recibo + clon completo
+  en Lenovo listo para consumir sin internet. Si Lenovo muere, se
+  relanza desde GitHub; si GitHub no responde, Lenovo sigue sirviendo.
+
 ## Reglas
 
 - GitHub antes de lanzar: commit + push con recibo; en Lenovo pull.

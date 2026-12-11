@@ -1,0 +1,21 @@
+{
+ "fecha": "2026-12-11T12:03:23",
+ "pasos": {
+  "pull_monorepo": "ok",
+  "clones": "omitido",
+  "base": "ok",
+  "tabla": "ok",
+  "enciclopedia": "ok"
+ },
+ "cambios": [],
+ "catalogo": {
+  "total": 251,
+  "actualizada": "2026-12-11"
+ },
+ "commit_monorepo": "3a10dab2bcfb680a5dd077e7e3e91185d4715677",
+ "clones": {
+  "ok": 240,
+  "gb": 11.88,
+  "libre_gb": 819.9
+ }
+}
