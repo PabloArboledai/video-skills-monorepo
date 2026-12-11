@@ -67,6 +67,8 @@ def main():
     ap.add_argument("--limite", type=int, default=0)
     ap.add_argument("--tipos", default=None)
     ap.add_argument("--min-libre-gb", type=float, default=20.0)
+    ap.add_argument("--actualizar", action="store_true",
+                    help="git pull en los ya clonados en vez de saltarlos")
     args = ap.parse_args()
 
     db = json.load(open(os.path.join(BASE, "catalogo.json"), encoding="utf-8"))
@@ -88,7 +90,7 @@ def main():
         if args.limite and hechos >= args.limite:
             break
         previo = inventario.get(e["id"], {})
-        if previo.get("estado") == "ok" and os.path.isdir(
+        if not args.actualizar and previo.get("estado") == "ok" and os.path.isdir(
                 os.path.join(args.destino, e["id"], ".git")):
             continue  # ya clonado: reanudar sin re-hacer
         libre = shutil.disk_usage(args.destino).free
