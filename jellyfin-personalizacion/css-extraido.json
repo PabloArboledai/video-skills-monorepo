@@ -1,0 +1,295 @@
+{
+ "jellyfin-icons": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Outline.css",
+  "bytes": 904,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Outline.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Outline.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/round.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Sharp.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Font%20Awesome/solid.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Font%20Awesome/regular.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Font%20Awesome/light.css"
+  ]
+ },
+ "jellyflix-css-netflix-post-reddit": {
+  "estado": "sin-clon"
+ },
+ "abyss": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/abyss.css",
+  "bytes": 68705,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/abyss.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/abyss.css",
+   "https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/styles/abyss-lite.css",
+   "https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/styles/abyss-je.css",
+   "https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/styles/abyss-mbe.css"
+  ]
+ },
+ "better-jellyfin-ui": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/theme.css",
+  "bytes": 83087,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/theme.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/theme.css",
+   "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/options/Floating-header.css",
+   "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/options/High-contrast-interface.css",
+   "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/options/Scale-up-animation-on-hover-card.css",
+   "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/options/no-liquid-glass-borders.css",
+   "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/options/alternative-navigation-bar.css"
+  ]
+ },
+ "catppuccin": {
+  "estado": "ok",
+  "url": "https://jellyfin.catppuccin.com/theme.css",
+  "bytes": 6940,
+  "css_import": "@import url('https://jellyfin.catppuccin.com/theme.css');",
+  "candidatos": [
+   "https://jellyfin.catppuccin.com/theme.css",
+   "https://jellyfin.catppuccin.com/catppuccin-latte.css",
+   "https://jellyfin.catppuccin.com/catppuccin-frappe.css",
+   "https://jellyfin.catppuccin.com/catppuccin-macchiato.css",
+   "https://jellyfin.catppuccin.com/catppuccin-mocha.css"
+  ]
+ },
+ "darkflix": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/DevilsDesigns/Jellyfin-DarkFlix-Theme/Darkflix-v5.1.css",
+  "bytes": 118765,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/DevilsDesigns/Jellyfin-DarkFlix-Theme/Darkflix-v5.1.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/DevilsDesigns/Jellyfin-DarkFlix-Theme/Darkflix-v5.1.css",
+   "https://cdn.jsdelivr.net/gh/DevilsDesigns/Jellyfin-DarkFlix-Theme/v4/Jellyfin-Darkflix-v4.css"
+  ]
+ },
+ "evergarden": {
+  "estado": "ok",
+  "url": "https://evergardentheme.github.io/jellyfin/evergarden-winter.css",
+  "bytes": 880,
+  "css_import": "@import url('https://evergardentheme.github.io/jellyfin/evergarden-winter.css');",
+  "candidatos": [
+   "https://evergardentheme.github.io/jellyfin/evergarden-winter.css",
+   "https://evergardentheme.github.io/jellyfin/evergarden-fall.css",
+   "https://evergardentheme.github.io/jellyfin/evergarden-spring.css",
+   "https://evergardentheme.github.io/jellyfin/evergarden-summer.css"
+  ]
+ },
+ "finimalism": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/tedhinklater/finimalism@main/Finimalism11.css",
+  "bytes": 201170,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/tedhinklater/finimalism@main/Finimalism11.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/tedhinklater/finimalism@main/Finimalism11.css",
+   "https://cdn.jsdelivr.net/gh/tedhinklater/finimalism@main/Finimalism12.css",
+   "https://cdn.jsdelivr.net/gh/tedhinklater/finimalism@main/scrollers-11.css"
+  ]
+ },
+ "finity": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/prism2001/finity@main/complete/finity-complete.css",
+  "bytes": 45772,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/prism2001/finity@main/complete/finity-complete.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/prism2001/finity@main/complete/finity-complete.css",
+   "https://cdn.jsdelivr.net/gh/prism2001/finity@main/minimal/finity-minimal.css"
+  ]
+ },
+ "flow": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-Compatibility-Legacy.css",
+  "bytes": 9849,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-Compatibility-Legacy.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-Compatibility-Legacy.css",
+   "https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-main.css",
+   "https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-Extras.css",
+   "https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-Drawer-Toggle.css",
+   "https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-HighDPIExtras.css",
+   "https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-EpisodeGrid.css"
+  ]
+ },
+ "ijelly": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly.css",
+  "bytes": 167094,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly.css",
+   "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly_noir.css",
+   "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly_editorial.css",
+   "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly_gallery.css",
+   "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly_blueprint.css",
+   "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly_tinted.css"
+  ]
+ },
+ "infinitv": {
+  "estado": "ok",
+  "url": "https://buesche87.github.io/infinitv/infinitv-dev-v12.css",
+  "bytes": 1874,
+  "css_import": "@import url('https://buesche87.github.io/infinitv/infinitv-dev-v12.css');",
+  "candidatos": [
+   "https://buesche87.github.io/infinitv/infinitv-mobile.css",
+   "https://buesche87.github.io/infinitv/infinitv-dev-v12.css",
+   "https://buesche87.github.io/infinitv/infinitv.css"
+  ]
+ },
+ "jamfin": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/complete.css",
+  "bytes": 1273,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/complete.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/complete.css",
+   "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/base.css",
+   "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/<name>.css"
+  ]
+ },
+ "jellyfish": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/theme.css",
+  "bytes": 202860,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/theme.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/theme.css",
+   "https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/indicators.css",
+   "https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/progress_bar.css",
+   "https://cdn.jsdelivr.net/gh/n00bcodr/Jellyfish/colors/peach.css",
+   "https://cdn.jsdelivr.net/gh/n00bcodr/Jellyfish/theme.css",
+   "https://cdn.jsdelivr.net/gh/n00bcodr/Jellyfish/progress_bar.css"
+  ]
+ },
+ "jellyflix-prayag17": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@latest/default.css",
+  "bytes": 45373,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@latest/default.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@latest/default.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@<version-number>/default.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@latest/addons/Logo.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@<version-number>/addons/Logo.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@9.0.4/addons/jf-blue.css",
+   "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@9.0.4/addons/jf-purple.css"
+  ]
+ },
+ "jellyskin": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/main.css",
+  "bytes": 40307,
+  "css_import": "@import url('https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/main.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/main.css",
+   "https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/logo.css",
+   "https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/addons/improvePerformance/removeBackdropFilter.css",
+   "https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/addons/improvePerformance/removeFadingScroll.css",
+   "https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/addons/horizontalMyMedia.css",
+   "https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/addons/gradients/mauve.css"
+  ]
+ },
+ "jellythemes": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Solaris/Solaris.css",
+  "bytes": 89004,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Solaris/Solaris.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Solaris/Solaris.css",
+   "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Obsidian/Obsidian.css",
+   "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Nebula/Nebula.css",
+   "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Ember/Ember.css",
+   "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Void/Void.css",
+   "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Phantom/Phantom.css"
+  ]
+ },
+ "nebula": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/nebula.css",
+  "bytes": 93953,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/nebula.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/nebula.css",
+   "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/opciones/acento-coral.css",
+   "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/opciones/cabecera-minima.css",
+   "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/opciones/ocultar-bibliotecas-cabecera.css",
+   "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/opciones/ocultar-favoritos-cabecera.css",
+   "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/opciones/ocultar-menu-mas.css"
+  ]
+ },
+ "netfin": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/ya0903/NetFin@main/netfin.css",
+  "bytes": 129908,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/ya0903/NetFin@main/netfin.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/ya0903/NetFin@main/netfin.css"
+  ]
+ },
+ "netflin": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css",
+  "bytes": 162994,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css",
+   "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/add-ons/netflin-logo.min.css",
+   "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/add-ons/media-covers.min.css"
+  ]
+ },
+ "neutralfin": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/KartoffelChipss/NeutralFin@latest/theme/neutralfin-minified.css",
+  "bytes": 78675,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/KartoffelChipss/NeutralFin@latest/theme/neutralfin-minified.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/KartoffelChipss/NeutralFin@latest/theme/neutralfin-minified.css"
+  ]
+ },
+ "scyfin": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/scyfin-theme.css",
+  "bytes": 35819,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/scyfin-theme.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/scyfin-theme.css",
+   "https://cdn.jsdelivr.net/gh/loof2736/scyfin@v1.4/CSS/scyfin-theme.css",
+   "https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/disable-static-drawer.css",
+   "https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/disable-backdrops-navigation.css",
+   "https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/identify-list-view.css",
+   "https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/theme-seafoam.css"
+  ]
+ },
+ "sleekfin": {
+  "estado": "sin-import-en-readme"
+ },
+ "zesty": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/theme.css",
+  "bytes": 101763,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/theme.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/theme.css",
+   "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@legacy/v10.10/theme.css",
+   "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/colorschemes/blue.css",
+   "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/colorschemes/coral.css",
+   "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/colorschemes/gray.css",
+   "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/colorschemes/green.css"
+  ]
+ },
+ "zombie": {
+  "estado": "ok",
+  "url": "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/zombie_revived.css",
+  "bytes": 188248,
+  "css_import": "@import url('https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/zombie_revived.css');",
+  "candidatos": [
+   "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/zombie_revived.css",
+   "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/color-schemes/netflix.css",
+   "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/color-schemes/amazon-prime.css",
+   "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/color-schemes/apple-tv.css",
+   "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/color-schemes/disney.css",
+   "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/color-schemes/hbo-max.css"
+  ]
+ }
+}
