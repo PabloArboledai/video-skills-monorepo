@@ -1,0 +1,2408 @@
+{
+ "actualizado": "2026-12-11T12:01:10",
+ "destino": "F:\\civerplay-catalogo\\clones",
+ "libre_antes_gb": 820.2,
+ "libre_ahora_gb": 819.9,
+ "clones": {
+  "jellyfin-on-macos": {
+   "origen": "https://github.com/Digital-Shane/jellyfin-on-macos",
+   "estado": "ok",
+   "accion": "pull",
+   "commit": "cfb04a76c396ebd5b1128201ffce3d02af76222e",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 6081511,
+   "fecha": "2026-12-11T11:16:04",
+   "ms": 564
+  },
+  "adrg": {
+   "origen": "https://github.com/jaldertech/adrg",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e74e1d1f51075ae38969f877a7e8309ac76ed239",
+   "licencia": "MIT Licence",
+   "bytes": 301454,
+   "fecha": "2026-12-11T11:16:07",
+   "ms": 2501
+  },
+  "anchorr": {
+   "origen": "https://github.com/openVESSL/Anchorr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3b18b4d1c7169376c807518a2c6fed1bede465a6",
+   "licencia": "This is free and unencumbered software released into the public domain.",
+   "bytes": 6051099,
+   "fecha": "2026-12-11T11:16:11",
+   "ms": 3697
+  },
+  "apps2samsung": {
+   "origen": "https://github.com/Apps2Samsung/Apps2Samsung",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "625c930943edcc7f3335e00668ba7482090707eb",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 571157295,
+   "fecha": "2026-12-11T11:16:45",
+   "ms": 34283
+  },
+  "audiobookrequest": {
+   "origen": "https://github.com/markbeep/AudioBookRequest",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "0a59d152e11b8d055fadd8cf56dcc5a0181e2429",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 11736892,
+   "fecha": "2026-12-11T11:16:51",
+   "ms": 5891
+  },
+  "audiomuse-ai": {
+   "origen": "https://github.com/NeptuneHub/AudioMuse-AI",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "bce80d90c3df42e3952c97de326edd81211d0648",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 243627248,
+   "fecha": "2026-12-11T11:17:16",
+   "ms": 25300
+  },
+  "autopulse": {
+   "origen": "https://github.com/dan-online/autopulse",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "c41adc61a7f9f88c52eebdbf2b6b49cbbe40dedf",
+   "licencia": "MIT License",
+   "bytes": 4306801,
+   "fecha": "2026-12-11T11:17:21",
+   "ms": 5085
+  },
+  "bazarr-jellyfin": {
+   "origen": "https://github.com/enoch85/bazarr-jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "787ad0cc0dc79261802deb03e2245b0535a0fb3d",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 655102,
+   "fecha": "2026-12-11T11:17:25",
+   "ms": 3727
+  },
+  "calibre2jellyfin": {
+   "origen": "https://github.com/shawn61cp/calibre2jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "64e8cedd7e5f9dc89e495692bde201fc0b60e667",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 612597,
+   "fecha": "2026-12-11T11:17:28",
+   "ms": 2903
+  },
+  "cinesync": {
+   "origen": "https://github.com/sureshfizzy/CineSync",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3c0e92311bebbb216547c8e62526bc06ff1c2393",
+   "licencia": "MIT License",
+   "bytes": 26906716,
+   "fecha": "2026-12-11T11:17:34",
+   "ms": 5967
+  },
+  "cliparr": {
+   "origen": "https://github.com/TechSquidTV/Cliparr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "214ed0939cc2f60bb918a5fbd58cede215e07531",
+   "licencia": "MIT License",
+   "bytes": 62904580,
+   "fecha": "2026-12-11T11:17:44",
+   "ms": 10277
+  },
+  "content-recommender": {
+   "origen": "https://github.com/jeffersoncgo/content-recommender",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "216549fb89b072d82abbb0440decec0662017d9d",
+   "licencia": "MIT License",
+   "bytes": 393510,
+   "fecha": "2026-12-11T11:17:47",
+   "ms": 2325
+  },
+  "covermaker": {
+   "origen": "https://github.com/jeffersoncgo/CoverMaker",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "82fac08f6dbabde3abca75e503970f1b429365e6",
+   "licencia": "MIT License",
+   "bytes": 686292593,
+   "fecha": "2026-12-11T11:18:20",
+   "ms": 33372
+  },
+  "declarative-jellyfin": {
+   "origen": "https://github.com/Sveske-Juice/declarative-jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "aef9fd0151562f394cabd9f14d01b5b201765a94",
+   "licencia": null,
+   "bytes": 633623,
+   "fecha": "2026-12-11T11:18:23",
+   "ms": 2588
+  },
+  "embytolocalplayer": {
+   "origen": "https://github.com/kjtsune/embyToLocalPlayer",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "221bc6c90fe7accd9d547771c8308cf6bfe88f97",
+   "licencia": "Apache License",
+   "bytes": 3801609,
+   "fecha": "2026-12-11T11:18:25",
+   "ms": 2886
+  },
+  "jelly-clipper": {
+   "origen": "https://github.com/arnolicious/jelly-clipper",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "134b70264ea662edaacd5e219dca1bc0a5df97c9",
+   "licencia": "MIT License",
+   "bytes": 2892083,
+   "fecha": "2026-12-11T11:18:31",
+   "ms": 5851
+  },
+  "jelly-watch-wise": {
+   "origen": "https://github.com/Joker-KP/jelly-watch-wise",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e8f903b0bd3ce632d73b4b84a1a38847209f4fd8",
+   "licencia": "MIT License",
+   "bytes": 153537,
+   "fecha": "2026-12-11T11:18:33",
+   "ms": 2129
+  },
+  "jellycc": {
+   "origen": "https://github.com/parkejunior/jellycc-cli",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "ef409daa651696bf9904eeb5932d8a4491edd2b1",
+   "licencia": "(c) Copyright 2020 by parkejunior.",
+   "bytes": 899423,
+   "fecha": "2026-12-11T11:18:36",
+   "ms": 2705
+  },
+  "jellycord": {
+   "origen": "https://github.com/SiddheshDongare/Jellycord",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "03e4c402d40901c03ae95c19b58ec9aa47bd972c",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 1394350,
+   "fecha": "2026-12-11T11:18:38",
+   "ms": 2302
+  },
+  "jellydash": {
+   "origen": "https://github.com/themartz90/jellydash",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1645a17c27fcce98b8f229966ad0fc32c9b7cfb8",
+   "licencia": "MIT License",
+   "bytes": 35056604,
+   "fecha": "2026-12-11T11:18:46",
+   "ms": 7789
+  },
+  "jellyfin-episodes-ratings-grid": {
+   "origen": "https://github.com/Damocles-fr/jellyfin-imdb-episodes-heatmap-ratings-grid",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "774d69f46e5f138536e4b7482d06673457176dee",
+   "licencia": "MIT License",
+   "bytes": 10047524,
+   "fecha": "2026-12-11T11:18:49",
+   "ms": 3168
+  },
+  "jellyfin-segment-editor": {
+   "origen": "https://github.com/intro-skipper/segment-editor",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "ac8532e531e0f9a86176d8da97c5909a62808439",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 8916685,
+   "fecha": "2026-12-11T11:18:55",
+   "ms": 5302
+  },
+  "jellyfin-update-poster": {
+   "origen": "https://github.com/Iceshadow1404/JellyfinUpdatePoster",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "505eb17d753fef344a08c0f5382061125c69119e",
+   "licencia": null,
+   "bytes": 4713223,
+   "fecha": "2026-12-11T11:18:58",
+   "ms": 2695
+  },
+  "jellyfin-auto-collections": {
+   "origen": "https://github.com/ghomasHudson/Jellyfin-Auto-Collections",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "16ae5cd75689803ae3a809551171dce014cdb913",
+   "licencia": "MIT License",
+   "bytes": 380182,
+   "fecha": "2026-12-11T11:19:00",
+   "ms": 2238
+  },
+  "jellyfin-cover-maker": {
+   "origen": "https://github.com/KartoffelChipss/Jellyfin-Cover-Maker",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f834912f8aa9b553604654b73df02beea184a40f",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 6171579,
+   "fecha": "2026-12-11T11:19:03",
+   "ms": 2852
+  },
+  "jellyfin-helper": {
+   "origen": "https://github.com/JellyPlugins/jellyfin-helper",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "2fb9c74921afcab327d0aac42b5e2dba68e08c3f",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 35639188,
+   "fecha": "2026-12-11T11:19:13",
+   "ms": 10518
+  },
+  "jellyfin-image-exporter": {
+   "origen": "https://github.com/Kurotaku-sama/Jellyfin-Image-Exporter",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4bebacc3334320d75c52b12a4c20f82129354950",
+   "licencia": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-N",
+   "bytes": 459920,
+   "fecha": "2026-12-11T11:19:16",
+   "ms": 3036
+  },
+  "jellyfin-mods": {
+   "origen": "https://github.com/BobHasNoSoul/jellyfin-mods",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "2d94fc9118c18d6448cebcd61ad84ed8c0b2fe5c",
+   "licencia": null,
+   "bytes": 19956982,
+   "fecha": "2026-12-11T11:19:20",
+   "ms": 3628
+  },
+  "jellyfin-plugin-subtitleocr": {
+   "origen": "https://github.com/IDisposable/jellyfin-plugin-subtitleocr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "31fa708fee853d69009ae9e185a6bc061e247f9f",
+   "licencia": "MIT License",
+   "bytes": 2814683,
+   "fecha": "2026-12-11T11:19:22",
+   "ms": 2631
+  },
+  "jellyfin-poster-hrd-logo": {
+   "origen": "https://github.com/Druidblack/jellyfin-poster-hrd-logo/tree/main",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b2fcc267397bc31ce68a9368d10274975fc9a218",
+   "licencia": null,
+   "bytes": 112554,
+   "fecha": "2026-12-11T11:43:04",
+   "ms": 2649
+  },
+  "jellyfin-random-macos-screensaver": {
+   "origen": "https://github.com/ndom91/jellyfin-random-macos-screensaver",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b5b188cc9fb514d5ae014a1cd555ecc27c9b2f25",
+   "licencia": "MIT License",
+   "bytes": 347897,
+   "fecha": "2026-12-11T11:19:26",
+   "ms": 2069
+  },
+  "jellyfin-rewind": {
+   "origen": "https://github.com/Chaphasilor/jellyfin-rewind",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4636964ed864acb161466107710be26a8b71b59b",
+   "licencia": null,
+   "bytes": 4009100,
+   "fecha": "2026-12-11T11:19:31",
+   "ms": 4781
+  },
+  "jellyfin-telegram-channel-sync": {
+   "origen": "https://github.com/GeiserX/jellyfin-telegram-channel-sync",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "71d24e7424b9ea02c54230d97b613b106f4f86c2",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 605361,
+   "fecha": "2026-12-11T11:19:33",
+   "ms": 2485
+  },
+  "jellyfin-theme-music-manager": {
+   "origen": "https://github.com/akhilmulpurii/jellyfin-theme-music-manager",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "43715b1ce6c5902246781e523aa04195f4c345ef",
+   "licencia": null,
+   "bytes": 2050325,
+   "fecha": "2026-12-11T11:19:36",
+   "ms": 2965
+  },
+  "jellyfin-tools": {
+   "origen": "https://github.com/eebette/jellyfin-tools",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fa43c3cf89e98a87437eeaee291d7d993812b3bb",
+   "licencia": "MIT License",
+   "bytes": 4663591,
+   "fecha": "2026-12-11T11:19:40",
+   "ms": 3565
+  },
+  "jellyfin-updoot": {
+   "origen": "https://github.com/BobHasNoSoul/jellyfin-updoot",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "832d0cf3ce51c0b9d1bd045b5c33dff6d6da6a17",
+   "licencia": null,
+   "bytes": 74402,
+   "fecha": "2026-12-11T11:19:42",
+   "ms": 2204
+  },
+  "jellyfin-watch-updater": {
+   "origen": "https://github.com/Simon-Eklundh/jellyfin-watch-updater",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "de6565f909be60c1673c14b5b441e4d3cc3dca34",
+   "licencia": "This is free and unencumbered software released into the public domain.",
+   "bytes": 14256053,
+   "fecha": "2026-12-11T11:19:45",
+   "ms": 2950
+  },
+  "jellyfineasymetadatamanager": {
+   "origen": "https://github.com/CesarBianchi/JellyfinEasyMetadataManager",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e8645436994c973770ebbe4afba856dde6e5c4a0",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 458243682,
+   "fecha": "2026-12-11T11:20:16",
+   "ms": 31231
+  },
+  "jellyfinmanager": {
+   "origen": "https://github.com/Forceu/jellyfinmanager",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a65f162ff2ce0f6551b2ec41432814eeede9137c",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 160529,
+   "fecha": "2026-12-11T11:20:18",
+   "ms": 2099
+  },
+  "jellyglance": {
+   "origen": "https://github.com/JellyGlance/Server",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "0278abe3ebb277c78f25fccdb9624303d8e8fba0",
+   "licencia": "MIT License",
+   "bytes": 171598923,
+   "fecha": "2026-12-11T11:20:36",
+   "ms": 17187
+  },
+  "jellyhub": {
+   "origen": "https://github.com/Zigl3ur/jellyhub",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "2437260996a58891220e5d5542655134f2db6308",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 47381986,
+   "fecha": "2026-12-11T11:20:45",
+   "ms": 9101
+  },
+  "jellyman": {
+   "origen": "https://github.com/Smiley-McSmiles/jellyman",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "90b59d55a13a9107dc648702cd1450073699fdce",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2580466,
+   "fecha": "2026-12-11T11:20:47",
+   "ms": 2603
+  },
+  "jellyplex-watched": {
+   "origen": "https://github.com/luigi311/JellyPlex-Watched",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "78d04bbe869b05f278c2c22023e885016ecfff1a",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2036075,
+   "fecha": "2026-12-11T11:20:50",
+   "ms": 2453
+  },
+  "jellyroller": {
+   "origen": "https://github.com/LSchallot/JellyRoller",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "02cd29a0c8bfdfb6042b158ba1c38ae859015175",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 939780,
+   "fecha": "2026-12-11T11:20:53",
+   "ms": 2845
+  },
+  "jellystat": {
+   "origen": "https://github.com/CyferShepard/Jellystat",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "87998e080e822457b4f0db51b0c0203f6d9983e8",
+   "licencia": "MIT License",
+   "bytes": 22400380,
+   "fecha": "2026-12-11T11:20:59",
+   "ms": 6406
+  },
+  "jellyswarrm": {
+   "origen": "https://github.com/LLukas22/Jellyswarrm",
+   "estado": "ok",
+   "accion": "pull",
+   "commit": "fb4e4d2530b93ac8502eb88edc94f448cece1dd2",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 113623700,
+   "fecha": "2026-12-11T11:21:42",
+   "ms": 1659
+  },
+  "jellysweep": {
+   "origen": "https://github.com/jon4hz/jellysweep",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "844876ce54b46a851fd40e58ee34681ab0e0098a",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 17191601,
+   "fecha": "2026-12-11T11:21:48",
+   "ms": 6350
+  },
+  "jellytools": {
+   "origen": "https://github.com/cleverdevil/jellytools",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f0ca62ec0f1b41bbbc068d49189a8304dca74f47",
+   "licencia": "MIT License",
+   "bytes": 20375354,
+   "fecha": "2026-12-11T11:21:52",
+   "ms": 3716
+  },
+  "jellytunes": {
+   "origen": "https://github.com/orainlabs/jellytunes",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fdf49aad94866ae8d3d33a651df20aa26780d9ca",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 12959589,
+   "fecha": "2026-12-11T11:21:57",
+   "ms": 4788
+  },
+  "jf-avatars": {
+   "origen": "https://github.com/kalibrado/jf-avatars",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a81ae7fe246d09458ab6b082ee4791d633536f2c",
+   "licencia": "MIT License",
+   "bytes": 8444168,
+   "fecha": "2026-12-11T11:22:00",
+   "ms": 2883
+  },
+  "jfa-go": {
+   "origen": "https://github.com/hrfee/jfa-go",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "2f5e51b53173d7189fcbdd9802c890dd8b381a30",
+   "licencia": "---jfa-go---",
+   "bytes": 47692088,
+   "fecha": "2026-12-11T11:22:12",
+   "ms": 11941
+  },
+  "kefintweaks": {
+   "origen": "https://github.com/ranaldsgift/KefinTweaks",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b1328ced54316293aead138c05d560ea5b50e0b1",
+   "licencia": "MIT License",
+   "bytes": 354744550,
+   "fecha": "2026-12-11T11:22:39",
+   "ms": 27233
+  },
+  "lapse": {
+   "origen": "https://github.com/Schwponaco-org/lapse-jellyfin-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "acebbd26333f344e5c75d864aa4982b592a52964",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 10868487,
+   "fecha": "2026-12-11T11:22:42",
+   "ms": 3063
+  },
+  "list-sync": {
+   "origen": "https://github.com/Woahai321/list-sync",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b635a833e1bb59ea51a2817bbc6d54b40ab97666",
+   "licencia": "MIT License",
+   "bytes": 9654237,
+   "fecha": "2026-12-11T11:22:46",
+   "ms": 4055
+  },
+  "messer": {
+   "origen": "https://github.com/jakobbjelver/messer-swipe",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "82f2ff1f5c529bb5a9f9c2fa756931e760ed479d",
+   "licencia": "MIT License",
+   "bytes": 12681475,
+   "fecha": "2026-12-11T11:22:51",
+   "ms": 5333
+  },
+  "mnamer": {
+   "origen": "https://github.com/jkwill87/mnamer",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f352733508631e793ec5355121fd2c98b3faff35",
+   "licencia": "MIT License",
+   "bytes": 17121162,
+   "fecha": "2026-12-11T11:22:55",
+   "ms": 3362
+  },
+  "multi-user-media-cleaner": {
+   "origen": "https://github.com/terrelsa13/MUMC",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b08c00035c79337c311f5ed99940e0bb73bdd6ea",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3600432,
+   "fecha": "2026-12-11T11:22:58",
+   "ms": 3068
+  },
+  "musicbrainz-userscripts": {
+   "origen": "https://github.com/Druidblack/MusicBrainz-UserScripts",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "6d78f1dd48b6c8951b6aac0dd5fd4a0b1c9f5833",
+   "licencia": "MIT License",
+   "bytes": 13820714,
+   "fecha": "2026-12-11T11:23:01",
+   "ms": 3104
+  },
+  "opensubtitlesdownload": {
+   "origen": "https://github.com/emericg/OpenSubtitlesDownload",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f8695013bd7da3efc171edeff46fcf2e9ad5dd3b",
+   "licencia": "### GNU GENERAL PUBLIC LICENSE",
+   "bytes": 470108,
+   "fecha": "2026-12-11T11:23:03",
+   "ms": 1945
+  },
+  "pixelfin": {
+   "origen": "https://github.com/nothing2obvi/pixelfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "7481db86ab7496a55afbb3ff1fd008fa9edc2902",
+   "licencia": null,
+   "bytes": 47239312,
+   "fecha": "2026-12-11T11:23:08",
+   "ms": 5503
+  },
+  "playbridge": {
+   "origen": "https://github.com/Damocles-fr/PlayBridge",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5c1355a827a396df76fe1c44b56ce1fac535cafa",
+   "licencia": "MIT License",
+   "bytes": 1536316,
+   "fecha": "2026-12-11T11:23:11",
+   "ms": 2248
+  },
+  "plekt": {
+   "origen": "https://github.com/Lasikiewicz/plekt",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "9b91f73b2729b10a0c1990896d21b9ee81710457",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 1537940952,
+   "fecha": "2026-12-11T11:24:45",
+   "ms": 94727
+  },
+  "plex2jellyfin": {
+   "origen": "https://github.com/Nomadcxx/plex2jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b01a294145be915b518e23419f31f3f62012a68c",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 122196790,
+   "fecha": "2026-12-11T11:25:06",
+   "ms": 20533
+  },
+  "posterizarr": {
+   "origen": "https://github.com/fscorrupt/posterizarr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a600be02efe6e8442aff0f4bec0b03720a046c65",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 358831506,
+   "fecha": "2026-12-11T11:25:35",
+   "ms": 28451
+  },
+  "quality-gate-encoder": {
+   "origen": "https://github.com/GeiserX/quality-gate-encoder",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1ea3317269bca475b86f17804f991361a24c8e4e",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3535145,
+   "fecha": "2026-12-11T11:25:38",
+   "ms": 3195
+  },
+  "questorr": {
+   "origen": "https://github.com/Jellyforge-Dev/Questorr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "c42d6a7f3d229e3c0b1fb874db12a73724606571",
+   "licencia": "Copyright (C) 2026 Jellyforge-Dev",
+   "bytes": 139080295,
+   "fecha": "2026-12-11T11:25:49",
+   "ms": 11266
+  },
+  "reiverr": {
+   "origen": "https://github.com/aleksilassila/reiverr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5923207efa3a537f1c9b6eec6364ad884ce1d06e",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 118766224,
+   "fecha": "2026-12-11T11:26:07",
+   "ms": 17369
+  },
+  "scenepeek-android": {
+   "origen": "https://github.com/Divinelink/scenepeek-android",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4d358564dacf2c90b243ff8940593dc7b4f87069",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 141927879,
+   "fecha": "2026-12-11T11:27:37",
+   "ms": 90658
+  },
+  "scyphomote": {
+   "origen": "https://github.com/eiffelbeef/scyphomote",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "be1af9233498b6e9e55201df74bc78bca0bb9ff3",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 18934351,
+   "fecha": "2026-12-11T11:27:59",
+   "ms": 21497
+  },
+  "seerr": {
+   "origen": "https://github.com/seerr-team/seerr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a60e1da63d94d28c417141ce49eeb25faaaf4b5a",
+   "licencia": "MIT License",
+   "bytes": 76869320,
+   "fecha": "2026-12-11T11:28:32",
+   "ms": 33275
+  },
+  "squishy": {
+   "origen": "https://github.com/cleverdevil/squishy",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1bdd5cc2b30d4aa3bf3a5b9a39846bc2e9441df6",
+   "licencia": null,
+   "bytes": 25932202,
+   "fecha": "2026-12-11T11:28:42",
+   "ms": 9919
+  },
+  "streamystats": {
+   "origen": "https://github.com/fredrikburmester/streamystats",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "40a9cae4a4c36f238c81cb475feb0f3395c29b18",
+   "licencia": null,
+   "bytes": 15368240,
+   "fecha": "2026-12-11T11:28:58",
+   "ms": 15688
+  },
+  "subgen": {
+   "origen": "https://github.com/McCloudS/subgen",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "02e3076ab237cd0d710d1f7a2e13932cadbd7f5c",
+   "licencia": "MIT License",
+   "bytes": 2710252,
+   "fecha": "2026-12-11T11:29:02",
+   "ms": 3822
+  },
+  "suggestarr": {
+   "origen": "https://github.com/giuseppe99barchetta/SuggestArr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "65660623842cd76ddb756160126b95d0c2203dce",
+   "licencia": "MIT License",
+   "bytes": 31324202,
+   "fecha": "2026-12-11T11:29:13",
+   "ms": 11279
+  },
+  "themerr": {
+   "origen": "https://github.com/Themerr/Themerr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "62c0dcbe1ef823f60ee91811c56f963f782d41e4",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 46000325,
+   "fecha": "2026-12-11T11:29:24",
+   "ms": 11066
+  },
+  "titlecardmaker": {
+   "origen": "https://github.com/TitleCardMaker/TitleCardMaker",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a62f83b98d110c45b369cb58a845ab6215c76862",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 495008347,
+   "fecha": "2026-12-11T11:30:19",
+   "ms": 55469
+  },
+  "tracearr": {
+   "origen": "https://github.com/connorgallopo/Tracearr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "9c2277bbbf062f1bc7947800f666e08aa41dd861",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 431660602,
+   "fecha": "2026-12-11T11:31:31",
+   "ms": 71952
+  },
+  "trailarr": {
+   "origen": "https://github.com/nandyalu/trailarr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3661afe62309a5657c89261cc804284407af69ef",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 71694076,
+   "fecha": "2026-12-11T11:31:43",
+   "ms": 12039
+  },
+  "trailerfin": {
+   "origen": "https://github.com/Pukabyte/trailerfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "92a43f0e06f9b5038fa0d02ec0a5ca7cf8276731",
+   "licencia": null,
+   "bytes": 842752,
+   "fecha": "2026-12-11T11:31:46",
+   "ms": 2220
+  },
+  "tunarr": {
+   "origen": "https://github.com/chrisbenincasa/tunarr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5dd14575f4076bc2371518af750389f1c85881fc",
+   "licencia": "zlib License",
+   "bytes": 132139744,
+   "fecha": "2026-12-11T11:32:14",
+   "ms": 28467
+  },
+  "universal-plugin-repo": {
+   "origen": "https://github.com/0belous/Jellyfin-Universal-Plugin-Repo",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e4374bd0afe05e311698b9cbd5dda1e9f1f306a6",
+   "licencia": null,
+   "bytes": 34406279,
+   "fecha": "2026-12-11T11:35:50",
+   "ms": 215483
+  },
+  "vlsub-jellyfin": {
+   "origen": "https://github.com/joanbono/vlsub-jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "6331203c7046975b1f5956109244c8cec2a75dab",
+   "licencia": "Apache License",
+   "bytes": 172125,
+   "fecha": "2026-12-11T11:35:52",
+   "ms": 2172
+  },
+  "watchstate": {
+   "origen": "https://github.com/arabcoders/watchstate",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "7365ef8b47711c392e4dbe935d16bdc19256c4c1",
+   "licencia": "Copyright (c) 2024 ArabCoders",
+   "bytes": 31662492,
+   "fecha": "2026-12-11T11:36:01",
+   "ms": 8740
+  },
+  "whatseerr": {
+   "origen": "https://github.com/SuFxGIT/whatseerr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3edc9bcf3c69b8a14a55fbc05df1af119ede2e9a",
+   "licencia": "MIT License",
+   "bytes": 1668722,
+   "fecha": "2026-12-11T11:36:03",
+   "ms": 2385
+  },
+  "wizarr": {
+   "origen": "https://github.com/wizarrrr/wizarr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "39e25ecbe45d2961dd31354db37cf935a47423ef",
+   "licencia": "MIT License",
+   "bytes": 249645919,
+   "fecha": "2026-12-11T11:36:33",
+   "ms": 30012
+  },
+  "xsrv-jellyfin": {
+   "origen": "https://github.com/nodiscc/xsrv/tree/master/roles/jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "66e471dd787a5c1dbdf13453ee4d25ea07d79e01",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 10797500,
+   "fecha": "2026-12-11T11:43:21",
+   "ms": 16995
+  },
+  "ytdl-sub": {
+   "origen": "https://github.com/jmbannon/ytdl-sub",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fd018128b3e732873f4db23608361681148ac7f4",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 61995563,
+   "fecha": "2026-12-11T11:36:49",
+   "ms": 14355
+  },
+  "ytdlp2strm": {
+   "origen": "https://github.com/fe80Grau/ytdlp2STRM",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "7d4a047b6b20b912ba58b928cf066ae2e880a1db",
+   "licencia": "MIT License",
+   "bytes": 99864054,
+   "fecha": "2026-12-11T11:36:58",
+   "ms": 9143
+  },
+  "achievement-badges": {
+   "origen": "https://github.com/ZL154/AchievementBadges_for_Jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "87b5c9b6f6337935ce9943f2e1535ed706cfca9b",
+   "licencia": "MIT License",
+   "bytes": 101001079,
+   "fecha": "2026-12-11T11:37:06",
+   "ms": 8514
+  },
+  "animated-covers": {
+   "origen": "https://github.com/pa-philos/jellyfin-plugin-animated-covers",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f0470ca12ded38751996a68fc36b644a78c200b8",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 13063298,
+   "fecha": "2026-12-11T11:37:10",
+   "ms": 3478
+  },
+  "bonfire": {
+   "origen": "https://github.com/AHouseOfBards/Bonfire-JellyProfiles",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "84ba9f853f12b9bad3459359c7106db6ee143619",
+   "licencia": "MIT License",
+   "bytes": 70266493,
+   "fecha": "2026-12-11T11:37:20",
+   "ms": 9767
+  },
+  "custom-cover-art": {
+   "origen": "https://github.com/Bardesss/customcoverart",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4c2037fc464589651184031022375062c0d5e833",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 14593227,
+   "fecha": "2026-12-11T11:37:24",
+   "ms": 3950
+  },
+  "hovertrailer": {
+   "origen": "https://github.com/Fovty/HoverTrailer",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "55fc77aa0d48449d2fc4fdda673b7972c19a5e72",
+   "licencia": "MIT License",
+   "bytes": 19328076,
+   "fecha": "2026-12-11T11:37:27",
+   "ms": 3481
+  },
+  "inplayerepisodepreview": {
+   "origen": "https://github.com/Namo2/InPlayerEpisodePreview",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e47e685fcbfe35c5b78d19e28f231d63d760e240",
+   "licencia": "The MIT License",
+   "bytes": 25782320,
+   "fecha": "2026-12-11T11:37:33",
+   "ms": 5651
+  },
+  "jellyfin-editors-choice-plugin": {
+   "origen": "https://github.com/lachlandcp/jellyfin-editors-choice-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a0cdd6818c36692c740869d68ff13eb7374771ee",
+   "licencia": "MIT License",
+   "bytes": 9830140,
+   "fecha": "2026-12-11T11:37:36",
+   "ms": 3065
+  },
+  "jellyfin-enhanced": {
+   "origen": "https://github.com/n00bcodr/Jellyfin-Enhanced",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "deb535d65f48b123763c57c82ae58320d0c35551",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 341381581,
+   "fecha": "2026-12-11T11:38:05",
+   "ms": 28877
+  },
+  "jellyfin-featured-plugin": {
+   "origen": "https://github.com/spkesDE/jellyfin-featured-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f1302cb75c68785ecff3f8280e3b6e1a1f087f1b",
+   "licencia": "MIT License",
+   "bytes": 13744421,
+   "fecha": "2026-12-11T11:38:10",
+   "ms": 5156
+  },
+  "jellyfin-icon-metadata": {
+   "origen": "https://github.com/Druidblack/jellyfin-icon-metadata",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b3f5b737e0274e93c0a00ac9aabeba1618322c93",
+   "licencia": null,
+   "bytes": 5289354,
+   "fecha": "2026-12-11T11:38:13",
+   "ms": 2505
+  },
+  "jellyfin-javascript-injector": {
+   "origen": "https://github.com/n00bcodr/Jellyfin-JavaScript-Injector",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "dfbb8f2b50db8bb041987f924d2a35300af8d8c8",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2885535,
+   "fecha": "2026-12-11T11:38:15",
+   "ms": 2298
+  },
+  "jellyfin-media-preview-plugin": {
+   "origen": "https://github.com/spkesDE/jellyfin-media-preview-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4ee428d201e18949acc51ff8e33f762ad9c7bfbe",
+   "licencia": "MIT License",
+   "bytes": 14939272,
+   "fecha": "2026-12-11T11:38:19",
+   "ms": 4053
+  },
+  "jellyfin-plugin-collection-sections": {
+   "origen": "https://github.com/IAmParadox27/jellyfin-plugin-collection-sections",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "08bb1768fef2a8645311cad2a76b838d23ce3967",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 261700,
+   "fecha": "2026-12-11T11:38:21",
+   "ms": 2207
+  },
+  "jellyfin-plugin-custom-logo": {
+   "origen": "https://github.com/WimWamWom/jellyfin-plugin-custom-logo",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "dc78577c70942377df59852516cd15b8d07ab6b0",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2949532,
+   "fecha": "2026-12-11T11:38:24",
+   "ms": 2538
+  },
+  "jellyfin-plugin-custom-tabs": {
+   "origen": "https://github.com/IAmParadox27/jellyfin-plugin-custom-tabs",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "72929003b88b667246b74424b94f0a67339191b0",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 303100,
+   "fecha": "2026-12-11T11:38:26",
+   "ms": 2079
+  },
+  "jellyfin-plugin-getavatar": {
+   "origen": "https://github.com/cedev-1/jellyfin-plugin-GetAvatar",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e800084cf4661ae6584bfff48eececa8982b85cd",
+   "licencia": "MIT License",
+   "bytes": 1820729,
+   "fecha": "2026-12-11T11:38:28",
+   "ms": 2578
+  },
+  "jellyfin-plugin-home-sections": {
+   "origen": "https://github.com/IAmParadox27/jellyfin-plugin-home-sections",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "6911dac616bd65231134f37484320dd8f3f7751b",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 25759633,
+   "fecha": "2026-12-11T11:43:26",
+   "ms": 4742
+  },
+  "jellyfin-plugin-media-bar": {
+   "origen": "https://github.com/IAmParadox27/jellyfin-plugin-media-bar",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "c6269245b7bdcbb7fb3e1cc8b4a806eff8971098",
+   "licencia": "# DON'T BE A DICK PUBLIC LICENSE",
+   "bytes": 32764668,
+   "fecha": "2026-12-11T11:43:33",
+   "ms": 7076
+  },
+  "jellyfin-plugin-pages": {
+   "origen": "https://github.com/IAmParadox27/jellyfin-plugin-pages",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5dab0dbcc25dd1534dd5e4c3263ec5bb94910f0f",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 297187,
+   "fecha": "2026-12-11T11:43:35",
+   "ms": 2230
+  },
+  "jellyfin-plugin-ratings": {
+   "origen": "https://github.com/K3ntas/jellyfin-plugin-ratings",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "0c1feb507a3d8e955cbd90876c047ba71b640c24",
+   "licencia": "MIT License",
+   "bytes": 60137710,
+   "fecha": "2026-12-11T11:43:41",
+   "ms": 5964
+  },
+  "jellyfin-plugin-skin-manager": {
+   "origen": "https://github.com/danieladov/jellyfin-plugin-skin-manager",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "812377ea3801981cbb472b4bd45aedac9eeedb21",
+   "licencia": "MIT License",
+   "bytes": 20831844,
+   "fecha": "2026-12-11T11:43:46",
+   "ms": 4332
+  },
+  "jellyfin-seasonals": {
+   "origen": "https://github.com/CodeDevMLH/Jellyfin-Seasonals",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "c1a4e8effd021386b6952b09f5fc5b062d8fa44b",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 234562996,
+   "fecha": "2026-12-11T11:44:01",
+   "ms": 15590
+  },
+  "jellyfin-plugin-actorplus": {
+   "origen": "https://github.com/Druidblack/Jellyfin.Plugin.ActorPlus",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "c29f14ccb7117c7f2cab17566eb607f21b866ba3",
+   "licencia": "MIT License",
+   "bytes": 4280692,
+   "fecha": "2026-12-11T11:44:03",
+   "ms": 2234
+  },
+  "jellyframe": {
+   "origen": "https://github.com/Jellyfin-PG/JellyFrame",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "d4440beefef0eb3c40a55c3bc79b797dd3549164",
+   "licencia": "MIT License",
+   "bytes": 7787961,
+   "fecha": "2026-12-11T11:44:06",
+   "ms": 2872
+  },
+  "seerrfin": {
+   "origen": "https://github.com/varunaditya-plus/SeerrFin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a148431f2559f398a7782e2b9208b6b287d61b09",
+   "licencia": "MIT License",
+   "bytes": 18009575,
+   "fecha": "2026-12-11T11:44:11",
+   "ms": 4406
+  },
+  "skin-manager": {
+   "origen": "https://github.com/danieladov/jellyfin-plugin-skin-manager",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "812377ea3801981cbb472b4bd45aedac9eeedb21",
+   "licencia": "MIT License",
+   "bytes": 20831844,
+   "fecha": "2026-12-11T11:44:14",
+   "ms": 3534
+  },
+  "startrack": {
+   "origen": "https://github.com/ZL154/jellyfin-plugin-startrack",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "7760d6adb386f615b1d375abc01acc4ac23de306",
+   "licencia": "MIT License",
+   "bytes": 11845905,
+   "fecha": "2026-12-11T11:44:18",
+   "ms": 3527
+  },
+  "static-assets": {
+   "origen": "https://github.com/cleverdevil/jelly-static-assets",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "19e83cff39b5cc30285f980aa9e0c6f23ce19392",
+   "licencia": "MIT License",
+   "bytes": 368889,
+   "fecha": "2026-12-11T11:44:20",
+   "ms": 2099
+  },
+  "aniliberty-strm-plugin": {
+   "origen": "https://github.com/queukat/AniLibriaStrmPlugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "ad59888720a4bde40edb25aa153a686ca0de10c3",
+   "licencia": "# PolyForm Noncommercial License 1.0.0",
+   "bytes": 16661716,
+   "fecha": "2026-12-11T11:45:42",
+   "ms": 81762
+  },
+  "audiomuse-ai-plugin": {
+   "origen": "https://github.com/NeptuneHub/audiomuse-ai-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e924b52c29536521493432f92790f31c6607ddc8",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 6754950,
+   "fecha": "2026-12-11T11:45:44",
+   "ms": 2682
+  },
+  "gelato": {
+   "origen": "https://github.com/lostb1t/Gelato",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "94416d7c1d1749e0827c74b82360f6c5889f6932",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 9109093,
+   "fecha": "2026-12-11T11:45:47",
+   "ms": 3078
+  },
+  "ghostlibrary": {
+   "origen": "https://github.com/upchui/Jellyfin-GhostLibrary",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "cf4f70adc1c0ff5cb66d038dbc0c5644595c65c1",
+   "licencia": null,
+   "bytes": 4376983,
+   "fecha": "2026-12-11T11:45:50",
+   "ms": 2360
+  },
+  "ignore-empty-items": {
+   "origen": "https://github.com/Rijul-A/ignore-empty-items-jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "c768c3265d5de55145757685f833e1807cd67a6d",
+   "licencia": "MIT License",
+   "bytes": 3643996,
+   "fecha": "2026-12-11T11:45:53",
+   "ms": 2899
+  },
+  "intro-skipper": {
+   "origen": "https://github.com/intro-skipper/intro-skipper",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "87404e4e8e0ed66ea4dd91b916ce6e437a40562b",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 23846879,
+   "fecha": "2026-12-11T11:46:00",
+   "ms": 6819
+  },
+  "jellyfin-ignore": {
+   "origen": "https://github.com/fdett/jellyfin-ignore/",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "101774dd2021e1102dfee77d3dc653b728d2a038",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 566109,
+   "fecha": "2026-12-11T11:46:02",
+   "ms": 2372
+  },
+  "jellyfin-oscars": {
+   "origen": "https://github.com/FizzyMUC/jellyfin-oscars-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "8bd7cfe18d2a7202b394e5c8e5a41c58a4b2639f",
+   "licencia": "MIT License",
+   "bytes": 5432294,
+   "fecha": "2026-12-11T11:46:05",
+   "ms": 3211
+  },
+  "jellyfin-plugin-stash": {
+   "origen": "https://github.com/DirtyRacer1337/Jellyfin.Plugin.Stash",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b1ab78b044f1202f40d7b40b8ec737f0f33323cd",
+   "licencia": "MIT License",
+   "bytes": 189872,
+   "fecha": "2026-12-11T11:46:07",
+   "ms": 2028
+  },
+  "jellyfin-plugin-theporndb": {
+   "origen": "https://github.com/ThePornDatabase/Jellyfin.Plugin.ThePornDB",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "9831320c10725b77476f891ab2a73429e7b6dfd1",
+   "licencia": "MIT License",
+   "bytes": 604272,
+   "fecha": "2026-12-11T11:46:10",
+   "ms": 3129
+  },
+  "jellyfin-security": {
+   "origen": "https://github.com/ZL154/JellyfinSecurity",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "8c4ab27c4eddd7d820470a0db6af2b27e2683f15",
+   "licencia": "MIT License",
+   "bytes": 27256653,
+   "fecha": "2026-12-11T11:46:18",
+   "ms": 7289
+  },
+  "jellyfin-alexa-plugin": {
+   "origen": "https://github.com/paoloantinori/jellyfin-alexa-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "ed81f233c9cb57d87309f2ac0b1d8019255e5836",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 83007104,
+   "fecha": "2026-12-11T11:46:40",
+   "ms": 21870
+  },
+  "jellyfin-ani-sync": {
+   "origen": "https://github.com/vosmiic/jellyfin-ani-sync",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "25e2e20b53293f8212aadfa0dd037e1d619cdc50",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 1354512,
+   "fecha": "2026-12-11T11:46:44",
+   "ms": 4838
+  },
+  "jellyfin-discord-auth": {
+   "origen": "https://github.com/EvanTrow/Jellyfin-Discord-Auth",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fdf77a7f7be101f74d1e4ffea342b08dc9c004d8",
+   "licencia": null,
+   "bytes": 2782501,
+   "fecha": "2026-12-11T11:46:48",
+   "ms": 3705
+  },
+  "jellyfin-favorited-songs-playlist": {
+   "origen": "https://github.com/Saturn745/jellyfin-favorited-songs-playlist",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fbad01327ad4849f186b9ce04f425dffa802b17b",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 157020,
+   "fecha": "2026-12-11T11:46:51",
+   "ms": 2830
+  },
+  "jellyfin-harmonie": {
+   "origen": "https://github.com/mxschll/jellyfin-harmonie",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "22b366d7318940c8f0e7227822eedca45cdc1e46",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 8579485,
+   "fecha": "2026-12-11T11:46:55",
+   "ms": 3926
+  },
+  "jellyfin-imdb-rating-updater": {
+   "origen": "https://github.com/voc0der/jellyfin-imdb-rating-updater",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4bbe8606f786b9709e947eecdf10a13c34dec1c3",
+   "licencia": "MIT License",
+   "bytes": 6105225,
+   "fecha": "2026-12-11T11:46:58",
+   "ms": 3321
+  },
+  "jellyfin-local-posters": {
+   "origen": "https://github.com/NooNameR/Jellyfin.Plugin.LocalPosters/",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4722eead634000e7ca5e1c5fb3af43f397990a82",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 773071,
+   "fecha": "2026-12-11T11:47:02",
+   "ms": 3799
+  },
+  "jellyfin-musictags-plugin": {
+   "origen": "https://github.com/jyourstone/jellyfin-musictags-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "af639f35564f2e5643b9791c3887306e6b8bc38e",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2451113,
+   "fecha": "2026-12-11T11:47:06",
+   "ms": 3495
+  },
+  "jellyfin-newsletter": {
+   "origen": "https://github.com/Sanidhya30/Jellyfin-Newsletter",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "258dc894231c52d3507b9b40957be8cb73cab595",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 13558454,
+   "fecha": "2026-12-11T11:47:10",
+   "ms": 4440
+  },
+  "jellyfin-newsletter-plugin": {
+   "origen": "https://github.com/Cloud9Developer/Jellyfin-Newsletter-Plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "04ae554b6d2b16c1c8edf6dd42c8607b29219760",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3084883,
+   "fecha": "2026-12-11T11:47:13",
+   "ms": 2980
+  },
+  "jellyfin-plugin-animemultisource": {
+   "origen": "https://github.com/webbster64/jellyfin-plugin-AnimeMultiSource",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "b7bc626f9ee8a918983d3b9bb65ff9db4abe84ce",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3633641,
+   "fecha": "2026-12-11T11:47:16",
+   "ms": 2990
+  },
+  "jellyfin-plugin-animethemes": {
+   "origen": "https://github.com/EusthEnoptEron/jellyfin-plugin-animethemes",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "6929971b0ef60e0ad11f60aec3d1ebb3c5fc7db3",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 303599,
+   "fecha": "2026-12-11T11:47:19",
+   "ms": 3098
+  },
+  "jellyfin-plugin-applemusic": {
+   "origen": "https://github.com/lyarenei/jellyfin-plugin-applemusic",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "ba90a90be94435c914a07edc013e9ddbbd803dac",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 733011,
+   "fecha": "2026-12-11T11:47:23",
+   "ms": 3416
+  },
+  "jellyfin-plugin-auto-collections": {
+   "origen": "https://github.com/KeksBombe/jellyfin-plugin-auto-collections",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4630c2c9107bcc60de7d320e051bf2b5be13a21c",
+   "licencia": "MIT License",
+   "bytes": 3357120,
+   "fecha": "2026-12-11T11:47:26",
+   "ms": 3072
+  },
+  "jellyfin-plugin-cinemamode": {
+   "origen": "https://github.com/CherryFloors/jellyfin-plugin-cinemamode",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e7685f1c0f6cc09500c03ba71a16aaf201170a12",
+   "licencia": "MIT License",
+   "bytes": 4829513,
+   "fecha": "2026-12-11T11:47:29",
+   "ms": 3032
+  },
+  "jellyfin-plugin-collection-import": {
+   "origen": "https://github.com/lostb1t/jellyfin-plugin-collection-import",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1a4983dddfcf227525b755cb6bdb946666059572",
+   "licencia": null,
+   "bytes": 230114,
+   "fecha": "2026-12-11T11:47:31",
+   "ms": 2652
+  },
+  "jellyfin-plugin-dedupe-continue-watching": {
+   "origen": "https://github.com/SloMR/jellyfin-plugin-dedupe-continue-watching",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "373cab0f7602e2d24047bed641114835e140abc5",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 1834704,
+   "fecha": "2026-12-11T11:47:34",
+   "ms": 2703
+  },
+  "jellyfin-plugin-discontinue-watching": {
+   "origen": "https://github.com/jon4hz/jellyfin-plugin-discontinue-watching",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "d0b80cae76f999b95182f309f303eb884e9bed3d",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 342684,
+   "fecha": "2026-12-11T11:47:37",
+   "ms": 2783
+  },
+  "jellyfin-plugin-discordnotifier": {
+   "origen": "https://github.com/cedev-1/jellyfin-plugin-DiscordNotifier",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "34eabf8b5c1428d14aedb78ee238ec28a64f6bdd",
+   "licencia": "MIT License",
+   "bytes": 3122842,
+   "fecha": "2026-12-11T11:47:40",
+   "ms": 3100
+  },
+  "jellyfin-plugin-hikka": {
+   "origen": "https://github.com/HotMasya/jellyfin-plugin-hikka",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "d2c4f39122a3d26dbde35116b416ec153a9c3c8f",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 258920,
+   "fecha": "2026-12-11T11:47:44",
+   "ms": 4498
+  },
+  "jellyfin-plugin-jellysleep": {
+   "origen": "https://github.com/jon4hz/jellyfin-plugin-jellysleep",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "21756e07f695a4dc587026bedc1ceb874fb21ef0",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2962577,
+   "fecha": "2026-12-11T11:47:50",
+   "ms": 5241
+  },
+  "jellyfin-plugin-justwatch": {
+   "origen": "https://github.com/IDisposable/jellyfin-plugin-justwatch",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e56c0648533a494f7afb4f44d500e043020d21bb",
+   "licencia": "MIT License",
+   "bytes": 397897,
+   "fecha": "2026-12-11T11:47:53",
+   "ms": 3663
+  },
+  "jellyfin-plugin-kinopoisk": {
+   "origen": "https://github.com/LinFor/jellyfin-plugin-kinopoisk",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "6ab8025c05cf3d54ab61ef08dfee50ed6a75dcf2",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 4696552,
+   "fecha": "2026-12-11T11:47:57",
+   "ms": 4014
+  },
+  "jellyfin-plugin-languagetags": {
+   "origen": "https://github.com/TheXaman/jellyfin-plugin-languageTags",
+   "estado": "ok",
+   "accion": "pull",
+   "commit": "731fe8f54fc42909e19323ecc90423772169c3a5",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3265633,
+   "fecha": "2026-12-11T11:48:25",
+   "ms": 1025
+  },
+  "jellyfin-plugin-ldapauth": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-ldapauth",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "d11c86a47d51a0e3372bbff20e508302ad78f7bd",
+   "licencia": "MIT License",
+   "bytes": 521074,
+   "fecha": "2026-12-11T11:48:28",
+   "ms": 3561
+  },
+  "jellyfin-plugin-letterboxd-sync": {
+   "origen": "https://github.com/Gizmo091/jellyfin-plugin-letterboxd-sync",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5b49d87982f22bbc40072bbcb9deb6aa2ae090b1",
+   "licencia": "MIT License",
+   "bytes": 2064884,
+   "fecha": "2026-12-11T11:48:32",
+   "ms": 3479
+  },
+  "jellyfin-plugin-listenbrainz": {
+   "origen": "https://github.com/lyarenei/jellyfin-plugin-listenbrainz",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fb366323c2e109e1985281ff6e649749211ac164",
+   "licencia": "MIT License",
+   "bytes": 1884197,
+   "fecha": "2026-12-11T11:48:39",
+   "ms": 7129
+  },
+  "jellyfin-plugin-localrecs": {
+   "origen": "https://github.com/rdpharr/jellyfin-plugin-localrecs",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "89190f20f5c87dc198ad6f08ecf89325af7939fe",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 1344823,
+   "fecha": "2026-12-11T11:48:42",
+   "ms": 3139
+  },
+  "jellyfin-plugin-media-cleaner": {
+   "origen": "https://github.com/shemanaev/jellyfin-plugin-media-cleaner",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "94bb0adb145878eb555fc1f22c22426358020d46",
+   "licencia": "MIT License",
+   "bytes": 1454435,
+   "fecha": "2026-12-11T11:48:46",
+   "ms": 3451
+  },
+  "jellyfin-plugin-mediathekviewdl": {
+   "origen": "https://github.com/CatNoir2006/jellyfin-plugin-MediathekViewDL",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a5d932f3c7fe1c9f452d362cdae70b0118642624",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 5073482,
+   "fecha": "2026-12-11T11:48:52",
+   "ms": 6628
+  },
+  "jellyfin-plugin-meilisearch": {
+   "origen": "https://github.com/arnesacnussem/jellyfin-plugin-meilisearch",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "750955259f7e3896121236829da016540d4d4a4e",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 590705,
+   "fecha": "2026-12-11T11:48:55",
+   "ms": 2835
+  },
+  "jellyfin-plugin-mindthegaps": {
+   "origen": "https://github.com/IDisposable/jellyfin-plugin-mindthegaps",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "07d45ea0d36ea0249346c7204bc53539c050f876",
+   "licencia": "MIT License",
+   "bytes": 13830590,
+   "fecha": "2026-12-11T11:49:05",
+   "ms": 9623
+  },
+  "jellyfin-plugin-myanimelist": {
+   "origen": "https://github.com/ryandash/jellyfin-plugin-myanimelist",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a74c31b99b29a6aff8e729d939b90bc788daea8e",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 1036350,
+   "fecha": "2026-12-11T11:49:09",
+   "ms": 3902
+  },
+  "jellyfin-plugin-onepace": {
+   "origen": "https://github.com/jwueller/jellyfin-plugin-onepace",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3c9c31ee8dba51369b1760bee558fbd3dd82e2dc",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 4448670,
+   "fecha": "2026-12-11T11:49:13",
+   "ms": 3981
+  },
+  "jellyfin-plugin-pre-transcode": {
+   "origen": "https://github.com/mugurc/jellyfin-plugin-pre-transcode",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "88ec1b10c29a69aacac3210cfeb6bf16c6e0bde8",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2903467,
+   "fecha": "2026-12-11T11:49:16",
+   "ms": 3745
+  },
+  "jellyfin-plugin-shikimori": {
+   "origen": "https://github.com/te9c/jellyfin-plugin-shikimori",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "7372b8ec784680bc9b6fa959848e3fe80b688b00",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 235160,
+   "fecha": "2026-12-11T11:49:19",
+   "ms": 2665
+  },
+  "jellyfin-plugin-sso": {
+   "origen": "https://github.com/9p4/jellyfin-plugin-sso",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f1e157bac29e6d27a0844378f3e1d4a4fdaa577a",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3075219,
+   "fecha": "2026-12-11T11:49:23",
+   "ms": 3543
+  },
+  "jellyfin-plugin-streamyfin": {
+   "origen": "https://github.com/streamyfin/jellyfin-plugin-streamyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3701f0121b733672e201f0c20df61f5945e7573c",
+   "licencia": "Mozilla Public License Version 2.0",
+   "bytes": 51957934,
+   "fecha": "2026-12-11T11:49:32",
+   "ms": 9558
+  },
+  "jellyfin-plugin-telegramnotifier": {
+   "origen": "https://github.com/RomainPierre7/jellyfin-plugin-TelegramNotifier",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4ede050c58ed62bb9cd1d6967c5446b0df1b3353",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2984643,
+   "fecha": "2026-12-11T11:49:36",
+   "ms": 3490
+  },
+  "jellyfin-powertoys": {
+   "origen": "https://github.com/lennykean/jellyfin-powertoys",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "0d8ad1afa64246a4ae392117e5db496cff2ddb32",
+   "licencia": "MIT License",
+   "bytes": 22509445,
+   "fecha": "2026-12-11T11:49:49",
+   "ms": 13653
+  },
+  "jellyfin-rpc-by-kennethsible": {
+   "origen": "https://github.com/kennethsible/jellyfin-rpc",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "af610221377002a585c5f82e9f56ad0c240e7468",
+   "licencia": "MIT License",
+   "bytes": 6406310,
+   "fecha": "2026-12-11T11:49:54",
+   "ms": 4259
+  },
+  "jellyfin-rpc-by-radiicall": {
+   "origen": "https://github.com/JustRadical/jellyfin-rpc",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "c91e4a01f395c6b24d89496c43b9a6c57f136f22",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 978468,
+   "fecha": "2026-12-11T11:49:57",
+   "ms": 3132
+  },
+  "jellyfin-smartlists-plugin": {
+   "origen": "https://github.com/jyourstone/jellyfin-smartlists-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a99a2b847ab8d1b17d2cbe5ea4fa5e5b9419a9db",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 19726184,
+   "fecha": "2026-12-11T11:50:06",
+   "ms": 9443
+  },
+  "jellyfin-transcode-nag": {
+   "origen": "https://github.com/voc0der/jellyfin-transcode-nag",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e7422a2417806c5252898c1f6d20b4ce3ac78f33",
+   "licencia": "MIT License",
+   "bytes": 14893654,
+   "fecha": "2026-12-11T11:50:11",
+   "ms": 4393
+  },
+  "jellyfin-xtream-library": {
+   "origen": "https://github.com/firestaerter3/Jellyfin-Xtream-Library",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "ef7ba870b4db4754fdc53950cd7fd0c30dc53458",
+   "licencia": null,
+   "bytes": 4828337,
+   "fecha": "2026-12-11T11:50:15",
+   "ms": 4378
+  },
+  "jellyfin-youtube-metadata-plugin": {
+   "origen": "https://github.com/ankenyr/jellyfin-youtube-metadata-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e2df976b870a26adc913b9353a7e9f319bbb9596",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 587995,
+   "fecha": "2026-12-11T11:50:19",
+   "ms": 3582
+  },
+  "jellyfin-plugin-acdb": {
+   "origen": "https://github.com/jonjonsson/Jellyfin.Plugin.ACdb",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1446d412726e4d903286130f01f0a763ff51e6fd",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 1178155,
+   "fecha": "2026-12-11T11:50:23",
+   "ms": 4251
+  },
+  "jellyfin-plugin-allocine": {
+   "origen": "https://github.com/charlesbel/Jellyfin.Plugin.Allocine",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a16ea20fa2c74bc0937c4f26957fec30caed5e4c",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 5746786,
+   "fecha": "2026-12-11T11:50:28",
+   "ms": 5383
+  },
+  "jellyfin-plugin-artworkmultisource": {
+   "origen": "https://github.com/Druidblack/Jellyfin.Plugin.ArtworkMultiSource",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "07931c6b21fa5ca6efd63184b4eed3228aff32f3",
+   "licencia": "MIT License",
+   "bytes": 3513302,
+   "fecha": "2026-12-11T11:50:31",
+   "ms": 3142
+  },
+  "jellyfin-plugin-jf-to-stash-sync": {
+   "origen": "https://github.com/Druidblack/Jellyfin.Plugin.JF_To_Stash_Sync",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4305c9ad5f3ac14fd6dde3cd00a117af13fe2d44",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2360055,
+   "fecha": "2026-12-11T11:50:35",
+   "ms": 3441
+  },
+  "jellyfin-plugin-mdblist-ratings": {
+   "origen": "https://github.com/Druidblack/Jellyfin.Plugin.MDBList_Ratings",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5642d047aa9c1bd824060f9a9b1e98b1caebad07",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 12468143,
+   "fecha": "2026-12-11T11:50:39",
+   "ms": 4171
+  },
+  "jellyfin-plugin-streamlimit": {
+   "origen": "https://github.com/JellyboxAD/Jellyfin.Plugin.StreamLimit",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "df8e7585b5cb5453fa0c11ef32211bab5d7ac5cd",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 12780348,
+   "fecha": "2026-12-11T11:50:43",
+   "ms": 4064
+  },
+  "jellyfintweaks": {
+   "origen": "https://github.com/n00bcodr/JellyfinTweaks",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5de6e80d9b2b421cca61e172d1611585bd88825e",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3105798,
+   "fecha": "2026-12-11T11:50:47",
+   "ms": 3430
+  },
+  "jellynext": {
+   "origen": "https://github.com/luall0/jellynext",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "655fd9bfa0308a03b880d70788927d992427389f",
+   "licencia": "JellyNext - Trakt-Powered Discovery for Jellyfin",
+   "bytes": 5885060,
+   "fecha": "2026-12-11T11:50:51",
+   "ms": 4113
+  },
+  "jellystrmprobe": {
+   "origen": "https://github.com/firestaerter3/JellySTRMprobe",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "01c7f6eb04856227c5f107800b209b2f9a96dac1",
+   "licencia": null,
+   "bytes": 443610,
+   "fecha": "2026-12-11T11:50:53",
+   "ms": 2694
+  },
+  "local-intros-jellyfin-plugin-intros": {
+   "origen": "https://github.com/BrianCArnold/jellyfin-plugin-intros",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e1bfc71e935c3b2fac2b319ac38b13c72649cbb6",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 216321,
+   "fecha": "2026-12-11T11:50:56",
+   "ms": 2519
+  },
+  "media-upload-plugin": {
+   "origen": "https://github.com/GrandguyJS/media-upload-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "cfed9b7a95e12698c7a4ccb57b74955e6714fa7b",
+   "licencia": "MIT License",
+   "bytes": 258188,
+   "fecha": "2026-12-11T11:50:59",
+   "ms": 2601
+  },
+  "moonbase": {
+   "origen": "https://github.com/Moonfin-Client/Plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "0e05800ec497a6b6bc3ec0a8d83f462100807225",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 21978681,
+   "fecha": "2026-12-11T11:51:19",
+   "ms": 20407
+  },
+  "myanimesync": {
+   "origen": "https://github.com/iankiller77/MyAnimeSync",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "0fa14d900eb275bd3ef0f258a793ecc38e8a2ffc",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 1409914,
+   "fecha": "2026-12-11T11:51:22",
+   "ms": 3497
+  },
+  "notifysync": {
+   "origen": "https://github.com/peterdu1109/NotifySync",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a323e62ac385a71d80a700794f6752c92e51c5f2",
+   "licencia": "MIT License",
+   "bytes": 62367826,
+   "fecha": "2026-12-11T11:51:30",
+   "ms": 7570
+  },
+  "playlist-generator": {
+   "origen": "https://github.com/Eeeeelias/playlist-generator",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "8dea5b0b450e73cbf3b021b2178c3ebbfe4a9390",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 237265,
+   "fecha": "2026-12-11T11:51:33",
+   "ms": 2565
+  },
+  "plexyfin": {
+   "origen": "https://github.com/cleverdevil/plexyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "85cc0482c19b0fb9b40476ef32e6ef6b331933ba",
+   "licencia": "MIT License",
+   "bytes": 2658188,
+   "fecha": "2026-12-11T11:51:36",
+   "ms": 3067
+  },
+  "quality-gate": {
+   "origen": "https://github.com/GeiserX/quality-gate",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1a154902f59af453993c0639a10fa0500eccc327",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3536361,
+   "fecha": "2026-12-11T11:51:39",
+   "ms": 3725
+  },
+  "replay-gain": {
+   "origen": "https://github.com/SKProCH/JellyfinReplayGain",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5773e71af56974966939675cb36c94e3153f6a19",
+   "licencia": null,
+   "bytes": 311903,
+   "fecha": "2026-12-11T11:51:43",
+   "ms": 3528
+  },
+  "rk-simkl-scrobbler": {
+   "origen": "https://github.com/romskidd/jellyfin-plugin-simkl-scrobbler",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "2392e40f235cbdc74d4d7b4298fe0fad2cfc65ef",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3546256,
+   "fecha": "2026-12-11T11:51:47",
+   "ms": 3772
+  },
+  "shokofin": {
+   "origen": "https://github.com/ShokoAnime/Shokofin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3261aff5bc654f99a1fe97168e882cac5ea1a5d1",
+   "licencia": "MIT License",
+   "bytes": 5845390,
+   "fecha": "2026-12-11T11:51:52",
+   "ms": 5633
+  },
+  "smart-covers": {
+   "origen": "https://github.com/GeiserX/smart-covers",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "9e2102aa2229c2fcc81c85b96099e8239921af96",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3992822,
+   "fecha": "2026-12-11T11:51:57",
+   "ms": 4114
+  },
+  "stream-generator": {
+   "origen": "https://github.com/SKProCH/JellyfinStreamGenerator",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e2ff7ef833256e78e1b3bad120780484c6c32bfd",
+   "licencia": null,
+   "bytes": 411320,
+   "fecha": "2026-12-11T11:52:00",
+   "ms": 3672
+  },
+  "telefin": {
+   "origen": "https://github.com/LoloZarro/Telefin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "58dff83d4cfdaa6a4890c06fe0f30116628c8eb9",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2753247,
+   "fecha": "2026-12-11T11:52:04",
+   "ms": 3480
+  },
+  "telejelly": {
+   "origen": "https://github.com/hexxone/TeleJelly",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "93e6d7aefaf27d5bda0fbab94cb4c4de01fc9c58",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 4113751,
+   "fecha": "2026-12-11T11:52:08",
+   "ms": 4226
+  },
+  "thedwarfshammer": {
+   "origen": "https://github.com/Kamoba/jellyfin-plugin-thedwarfshammer",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "151e2996b8c0c36edf804f55bcb0c6cf33bb3252",
+   "licencia": "MIT License",
+   "bytes": 6066377,
+   "fecha": "2026-12-11T11:52:11",
+   "ms": 3321
+  },
+  "theintrodb": {
+   "origen": "https://github.com/TheIntroDB/jellyfin-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3a7c2594ca6937d1074acfdad334aca43c5a13f3",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 707114,
+   "fecha": "2026-12-11T11:52:15",
+   "ms": 3234
+  },
+  "vfq-auto-selector": {
+   "origen": "https://github.com/samuelloranger/jellyfin-vfq",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "515c15d8b73d9efa9b8cbb68046ff2a9b34923bb",
+   "licencia": "MIT License",
+   "bytes": 325240,
+   "fecha": "2026-12-11T11:52:18",
+   "ms": 3023
+  },
+  "whisper-subs": {
+   "origen": "https://github.com/GeiserX/whisper-subs",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4e1f6149757f7d3af90bfc7c52978fb1d8696978",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 9833207,
+   "fecha": "2026-12-11T11:52:23",
+   "ms": 5686
+  },
+  "wikiepisodeorder": {
+   "origen": "https://github.com/neilmanfredit/wikiepisodeorder-jellyfin-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4772d17b6487e2fe2a536a426d84beae1faebc8b",
+   "licencia": "Creative Commons Legal Code",
+   "bytes": 10725756,
+   "fecha": "2026-12-11T11:52:28",
+   "ms": 4735
+  },
+  "dispatcharr": {
+   "origen": "https://github.com/Dispatcharr/Dispatcharr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "d45a431b93767724915403ce7ca9409f87b57298",
+   "licencia": "GNU AFFERO GENERAL PUBLIC LICENSE",
+   "bytes": 61308081,
+   "fecha": "2026-12-11T11:52:45",
+   "ms": 16562
+  },
+  "ersatztv": {
+   "origen": "https://github.com/ErsatzTV/ErsatzTV",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "8d5dd663b4c7294cfd31e408c56a1ee8e6e6d9b5",
+   "licencia": "zlib License",
+   "bytes": 147824901,
+   "fecha": "2026-12-11T11:54:05",
+   "ms": 80675
+  },
+  "explo": {
+   "origen": "https://github.com/LumePart/Explo",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "2cc0309c97bf41c1fe3a88bbb4ddaff7a7eb080e",
+   "licencia": "MIT License",
+   "bytes": 24939454,
+   "fecha": "2026-12-11T11:54:14",
+   "ms": 8250
+  },
+  "locatarr": {
+   "origen": "https://github.com/Locatarr/locatarr.github.io",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "40f0c9972eb9d34b2573d4d83bee96b7aa9f5324",
+   "licencia": "Apache License",
+   "bytes": 553430,
+   "fecha": "2026-12-11T11:54:17",
+   "ms": 2924
+  },
+  "mediatracker": {
+   "origen": "https://github.com/bonukai/MediaTracker",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "22aedac26329893b6441d74d12be9a48e190ca9c",
+   "licencia": "MIT License",
+   "bytes": 20774954,
+   "fecha": "2026-12-11T11:54:27",
+   "ms": 10361
+  },
+  "movary": {
+   "origen": "https://github.com/leepeuker/movary",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "89100b6a2edfa2106004f7e610ddb438d5d5e1be",
+   "licencia": "MIT License",
+   "bytes": 26685900,
+   "fecha": "2026-12-11T11:54:44",
+   "ms": 16994
+  },
+  "multi-scrobbler": {
+   "origen": "https://github.com/FoxxMD/multi-scrobbler",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1518b2c731b418d8954921ace8b17cebe227d1ea",
+   "licencia": "MIT License",
+   "bytes": 216374489,
+   "fecha": "2026-12-11T11:55:09",
+   "ms": 24652
+  },
+  "quasarr": {
+   "origen": "https://github.com/rix1337/Quasarr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a8c35a432d215e9f8a883992a35176633f3de459",
+   "licencia": "MIT License",
+   "bytes": 30218659,
+   "fecha": "2026-12-11T11:55:15",
+   "ms": 5910
+  },
+  "speedrr": {
+   "origen": "https://github.com/itschasa/speedrr",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f1a8deb8e92ff115855f74be599e53635feb1a37",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 288929,
+   "fecha": "2026-12-11T11:55:18",
+   "ms": 3322
+  },
+  "threadfin": {
+   "origen": "https://github.com/Threadfin/Threadfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "6b9c0ccf16164eb362af0a44660228267734c5aa",
+   "licencia": "MIT License",
+   "bytes": 19320348,
+   "fecha": "2026-12-11T11:55:30",
+   "ms": 11941
+  },
+  "jellyfin-icons": {
+   "origen": "https://github.com/prayag17/Jellyfin-Icons",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "5249f11ca09d79d6fb65a417cd252bf080745c2d",
+   "licencia": null,
+   "bytes": 968852,
+   "fecha": "2026-12-11T11:55:33",
+   "ms": 2907
+  },
+  "language-overlay-snippet": {
+   "origen": "https://github.com/awesome-jellyfin/awesome-jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1fe3aee929449f2fafea999ccff572a65c7eace5",
+   "licencia": "Creative Commons Legal Code",
+   "bytes": 1577688,
+   "fecha": "2026-12-11T11:55:36",
+   "ms": 3542
+  },
+  "abyss": {
+   "origen": "https://github.com/AumGupta/abyss-jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "2f809171ed7f3a34b5e78297608b5f2b63dd3f0f",
+   "licencia": "MIT License",
+   "bytes": 214072192,
+   "fecha": "2026-12-11T11:55:56",
+   "ms": 20105
+  },
+  "better-jellyfin-ui": {
+   "origen": "https://github.com/tromoSM/better-jellyfin-ui",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3ecc54be7d7eda2c438efa4221312e6b06791c97",
+   "licencia": "Apache License",
+   "bytes": 42790756,
+   "fecha": "2026-12-11T11:56:06",
+   "ms": 9916
+  },
+  "catppuccin": {
+   "origen": "https://github.com/catppuccin/jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "7a87501233b9cea2a7bf985a08e3cd237393c5e8",
+   "licencia": "MIT License",
+   "bytes": 11822980,
+   "fecha": "2026-12-11T11:56:13",
+   "ms": 7022
+  },
+  "darkflix": {
+   "origen": "https://github.com/DevilsDesigns/Jellyfin-DarkFlix-Theme",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "7e14cd4e7d126b88f158c335c8c80c295f909f64",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 389099796,
+   "fecha": "2026-12-11T11:56:43",
+   "ms": 29552
+  },
+  "elegantfin": {
+   "origen": "https://github.com/lscambo13/ElegantFin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fec12c604574f6a5cefd83827e29fa78e6599432",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 303170452,
+   "fecha": "2026-12-11T11:57:10",
+   "ms": 27132
+  },
+  "evergarden": {
+   "origen": "https://github.com/evergardentheme/jellyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fa0977e6a14f7d9bba01133c4db7cc0e09add4a7",
+   "licencia": "EUROPEAN UNION PUBLIC LICENCE v. 1.2",
+   "bytes": 5169705,
+   "fecha": "2026-12-11T11:57:14",
+   "ms": 3689
+  },
+  "finimalism": {
+   "origen": "https://github.com/tedhinklater/finimalism",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "7bf48ff8368e9306ab7a8d32175138f7a52c04a9",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 93431078,
+   "fecha": "2026-12-11T11:57:21",
+   "ms": 7140
+  },
+  "finity": {
+   "origen": "https://github.com/prism2001/finity",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "88ccf3d2e133568f9c2e5d1a75bc662ba811d2b1",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 44984231,
+   "fecha": "2026-12-11T11:57:26",
+   "ms": 5056
+  },
+  "flow": {
+   "origen": "https://github.com/LitCastVlog/Flow",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "c9b2a4772634937a8f0d7bacd66d30cd14b08630",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 150580912,
+   "fecha": "2026-12-11T11:58:54",
+   "ms": 87755
+  },
+  "ijelly": {
+   "origen": "https://github.com/safiyu/ijelly",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "eac2248cdfb4f505c2099599a8d01b161f23d907",
+   "licencia": "MIT License",
+   "bytes": 49001402,
+   "fecha": "2026-12-11T11:59:02",
+   "ms": 8090
+  },
+  "infinitv": {
+   "origen": "https://github.com/buesche87/infinitv",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "9e48ae8be69044ddaae90d16f74cb70fe6e35159",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 285849953,
+   "fecha": "2026-12-11T11:59:19",
+   "ms": 16633
+  },
+  "jamfin": {
+   "origen": "https://github.com/JamsRepos/Jamfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a8ccc7fc32b59daeca1b48c1a87ff5cc952f6c0a",
+   "licencia": "MIT License",
+   "bytes": 17209276,
+   "fecha": "2026-12-11T11:59:24",
+   "ms": 5607
+  },
+  "jellyfish": {
+   "origen": "https://github.com/n00bcodr/Jellyfish",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e10261a1aa18714fe93363a1355beed72e47a502",
+   "licencia": "# DON'T BE A DICK PUBLIC LICENSE",
+   "bytes": 96321811,
+   "fecha": "2026-12-11T11:59:36",
+   "ms": 12096
+  },
+  "jellyflix-prayag17": {
+   "origen": "https://github.com/prayag17/JellyFlix",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "8dad232b7cb8004f2cb2210ec0ef1c9fffac6ea5",
+   "licencia": null,
+   "bytes": 56501155,
+   "fecha": "2026-12-11T11:59:45",
+   "ms": 9115
+  },
+  "jellyskin": {
+   "origen": "https://github.com/prayag17/JellySkin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4d465d8bc884aedd87f2995a52e9b206531a121e",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 106576168,
+   "fecha": "2026-12-11T12:00:00",
+   "ms": 14058
+  },
+  "jellythemes": {
+   "origen": "https://github.com/kingchenc/JellyThemes",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "e6e1e9bf1716423b0cea629d2ca181b055c06601",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 49624427,
+   "fecha": "2026-12-11T12:00:07",
+   "ms": 7648
+  },
+  "monochromic": {
+   "origen": "https://github.com/CTalvio/Monochromic",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "746f0597547ffaaaec1a1d54749fcbe594b3a325",
+   "licencia": null,
+   "bytes": 24632305,
+   "fecha": "2026-12-11T12:00:23",
+   "ms": 4733
+  },
+  "nebula": {
+   "origen": "https://github.com/nemesbak/jellyfin-nebula",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "4d897f21f0ff66a02a11f25bf2c140bb6afa1539",
+   "licencia": "MIT License",
+   "bytes": 3993418,
+   "fecha": "2026-12-11T12:00:27",
+   "ms": 3718
+  },
+  "netfin": {
+   "origen": "https://github.com/ya0903/NetFin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a926d14fc95f9d1fc058e7e7ab84acd65031504b",
+   "licencia": "MIT License",
+   "bytes": 479684,
+   "fecha": "2026-12-11T12:00:30",
+   "ms": 3361
+  },
+  "netflin": {
+   "origen": "https://github.com/ahza-code/Netflin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "a62266ebd51191bb5cc8e519faaa2b96dcf4f61f",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 10991260,
+   "fecha": "2026-12-11T12:00:34",
+   "ms": 3631
+  },
+  "neutralfin": {
+   "origen": "https://github.com/KartoffelChipss/NeutralFin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "58ad2b495ed8e5a3138e67badf8cdd2409cd91d9",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 3606815,
+   "fecha": "2026-12-11T12:00:37",
+   "ms": 2820
+  },
+  "scyfin": {
+   "origen": "https://github.com/loof2736/scyfin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "9012ea8c867a480e0dc1151b57d555ad4e34bee1",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 39011883,
+   "fecha": "2026-12-11T12:00:45",
+   "ms": 8238
+  },
+  "sleekfin": {
+   "origen": "https://github.com/varunaditya-plus/SleekFin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "9895322106c51344659d833a424062e9b78c72d4",
+   "licencia": "MIT License",
+   "bytes": 3455551,
+   "fecha": "2026-12-11T12:00:48",
+   "ms": 3183
+  },
+  "ultrachromic": {
+   "origen": "https://github.com/CTalvio/Ultrachromic",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "ccbd43f3f0f107b8a4967e0a684553cfe60eed8f",
+   "licencia": "MIT License",
+   "bytes": 3958215,
+   "fecha": "2026-12-11T12:00:51",
+   "ms": 2904
+  },
+  "zesty": {
+   "origen": "https://github.com/stpnwf/ZestyTheme",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "1a2db0476c52236efa28bc68895a475ccdca6367",
+   "licencia": "MIT License",
+   "bytes": 75605575,
+   "fecha": "2026-12-11T12:00:59",
+   "ms": 7955
+  },
+  "zombie": {
+   "origen": "https://github.com/MakD/zombie-release",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "30ad70d997366fb25cb7514ff2417d31ff992991",
+   "licencia": null,
+   "bytes": 135069964,
+   "fecha": "2026-12-11T12:01:10",
+   "ms": 11121
+  }
+ }
+}
