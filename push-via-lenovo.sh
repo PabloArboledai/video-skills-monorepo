@@ -1,0 +1,44 @@
+#!/bin/bash
+# push-via-lenovo.sh — push a GitHub usando Lenovo como puente (CERO AWS).
+#
+# Lenovo tiene internet, git y gh logueado como PabloArboledai
+# (verificado 2026-12-11). En destino se clona/pull desde GitHub y solo
+# viaja un bundle con los commits nuevos (binario por stdin de mesh ssh,
+# sha256 verificado en la prueba de 64 KB del 2026-12-11).
+#
+# Uso: bash push-via-lenovo.sh [commit-base-ya-en-github]
+# Sin argumento usa el último HEAD con recibo conocido.
+set -euo pipefail
+cd "$(dirname "$0")"
+BASE="${1:-2f62a00}"
+MESH="python3 $HOME/workspace/kaggle-models-monorepo/ops/mesh/mesh.py"
+BRIDGE=".push-bridge-lenovo"
+mkdir -p "$BRIDGE"
+HEAD_LOCAL=$(git rev-parse HEAD)
+echo "== HEAD local: $HEAD_LOCAL (base en GitHub: $BASE) =="
+
+echo "== 1. clon/pull en Lenovo desde GitHub =="
+$MESH ssh lenovo "if exist C:\Users\Usuario\video-skills-monorepo (cd /d C:\Users\Usuario\video-skills-monorepo && git pull --ff-only) else (cd /d C:\Users\Usuario && gh repo clone PabloArboledai/video-skills-monorepo)" 2>&1 | tail -n 4
+
+echo "== 2. bundle $BASE..HEAD =="
+git bundle create "$BRIDGE/update.bundle" "$BASE..HEAD"
+sha256sum "$BRIDGE/update.bundle"
+ls -l "$BRIDGE/update.bundle"
+
+echo "== 3. transferencia a Lenovo (stdin binario) =="
+$MESH ssh lenovo "python -c \"import sys;open(r'C:\Users\Usuario\update.bundle','wb').write(sys.stdin.buffer.read())\"" < "$BRIDGE/update.bundle" 2>&1 | tail -n 1
+$MESH ssh lenovo "python -c \"import hashlib;print(hashlib.sha256(open(r'C:\Users\Usuario\update.bundle','rb').read()).hexdigest())\"" 2>&1 | tail -n 1
+
+echo "== 4. fetch + push desde Lenovo =="
+$MESH ssh lenovo "cd /d C:\Users\Usuario\video-skills-monorepo && git fetch C:\Users\Usuario\update.bundle HEAD && git merge --ff-only FETCH_HEAD && git push origin main" 2>&1 | tail -n 6
+
+echo "== RECIBO =="
+RECIBO=$($MESH ssh lenovo "cd /d C:\Users\Usuario\video-skills-monorepo && git ls-remote origin HEAD" 2>&1 | tail -n 1)
+echo "$RECIBO"
+echo "== HEAD local: $HEAD_LOCAL =="
+if echo "$RECIBO" | grep -q "$HEAD_LOCAL"; then
+  echo "RECIBO OK: GitHub HEAD == HEAD local"
+else
+  echo "RECIBO NO COINCIDE"
+  exit 1
+fi
