@@ -38,6 +38,14 @@ def guardar(page, carpeta, pantalla, resolucion):
             "ms_total": int((time.time() - t0) * 1000)}
 
 
+def ya_existe(estilo_id, pantalla, resolucion):
+    import glob
+    patron = os.path.join(BASE, "evidencia",
+                          f"*-galeria-{estilo_id or 'base'}",
+                          f"{pantalla}__{resolucion}.png")
+    return bool(glob.glob(patron))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base-url", default="http://127.0.0.1:8096")
@@ -67,6 +75,9 @@ def main():
             page = ctx.new_page()
             # --- login por estilo (sin sesión) ---
             for e in estilos:
+                if ya_existe(e["id"], "login", res_id):
+                    print("salta login", e["nombre"], res_id, flush=True)
+                    continue
                 carpeta = os.path.join(
                     BASE, "evidencia",
                     f"{marca}-galeria-{e['id'] or 'base'}")
@@ -113,9 +124,13 @@ def main():
             except Exception:
                 page.wait_for_timeout(3000)
             for e in estilos:
+                if ya_existe(e["id"], "home", res_id):
+                    print("salta home", e["nombre"], res_id, flush=True)
+                    continue
                 carpeta = os.path.join(
                     BASE, "evidencia",
                     f"{marca}-galeria-{e['id'] or 'base'}")
+                os.makedirs(carpeta, exist_ok=True)
                 page.goto(args.base_url + "/web/#/home",
                           wait_until="domcontentloaded", timeout=60000)
                 esperar_render(page, ".homeSectionsContainer, .sectionTitle")
@@ -126,7 +141,17 @@ def main():
                 reg = guardar(page, carpeta, "home", res_id)
                 print("OK home", e["nombre"], res_id, reg["bytes"], flush=True)
                 mf = os.path.join(carpeta, "manifiesto.json")
-                manifiesto = json.load(open(mf, encoding="utf-8"))
+                if os.path.isfile(mf):
+                    manifiesto = json.load(open(mf, encoding="utf-8"))
+                else:
+                    manifiesto = {
+                        "corrida": os.path.basename(carpeta), "fecha": marca,
+                        "jellyfin_version": info.get("Version"),
+                        "servidor": info.get("ServerName"),
+                        "base_url": args.base_url,
+                        "skin": {"id": e["id"], "nombre": e["nombre"],
+                                 "modo": "css-inyectado-navegador" if e["id"] else None},
+                        "autenticado": True, "capturas": [], "ms_corrida": 0}
                 manifiesto["capturas"].append(reg)
                 json.dump(manifiesto, open(mf, "w", encoding="utf-8"),
                           ensure_ascii=False, indent=1)
