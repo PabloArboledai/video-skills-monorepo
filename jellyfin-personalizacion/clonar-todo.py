@@ -27,6 +27,8 @@ import time
 from datetime import datetime
 
 BASE = os.path.dirname(os.path.abspath(__file__))
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 
 
 def correr(cmd, cwd=None, timeout=600):
@@ -104,7 +106,7 @@ def main():
                 "origen": e["repo_github"], "estado": accion,
                 "error": (r.stderr or "")[-300:],
                 "fecha": datetime.now().isoformat(timespec="seconds")}
-            print(f"🔴 {e['id']}: {accion}", flush=True)
+            print(f"ERROR {e['id']}: {accion}", flush=True)
         else:
             commit = correr(["git", "rev-parse", "HEAD"], cwd=destino) \
                 .stdout.strip()
@@ -114,7 +116,7 @@ def main():
                 "bytes": tamano_dir(destino),
                 "fecha": datetime.now().isoformat(timespec="seconds"),
                 "ms": int((time.time() - t0) * 1000)}
-            print(f"🟢 {e['id']}: {accion} {commit[:8]} "
+            print(f"OK {e['id']}: {accion} {commit[:8]} "
                   f"{inventario[e['id']]['bytes']/1e6:.1f} MB", flush=True)
         hechos += 1
         with open(ruta_inv, "w", encoding="utf-8") as f:
