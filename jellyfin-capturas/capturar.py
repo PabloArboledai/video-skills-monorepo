@@ -81,16 +81,33 @@ def token_desde_db(ruta_db):
 
 def autenticar(base_url, ruta_db=None):
     if ruta_db:
+        # La API key no crea sesión web (el cliente redirige a login,
+        # verificado 2026-12-11) y QuickConnect está desactivado (400).
+        # Vía: usuario dedicado "capturas" (oculto del login, admin),
+        # contraseña aleatoria nueva en cada corrida, nunca guardada.
+        # Reversible: borrar el usuario capturas.
+        import secrets as _secrets
         token = token_desde_db(ruta_db)
         if token:
             usuarios = api(base_url, "/Users", token=token)
-            admin = next((u for u in usuarios
-                          if (u.get("Policy") or {}).get("IsAdministrator")),
-                         usuarios[0] if usuarios else None)
-            if admin:
-                info = api(base_url, "/System/Info/Public")
-                return {"token": token, "user_id": admin["Id"],
-                        "server_id": info.get("Id", "")}
+            cap = next((u for u in usuarios if u.get("Name") == "capturas"), None)
+            clave = _secrets.token_urlsafe(24)
+            if cap is None:
+                cap = api(base_url, "/Users/New", token=token,
+                          datos={"Name": "capturas", "Password": clave})
+                politica = dict(cap.get("Policy") or {})
+                politica.update({"IsAdministrator": True, "IsHidden": True,
+                                 "EnableAllFolders": True,
+                                 "EnableContentDeletion": False})
+                api(base_url, f"/Users/{cap['Id']}/Policy", token=token,
+                    datos=politica)
+            else:
+                api(base_url, f"/Users/{cap['Id']}/Password", token=token,
+                    datos={"NewPw": clave, "ResetPassword": False})
+            res = api(base_url, "/Users/AuthenticateByName",
+                      datos={"Username": "capturas", "Pw": clave})
+            return {"token": res["AccessToken"], "user_id": res["User"]["Id"],
+                    "server_id": res.get("ServerId", "")}
     usuario = os.environ.get("JELLYFIN_USER")
     clave = os.environ.get("JELLYFIN_PASSWORD")
     if not usuario or not clave:
