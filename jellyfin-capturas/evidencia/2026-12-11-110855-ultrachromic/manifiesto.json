@@ -1,0 +1,38 @@
+{
+ "corrida": "2026-12-11-110855-ultrachromic",
+ "fecha": "2026-12-11-110855",
+ "jellyfin_version": "12.4.0",
+ "servidor": "CiverPlay",
+ "base_url": "http://127.0.0.1:8096",
+ "skin": {
+  "id": "ultrachromic",
+  "nombre": "Ultrachromic",
+  "modo": "css-inyectado-navegador"
+ },
+ "autenticado": false,
+ "capturas": [
+  {
+   "archivo": "login__desktop-1920.png",
+   "sha256": "0886083103d0beffe6df8181b563d454bd23d8329dca945ce51d5aea20206009",
+   "bytes": 1924091,
+   "ms_captura": 606,
+   "pantalla": "login",
+   "resolucion": "desktop-1920",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 29462
+  },
+  {
+   "archivo": "login__mobile-390.png",
+   "sha256": "8bb8de94a04d6118e61d5a4f0897e15f61b2590a048b658dd08087431ce7f685",
+   "bytes": 2038928,
+   "ms_captura": 897,
+   "pantalla": "login",
+   "resolucion": "mobile-390",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 25128
+  }
+ ],
+ "ms_corrida": 55722
+}

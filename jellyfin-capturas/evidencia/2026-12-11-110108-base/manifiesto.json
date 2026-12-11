@@ -1,0 +1,93 @@
+{
+ "corrida": "2026-12-11-110108-base",
+ "fecha": "2026-12-11-110108",
+ "jellyfin_version": "12.4.0",
+ "servidor": "CiverPlay",
+ "base_url": "http://127.0.0.1:8096",
+ "skin": {
+  "id": null,
+  "nombre": null,
+  "modo": null
+ },
+ "autenticado": false,
+ "capturas": [
+  {
+   "archivo": "login__desktop-1920.png",
+   "sha256": "032eade0d6a9f238b686bcc9a2d62bbe5281e6147964198f7b8cfcc05ff31b27",
+   "bytes": 3230300,
+   "ms_captura": 1556,
+   "pantalla": "login",
+   "resolucion": "desktop-1920",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 62929
+  },
+  {
+   "archivo": "login__desktop-1440.png",
+   "sha256": "7cddbde5b60031afb7246bacf7e18928167af5abb81e1d50a5fdfeb021b38bdc",
+   "bytes": 1899085,
+   "ms_captura": 289,
+   "pantalla": "login",
+   "resolucion": "desktop-1440",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 41957
+  },
+  {
+   "archivo": "login__laptop-1366.png",
+   "sha256": "9213675c1704168a88063fbd10f0e34c17eeaceda46347b1e07c9ed901ede5b7",
+   "bytes": 1492738,
+   "ms_captura": 205,
+   "pantalla": "login",
+   "resolucion": "laptop-1366",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 41904
+  },
+  {
+   "archivo": "login__tablet-820.png",
+   "sha256": "cac9a23b67ef2df09b0af3a7eb872415548ce4ff1d4f5567e4f8a5682eb8c30b",
+   "bytes": 4183802,
+   "ms_captura": 1019,
+   "pantalla": "login",
+   "resolucion": "tablet-820",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 45144
+  },
+  {
+   "archivo": "login__mobile-390.png",
+   "sha256": "ff081c7bfe9b0c945419e467e1f27e165057ef4f87798f6b4e190bee6d754ded",
+   "bytes": 3110233,
+   "ms_captura": 766,
+   "pantalla": "login",
+   "resolucion": "mobile-390",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 42525
+  },
+  {
+   "archivo": "login__mobile-360.png",
+   "sha256": "d4b303f0afe39f1ce6883e596b49627d5a8b9532483a3b416df5485ab0ef6853",
+   "bytes": 1428994,
+   "ms_captura": 302,
+   "pantalla": "login",
+   "resolucion": "mobile-360",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 44088
+  },
+  {
+   "archivo": "login__tv-1920.png",
+   "sha256": "cb106568d2f20c9edc86ca0f2e99b72c06657499733a53b3610301c706b9c97c",
+   "bytes": 2772851,
+   "ms_captura": 409,
+   "pantalla": "login",
+   "resolucion": "tv-1920",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 48384
+  }
+ ],
+ "ms_corrida": 372947
+}

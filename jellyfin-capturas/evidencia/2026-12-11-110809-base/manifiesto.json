@@ -1,0 +1,38 @@
+{
+ "corrida": "2026-12-11-110809-base",
+ "fecha": "2026-12-11-110809",
+ "jellyfin_version": "12.4.0",
+ "servidor": "CiverPlay",
+ "base_url": "http://127.0.0.1:8096",
+ "skin": {
+  "id": null,
+  "nombre": null,
+  "modo": null
+ },
+ "autenticado": false,
+ "capturas": [
+  {
+   "archivo": "login__desktop-1920.png",
+   "sha256": "e3dd92a0f4522edb76e3bb4aeccb432da5236d1172be9b532dc41757f53ef27e",
+   "bytes": 3230049,
+   "ms_captura": 445,
+   "pantalla": "login",
+   "resolucion": "desktop-1920",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 22575
+  },
+  {
+   "archivo": "login__mobile-390.png",
+   "sha256": "ff081c7bfe9b0c945419e467e1f27e165057ef4f87798f6b4e190bee6d754ded",
+   "bytes": 3110233,
+   "ms_captura": 707,
+   "pantalla": "login",
+   "resolucion": "mobile-390",
+   "url_final": "http://127.0.0.1:8096/web/#/login",
+   "estado": "ok",
+   "ms_total": 22720
+  }
+ ],
+ "ms_corrida": 46114
+}
