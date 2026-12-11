@@ -3,31 +3,53 @@ name: jellyfin-intros-netflix
 description: "Intros estilo Netflix antes de películas y series en Jellyfin (prerolls). Úsala para que CiverPlay se sienta como Netflix al darle play."
 ---
 
-# Jellyfin: intros estilo Netflix
+# Jellyfin: intros estilo Netflix (Local Intros)
 
-Fuente: curso Jellyfin (Human Technology), video #36; enlaces del video #35
-(repo de intros de BrianCArnold).
+Fuente: video #36 Human Technology (LH8Fja50jDw, transcripción completa
+2026-12-11) + README del autor leído 2026-12-11.
 
 ## Cuándo usarla
 - Quieres un video de intro (logo, cortinilla) antes de cada película/serie.
 
-## Pasos
-1. Ten listo un video de intro corto (mp4, pocos segundos) en el servidor.
-2. Opción A (prerolls nativos): Panel → Reproducción → "Prerolls" o en la
-   biblioteca: añade la ruta del video de intro como preroll.
-3. Opción B (plugin Intro Skipper / intros): instala el plugin de intros
-   (ver skill jellyfin-plugins) y configúralo con la carpeta de intros.
-4. Prueba: reproduce una película; el intro debe sonar antes del contenido.
+## Qué plugin (y cuál no)
+- ❌ **Plugin oficial de intros:** en el video no funcionó ni
+  compilándolo desde el código (00:40–02:14). No perder tiempo ahí.
+- ✅ **Local Intros** de BrianCArnold (`jellyfin-plugin-intros`), de
+  comunidad, código público. Manifest oficial del autor:
+  `https://raw.githubusercontent.com/BrianCArnold/jellyfin-plugin-intros/master/manifest.json`
+- Intros descargables: https://prerolls.video
+- No confundir con **Intro Skipper** (salta intros de series, no pone
+  prerolls).
+
+## Pasos (video 36)
+1. Intro corta en mp4 en carpeta dedicada del servidor, p. ej.
+   `.../jellyfin/introducciones/intro.mp4`.
+2. Permisos: `sudo chmod 755 intro.mp4` y rx en **todas las carpetas**
+   del camino (04:55–07:50).
+3. Panel → Plugins → Repositorios → **+** nombre "intros" + manifest del
+   autor → Catálogo → Otros → **Local Intros → Instalar** (08:06–09:45).
+4. `sudo systemctl restart jellyfin` (el reinicio del panel puede no
+   aplicar), F5, entrar.
+5. Panel → Plugins → Local Intros: ruta **absoluta** del video
+   (`pwd` + `/intro.mp4`) → **Cargar video** (si no aparece, F5 y
+   reintentar) → **Guardar** (10:20–12:50).
+6. Play en una película: intro y luego la película.
+
+## Antes de instalar en CiverPlay 12.4.0
+- Verificar build **targetAbi 12.x** en el manifest (video de 2024,
+  Jellyfin 10.x). Estado en la base: 🟠 sin probar.
+- Uno a uno, snapshot previo, reversión documentada. Nunca en lote.
+- Ficha completa: `jellyfin-personalizacion/` →
+  `python3 consultar.py ver local-intros-jellyfin-plugin-intros`
+
+## Errores comunes (video 36 13:37)
+- La intro no aparece: permisos rx de archivo **y carpetas**; reiniciar
+  el servidor y verificar que la config quedó guardada.
+- Clientes que no soportan prerolls (algunas apps de TV): limitación
+  del cliente, no del servidor.
 
 ## Verificación
-- Reproduce 2 películas seguidas: el intro aparece en ambas.
-- Si el intro no suena, revisa que el archivo sea mp4/H.264 y que la ruta
-  del preroll sea accesible por el usuario de Jellyfin.
-
-## Errores comunes
-- Intro demasiado largo o pesado: usa un clip de 5–10 s.
-- En clientes que no soportan prerolls (algunas apps de TV), no suena:
-  es limitación del cliente, no del servidor.
+Play en 2 películas seguidas: la intro aparece en ambas.
 
 ## Reversión
-Quita la ruta de prerolls o desinstala el plugin; las películas quedan igual.
+Desinstalar Local Intros → reiniciar. Las películas quedan igual.

@@ -1,13 +1,23 @@
 {
-  "title": "Transform Jellyfin's Appearance with CSS Themes | Complete Tutorial",
-  "channel": "Human Technology",
-  "playlist_position": 37,
-  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
-  "chapters": [],
-  "links": [],
-  "n": 37,
-  "notes": "Pagina de resultados de YouTube confirma titulo, canal Human Technology, 2y ago y 10,778 vistas (primer resultado). browser.search no devolvio ninguna URL youtube.com/watch?v=... para este video, por lo que no se pudo abrir la pagina del video ni extraer descripcion, duracion, capitulos o enlaces. Titulo tambien confirmado en la lista de la playlist (posicion 37).",
-  "published_approx": "2y ago",
-  "status": "sin_url_descripcion_no_disponible",
-  "views": 10778
+ "title": "Transforma la Apariencia de Jellyfin con Temas CSS | Tutorial Completo",
+ "channel": "Human Technology",
+ "playlist_position": 37,
+ "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
+ "chapters": [],
+ "links": [
+  "https://www.reddit.com/r/jellyfin/comments/jp6b1f/jellyflix_best_netflix_themed_css_overrides_for/",
+  "https://github.com/awesome-jellyfin/awesome-jellyfin",
+  "https://awesome-jellyfin.github.io/themes/",
+  "https://ko-fi.com/josesanchezhuman"
+ ],
+ "n": 37,
+ "notes": "Transcripción completa (343 segmentos) y descripción obtenidas vía Lenovo 2026-12-11. Tema Netflix de Reddit + catálogo awesome-jellyfin; add-ons CSS apilables.",
+ "published_approx": "2y ago",
+ "status": "analisis_profundo_2026-12-11",
+ "views": 10794,
+ "id": "L3av2VT_VhY",
+ "url": "https://youtu.be/L3av2VT_VhY",
+ "duration": 888,
+ "duration_string": "14:48",
+ "upload_date": "20240124"
 }

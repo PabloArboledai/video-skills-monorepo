@@ -1,13 +1,24 @@
 {
-  "title": "How to Add Netflix-Style Intros to Your Jellyfin Movies and Series",
-  "channel": "Human Technology",
-  "playlist_position": 36,
-  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
-  "chapters": [],
-  "links": [],
-  "n": 36,
-  "notes": "Pagina de resultados de YouTube confirma titulo, canal Human Technology, 2y ago y 5,141 vistas. browser.search no devolvio ninguna URL youtube.com/watch?v=... para este video, por lo que no se pudo abrir la pagina del video ni extraer descripcion, duracion, capitulos o enlaces. Titulo tambien confirmado en la lista de la playlist PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm (posicion 36).",
-  "published_approx": "2y ago",
-  "status": "sin_url_descripcion_no_disponible",
-  "views": 5141
+ "title": "Añadiendo Intros a tus Películas Y Series en Jellyfin al Estilo Netflix",
+ "channel": "Human Technology",
+ "playlist_position": 36,
+ "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
+ "chapters": [],
+ "links": [
+  "https://github.com/BrianCArnold/jellyfin-plugin-intros",
+  "https://raw.githubusercontent.com/BrianCArnold/jellyfin-plugin-intros/master/manifest.json",
+  "https://prerolls.video",
+  "https://discord.gg/3acPDFyCC6",
+  "https://ko-fi.com/josesanchezhuman"
+ ],
+ "n": 36,
+ "notes": "Transcripción completa (383 segmentos) y descripción obtenidas vía Lenovo 2026-12-11. El plugin oficial de intros no funcionó en el video; el que funciona es Local Intros de BrianCArnold.",
+ "published_approx": "2y ago",
+ "status": "analisis_profundo_2026-12-11",
+ "views": 5149,
+ "id": "LH8Fja50jDw",
+ "url": "https://youtu.be/LH8Fja50jDw",
+ "duration": 973,
+ "duration_string": "16:13",
+ "upload_date": "20240310"
 }

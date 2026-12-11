@@ -1,0 +1,384 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien el día de hoy te
+2|quiero enseñar a Cómo colocar una intro
+5|a todas tus películas o series que
+7|tengas en y elifin para que puedas
+9|colocar una intro similar como lo hace
+12|Netflix Amazon o cualquier otra
+14|plataforma de streaming con esto podemos
+17|crear nuestras propias intros y
+19|colocarlas a nuestro gusto esto lo vamos
+21|a poder hacer gracias a un plugin en el
+24|video anterior te enseñé Qué eran los
+25|plugins dentro de yel lifin Cómo podemos
+28|encontrar plugins y Cómo podemos
+30|instalarlo si no has visto ese video te
+32|recomiendo que vayas a verlo te lo
+33|dejaré en la esquinita de este video o
+35|en la descripción de este video para que
+37|vayas a verlo vamos al punto Cómo poder
+40|colocar una intro en yelin si bien yelin
+43|en su página de plugins nos muestra un
+45|plugin que nos permite colocar intros a
+48|nuestros videos ya sean películas o
+51|series en este caso este plugin lo
+53|encontramos aquí en este repositorio de
+56|jhop el detalle es que este plugin
+58|realmente no funciona funciona o bueno
+60|Hasta el momento a mí no me está
+62|funcionando de hecho ese video ya lo
+64|quería subir desde hace mucho tiempo el
+66|problema es que no está funcionando
+68|realmente como se explica en diferentes
+71|páginas y como lo explica aquí el
+74|repositorio de hecho ya lo tengo aquí
+76|instalado yo me voy aquí a panel de
+79|control complementos y podemos ver que
+81|ya lo tengo aquí activado se llama
+83|intros de hecho el repositorio también
+86|lo tengo aquí importado como podemos ver
+88|aquí este repositorio es el que tenemos
+91|por aquí entonces el detalle es que pues
+93|este complemento Simplemente no funciona
+96|tú Aquí le tienes que colocar una
+98|dirección de donde se encuentra tu
+100|introducción que quieres que se muestre
+102|o el video que quieres que se muestre al
+104|principio de una película o de una serie
+106|Al momento de Reproducir simplemente esa
+108|película pues simplemente no funciona no
+111|me muestra la intro que yo he colocado
+114|eh de tanto buscar y Buscar pues
+116|realmente no encontraba Cómo cómo
+119|hacerlo fun funcionar de hecho seguir
+120|los pasos para compilarlo desde mi este
+124|desde mi servidor lo hice también y
+127|Simplemente no funcionó entonces lo que
+129|hice fue que seguí buscando buscando
+131|algún otro plugin y al final encontré
+133|otro plugin que realmente sí está
+136|funcionando qué se encuentra en ese
+138|repositorio ese repositorio te lo voy a
+140|estar dejando en la descripción de este
+142|video para que vayas y lo cheques y
+146|desde aquí nosotros ya podemos obtener
+148|en este caso esta persona pues ha
+150|desarrollado este plugin el detalle es
+153|que no es un plugin que venga
+154|Oficialmente de yeling porque bueno no
+158|se encuentra en la lista de plugins
+160|oficiales que tiene y elifin el detalle
+162|es que este plugin sí funciona y Bueno
+165|aquí nosotros podemos ver el código
+167|fuente tú puedes venir a checarlo Para
+169|que veas si te conviene o no te conviene
+172|en este caso yo lo he probado y
+174|realmente está funcionando qué tenemos
+176|que hacer primero vamos a buscar el
+178|archivo o video que que nosotros
+180|queremos como intro en este caso yo aquí
+183|ya tengo un video que produje ahorita eh
+186|algo corto que es este de aquí y bueno
+190|simplemente es ahí un este una
+193|computadora que muestra mi logo y y ya
+196|simplemente es un video que encontré ahí
+198|sin copyright claro y unas teclas al
+202|final en este caso tú Aquí tienes que
+204|conseguirte pues una intro ya sea que tú
+206|la crees o busques la de Netflix la de
+209|Amazon o la que tú quieras Una vez que
+211|ya tenemos nuestra intro lo que vamos a
+214|hacer es que la vamos a subir a nuestro
+217|servidor vamos a subir ese video a
+219|nuestro servidor en este caso yo lo hago
+222|a través de next Cloud porque recordemos
+224|que nuestro servidor nosotros instalamos
+227|nextcloud Y a partir de aquí nosotros
+229|podemos subir pues de una manera muy
+231|sencilla nuestros datos a nuestro
+234|servidor yo lo hago de esta manera si no
+236|sabes cómo hacerlo te recomiendo que
+237|veas los videos que tengo en mi mi canal
+240|todos estos videos te los estaré dejando
+241|en la descripción de este video Entonces
+244|yo lo voy a subir a mi disco que tengo
+246|de almacenamiento ya lo tengo aquí
+247|configurado me meto a disco dos yo aquí
+250|tengo mi carpeta que se llama yelin y en
+252|yelin Tengo estas otras carpetas en este
+255|de introducciones aquí es donde yo voy a
+257|estar guardando todas las introducciones
+259|que quiero colocar al principio de cada
+262|película en este caso pues simplemente
+264|va a ser una Entonces yo aquí le doy
+266|introducciones y no tengo ningún archivo
+269|entonces lo que voy a hacer Es que voy a
+271|arrastrar mi introducción la arrastro y
+275|la suelto muy bien Ahí está ahora qué
+278|procede lo que procede es que chequemos
+280|si este archivo que hemos subido que va
+283|a ser nuestra introducción tiene los
+285|permisos adecuados para que el ifin los
+289|pueda analizar y lo pueda colocar al
+292|principio de cada película o serie cómo
+294|hacemos esto Pues bueno yo me voy a
+296|conectar a mi servidor a través de ssh
+299|una vez que ya me conecté a mi servidor
+301|me voy a dirigir a donde se encuentra
+303|este archivo que acabo de subir en este
+306|caso se encuentra en diagonal mnt disco
+309|dos y se encuentra en yelin y en yelin
+313|se encuentra en introducciones Ahí está
+316|doy un ls Ah perdón ls y podemos ver que
+320|ahí está nuestro archivo hay que ver qué
+323|permisos son los que tiene Vamos a
+325|ponerle un LL o un ls - L y ahí está
+329|podemos ver que tiene permisos de
+332|lectura como podemos ver aquí en este
+334|caso si no mal recuerdo a yelin entraría
+338|aquí entre otros grupos entonces y el
+340|ifin tiene permisos de lectura en este
+342|caso no debería de tener problemas pero
+344|por si acaso hay que darle permisos de
+347|ejecución entonces Yo te recomiendo que
+349|aquí le cambiemos los permisos a este
+352|archivo Cómo se los vamos a cambiar pues
+354|se los vamos a cambiar con el comando ch
+356|moc entonces aquí vamos a poner ch moc
+359|espacio sete en ese caso le vamos a
+362|decir con un siete que el usuario
+364|propietario tenga permisos de lectura
+366|escritura y ejecución después vamos a
+369|poner un cinco con este cinco le estamos
+372|diciendo que otros usuarios tengan
+374|permisos de lectura y ejecución y vamos
+377|a colocar otros cinco para que otros
+379|este ya sea otros grupos o otros
+381|usuarios tengan permisos también de
+383|lectura y ejecución sobre este archivo
+386|muy bien Vamos a colocar chm 750 5
+390|espacio y vamos a colocarle que va a ser
+392|sobre el archivo intro M4 damos enter Ah
+397|perdón aquí tenemos que poner un
+399|sudo enter colocamos nuestra contraseña
+403|y listo vamos a presionar un ls - l o un
+407|ll y listo podemos ver que ya tenemos
+410|permisos de lectura y ejecución muy bien
+413|no tenemos de escritura esto quiere
+415|decir que ninguno de otros usuarios no
+418|van a poder pues vaya modificar este
+420|archivo simplemente lo pueden leer y
+422|ejecutar hay que tener en cuenta que
+424|estas carpetas que tenemos Aquí tienen
+427|los permisos adecuados para que y elifin
+429|pueda acceder a ellas en este caso Cómo
+432|saber esto pues simplemente me voy a
+434|regresar a
+437|mnt si yo doy un LL podemos ver que
+441|disco do tiene permisos de lectura y
+445|ejecución si yo me meto a disco dos
+450|podemos ver que este de aquí eh la
+453|carpeta de y elifin también tiene
+454|permisos de lectura y ejecución yo me
+457|meto a y elifin podemos ver que también
+460|la de introducciones Tiene los mismos
+463|permisos hay que tener en cuenta estos
+465|permisos para que y elifin pueda
+467|funcionar correctamente una vez que
+470|nuestro archivo ya se encuentra en
+472|nuestra carpeta de y elifin o donde
+475|nosotros lo queramos colocar con los
+476|permisos adecuados que son de lectura y
+479|y ejecución nos vamos a venir a nuestro
+481|yelin vamos a ir a la parte de acá de
+484|panel de control y aquí nos vamos a
+486|deslizar hacia complementos en
+488|complementos Pues bueno yo tengo este de
+490|intro que no funciona lo voy a
+492|desinstalar para no tener problemas con
+494|el nuevo complemento lo voy a
+496|desinstalar tú obviamente no vas a hacer
+499|eso porque no lo deberías de tener tú
+500|vas a venir a complementos y te debe
+502|salir tal cual con tus complementos que
+504|tienes instalados Entonces ahora nos
+506|vamos a repositorios en este caso Yo
+508|aquí tengo este repositorio de este
+510|plugin que no funcionó Entonces lo voy a
+513|eliminar y ahora aquí en repositorio le
+515|vamos a dar en más quién más vamos a
+517|colocarle un nombre a este repositorio
+520|yo le voy a poner intro o intros ahí
+524|está ahora vamos a colocar la URL del
+527|repositorio donde se encuentra nuestro
+530|plugin en este caso este plugin pues
+532|este link te lo voy a estar dejando en
+533|la descripción de este video vamos a
+535|venir aquí a entrar a esta página te vas
+537|a deslizar hacia abajo y vas a copiar
+539|copar este link que tenemos aquí le vas
+541|a dar clic aquí al cuadrito que tienes
+543|aquí copia o lo seleccionas y das
+546|control c pero con dar clic aquí se
+548|copia y vamos a venir otra vez aquí a
+550|nuestro yelin y pegamos ese repositorio
+553|y le vamos a dar en guardar Ahí está Le
+555|damos en Okay y listo Ahora nos
+558|regresamos a catálago y aquí en catálago
+561|vamos a buscar nuestro plugin vamos a
+563|deslizar hacia la parte de abajo hasta
+566|hasta abajo podemos ver que aquí dice
+568|otros en nosotros aparece el nombre de
+570|este plugin que se llama local intros le
+573|damos clic aquí nos aparece información
+575|del desarrollador historial de versiones
+577|muy bien entonces simplemente le vamos a
+579|dar en instalar le damos en Okay y hecho
+584|ahora vamos a reiniciar nuestro servidor
+586|para que surjan los cambios en este caso
+589|ya te había comentado en el video
+590|anterior que podemos reiniciar nuestro
+593|servidor desde panel de control y
+595|reiniciar Pero esto regularmente a mí no
+598|me funciona y yo lo hago desde la
+600|consola entonces aquí en la consola voy
+602|a poner sudo System ctl espacio
+608|restart espacio y
+611|elifin elifin doy enter y listo Aquí
+615|vamos a dar un f5 vamos a esperar a que
+618|se reinicie listo Ahí está me voy a
+620|conectar a mi servidor listo ahora vamos
+623|a venir nuevamente aquí a menú nos vamos
+625|a panel de control y aquí en panel de
+628|control vamos a complementos aquí en
+630|complementos vamos a ir a lo que dice
+633|local intros podemos ver que pues ya
+635|está activado aquí dice estado activado
+637|y ya aparece Entonces vamos aquí donde
+639|dice local intros aquí es donde nosotros
+642|vamos a configurar nuestra intro que
+644|hemos subido desde next Clow que es esta
+647|que tenemos aquí entonces lo que nos
+649|dice aquí primero es que coloquemos la
+652|dirección de dónde se encuentra este
+654|video en este caso este video pues ya
+656|dijimos se encontraba en la carpeta de
+658|intr producciones cómo vamos a colocar
+660|esta dirección pues aquí aquí en nuestra
+662|consola nos vamos a ir a donde tenemos
+665|este video o esta intro en este caso
+667|pues ya estoy ubicado aquí yo lo tengo
+669|en mnt disco 2 y el ifin introducciones
+672|que es donde lo subimos aquí en next cl
+675|podemos ver aquí entonces estando dentro
+677|de esta dirección doy ls podemos ver que
+680|aquí está intro mp4 yo le voy a dar
+684|pwd para que me muestre toda la ruta
+687|absoluta del fichero muy bien doy enter
+691|y ahí está podemos ver que me da toda la
+693|ruta absoluta De dónde se encuentra este
+696|fichero lo que voy a hacer Es que voy a
+697|seleccionar todo esto voy a dar un
+700|control c y lo voy a pegar aquí donde me
+702|pide esta ruta le doy control v y aquí
+706|lo que voy a hacer es que le voy a poner
+707|al final una diagonal y el nombre de
+711|este fichero que se llama intro mp4 que
+714|es el que hemos subido aquí entonces
+716|aquí le pongo intro punto
+720|mp4 Ahí está y le voy a dar donde dice
+724|cargar video entonces aquí le doy click
+727|y nos vamos a deslizar hacia la parte de
+729|abajo y podemos ver que no aparece nada
+731|entonces lo que voy a hacer Es que voy a
+734|seleccionar todo esto control c voy a
+736|dar un f5 Ahí está debe salir de esta
+740|manera y voy a volver a pegar la URL Ahí
+744|está Le voy a dar otra vez en cargar
+746|video y te debe de aparecer así de esta
+749|manera aquí abajo al momento que le des
+751|en cargar video te debe aparecer esto de
+754|aquí muy bien Ahora una vez que ya te
+756|aparezca de esta manera si no te aparece
+758|así como anteriormente no me aparecía
+759|simplemente refresca la página con f5 y
+762|vuelve a intentarlo una vez que ya me
+764|aparece acá abajo esto le doy en guardar
+767|y listo aquí dice que ya se guardó eh la
+770|configuración entonces voy a regresar
+772|aquí al inicio y vamos a ver si
+774|realmente Esto está funcionando le voy a
+777|dar en Play
+779|y ahí está podemos ver que realmente
+781|está funcionando ahora vamos a esperar a
+784|que
+786|termine creo que no está
+798|grabando No s si se escucha muy
+804|recio pero bueno termin y
+809|debe de iniciar la película okay Ahí
+812|está muy bien inició correctamente la
+815|película podemos ver que está
+817|funcionando correctamente ahora si al
+819|momento de que tú vienes aquí y le das
+823|Play y Simplemente no carga tu intro o
+826|sea directamente se va a la película y
+829|ya hiciste esta configuración acá en tu
+831|panel de control en complementos y aquí
+835|en local intros hiciste esta
+837|configuración y ya te apce aquí eso y ya
+839|guardase los cambios eh si ya hiciste
+841|todo esto y no te sigue apareciendo esa
+844|introducción se va directamente a la
+845|película te recomiendo que cheques
+847|primero los permisos recuerda deben de
+850|estar los permisos de lectura y de
+852|ejecución para que el ifin pueda acceder
+855|a él en este caso estos permisos deben
+857|de estar aplicados a tu archivo que va a
+860|funcionar como una intro y también deben
+863|de estar aplicados a las carpetas que
+865|tenemos acá pero eso ya lo hemos visto
+867|en los videos anteriores y también ya te
+869|lo expliqué anteriormente Cómo deben de
+871|estar los permisos muy bien si todo esto
+873|está correcto si los permisos están bien
+875|y aún así no te sigue apareciendo la
+878|intro esta de aquí y se salta
+881|directamente a la película Yo te
+883|recomiendo que lo que hagas es que
+885|vengas aquí otra vez a tu servidor y
+887|simplemente reinicies nuevamente el
+890|servidor para que esa configuración que
+892|hiciste de tu intro se eh complemente
+895|bien en los cambios o sea Al momento de
+897|reiniciar tu servidor se va van a
+898|actualizar los cambios y se van a
+900|implementar bien entonces Yo te
+902|recomiendo que vengas aquí coloques sudo
+904|System ctl restarte y lifin damos enter
+908|nuevamente y aquí actualizamos esperamos
+911|un poco a que esto cargue y lo que te
+914|recomiendo Es que vengas otra vez aquí a
+915|tu panel de control vengas a
+917|complementos a local intros y cheque si
+920|esto aparece así si aparece de esta
+922|manera así como aparece aquí quiere
+924|decir que pues ya se implementaron los
+926|cambios te vienes aquí a tu inicio le ha
+928|en Play y debería estar apareciendo tu
+931|intro Esta es una manera de colocar
+933|introducciones a tus películas o series
+936|que tienes en yel lifin de una manera
+938|muy muy sencilla con este plugin como te
+940|dije si aún no has visto el video de los
+942|plugins te lo estaré dejando en la
+944|descripción de este video para que vayas
+946|a verlo y pues nada espero que ese video
+948|te haya servido si realmente te ha
+950|gustado Pues no te olvides de dejar tu
+952|like y si no estás suscrito suscríbete
+954|que estaré subiendo mucho más contenido
+956|Mi nombre es José Sánchez o human y nos
+958|vemos en el próximo
+961|[Música]
+971|video

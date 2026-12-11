@@ -1,0 +1,343 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien el día de hoy te
+2|quiero enseñar a Cómo mejorar la
+5|apariencia de yel ifin esto lo vamos a
+7|hacer de una manera sencilla y sin
+9|complicarnos tanto claro vamos a
+11|utilizar recursos que otras personas ya
+13|han creado y de esta manera vamos a
+15|obtener una apariencia muy muy buena
+17|entonces pues empecemos primero no
+19|olvidemos que tenemos que iniciar
+21|nuestro servidor en este caso yo ya lo
+24|tengo encendido una vez que tú enciendes
+26|el servidor pues y elifin inicia el
+29|servicio automáticamente en caso de que
+31|hayas encendido tu servidor y no haya
+33|iniciado el servicio de yelin lo único
+36|que vas a hacer es presionar Windows r
+39|abrir el cmd o en caso de que estés en
+42|Linux abrir tu consola y Simplemente nos
+44|vamos a conectar por ssh a nuestro
+47|servidor simplemente tenemos que colocar
+50|ssh espacio el nombre del usuario @ la
+54|dirección IP de nuestro servidor en mi
+57|caso estoy utilizando esta damos enter
+59|con colocamos la contraseña por ahí ya
+62|estamos conectados ahora para poder
+64|iniciar el servicio de yelin simplemente
+66|tenemos que poner studo System ctl
+70|espacio y vamos a poner aquí Start
+73|espacio y yelin yelin de esta manera
+77|damos enter ponemos nuestra contraseña y
+80|listo con esto ya estamos iniciando el
+83|servicio de yelin entonces aquí
+85|simplemente vamos a venir a nuestro
+87|navegador y vamos a poner la dirección
+90|IP 2. 8096 damos enter y listo con esto
+95|ya tenemos iniciado nuestro servicio de
+98|yellin una vez que ya tenemos iniciado
+100|nuestro servicio de yellin vamos a
+102|acceder con nuestra cuenta de
+104|administrador simplemente colocamos el
+107|nombre de usuario y la contraseña y
+108|damos Iniciar sesión listo como podemos
+111|ver yo ya tengo una película que es la
+113|que he estado mostrando para hacer las
+116|pruebas para poder cambiar la apariencia
+118|de yel ifin lo que yo yo hice fue que
+121|estuve buscando temas que ya estuvieran
+123|hechos por otros usuarios muy bien
+126|simplemente lo que vamos a hacer es que
+127|vamos a importar estos temas vamos a
+130|mandar a traer estos temas desde
+132|internet muy bien De esta manera
+134|nosotros no tenemos que batallar por
+136|estar modificando o creando nuevos
+138|estilos muy bien porque lo que se
+140|utiliza son estilos css para evitarnos
+143|estar tocando código css pues podemos
+146|importar código que hayan hecho otras
+149|personas el primero que te quiero
+151|mostrar Es uno que a mí me agradó mucho
+153|que es puedes hacer que yelly fin se
+155|parezca mucho a Netflix lo primero que
+158|voy a hacer es que te voy a enseñar la
+160|página de Netflix en este caso es esta
+162|de Aquí le voy a dar en Iniciar sesión
+165|Ahí está podemos ver cómo es y van a ver
+168|que realmente este tema que yo encontré
+171|es totalmente similar vamos a ver que
+173|realmente le da ese pequeño toque y hace
+176|sentir como si estuviéramos realmente en
+178|Netflix Entonces cómo le vamos a hacer
+180|para que podamos importar nuestro estilo
+183|css muy fácil vamos a yelin Y tenemos
+187|nuestra pantalla principal del
+189|administrador y nos vamos a ir al menú
+191|que está en la esquina superior
+193|izquierda le damos clic y podemos ver
+196|que tenemos varias opciones nos vamos
+198|donde dice administración le damos en
+200|panel de control y aquí en panel de
+204|control nos vamos a ir a la opción que
+206|dice general esto puede ir variando
+208|dependiendo la versión que tengas de Y
+210|elifin en este caso eh yo he trabajado
+213|con unas cuantas versiones de y elifin y
+215|siempre viene por lo regular así
+218|recordemos menú superior izquierdo panel
+221|de control y de ahí nos vamos a la
+223|opción de General en general nos vamos a
+226|deslizar hasta la parte inferior y hay
+229|una opción que dice código css
+232|personalizado muy bien entonces aquí lo
+235|que vamos a hacer ahora es que vamos a
+236|venir a la página estas páginas se las
+239|voy a hacer de dejando en la descripción
+241|de este video entonces simplemente vas a
+244|venir a la página vas a seleccionar este
+247|pequeño fragmento que tenemos aquí de
+249|código le damos en copiar o clic derecho
+252|copiar o control c y nos vamos otra vez
+255|a yelin en yelin en esta parte donde
+258|dice código css personalizado le vamos a
+261|dar clic y lo vamos a pegar damos en
+264|guardar y listo aquí ya nos aparece una
+267|confirmación de que se guardaron las
+268|configuraciones podemos ver que todo se
+270|ve igual simplemente para que cambie
+273|tenemos que refrescar la página Así que
+275|simplemente vamos a presionar
+278|f5 y listo podemos ver que cambia todo
+281|cambia el tipo de texto los botones los
+284|colores y todo muy bien nos vamos a ir a
+287|nuestra página principal que es Aquí
+290|dándole a Home y listo podemos ver que
+293|cambió todo tipo de letra y todo esto De
+296|hecho aquí nos da una descripción de lo
+298|que se ha mejorado y bueno como podemos
+300|ver Esto es lo que nos da estas
+303|funciones página del título similar a
+305|Netflix este pues el acento de color
+308|rojo inicio de sesión y todo esto muy
+311|bien fondos borrosos y todo esto
+314|Entonces vamos a ver si realmente cambia
+317|Vamos a darle en Reproducir
+319|película y bueno así es como se ve
+322|podemos ver que sí mejor un poco se ve
+324|similar a Netflix Entonces vamos a darle
+327|en
+328|Play
+330|y podemos ver que todo cambia así que
+333|así aparece todo el tema como si fuera
+336|de Netflix muy bien Vamos a regresarnos
+339|y lo que voy a hacer ahora es que voy a
+342|cerrar sesión para ver cómo sale voy a
+346|dar aquí cerrar sesión y ahí está
+349|podemos ver que realmente le da esa
+351|apariencia a Netflix como podemos ver
+353|aquí
+355|miren obviamente no va a ser totalmente
+357|igual pero da esa similitud y pues se ve
+361|muy padre Entonces vamos a Iniciar
+363|sesión nuevamente y ahí está podemos ver
+366|que todo cambia correctamente ahora sé
+370|que este es un tema pues similar a
+372|Netflix y está muy padre pero
+374|probablemente no queramos este tema
+376|Entonces yo estuve buscando a través de
+379|Google estuve buscando y encontré un
+381|repositorio en jihu donde aparecen
+384|varios temas que probablemente nos pueda
+386|gustar alguno Y bueno ya sabemos cómo
+388|importar estos temas simplemente vamos
+391|aquí panel de control general y hasta
+394|abajo podemos importar este tema ahora
+397|este repositorio también te lo voy a
+399|estar dejando en la descripción de este
+401|video tú vienes accedes y aquí puedes
+404|encontrar muchas cosas referentes a
+406|yelin podemos ver que tenemos los
+408|complementos o plugins Y aquí están
+410|algunos que podemos Descargar o instalar
+413|directamente y Simplemente hay que leer
+416|para qué sirve como puedes ver por aquí
+418|había uno que que por ejemplo este que
+420|dice que te agrega este canciones
+422|temáticas a las películas utilizando
+425|este servidor muy bien entonces aquí
+428|podemos ver varias cosas entre ellas las
+430|que nos importa en este video son los
+432|temas Entonces vamos a dar clic aquí
+434|porque aquí dice que se movieron le
+436|damos yo le voy a dar clic derecho abrir
+438|una nueva pestaña y listo aquí están
+441|todos los temas bueno en este caso no
+443|son muchos pero creo que los que están
+446|son muy buenos miren estos de aquí
+448|entonces entonces yo voy a hacer la
+450|prueba con el primero le damos aquí
+452|donde dice obtener a el tema Por ejemplo
+454|yo voy a instalar este de aquí que tiene
+456|esta apariencia le doy click y aquí está
+459|y Bueno aquí nos dice cómo lo podemos
+461|importar en este caso aquí nos da Pues
+463|el css simplemente Vamos a darle clic
+466|aquí al botón de copiar o lo
+468|seleccionamos y control c o clic derecho
+471|copiar lo copiamos Y en este caso si ya
+473|no queremos este tema tipo Netflix
+476|simplemente venimos aquí donde pegamos
+478|el el el código lo seleccionamos y lo
+482|eliminamos y pegamos el nuevo código
+485|damos control v y damos en guardar ahí
+489|está se guardaron damos
+490|f5 y listo podemos ver que ya cambió la
+493|apariencia y podemos ver que se cambian
+495|todos los iconos el tipo de texto y todo
+498|vamos a Home y aquí está podemos ver que
+501|cambia todo ya no es similar a Netflix
+504|vamos a reproducir Bueno vamos a abrir
+506|la película podemos ver que se ve de
+507|esta manera se ve un poco más simple y
+510|vamos a reproducir la
+514|película y bueno podemos ver que igual
+516|cambia toda la apariencia de la
+518|reproducción ahora lo que podemos leer
+521|aquí pues es que se ve un poco más
+522|simple por ejemplo aquí dice para
+524|habilitar los logotipos tenemos que
+526|agregar también este css Entonces lo voy
+529|a seleccionar y lo voy a copiar y para
+531|agregar más Fuentes css Simplemente nos
+535|vamos a regresar
+536|a nos vamos a regresar
+540|aquí a donde dice panel de control
+543|general y hasta abajo aquí tenemos este
+547|css Pero podemos importar más css
+551|entonces Aquí voy a dar un enter y voy a
+553|pegar la nueva línea de código que he
+555|copiado que es esta de aquí que esto nos
+557|permite habilitar los logotipos muy bien
+560|damos clic derecho copiar control V Ahí
+563|está entonces podemos tener más líneas
+566|de css aquí importadas muy bien entonces
+569|simplemente damos en guardar regresamos
+572|a Home películas y damos click y damos
+576|f5 y listo podemos ver que ya nos
+579|muestra el logotipo de la película ahora
+582|nosotros podemos seguir leyendo en este
+584|repositorio y por ejemplo aquí está más
+587|cosas que mejoran el rendimiento por
+589|ejemplo eliminar el efecto de de vidrio
+592|y otras cositas que podemos eliminar por
+594|ejemplo aquí dice pósters más compactos
+598|en este caso estos arían de esta manera
+600|vamos a ponerlo por ejemplo voy a
+602|copiarlo y si me regreso a Home podemos
+605|ver que los pósters se ven de esta
+607|manera se ven un poco más grandes
+609|entonces si yo me regreso y pego este
+612|nuevo estilo
+613|css doy aquí en general y aquí doy otro
+617|enter y pego este que me permite hacer
+620|que los pósters sean más compactos más
+623|pequeños le doy en guardar y regreso doy
+628|f5 podemos ver cómo se ven como se veían
+630|anteriormente doy f5 y ahí está ahora se
+634|ven un poco más pequeños muy bien se ven
+637|de esta manera ahora si yo me regreso
+641|aquí podemos ver que hay más
+642|configuraciones por ejemplo aquí
+644|recuperar la sección horizontal de mis
+647|medios podemos cambiar estos estos
+650|detallitos por ejemplo supongamos que yo
+653|quiero este de aquí entonces copio este
+656|me voy aquí panel fíjense fíjense Cómo
+660|se ve Ahora se ve de esta manera que no
+662|se ve mal pero si lo queremos de esta
+664|manera copiamos esta línea de código eh
+667|vamos a donde mismo general aquí damos
+670|enter y lo pegamos guardamos f5 y ahora
+675|cambió el estilo podemos ver que cambia
+677|todo todas las fuentes el texto y todo
+679|eso muy bien Ahora lo que también
+681|podemos mejorar es que por ejemplo aquí
+683|en la película Ah creo que se va a
+685|reproducir Sí aquí por ejemplo no se ve
+687|la imagen de fondo como se logra ver Ah
+691|por aquí así como se ve aquí entonces
+694|para hacer eso por aquí estaba
+696|eh A ver vamos a ver hasta acá abajo
+699|aquí aquí podemos ver que también nos
+701|proporcionan algunas soluciones a
+703|algunos problemas comunes por ejemplo
+705|aquí dice Ah los logotipos no son
+708|visibles Bueno ya se veía Ah fondo no
+710|visible podemos ver que aquí el fondo No
+713|se ve no se ve nada entonces dice que
+716|para el fondo no visible vayamos a
+718|configuración pantalla Y habilitemos esa
+720|opción Entonces nos vamos aquí
+724|Ah configuración pantalla y en la parte
+727|de aquí abajo aquí está dicen imágenes
+730|de fondo está desactivada la activamos y
+733|vamos a darle las acá abajo en
+736|guardar listo regresamos entramos a la
+739|película y podemos ver que ya se empieza
+741|a ver el fondo en la pantalla damos aquí
+744|a la película y ahí está podemos ver que
+746|ya se ve y se ve un poquito mucho mejor
+748|se ve logotipo se ve el fondo se ve esto
+751|podemos ver que las aquí los los pósters
+755|se ven más compactos más pequeños me
+757|gusta como se ve de hecho y Bueno aquí
+760|podemos Buscar más configuraciones ahora
+762|si no nos gusta este tema Pues acá
+764|tenemos más
+766|temas que aquí están miren Tenemos uno
+770|dos tres cuat eh Son cuatro nada más
+774|Pero bueno creo que son suficientes y
+776|realmente el que a mí me agradó mucho
+778|fue fue entre este y también el que me
+781|gustó fue el de tipo Netflix muy bien
+783|entonces cómo hacemos ahora si queremos
+786|regresar por ejemplo al tema de Netflix
+788|pues fácil
+790|seleccionamos copiamos y nos vamos a
+793|panel de control general y simplemente
+797|vamos a eliminar todas estas líneas de
+799|código las vamos a eliminar y pegamos el
+802|nuevo muy bien el de Netflix damos en
+804|guardar f5 y ahí está tenemos nuevamente
+809|nuestro tema de Netflix muy bien Ahí
+812|está entonces como podemos ver de esta
+814|manera podemos tener muchos temas muy
+817|diversos de una manera muy sencilla
+820|obteniendo temas que han desarrollado
+823|otras personas entonces hay que darle
+825|las gracias a estas personas que han
+826|desarrollado pues estos temas este fue
+829|hace 3 años F esta persona de aquí y
+832|este repositorio me parece que por aquí
+834|debe decir los que contribuyen aquí
+836|están los colaboradores podemos obtener
+839|estos temas de esta manera muy fácil y
+841|podemos simplemente irlos importando
+844|Pues nada un video corto donde te enseño
+846|cómo importar código css y una disculpa
+849|si se escucha un poco de eco pero en el
+851|cuarto donde estoy que me acabo de
+852|cambiar por todo lo que pasó Me tuve que
+854|cambiar de cuarto y se escucha mucho eco
+856|todavía y una disculpa por eso y pues
+858|bueno de esta manera ya tenemos nuestro
+860|tema similar a Netflix Pues nada espero
+863|que este video te haya gustado Y si te
+864|gustó pues deja tu like que eso me anima
+867|a continuar subiendo mucho más videos Mi
+869|nombre es José Sánchez o human y nos
+872|vemos en el próximo
+875|[Música]
+886|video
