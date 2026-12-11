@@ -12,7 +12,7 @@ import time
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(BASE, "..", "jellyfin-capturas"))
-from capturar import autenticar, esperar_render, enmascarar  # noqa: E402
+from capturar import api, autenticar, esperar_render, enmascarar  # noqa: E402
 
 RES = [("desktop-1920", 1920, 1080, 1, False, None),
        ("mobile-390", 390, 844, 3, True, None),
@@ -58,13 +58,18 @@ def main():
             except Exception:
                 page.wait_for_timeout(3000)
             esperar_render(page, ".homeSectionsContainer .card")
-            # clic en una tarjeta de película real
-            tarjeta = page.locator(
-                ".homeSectionsContainer .card .cardImageContainer").nth(8)
-            tarjeta.click()
+            # película real por API y ruta de detalle con serverId
+            items = api(args.base_url,
+                        f"/Users/{sesion['user_id']}/Items?IncludeItemTypes=Movie"
+                        "&Recursive=true&Limit=1&SortBy=DateCreated&SortOrder=Descending",
+                        token=sesion["token"])
+            item = items["Items"][0]
+            info = api(args.base_url, "/System/Info/Public")
+            page.goto(args.base_url +
+                      f"/web/#/details?id={item['Id']}&serverId={info['Id']}",
+                      wait_until="domcontentloaded", timeout=60000)
+            esperar_render(page, ".mainDetailButtons .btnPlay, .btnPlay")
             page.wait_for_timeout(2500)
-            esperar_render(page, ".detailPageContent, .mainDetailButtons, .itemName")
-            page.wait_for_timeout(2000)
             for variante, estilo in [("antes", None), ("despues", css)]:
                 t0 = time.time()
                 if estilo:
