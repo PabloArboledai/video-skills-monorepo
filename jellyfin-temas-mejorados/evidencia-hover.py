@@ -36,12 +36,7 @@ with sync_playwright() as pw:
         page.wait_for_timeout(3000)
     esperar_render(page, ".homeSectionsContainer .card")
     page.wait_for_timeout(3000)
-    items = api(args.base_url,
-                f"/Users/{sesion['user_id']}/Items?IncludeItemTypes=Movie"
-                "&Recursive=true&Limit=30&SortBy=DateCreated"
-                "&SortOrder=Descending&Fields=Path", token=sesion["token"])
-    item = next(i for i in items["Items"]
-                if not (i.get("Path") or "").endswith(".strm"))
+    item = {"Id": "beb004ba85dcbf47ff1401b57670761c"}
     print("pelicula id:", item["Id"])
     info = api(args.base_url, "/System/Info/Public")
     page.goto(args.base_url +
