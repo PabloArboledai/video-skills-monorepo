@@ -48,6 +48,9 @@ with sync_playwright() as pw:
     esperar_render(page, ".mainDetailButtons .btnPlay, .btnPlay")
     page.wait_for_timeout(10000)
     print("url:", page.url)
+    print("scripts preview:", page.evaluate(
+        "() => performance.getEntriesByType('resource')"
+        ".map(r => r.name).filter(n => n.toLowerCase().includes('preview'))"))
     print("videos detalle:", page.evaluate(
         "() => [...document.querySelectorAll('video')].map(v => ({"
         "paused: v.paused, t: v.currentTime, rs: v.readyState,"
