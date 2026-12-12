@@ -105,7 +105,7 @@ def stats_frame(url_hls, token, segundo, ruta_jpg):
     cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
     p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url_hls,
                     "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4",
-                    "-y", ruta_jpg], timeout=150)
+                    "-y", ruta_jpg], timeout=75)
     if p.returncode != 0 or not os.path.exists(ruta_jpg):
         return {"ok": False, "ms": ms, "error": (p.stderr or "")[-400:]}
     p2, _ = ffmpeg(["-i", ruta_jpg, "-vf", "scale=160:90,format=gray",
@@ -129,7 +129,7 @@ def audio_stats(url_hls, token, segundo):
     cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
     p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url_hls,
                     "-t", "8", "-vn", "-af", "volumedetect", "-f", "null", "-"],
-                   timeout=150)
+                   timeout=75)
     m_media = re.search(r"mean_volume:\s*(-?[\d.]+) dB", p.stderr or "")
     m_max = re.search(r"max_volume:\s*(-?[\d.]+) dB", p.stderr or "")
     if not m_media:
@@ -292,7 +292,7 @@ class Probador:
             return r
         # esperar video + avance
         estado = None
-        for _ in range(30):
+        for _ in range(15):
             page.wait_for_timeout(1000)
             estado = page.evaluate("""() => { const v = document.querySelector('video');
               if (!v) return null;
@@ -433,7 +433,7 @@ class Probador:
                                    "MediaSourceId": msid,
                                    "AudioStreamIndex": audio["Index"] if audio else None,
                                    "SubtitleStreamIndex": sub_idx,
-                                   "MaxStreamingBitrate": 20_000_000}, timeout=120)
+                                   "MaxStreamingBitrate": 20_000_000}, timeout=30)
             r["ms_playbackinfo"] = ms_pb
             r["playbackinfo_fuentes"] = len(pb.get("MediaSources") or [])
         except Exception as e:
