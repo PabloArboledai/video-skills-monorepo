@@ -32,6 +32,8 @@ def main():
     ap.add_argument("--salida", required=True)
     ap.add_argument("--limite", type=int, default=0, help="0 = todas")
     ap.add_argument("--pagina", type=int, default=200)
+    ap.add_argument("--desde", type=int, default=-1,
+                    help="-1 = desde el conteo ya registrado")
     args = ap.parse_args()
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -62,7 +64,7 @@ def main():
         print(f"filtro {nombre}={filtros[nombre]} ms={ms}", flush=True)
 
     total = filtros.get("total") or 0
-    desde = 0
+    desde = len(hechos) if args.desde < 0 else args.desde
     nuevas = 0
     t0 = time.time()
     with open(ruta, "a", encoding="utf-8") as salida:
