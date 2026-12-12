@@ -45,6 +45,16 @@ with sync_playwright() as pw:
     esperar_render(page, ".mainDetailButtons .btnPlay, .btnPlay")
     page.wait_for_timeout(10000)
     print("url:", page.url)
+    import urllib.request as _u
+    _req = _u.Request(args.base_url + "/media-preview/preferences",
+                      headers={"Authorization": "MediaBrowser Client=\"x\", "
+                               "Device=\"x\", DeviceId=\"x\", Version=\"1.0\", "
+                               f"Token=\"{sesion['token']}\""})
+    try:
+        print("preferences:", _u.urlopen(_req, timeout=20).read()
+              .decode()[:800])
+    except Exception as e:
+        print("preferences error:", e)
     print("scripts preview:", page.evaluate(
         "() => performance.getEntriesByType('resource')"
         ".map(r => r.name).filter(n => n.toLowerCase().includes('preview'))"))
