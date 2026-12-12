@@ -33,12 +33,19 @@ def ram_libre_gb():
     ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(ms))
     return round(ms.ullAvailPhys / 1e9, 2)
 
-def clasificar(path, protocolo):
+def clasificar(path, protocolo, biblioteca=None):
+    # Taxonomía viva 12:55 MST: local=F:\Peliculas (59), Drive=cloud_movies*
+    # (en Drive + cuentas), Nube=cloud_todas (en la Nube) + Catálogo .strm.
+    lib = (biblioteca or "").lower()
     p = (path or "").replace("/", "\\").lower()
-    if "cloud_" in p or "\\media\\cloud" in p:
-        return "Drive"
-    if p.endswith(".strm") or (protocolo or "").lower() == "http" or p.startswith("http"):
+    if "en la nube" in lib or "catálogo" in lib or "catalogo" in lib:
         return "Nube"
+    if "cloud_movies" in p or "en drive" in lib:
+        return "Drive"
+    if "cloud_todas" in p or p.endswith(".strm") or (protocolo or "").lower() == "http":
+        return "Nube"
+    if "cloud_" in p:
+        return "Drive"
     return "local"
 
 def ruta_corta(path):
@@ -83,7 +90,7 @@ def main():
     if args.solo_inventario:
         # muestra de rutas por biblioteca de películas
         for lib in libs:
-            if lib["tipo"] not in ("movies", None) or not lib["id"]:
+            if lib["tipo"] != "movies" or not lib["id"]:
                 continue
             try:
                 q = urllib.parse.quote("Path,MediaSources,MediaStreams,ParentId", safe=",")
@@ -93,7 +100,7 @@ def main():
                 print(f"LIB {lib['nombre']} total={res.get('TotalRecordCount')} ms={ms}", flush=True)
                 for i in res.get("Items") or []:
                     fu = (i.get("MediaSources") or [{}])[0]
-                    print("  ", clasificar(i.get("Path"), fu.get("Protocol")),
+                    print("  ", clasificar(i.get("Path"), fu.get("Protocol"), lib["nombre"]),
                           "|", ruta_corta(i.get("Path")), "| proto=", fu.get("Protocol"),
                           "|", i.get("Name"), i.get("ProductionYear"), flush=True)
             except Exception as e:
@@ -121,7 +128,7 @@ def main():
     pool = {"Drive": [], "Nube": [], "local": []}
     vistos = set()
     for lib in libs:
-        if lib["tipo"] not in ("movies", None) or not lib["id"]:
+        if lib["tipo"] != "movies" or not lib["id"]:
             continue
         for intento in range(3):
             try:
@@ -134,10 +141,12 @@ def main():
                 for i in res.get("Items") or []:
                     if i["Id"] in vistos or i["Id"] in excluir or i["Id"] in hechos:
                         continue
+                    if (i.get("Path") or "").lower().startswith(r"d:\civer_media\data"):
+                        continue  # colecciones BoxSet, no película reproducible
                     vistos.add(i["Id"])
                     pistas = i.get("MediaStreams") or []
                     i["_lib"] = lib["nombre"]
-                    i["_fuente"] = clasificar(i.get("Path"), None)
+                    i["_fuente"] = clasificar(i.get("Path"), None, lib["nombre"])
                     i["_audios"] = sum(1 for p in pistas if p.get("Type") == "Audio")
                     i["_subs"] = sum(1 for p in pistas if p.get("Type") == "Subtitle")
                     i["_portada"] = bool((i.get("ImageTags") or {}).get("Primary"))
@@ -174,7 +183,7 @@ def main():
 
     with open(ruta_res, "a", encoding="utf-8") as salida:
         for n, item in enumerate(orden, 1):
-            while ram_libre_gb() < 0.8:
+            while ram_libre_gb() < 0.65:
                 print(f"RAM baja {ram_libre_gb()}GB, pausa 60s {ahora()}", flush=True)
                 time.sleep(60)
             r = probar(base, key, item, args.salida)
@@ -217,7 +226,7 @@ def probar(base, key, item0, salida):
         r["veredicto"] = "🔴 sin fuente reproducible"; r["errores"].append("MediaSources vacío")
         r["ms_total"] = int((time.time() - t0) * 1000); return r
     fuente = fuentes[0]; msid = fuente["Id"]
-    r["fuente"] = clasificar(item.get("Path") or item0.get("Path"), fuente.get("Protocol"))
+    r["fuente"] = clasificar(item.get("Path") or item0.get("Path"), fuente.get("Protocol"), r["biblioteca"])
     r["protocolo"] = fuente.get("Protocol"); r["contenedor"] = fuente.get("Container")
     r["ruta_corta"] = ruta_corta(item.get("Path") or item0.get("Path"))
     pistas = fuente.get("MediaStreams") or item.get("MediaStreams") or []
