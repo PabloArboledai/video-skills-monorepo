@@ -176,7 +176,9 @@ def info_pista(p):
 
 
 class Probador:
-    def __init__(self, base, ruta_db, salida):
+    def __init__(self, base, ruta_db, salida, sin_ui=False, via="hls"):
+        self.sin_ui = sin_ui
+        self.via = via
         self.base = base
         self.salida = salida
         self.dir_capturas = os.path.join(salida, "capturas")
@@ -353,12 +355,61 @@ class Probador:
         page.wait_for_timeout(800)
         r["menu_subtitulos"] = page.evaluate(
             "() => [...document.querySelectorAll('.actionSheetItem, .dialog .listItem')].map(e => e.textContent.trim()).slice(0, 12)")
+        # activar primera pista de subtítulos (no Apagar/Off) y capturar visible
+        r["subtitulos_ui_on"] = page.evaluate("""() => {
+          const items = [...document.querySelectorAll('.actionSheetItem, .dialog .listItem')];
+          const it = items.find(e => !/apagar|off|ninguno/i.test(e.textContent));
+          if (!it) return false; it.click(); return it.textContent.trim(); }""")
+        page.wait_for_timeout(2500)
+        r["subtitulo_visible_texto"] = page.evaluate(
+            "() => { const s = document.querySelector('.videoSubtitles, .subtitleContainer');"
+            " return s ? s.textContent.trim().slice(0, 200) : null; }")
+        try:
+            ruta_sub = os.path.join(self.dir_capturas, prefijo + "__subtitulos-on.jpg")
+            page.mouse.move(640, 360)
+            page.screenshot(path=ruta_sub, type="jpeg", quality=70)
+            r["captura_subtitulos_on"] = guardar_captura_meta(ruta_sub)
+        except Exception as e:
+            r["errores"].append(f"captura subtitulos-on: {e}")
+        # desactivar
+        clic_sel(".btnSubtitles")
+        page.wait_for_timeout(800)
+        r["subtitulos_ui_off"] = page.evaluate("""() => {
+          const items = [...document.querySelectorAll('.actionSheetItem, .dialog .listItem')];
+          const it = items.find(e => /apagar|off|ninguno/i.test(e.textContent));
+          if (!it) return false; it.click(); return it.textContent.trim(); }""")
+        page.wait_for_timeout(1200)
+        try:
+            ruta_sub_off = os.path.join(self.dir_capturas, prefijo + "__subtitulos-off.jpg")
+            page.screenshot(path=ruta_sub_off, type="jpeg", quality=70)
+            r["captura_subtitulos_off"] = guardar_captura_meta(ruta_sub_off)
+        except Exception as e:
+            r["errores"].append(f"captura subtitulos-off: {e}")
         page.keyboard.press("Escape")
         page.wait_for_timeout(400)
         b["audio_boton"] = clic_sel(".btnAudio")
         page.wait_for_timeout(800)
         r["menu_audio"] = page.evaluate(
             "() => [...document.querySelectorAll('.actionSheetItem, .dialog .listItem')].map(e => e.textContent.trim()).slice(0, 12)")
+        # cambiar a otra pista de audio si hay ≥2 y capturar menú/estado
+        if len(r.get("menu_audio") or []) >= 2:
+            r["audio_ui_cambio"] = page.evaluate("""() => {
+              const items = [...document.querySelectorAll('.actionSheetItem, .dialog .listItem')];
+              const sel = items.findIndex(e => e.classList.contains('selected')
+                || e.querySelector('.check, .material-icons'));
+              const destino = items[(sel + 1) % items.length] || items[1];
+              if (!destino) return false; destino.click();
+              return destino.textContent.trim(); }""")
+            page.wait_for_timeout(2500)
+            r["video_tras_cambio_audio"] = video_js(
+                "({t: v.currentTime, paused: v.paused, ready: v.readyState})")
+            try:
+                ruta_aud = os.path.join(self.dir_capturas, prefijo + "__audio-cambio.jpg")
+                page.mouse.move(640, 360)
+                page.screenshot(path=ruta_aud, type="jpeg", quality=70)
+                r["captura_audio_cambio"] = guardar_captura_meta(ruta_aud)
+            except Exception as e:
+                r["errores"].append(f"captura audio-cambio: {e}")
         page.keyboard.press("Escape")
         page.wait_for_timeout(400)
         b["pantalla_completa"] = clic_sel(".btnFullscreen")
@@ -395,6 +446,19 @@ class Probador:
         r = {"id": item_id, "titulo": nombre, "ano": item.get("ProductionYear"),
              "tipo": item.get("Type"), "fecha": ahora(),
              "ms_detalle_api": ms_detalle_api, "errores": []}
+        # portada real por API (evidencia honesta: póster, no captura UI)
+        try:
+            img, ms_img, _ = api(
+                self.base,
+                f"/Items/{item_id}/Images/Primary?maxWidth=640&quality=80",
+                token=self.token, crudo=True, timeout=30)
+            ruta_poster = os.path.join(self.dir_capturas, prefijo + "__portada.jpg")
+            with open(ruta_poster, "wb") as f:
+                f.write(img)
+            r["captura_portada_api"] = guardar_captura_meta(ruta_poster)
+            r["ms_portada_api"] = ms_img
+        except Exception as e:
+            r["errores"].append(sanear(f"portada API: {e}"))
         fuentes = item.get("MediaSources") or []
         if not fuentes:
             r["veredicto"] = "🔴 sin fuente reproducible"
@@ -440,6 +504,14 @@ class Probador:
             r["errores"].append(sanear(f"PlaybackInfo: {e}"))
         # frames reales + avance
         t0 = time.time()
+        if self.via in ("ambas", "directo"):
+            url_directa0 = (f"{self.base}/Videos/{item_id}/stream"
+                            f"?MediaSourceId={msid}&Static=true")
+            fd0 = stats_frame(url_directa0, self.token, seg,
+                              os.path.join(self.dir_capturas, prefijo + "__frame-directo.jpg"))
+            raw_d = fd0.pop("_raw", None)
+            r["frame_directo"] = fd0
+            r["audio_directo"] = audio_stats(url_directa0, self.token, seg) if audios else {"ok": False, "error": "sin pista de audio"}
         f1 = stats_frame(hls, self.token, 2,
                          os.path.join(self.dir_capturas, prefijo + "__frame.jpg"))
         r["ms_primer_frame"] = int((time.time() - t0) * 1000)
@@ -518,15 +590,29 @@ class Probador:
         except Exception as e:
             r["favorito_api"] = {"ok": False, "error": str(e)}
         # UI
+        if self.sin_ui:
+            r["ui"] = {"no_probada": "modo --sin-ui (RAM Lenovo <1,5 GB); "
+                       "detalle/botones/subtítulos visibles pendientes de UI"}
+            r["veredicto_ui"] = "🟠 UI no probada (sin-ui)"
         try:
-            r["ui"] = self.probar_ui(item, prefijo)
+            if not self.sin_ui:
+                r["ui"] = self.probar_ui(item, prefijo)
         except Exception as e:
             r["errores"].append(sanear(f"UI: {e}"))
             r["ui"] = {"error": str(e)}
         # veredicto
-        reproduce = bool(f1.get("ok") and not f1.get("negra")
-                         and r["audio"].get("ok") and not r["audio"].get("silencio"))
+        reproduce_hls = bool(f1.get("ok") and not f1.get("negra")
+                             and r["audio"].get("ok") and not r["audio"].get("silencio"))
+        fd = r.get("frame_directo") or {}
+        ad = r.get("audio_directo") or {}
+        reproduce_directo = bool(fd.get("ok") and not fd.get("negra")
+                                 and ad.get("ok") and not ad.get("silencio"))
+        r["reproduce_hls"] = reproduce_hls
+        r["reproduce_directo"] = reproduce_directo if self.via in ("ambas", "directo") else None
+        reproduce = reproduce_hls or reproduce_directo
         r["reproduce"] = reproduce
+        r["via_que_reproduce"] = ("hls" if reproduce_hls else
+                                  "directo" if reproduce_directo else None)
         if reproduce and not r.get("hallazgo"):
             r["veredicto"] = "🟢 reproduce"
         elif reproduce:
@@ -561,6 +647,14 @@ def main():
     ap.add_argument("--cantidad", type=int, default=10)
     ap.add_argument("--incluir-avengers", action="store_true")
     ap.add_argument("--item-id", default=None)
+    ap.add_argument("--ids", default=None, help="ids separados por coma")
+    ap.add_argument("--sin-ui", action="store_true",
+                    help="sin navegador (RAM baja): API+frame+audio+VTT")
+    ap.add_argument("--via", choices=["hls", "directo", "ambas"], default="hls")
+    ap.add_argument("--clasificar", type=int, default=0,
+                    help="escanear N películas por metadatos buscando "
+                         "subtítulos/multi-audio y .strm vs local")
+    ap.add_argument("--forzar-lock", action="store_true")
     args = ap.parse_args()
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -616,10 +710,76 @@ def main():
         print(f"COLA OK {desde} películas -> {ruta_cola}")
         return
 
-    probador = Probador(base, args.db, args.salida)
+    if args.clasificar:
+        # Solo API key, sin autenticar usuario capturas (no rota su clave).
+        candidatos, con_subs, multi_audio, exts = [], 0, 0, {}
+        escaneadas = 0
+        desde = 0
+        t0 = time.time()
+        while escaneadas < args.clasificar:
+            limite = min(100, args.clasificar - escaneadas)
+            res, ms, _ = api(
+                base, "/Items?IncludeItemTypes=Movie&Recursive=true"
+                f"&StartIndex={desde}&Limit={limite}&SortBy=SortName"
+                "&Fields=Path,MediaStreams&EnableImages=false"
+                "&EnableUserData=false", token=key, timeout=90)
+            items = res.get("Items") or []
+            if not items:
+                break
+            for i in items:
+                pistas = i.get("MediaStreams") or []
+                audios = [p for p in pistas if p.get("Type") == "Audio"]
+                subs = [p for p in pistas if p.get("Type") == "Subtitle"]
+                ext = os.path.splitext(i.get("Path") or "")[1].lower() or "(sin ext)"
+                exts[ext] = exts.get(ext, 0) + 1
+                if subs:
+                    con_subs += 1
+                if len(audios) >= 2:
+                    multi_audio += 1
+                if subs or len(audios) >= 2:
+                    candidatos.append({
+                        "id": i["Id"], "titulo": i.get("Name"),
+                        "ano": i.get("ProductionYear"), "ext": ext,
+                        "audios": [info_pista(p) for p in audios],
+                        "subtitulos": [info_pista(p) for p in subs]})
+            escaneadas += len(items)
+            desde += len(items)
+            print(f"clasificar {escaneadas}/{args.clasificar} "
+                  f"candidatos={len(candidatos)} pagina_ms={ms}")
+            if len([c for c in candidatos
+                    if c["subtitulos"] and len(c["audios"]) >= 2]) >= 10:
+                break
+        clasif = {"fecha": ahora(), "escaneadas": escaneadas,
+                  "con_subtitulos": con_subs, "multi_audio": multi_audio,
+                  "extensiones": exts, "ms_total": int((time.time() - t0) * 1000),
+                  "candidatos": candidatos[:50]}
+        with open(os.path.join(args.salida, "clasificacion.json"), "w",
+                  encoding="utf-8") as f:
+            json.dump(clasif, f, ensure_ascii=False, indent=1)
+        print(json.dumps({k: clasif[k] for k in
+                          ("escaneadas", "con_subtitulos", "multi_audio",
+                           "extensiones", "ms_total")}, ensure_ascii=False))
+        for c in candidatos[:15]:
+            print("CANDIDATO", c["id"][:8], c["titulo"], c["ano"], c["ext"],
+                  "audios=", len(c["audios"]), "subs=", len(c["subtitulos"]))
+        return
+
+    # Lock único: dos probadores rotan la clave capturas y se invalidan.
+    ruta_lock = os.path.join(args.salida, "probador.lock")
+    if os.path.exists(ruta_lock) and not args.forzar_lock:
+        raise SystemExit("LOCK presente (otro probador?): " + ruta_lock +
+                         " — verificar proceso antes de --forzar-lock")
+    with open(ruta_lock, "w", encoding="utf-8") as f:
+        f.write(json.dumps({"pid": os.getpid(), "fecha": ahora(),
+                            "sin_ui": args.sin_ui, "via": args.via}))
+    probador = Probador(base, args.db, args.salida,
+                        sin_ui=args.sin_ui, via=args.via)
     try:
-        probador.abrir_navegador()
-        if args.item_id:
+        if not args.sin_ui:
+            probador.abrir_navegador()
+        if args.ids:
+            ids = [x.strip() for x in args.ids.split(",") if x.strip()]
+        elif args.item_id:
             ids = [args.item_id]
         else:
             cola = leer_jsonl(os.path.join(args.salida, "cola.jsonl"))
@@ -667,6 +827,10 @@ def main():
                   f"total={r.get('ms_total')}ms errores={r.get('errores')}")
     finally:
         probador.cerrar()
+        try:
+            os.remove(ruta_lock)
+        except OSError:
+            pass
     print("FIN", ahora())
 
 
