@@ -15,6 +15,15 @@ for nombre in z.namelist():
             out.write(src.read())
         print("extraido", destino, os.path.getsize(destino))
 
+bat = r"D:\Jellyfin\iniciar-jellyfin.bat"
+s = open(bat).read()
+if "Jellyfin\\ffmpeg" not in s:
+    s = s.replace("@echo off",
+                  "@echo off\nset PATH=D:\\Jellyfin\\ffmpeg;%PATH%", 1)
+    open(bat, "w").write(s)
+    print("bat actualizado con PATH ffmpeg")
+print(open(bat).read()[:200])
+
 db = sqlite3.connect(r"D:\civer_media\data\data\jellyfin.db")
 token = db.execute("select AccessToken from ApiKeys limit 1").fetchone()[0]
 cab = {"Authorization": f'MediaBrowser Token="{token}"',
