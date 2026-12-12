@@ -27,7 +27,10 @@ cfg["EncoderAppPath"] = os.path.join(DEST, "ffmpeg.exe")
 req = urllib.request.Request("http://127.0.0.1:8096/System/Configuration/encoding",
                              data=json.dumps(cfg).encode(), headers=cab,
                              method="POST")
-print("POST encoding:", urllib.request.urlopen(req, timeout=30).status)
+try:
+    print("POST encoding:", urllib.request.urlopen(req, timeout=30).status)
+except urllib.error.HTTPError as e:
+    print("POST encoding error:", e.code, e.read().decode()[:500])
 req = urllib.request.Request("http://127.0.0.1:8096/System/Configuration/encoding",
                              headers=cab)
 cfg2 = json.loads(urllib.request.urlopen(req, timeout=30).read())
