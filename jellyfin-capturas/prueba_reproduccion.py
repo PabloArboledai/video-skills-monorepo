@@ -127,8 +127,9 @@ def audio_stats(url_hls, token, segundo):
             "silencio": float(m_media.group(1)) <= -60}
 
 
-def url_hls(base, item_id, msid, audio_idx, sub_idx):
+def url_hls(base, item_id, msid, audio_idx, sub_idx, start_s=0):
     q = urllib.parse.urlencode({
+        "StartTimeTicks": int(start_s * 10_000_000),
         "MediaSourceId": msid, "AudioStreamIndex": audio_idx,
         "SubtitleStreamIndex": sub_idx if sub_idx is not None else -1,
         "VideoCodec": "h264", "AudioCodec": "aac",
@@ -236,6 +237,15 @@ class Probador:
             pass
         page.wait_for_timeout(1200)
         r["ms_abrir_detalle"] = int((time.time() - t0) * 1000)
+        r["overlay_perfiles"] = page.evaluate(
+            "() => document.body.innerText.includes('Quién está viendo')")
+        if r["overlay_perfiles"]:
+            ruta_ov = os.path.join(self.dir_capturas, prefijo + "__overlay-perfiles.jpg")
+            page.screenshot(path=ruta_ov, type="jpeg", quality=70)
+            r["captura_overlay"] = guardar_captura_meta(ruta_ov)
+            page.evaluate("""() => { const b = [...document.querySelectorAll('button')]
+              .find(e => e.textContent.includes('Continuar')); if (b) b.click(); }""")
+            page.wait_for_timeout(1500)
         ruta = os.path.join(self.dir_capturas, prefijo + "__detalle.jpg")
         page.screenshot(path=ruta, type="jpeg", quality=70)
         r["captura_detalle"] = guardar_captura_meta(ruta)
@@ -385,8 +395,9 @@ class Probador:
         r["duracion_s"] = round(dur_s)
         seg = int(min(max(dur_s * 0.1, 30), 300)) if dur_s else 60
         sub_idx = subs[0]["Index"] if subs else None
-        hls = url_hls(self.base, item_id, msid,
-                      audio["Index"] if audio else 1, sub_idx)
+        audio_idx = audio["Index"] if audio else 1
+        hls = url_hls(self.base, item_id, msid, audio_idx, sub_idx, start_s=seg)
+        hls2 = url_hls(self.base, item_id, msid, audio_idx, sub_idx, start_s=seg + 20)
         # PlaybackInfo (arranque medido por API)
         try:
             pb, ms_pb, _ = api(self.base, f"/Items/{item_id}/PlaybackInfo",
@@ -395,21 +406,21 @@ class Probador:
                                    "MediaSourceId": msid,
                                    "AudioStreamIndex": audio["Index"] if audio else None,
                                    "SubtitleStreamIndex": sub_idx,
-                                   "MaxStreamingBitrate": 20_000_000})
+                                   "MaxStreamingBitrate": 20_000_000}, timeout=120)
             r["ms_playbackinfo"] = ms_pb
             r["playbackinfo_fuentes"] = len(pb.get("MediaSources") or [])
         except Exception as e:
             r["errores"].append(f"PlaybackInfo: {e}")
         # frames reales + avance
         t0 = time.time()
-        f1 = stats_frame(hls, self.token, seg,
+        f1 = stats_frame(hls, self.token, 2,
                          os.path.join(self.dir_capturas, prefijo + "__frame.jpg"))
         r["ms_primer_frame"] = int((time.time() - t0) * 1000)
         raw1 = f1.pop("_raw", None)
         r["frame"] = f1
         if f1.get("ok") and f1.get("negra"):
             for seg_alt in (int(dur_s*0.35) if dur_s else 600, int(dur_s*0.6) if dur_s else 1200):
-                fa = stats_frame(hls, self.token, seg_alt,
+                fa = stats_frame(url_hls(self.base, item_id, msid, audio_idx, sub_idx, start_s=seg_alt), self.token, 2,
                                  os.path.join(self.dir_capturas, prefijo + f"__frame-{seg_alt}.jpg"))
                 fa.pop("_raw", None)
                 r.setdefault("frames_reintento", []).append({"segundo": seg_alt, **{k: v for k, v in fa.items() if k != "captura"}})
@@ -417,21 +428,21 @@ class Probador:
                     r["frame"] = fa
                     f1 = fa
                     break
-        f2 = stats_frame(hls, self.token, seg + 20,
+        f2 = stats_frame(hls2, self.token, 2,
                          os.path.join(self.dir_capturas, prefijo + "__frame2.jpg"))
         raw2 = f2.pop("_raw", None)
         r["frame2"] = {k: v for k, v in f2.items() if k != "captura"}
         if raw1 and raw2 and len(raw1) == len(raw2):
             r["avance_diff_media"] = round(
                 sum(abs(a - b) for a, b in zip(raw1, raw2)) / len(raw1), 2)
-        r["audio"] = audio_stats(hls, self.token, seg) if audio else {"ok": False, "error": "sin pista de audio"}
+        r["audio"] = audio_stats(hls, self.token, 2) if audios else {"ok": False, "error": "sin pista de audio en MediaStreams"}
         # cambio de idioma: otra pista por HLS y verificar audio presente
         otras = [p for p in audios if audio and p["Index"] != audio["Index"]]
         if otras:
             alt = otras[0]
-            hls_alt = url_hls(self.base, item_id, msid, alt["Index"], sub_idx)
+            hls_alt = url_hls(self.base, item_id, msid, alt["Index"], sub_idx, start_s=seg)
             r["cambio_idioma"] = {"a_pista": info_pista(alt),
-                                  "audio_tras_cambio": audio_stats(hls_alt, self.token, seg)}
+                                  "audio_tras_cambio": audio_stats(hls_alt, self.token, 2)}
         else:
             r["cambio_idioma"] = {"no_aplica": "una sola pista de audio"}
         # subtítulos: VTT real con cues
