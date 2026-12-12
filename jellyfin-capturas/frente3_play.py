@@ -122,6 +122,10 @@ def main():
             try: hechos.add(json.loads(linea)["id"])
             except Exception: pass
     print(f"excluidos={len(excluir)} hechos_frente3={len(hechos)}", flush=True)
+    # uid para detalle con MediaSources (API key sola no los trae); solo lectura
+    usuarios, _, _ = api(base, "/Users", token=key, timeout=30)
+    uid = usuarios[0]["Id"] if usuarios else None
+    print(f"uid_detalle={'ok' if uid else 'sin-usuarios'}", flush=True)
 
     # Pool aleatorio amplio por biblioteca de películas, clasificado por ruta
     rng = random.Random(args.semilla)
@@ -186,7 +190,7 @@ def main():
             while ram_libre_gb() < 0.65:
                 print(f"RAM baja {ram_libre_gb()}GB, pausa 60s {ahora()}", flush=True)
                 time.sleep(60)
-            r = probar(base, key, item, args.salida)
+            r = probar(base, key, item, args.salida, uid)
             r["n"] = n; r["ram_libre_gb"] = ram_libre_gb()
             salida.write(json.dumps(r, ensure_ascii=False) + "\n"); salida.flush()
             print(f"[{n}/{len(orden)}] {r['fuente']} {r['veredicto']} {r['titulo']} ({r.get('ano')}) "
@@ -196,14 +200,15 @@ def main():
             time.sleep(args.pausa)
     print("FIN FRENTE3", ahora(), flush=True)
 
-def probar(base, key, item0, salida):
+def probar(base, key, item0, salida, uid=None):
     t0 = time.time()
     item_id = item0["Id"]
     r = {"id": item_id, "titulo": item0.get("Name"), "ano": item0.get("ProductionYear"),
          "biblioteca": item0.get("_lib"), "fuente": item0.get("_fuente"),
          "ruta_corta": ruta_corta(item0.get("Path")), "fecha": ahora(), "errores": []}
     try:
-        item, ms_det, _ = api(base, f"/Items/{item_id}?Fields=MediaStreams,MediaSources,Path,Overview",
+        ruta_det = (f"/Users/{uid}/Items/{item_id}" if uid else f"/Items/{item_id}")
+        item, ms_det, _ = api(base, ruta_det + "?Fields=MediaStreams,MediaSources,Path,Overview",
                               token=key, timeout=30)
         r["ms_detalle_api"] = ms_det
         r["titulo"] = item.get("Name") or r["titulo"]
