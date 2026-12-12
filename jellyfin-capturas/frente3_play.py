@@ -169,8 +169,9 @@ def main():
     for fte in ("Drive", "Nube", "local"):
         items = pool[fte][:]
         rng.shuffle(items)
-        con = [i for i in items if i["_audios"]]
-        sin = [i for i in items if not i["_audios"]]
+        con = sorted([i for i in items if i["_audios"] or i["_portada"]],
+                     key=lambda i: -(i["_audios"] * 2 + i["_portada"]))
+        sin = [i for i in items if not i["_audios"] and not i["_portada"]]
         n_con = min(len(con), (args.por_fuente * 2 + 2) // 3)
         elegidos = con[:n_con] + sin[:args.por_fuente - n_con]
         if len(elegidos) < args.por_fuente:
@@ -249,7 +250,7 @@ def probar(base, key, item0, salida, uid=None):
     try:
         pb, ms_pb, _ = api(base, f"/Items/{item_id}/PlaybackInfo", token=key,
                            datos={"MediaSourceId": msid, "MaxStreamingBitrate": 20_000_000},
-                           timeout=20)
+                           timeout=8)
         r["ms_playbackinfo"] = ms_pb
         r["playbackinfo_fuentes"] = len(pb.get("MediaSources") or [])
     except Exception as e:
