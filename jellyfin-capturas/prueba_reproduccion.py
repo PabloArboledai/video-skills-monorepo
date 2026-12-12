@@ -81,10 +81,22 @@ def guardar_captura_meta(ruta):
             "sha256": hashlib.sha256(datos).hexdigest(), "bytes": len(datos)}
 
 
+def sanear(texto):
+    return re.sub(r'Token="[^"]*"', 'Token="<redacted>"', str(texto))
+
+
 def ffmpeg(args, timeout=120):
     t0 = time.time()
-    p = subprocess.run([FFMPEG, "-hide_banner", "-loglevel", "info"] + args,
-                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
+    try:
+        p = subprocess.run([FFMPEG, "-hide_banner", "-loglevel", "info"] + args,
+                           capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=timeout)
+    except subprocess.TimeoutExpired:
+        class P:  # timeout = fallo registrado, nunca tumba la película
+            returncode = -1
+            stdout = ""
+            stderr = f"ffmpeg timeout {timeout}s"
+        p = P()
     return p, int((time.time() - t0) * 1000)
 
 
@@ -425,7 +437,7 @@ class Probador:
             r["ms_playbackinfo"] = ms_pb
             r["playbackinfo_fuentes"] = len(pb.get("MediaSources") or [])
         except Exception as e:
-            r["errores"].append(f"PlaybackInfo: {e}")
+            r["errores"].append(sanear(f"PlaybackInfo: {e}"))
         # frames reales + avance
         t0 = time.time()
         f1 = stats_frame(hls, self.token, 2,
@@ -509,7 +521,7 @@ class Probador:
         try:
             r["ui"] = self.probar_ui(item, prefijo)
         except Exception as e:
-            r["errores"].append(f"UI: {e}")
+            r["errores"].append(sanear(f"UI: {e}"))
             r["ui"] = {"error": str(e)}
         # veredicto
         reproduce = bool(f1.get("ok") and not f1.get("negra")
@@ -638,12 +650,12 @@ def main():
                         r = probador.probar(item_id)
                     except Exception as e2:
                         r = {"id": item_id, "fecha": ahora(), "veredicto": "🔴 error de prueba",
-                             "reproduce": False, "errores": [str(e2)]}
+                             "reproduce": False, "errores": [sanear(e2)]}
                     agregar_jsonl(os.path.join(args.salida, "resultados.jsonl"), r)
                     print(f"[{n}/{len(ids)}] {r.get('veredicto')} {r.get('titulo')}")
                     continue
                 r = {"id": item_id, "fecha": ahora(), "veredicto": "🔴 error de prueba",
-                     "reproduce": False, "errores": [str(e)]}
+                     "reproduce": False, "errores": [sanear(e)]}
             agregar_jsonl(os.path.join(args.salida, "resultados.jsonl"), r)
             if not r.get("reproduce"):
                 agregar_jsonl(os.path.join(args.salida, "cola-reparacion.jsonl"), {
