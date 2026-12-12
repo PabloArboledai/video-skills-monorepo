@@ -18,9 +18,44 @@ Salida en D:\\civerplay-evidencia-frente3\\ (nunca C:, nunca temporales).
 """
 import argparse, ctypes, json, os, random, sys, time, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from prueba_reproduccion import (api, key_desde_db, ahora, stats_frame,
-                                 audio_stats, elegir_audio, info_pista,
+from prueba_reproduccion import (api, key_desde_db, ahora, ffmpeg,
+                                 elegir_audio, info_pista,
                                  slug, sanear, guardar_captura_meta)
+import subprocess as _sp
+from prueba_reproduccion import FFMPEG
+
+def stats_frame(url, token, segundo, ruta_jpg, timeout=15):
+    cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
+    p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url,
+                    "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4",
+                    "-y", ruta_jpg], timeout=timeout)
+    if p.returncode != 0 or not os.path.exists(ruta_jpg):
+        return {"ok": False, "ms": ms, "error": (p.stderr or "")[-400:]}
+    pb = _sp.run([FFMPEG, "-hide_banner", "-loglevel", "error", "-i", ruta_jpg,
+                  "-vf", "scale=160:90,format=gray", "-f", "rawvideo", "-"],
+                 capture_output=True, timeout=15)
+    raw = pb.stdout
+    if not raw:
+        return {"ok": False, "ms": ms, "error": "frame sin píxeles"}
+    media = sum(raw) / len(raw)
+    var = sum((b - media) ** 2 for b in raw) / len(raw)
+    return {"ok": True, "ms": ms, "luminancia_media": round(media, 2),
+            "desviacion": round(var ** 0.5, 2), "negra": media <= 8,
+            "captura": guardar_captura_meta(ruta_jpg), "_raw": raw}
+
+def audio_stats(url, token, segundo, timeout=12):
+    import re as _re
+    cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
+    p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url,
+                    "-t", "8", "-vn", "-af", "volumedetect", "-f", "null", "-"],
+                   timeout=timeout)
+    m = _re.search(r"mean_volume:\s*(-?[\d.]+) dB", p.stderr or "")
+    mx = _re.search(r"max_volume:\s*(-?[\d.]+) dB", p.stderr or "")
+    if not m:
+        return {"ok": False, "ms": ms, "error": (p.stderr or "")[-400:]}
+    return {"ok": True, "ms": ms, "mean_volume_db": float(m.group(1)),
+            "max_volume_db": float(mx.group(1)) if mx else None,
+            "silencio": float(m.group(1)) <= -60}
 
 def ram_libre_gb():
     class MS(ctypes.Structure):
@@ -127,6 +162,42 @@ def main():
     uid = usuarios[0]["Id"] if usuarios else None
     print(f"uid_detalle={'ok' if uid else 'sin-usuarios'}", flush=True)
 
+    ruta_sel = os.path.join(args.salida, "seleccion.json")
+    orden = None
+    if os.path.exists(ruta_sel):
+        guardada = json.load(open(ruta_sel, encoding="utf-8"))
+        orden = [i for i in guardada if i["Id"] not in hechos and i["Id"] not in excluir]
+        print(f"seleccion cache: {len(guardada)} total, quedan {len(orden)}", flush=True)
+        if not orden:
+            orden = None
+    if orden is not None:
+        pass
+    else:
+        orden = _seleccionar(base, key, libs, excluir, hechos, args)
+        with open(ruta_sel, "w", encoding="utf-8") as f:
+            json.dump(orden, f, ensure_ascii=False)
+    _correr(base, key, orden, args)
+    print("FIN FRENTE3", ahora(), flush=True)
+
+def _correr(base, key, orden, args):
+    ruta_res = os.path.join(args.salida, "resultados-frente3.jsonl")
+    usuarios, _, _ = api(base, "/Users", token=key, timeout=30)
+    uid = usuarios[0]["Id"] if usuarios else None
+    with open(ruta_res, "a", encoding="utf-8") as salida:
+        for n, item in enumerate(orden, 1):
+            while ram_libre_gb() < 0.5:
+                print(f"RAM baja {ram_libre_gb()}GB, pausa 30s {ahora()}", flush=True)
+                time.sleep(30)
+            r = probar(base, key, item, args.salida, uid)
+            r["n"] = n; r["ram_libre_gb"] = ram_libre_gb()
+            salida.write(json.dumps(r, ensure_ascii=False) + "\n"); salida.flush()
+            print(f"[{n}/{len(orden)}] {r['fuente']} {r['veredicto']} {r['titulo']} ({r.get('ano')}) "
+                  f"luma={(r.get('frame') or {}).get('luminancia_media')} "
+                  f"audio_db={(r.get('audio') or {}).get('mean_volume_db')} "
+                  f"arranque_ms={r.get('ms_arranque')} RAM={r['ram_libre_gb']}GB", flush=True)
+            time.sleep(args.pausa)
+
+def _seleccionar(base, key, libs, excluir, hechos, args):
     # Pool aleatorio amplio por biblioteca de películas, clasificado por ruta
     rng = random.Random(args.semilla)
     pool = {"Drive": [], "Nube": [], "local": []}
@@ -186,20 +257,7 @@ def main():
         for f in ("local", "Drive", "Nube"):
             if por[f]: orden.append(por[f].pop(0))
 
-    with open(ruta_res, "a", encoding="utf-8") as salida:
-        for n, item in enumerate(orden, 1):
-            while ram_libre_gb() < 0.65:
-                print(f"RAM baja {ram_libre_gb()}GB, pausa 60s {ahora()}", flush=True)
-                time.sleep(60)
-            r = probar(base, key, item, args.salida, uid)
-            r["n"] = n; r["ram_libre_gb"] = ram_libre_gb()
-            salida.write(json.dumps(r, ensure_ascii=False) + "\n"); salida.flush()
-            print(f"[{n}/{len(orden)}] {r['fuente']} {r['veredicto']} {r['titulo']} ({r.get('ano')}) "
-                  f"luma={(r.get('frame') or {}).get('luminancia_media')} "
-                  f"audio_db={(r.get('audio') or {}).get('mean_volume_db')} "
-                  f"arranque_ms={r.get('ms_arranque')} RAM={r['ram_libre_gb']}GB", flush=True)
-            time.sleep(args.pausa)
-    print("FIN FRENTE3", ahora(), flush=True)
+    return orden
 
 def probar(base, key, item0, salida, uid=None):
     t0 = time.time()
