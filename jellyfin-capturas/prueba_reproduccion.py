@@ -393,7 +393,7 @@ class Probador:
             r["hallazgo"] = "default del servidor no es la pista elegida (latino/español)"
         dur_s = (item.get("RunTimeTicks") or 0) / 10_000_000
         r["duracion_s"] = round(dur_s)
-        seg = int(min(max(dur_s * 0.1, 30), 300)) if dur_s else 60
+        seg = int(min(max(dur_s * 0.1, 30), 180)) if dur_s else 60
         sub_idx = subs[0]["Index"] if subs else None
         audio_idx = audio["Index"] if audio else 1
         hls = url_hls(self.base, item_id, msid, audio_idx, sub_idx, start_s=seg)
@@ -416,6 +416,16 @@ class Probador:
         f1 = stats_frame(hls, self.token, 2,
                          os.path.join(self.dir_capturas, prefijo + "__frame.jpg"))
         r["ms_primer_frame"] = int((time.time() - t0) * 1000)
+        if not f1.get("ok"):
+            url_directa = (f"{self.base}/Videos/{item_id}/stream"
+                           f"?MediaSourceId={msid}&Static=true")
+            fd = stats_frame(url_directa, self.token, seg,
+                             os.path.join(self.dir_capturas, prefijo + "__frame-directo.jpg"))
+            fd.pop("_raw", None)
+            r["frame_fallback_directo"] = {k: v for k, v in fd.items() if k != "captura"}
+            if fd.get("ok"):
+                fd["via"] = "direct-stream"
+                f1 = fd
         raw1 = f1.pop("_raw", None)
         r["frame"] = f1
         if f1.get("ok") and f1.get("negra"):
@@ -436,6 +446,14 @@ class Probador:
             r["avance_diff_media"] = round(
                 sum(abs(a - b) for a, b in zip(raw1, raw2)) / len(raw1), 2)
         r["audio"] = audio_stats(hls, self.token, 2) if audios else {"ok": False, "error": "sin pista de audio en MediaStreams"}
+        if audios and not r["audio"].get("ok"):
+            url_directa = (f"{self.base}/Videos/{item_id}/stream"
+                           f"?MediaSourceId={msid}&Static=true")
+            ad = audio_stats(url_directa, self.token, seg)
+            r["audio_fallback_directo"] = ad
+            if ad.get("ok"):
+                ad["via"] = "direct-stream"
+                r["audio"] = ad
         # cambio de idioma: otra pista por HLS y verificar audio presente
         otras = [p for p in audios if audio and p["Index"] != audio["Index"]]
         if otras:
