@@ -497,7 +497,7 @@ class Probador:
 def leer_jsonl(ruta):
     if not os.path.exists(ruta):
         return []
-    return [json.loads(l) for l in open(ruta, encoding="utf-8") if l.strip()]
+    return [json.loads(l) for l in open(ruta, encoding="utf-8-sig") if l.strip()]
 
 
 def agregar_jsonl(ruta, obj):
