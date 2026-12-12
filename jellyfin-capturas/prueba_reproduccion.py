@@ -42,7 +42,7 @@ def ahora():
     return datetime.now(MST).strftime("%Y-%m-%d %H:%M:%S MST")
 
 
-def api(base, ruta, token=None, datos=None, metodo=None, timeout=60, crudo=False):
+def api(base, ruta, token=None, datos=None, metodo=None, timeout=25, crudo=False):
     req = urllib.request.Request(base + ruta, method=metodo or ("POST" if datos is not None else "GET"))
     if datos is not None:
         req.data = json.dumps(datos).encode()
@@ -105,16 +105,16 @@ def stats_frame(url_hls, token, segundo, ruta_jpg):
     cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
     p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url_hls,
                     "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4",
-                    "-y", ruta_jpg], timeout=75)
+                    "-y", ruta_jpg], timeout=30)
     if p.returncode != 0 or not os.path.exists(ruta_jpg):
         return {"ok": False, "ms": ms, "error": (p.stderr or "")[-400:]}
     p2, _ = ffmpeg(["-i", ruta_jpg, "-vf", "scale=160:90,format=gray",
-                    "-f", "rawvideo", "-"], timeout=30)
+                    "-f", "rawvideo", "-"], timeout=15)
     raw = p2.stdout.encode("latin1", "ignore") if isinstance(p2.stdout, str) else p2.stdout
     # subprocess text mode corrupts binary; re-run bytes mode for stats
     pb = subprocess.run([FFMPEG, "-hide_banner", "-loglevel", "error", "-i", ruta_jpg,
                          "-vf", "scale=160:90,format=gray", "-f", "rawvideo", "-"],
-                        capture_output=True, timeout=30)
+                        capture_output=True, timeout=15)
     raw = pb.stdout
     if not raw:
         return {"ok": False, "ms": ms, "error": "frame sin píxeles"}
@@ -129,7 +129,7 @@ def audio_stats(url_hls, token, segundo):
     cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
     p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url_hls,
                     "-t", "8", "-vn", "-af", "volumedetect", "-f", "null", "-"],
-                   timeout=75)
+                   timeout=30)
     m_media = re.search(r"mean_volume:\s*(-?[\d.]+) dB", p.stderr or "")
     m_max = re.search(r"max_volume:\s*(-?[\d.]+) dB", p.stderr or "")
     if not m_media:
@@ -201,10 +201,10 @@ class Probador:
         self.browser = self.pw.chromium.launch(headless=True)
         ctx = self.browser.new_context(viewport={"width": 1280, "height": 720})
         self.page = ctx.new_page()
-        self.page.set_default_timeout(20000)
-        self.page.set_default_navigation_timeout(60000)
+        self.page.set_default_timeout(12000)
+        self.page.set_default_navigation_timeout(35000)
         page = self.page
-        page.goto(self.base + "/web/#/login", wait_until="domcontentloaded", timeout=60000)
+        page.goto(self.base + "/web/#/login", wait_until="domcontentloaded", timeout=35000)
         esperar_render(page, "input[type='password'], .card, form")
         boton = page.locator("button:has-text('manual'), button:has-text('Manual')")
         if boton.count() and boton.first.is_visible():
@@ -249,14 +249,14 @@ class Probador:
         # página nueva por película: sin fuga de reproductor/título anterior
         ctx = self.page.context
         page = ctx.new_page()
-        page.set_default_timeout(20000)
-        page.set_default_navigation_timeout(60000)
+        page.set_default_timeout(12000)
+        page.set_default_navigation_timeout(35000)
         self.page.close()
         self.page = page
         r = {"botones": {}, "errores": []}
         t0 = time.time()
         page.goto(f"{self.base}/web/#/details?id={item['Id']}",
-                  wait_until="domcontentloaded", timeout=60000)
+                  wait_until="domcontentloaded", timeout=35000)
         esperar_render(page, ".detailPagePrimaryContainer, .itemName, .btnPlay")
         try:
             page.wait_for_function(
@@ -451,7 +451,7 @@ class Probador:
             img, ms_img, _ = api(
                 self.base,
                 f"/Items/{item_id}/Images/Primary?maxWidth=640&quality=80",
-                token=self.token, crudo=True, timeout=30)
+                token=self.token, crudo=True, timeout=15)
             ruta_poster = os.path.join(self.dir_capturas, prefijo + "__portada.jpg")
             with open(ruta_poster, "wb") as f:
                 f.write(img)
@@ -497,7 +497,7 @@ class Probador:
                                    "MediaSourceId": msid,
                                    "AudioStreamIndex": audio["Index"] if audio else None,
                                    "SubtitleStreamIndex": sub_idx,
-                                   "MaxStreamingBitrate": 20_000_000}, timeout=30)
+                                   "MaxStreamingBitrate": 20_000_000}, timeout=20)
             r["ms_playbackinfo"] = ms_pb
             r["playbackinfo_fuentes"] = len(pb.get("MediaSources") or [])
         except Exception as e:
@@ -515,7 +515,7 @@ class Probador:
         f1 = stats_frame(hls, self.token, 2,
                          os.path.join(self.dir_capturas, prefijo + "__frame.jpg"))
         r["ms_primer_frame"] = int((time.time() - t0) * 1000)
-        if not f1.get("ok"):
+        if not f1.get("ok") and self.via == "hls":
             url_directa = (f"{self.base}/Videos/{item_id}/stream"
                            f"?MediaSourceId={msid}&Static=true")
             fd = stats_frame(url_directa, self.token, seg,
@@ -537,15 +537,18 @@ class Probador:
                     r["frame"] = fa
                     f1 = fa
                     break
-        f2 = stats_frame(hls2, self.token, 2,
-                         os.path.join(self.dir_capturas, prefijo + "__frame2.jpg"))
+        if f1.get("ok"):
+            f2 = stats_frame(hls2, self.token, 2,
+                             os.path.join(self.dir_capturas, prefijo + "__frame2.jpg"))
+        else:
+            f2 = {"ok": False, "error": "frame2 no-aplica: primer frame fallo (avance no medible)"}
         raw2 = f2.pop("_raw", None)
         r["frame2"] = {k: v for k, v in f2.items() if k != "captura"}
         if raw1 and raw2 and len(raw1) == len(raw2):
             r["avance_diff_media"] = round(
                 sum(abs(a - b) for a, b in zip(raw1, raw2)) / len(raw1), 2)
         r["audio"] = audio_stats(hls, self.token, 2) if audios else {"ok": False, "error": "sin pista de audio en MediaStreams"}
-        if audios and not r["audio"].get("ok"):
+        if audios and not r["audio"].get("ok") and self.via == "hls":
             url_directa = (f"{self.base}/Videos/{item_id}/stream"
                            f"?MediaSourceId={msid}&Static=true")
             ad = audio_stats(url_directa, self.token, seg)
@@ -568,7 +571,7 @@ class Probador:
                 vtt, ms_vtt, _ = api(
                     self.base,
                     f"/Videos/{item_id}/{msid}/Subtitles/{subs[0]['Index']}/Stream.vtt",
-                    token=self.token, crudo=True, timeout=90)
+                    token=self.token, crudo=True, timeout=30)
                 texto = vtt.decode("utf-8", "replace")
                 r["subtitulos"] = {"pista": info_pista(subs[0]), "ms_vtt": ms_vtt,
                                    "bytes_vtt": len(vtt),
@@ -655,6 +658,8 @@ def main():
                     help="escanear N películas por metadatos buscando "
                          "subtítulos/multi-audio y .strm vs local")
     ap.add_argument("--forzar-lock", action="store_true")
+    ap.add_argument("--paralelo", type=int, default=1,
+                    help="hilos API sin-ui (token compartido, un lock); UI siempre 1")
     args = ap.parse_args()
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -722,7 +727,7 @@ def main():
                 base, "/Items?IncludeItemTypes=Movie&Recursive=true"
                 f"&StartIndex={desde}&Limit={limite}&SortBy=SortName"
                 "&Fields=Path,MediaStreams&EnableImages=false"
-                "&EnableUserData=false", token=key, timeout=90)
+                "&EnableUserData=false", token=key, timeout=45)
             items = res.get("Items") or []
             if not items:
                 break
@@ -798,7 +803,28 @@ def main():
                     break
                 if entrada["id"] not in hechos and entrada["id"] not in ids:
                     ids.append(entrada["id"])
-        print(f"LOTE {len(ids)} películas, inicio {ahora()}")
+        print(f"LOTE {len(ids)} películas, inicio {ahora()} paralelo={args.paralelo} sin_ui={args.sin_ui}")
+        if args.paralelo > 1 and args.sin_ui:
+            from concurrent.futures import ThreadPoolExecutor, as_completed
+            def _una(item_id):
+                try:
+                    return probador.probar(item_id)
+                except Exception as e:
+                    return {"id": item_id, "fecha": ahora(), "veredicto": "🔴 error de prueba",
+                            "reproduce": False, "errores": [sanear(e)]}
+            with ThreadPoolExecutor(max_workers=args.paralelo) as ex:
+                futs = {ex.submit(_una, i): i for i in ids}
+                for n, fut in enumerate(as_completed(futs), 1):
+                    r = fut.result()
+                    agregar_jsonl(os.path.join(args.salida, "resultados.jsonl"), r)
+                    if not r.get("reproduce"):
+                        agregar_jsonl(os.path.join(args.salida, "cola-reparacion.jsonl"), {
+                            "id": r["id"], "titulo": r.get("titulo"), "ano": r.get("ano"),
+                            "veredicto": r.get("veredicto"), "errores": r.get("errores"),
+                            "fecha": ahora(), "frente_dueno_sugerido": "reproduccion/ventanas 087073f2"})
+                    print(f"[{n}/{len(ids)}] {r.get('veredicto')} {r.get('titulo')} "
+                          f"({r.get('ano')}) total={r.get('ms_total')}ms errores={r.get('errores')}", flush=True)
+            ids = []
         for n, item_id in enumerate(ids, 1):
             try:
                 r = probador.probar(item_id)
