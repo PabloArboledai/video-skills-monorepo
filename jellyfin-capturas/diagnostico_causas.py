@@ -80,9 +80,10 @@ def main():
                 fila = {"grupo": grupo, "id": it["id"],
                         "titulo": it.get("titulo"), "fecha": ahora()}
                 try:
-                    res, ms, _ = api(args.base_url,
-                        f"/Items/{it['id']}?Fields=Path,MediaSources,MediaStreams,ImageTags",
+                    res0, ms, _ = api(args.base_url,
+                        f"/Items?Ids={it['id']}&Fields=Path,MediaSources,MediaStreams,ImageTags",
                         clave, timeout=20)
+                    res = (res0.get("Items") or [{}])[0]
                     fila["ms_detalle"] = ms
                     fila["path"] = res.get("Path")
                     fila["portada_tag"] = bool((res.get("ImageTags") or {}).get("Primary"))
