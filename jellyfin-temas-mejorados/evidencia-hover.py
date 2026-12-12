@@ -36,7 +36,15 @@ with sync_playwright() as pw:
         page.wait_for_timeout(3000)
     esperar_render(page, ".homeSectionsContainer .card")
     page.wait_for_timeout(3000)
-    item = {"Id": "beb004ba85dcbf47ff1401b57670761c"}
+    items = api(args.base_url,
+                f"/Users/{sesion['user_id']}/Items?IncludeItemTypes=Movie"
+                "&Recursive=true&Limit=200&Fields=Path",
+                token=sesion["token"])
+    locales = [i for i in items["Items"]
+               if (i.get("Path") or "")[1:3] == ":\\"
+               and not i["Path"].endswith(".strm")]
+    print("peliculas locales en muestra:", len(locales))
+    item = locales[0]
     print("pelicula id:", item["Id"])
     info = api(args.base_url, "/System/Info/Public")
     page.on("response", lambda r: print("RESP", r.status, r.url[:140])
