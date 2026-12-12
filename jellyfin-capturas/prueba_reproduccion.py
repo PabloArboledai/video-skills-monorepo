@@ -84,7 +84,7 @@ def guardar_captura_meta(ruta):
 def ffmpeg(args, timeout=120):
     t0 = time.time()
     p = subprocess.run([FFMPEG, "-hide_banner", "-loglevel", "info"] + args,
-                       capture_output=True, text=True, timeout=timeout)
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
     return p, int((time.time() - t0) * 1000)
 
 
@@ -186,6 +186,8 @@ class Probador:
         self.browser = self.pw.chromium.launch(headless=True)
         ctx = self.browser.new_context(viewport={"width": 1280, "height": 720})
         self.page = ctx.new_page()
+        self.page.set_default_timeout(20000)
+        self.page.set_default_navigation_timeout(60000)
         page = self.page
         page.goto(self.base + "/web/#/login", wait_until="domcontentloaded", timeout=60000)
         esperar_render(page, "input[type='password'], .card, form")
@@ -214,12 +216,24 @@ class Probador:
 
     def probar_ui(self, item, prefijo):
         """Detalle + reproductor + botones por Playwright headless."""
-        page = self.page
+        # página nueva por película: sin fuga de reproductor/título anterior
+        ctx = self.page.context
+        page = ctx.new_page()
+        page.set_default_timeout(20000)
+        page.set_default_navigation_timeout(60000)
+        self.page.close()
+        self.page = page
         r = {"botones": {}, "errores": []}
         t0 = time.time()
         page.goto(f"{self.base}/web/#/details?id={item['Id']}",
                   wait_until="domcontentloaded", timeout=60000)
         esperar_render(page, ".detailPagePrimaryContainer, .itemName, .btnPlay")
+        try:
+            page.wait_for_function(
+                "(t) => (document.querySelector('.itemName')||{}).textContent === t",
+                arg=item.get("Name"), timeout=15000)
+        except Exception:
+            pass
         page.wait_for_timeout(1200)
         r["ms_abrir_detalle"] = int((time.time() - t0) * 1000)
         ruta = os.path.join(self.dir_capturas, prefijo + "__detalle.jpg")
@@ -324,7 +338,13 @@ class Probador:
             r["captura_osd"] = guardar_captura_meta(ruta_osd)
         except Exception as e:
             r["errores"].append(f"captura osd: {e}")
-        b["salir"] = clic_sel(".btnExit, .btnBack")
+        r["osd_botones_clases"] = page.evaluate(
+            "() => [...document.querySelectorAll('button')].map(b => b.className).filter(c => /btn/.test(c)).slice(0, 40)")
+        b["salir"] = clic_sel(".btnExit, .btnBack, .videoOsdBottom .btnExit")
+        if not b["salir"]:
+            page.keyboard.press("Escape")
+            page.wait_for_timeout(600)
+            b["salir"] = "escape"
         page.wait_for_timeout(1000)
         r["url_tras_salir"] = page.url.split("#")[-1]
         return r
@@ -332,7 +352,7 @@ class Probador:
     def probar(self, item_id):
         t_inicio = time.time()
         item, ms_detalle_api, _ = api(
-            self.base, f"/Users/{self.uid}/Items/{item_id}", token=self.token)
+            self.base, f"/Users/{self.uid}/Items/{item_id}?Fields=MediaStreams,MediaSources,Path", token=self.token)
         nombre = item.get("Name") or item_id
         prefijo = f"{slug(nombre)}-{item.get('ProductionYear') or 's-a'}-{item_id[:8]}"
         r = {"id": item_id, "titulo": nombre, "ano": item.get("ProductionYear"),
@@ -344,6 +364,8 @@ class Probador:
             r["errores"].append("MediaSources vacío")
             return r
         fuente = fuentes[0]
+        r["fuente"] = {k: fuente.get(k) for k in ("Container","SupportsDirectPlay","SupportsDirectStream","SupportsTranscoding","Protocol","Type")}
+        r["ruta_extension"] = os.path.splitext(item.get("Path") or "")[1]
         msid = fuente["Id"]
         pistas = fuente.get("MediaStreams") or []
         audios = [p for p in pistas if p.get("Type") == "Audio"]
@@ -385,6 +407,16 @@ class Probador:
         r["ms_primer_frame"] = int((time.time() - t0) * 1000)
         raw1 = f1.pop("_raw", None)
         r["frame"] = f1
+        if f1.get("ok") and f1.get("negra"):
+            for seg_alt in (int(dur_s*0.35) if dur_s else 600, int(dur_s*0.6) if dur_s else 1200):
+                fa = stats_frame(hls, self.token, seg_alt,
+                                 os.path.join(self.dir_capturas, prefijo + f"__frame-{seg_alt}.jpg"))
+                fa.pop("_raw", None)
+                r.setdefault("frames_reintento", []).append({"segundo": seg_alt, **{k: v for k, v in fa.items() if k != "captura"}})
+                if fa.get("ok") and not fa.get("negra"):
+                    r["frame"] = fa
+                    f1 = fa
+                    break
         f2 = stats_frame(hls, self.token, seg + 20,
                          os.path.join(self.dir_capturas, prefijo + "__frame2.jpg"))
         raw2 = f2.pop("_raw", None)
