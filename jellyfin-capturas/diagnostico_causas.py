@@ -92,6 +92,13 @@ def main():
     args = ap.parse_args()
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    clave0 = key_desde_db(args.db)
+    try:
+        vf, ms, _ = api(args.base_url, "/Library/VirtualFolders", clave0, timeout=20)
+        for lib in vf:
+            print("BIBLIOTECA", lib.get("Name"), lib.get("Locations"), flush=True)
+    except Exception as e:
+        print("BIBLIOTECA error", str(e)[:160], flush=True)
     muestra = json.load(open(args.muestra, encoding="utf-8"))
     clave = key_desde_db(args.db)
     probes = 0; pbi_hechos = {}
