@@ -39,6 +39,9 @@ with sync_playwright() as pw:
     item = {"Id": "beb004ba85dcbf47ff1401b57670761c"}
     print("pelicula id:", item["Id"])
     info = api(args.base_url, "/System/Info/Public")
+    page.on("response", lambda r: print("RESP", r.status, r.url[:140])
+            if ("media-preview" in r.url or "stream" in r.url
+                or "Videos" in r.url) else None)
     page.goto(args.base_url +
               f"/web/#/details?id={item['Id']}&serverId={info['Id']}",
               wait_until="domcontentloaded", timeout=60000)
