@@ -1,0 +1,575 @@
+#!/usr/bin/env python3
+"""prueba_reproduccion.py — prueba película por película de CiverPlay.
+
+Corre EN Lenovo (http://127.0.0.1:8096). Por película: captura detalle,
+reproducción real (frame ffmpeg desde HLS con luminancia medida + audio
+volumedetect + avance entre frames), captura reproductor/OSD por
+Playwright headless, subtítulos on/off, cambio de pista de audio,
+botones, tiempos y errores exactos. Estado reanudable en JSONL:
+resultados.jsonl (veredictos), cola.jsonl (orden), cola-reparacion.jsonl
+(fallidas con causa). Ningún valor secreto se imprime ni se guarda;
+la sesión web reusa capturar.autenticar (usuario dedicado "capturas").
+
+Uso (en Lenovo, salida en D:, nunca C:):
+  python prueba_reproduccion.py --inventario --salida D:\\civerplay-prueba-reproduccion
+  python prueba_reproduccion.py --cola --salida D:\\civerplay-prueba-reproduccion
+  python prueba_reproduccion.py --lote --cantidad 10 --incluir-avengers --salida D:\\civerplay-prueba-reproduccion
+  python prueba_reproduccion.py --item-id <id> --salida D:\\civerplay-prueba-reproduccion
+"""
+import argparse
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone, timedelta
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, BASE_DIR)
+from capturar import autenticar, esperar_render  # noqa: E402
+
+MST = timezone(timedelta(hours=-7))
+FFMPEG = os.environ.get("FFMPEG", r"D:\Jellyfin\ffmpeg\ffmpeg.exe")
+
+
+def ahora():
+    return datetime.now(MST).strftime("%Y-%m-%d %H:%M:%S MST")
+
+
+def api(base, ruta, token=None, datos=None, metodo=None, timeout=60, crudo=False):
+    req = urllib.request.Request(base + ruta, method=metodo or ("POST" if datos is not None else "GET"))
+    if datos is not None:
+        req.data = json.dumps(datos).encode()
+        req.add_header("Content-Type", "application/json")
+    cab = ('MediaBrowser Client="CiverPlay Prueba Reproduccion", '
+           'Device="headless", DeviceId="prueba-repro", Version="1.0"')
+    if token:
+        cab += f', Token="{token}"'
+    req.add_header("Authorization", cab)
+    t0 = time.time()
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        cuerpo = r.read()
+        ms = int((time.time() - t0) * 1000)
+        if crudo:
+            return cuerpo, ms, r.status
+        return (json.loads(cuerpo) if cuerpo else {}), ms, r.status
+
+
+def key_desde_db(ruta_db):
+    con = sqlite3.connect(f"file:{ruta_db}?mode=ro", uri=True)
+    try:
+        fila = con.execute(
+            "SELECT AccessToken FROM ApiKeys WHERE AccessToken IS NOT NULL LIMIT 1").fetchone()
+        return fila[0] if fila else None
+    finally:
+        con.close()
+
+
+def slug(texto):
+    return re.sub(r"[^a-z0-9]+", "-", (texto or "sin-titulo").lower()).strip("-")[:60]
+
+
+def guardar_captura_meta(ruta):
+    datos = open(ruta, "rb").read()
+    return {"archivo": os.path.basename(ruta), "ruta": ruta,
+            "sha256": hashlib.sha256(datos).hexdigest(), "bytes": len(datos)}
+
+
+def ffmpeg(args, timeout=120):
+    t0 = time.time()
+    p = subprocess.run([FFMPEG, "-hide_banner", "-loglevel", "info"] + args,
+                       capture_output=True, text=True, timeout=timeout)
+    return p, int((time.time() - t0) * 1000)
+
+
+def stats_frame(url_hls, token, segundo, ruta_jpg):
+    """Frame real desde HLS: jpg + luminancia media/desviación medidas."""
+    cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
+    p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url_hls,
+                    "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4",
+                    "-y", ruta_jpg], timeout=150)
+    if p.returncode != 0 or not os.path.exists(ruta_jpg):
+        return {"ok": False, "ms": ms, "error": (p.stderr or "")[-400:]}
+    p2, _ = ffmpeg(["-i", ruta_jpg, "-vf", "scale=160:90,format=gray",
+                    "-f", "rawvideo", "-"], timeout=30)
+    raw = p2.stdout.encode("latin1", "ignore") if isinstance(p2.stdout, str) else p2.stdout
+    # subprocess text mode corrupts binary; re-run bytes mode for stats
+    pb = subprocess.run([FFMPEG, "-hide_banner", "-loglevel", "error", "-i", ruta_jpg,
+                         "-vf", "scale=160:90,format=gray", "-f", "rawvideo", "-"],
+                        capture_output=True, timeout=30)
+    raw = pb.stdout
+    if not raw:
+        return {"ok": False, "ms": ms, "error": "frame sin píxeles"}
+    media = sum(raw) / len(raw)
+    var = sum((b - media) ** 2 for b in raw) / len(raw)
+    return {"ok": True, "ms": ms, "luminancia_media": round(media, 2),
+            "desviacion": round(var ** 0.5, 2), "negra": media <= 8,
+            "captura": guardar_captura_meta(ruta_jpg), "_raw": raw}
+
+
+def audio_stats(url_hls, token, segundo):
+    cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
+    p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url_hls,
+                    "-t", "8", "-vn", "-af", "volumedetect", "-f", "null", "-"],
+                   timeout=150)
+    m_media = re.search(r"mean_volume:\s*(-?[\d.]+) dB", p.stderr or "")
+    m_max = re.search(r"max_volume:\s*(-?[\d.]+) dB", p.stderr or "")
+    if not m_media:
+        return {"ok": False, "ms": ms, "error": (p.stderr or "")[-400:]}
+    return {"ok": True, "ms": ms, "mean_volume_db": float(m_media.group(1)),
+            "max_volume_db": float(m_max.group(1)) if m_max else None,
+            "silencio": float(m_media.group(1)) <= -60}
+
+
+def url_hls(base, item_id, msid, audio_idx, sub_idx):
+    q = urllib.parse.urlencode({
+        "MediaSourceId": msid, "AudioStreamIndex": audio_idx,
+        "SubtitleStreamIndex": sub_idx if sub_idx is not None else -1,
+        "VideoCodec": "h264", "AudioCodec": "aac",
+        "TranscodingMaxAudioChannels": 2, "SegmentContainer": "ts",
+        "MinSegments": 1, "BreakOnNonKeyFrames": "True",
+        "PlaySessionId": "prueba-repro-" + item_id[:8]})
+    return f"{base}/Videos/{item_id}/master.m3u8?{q}"
+
+
+def elegir_audio(pistas):
+    """Español latino por defecto; luego español; luego default del servidor."""
+    def es_latino(p):
+        txt = ((p.get("Title") or "") + " " + (p.get("DisplayTitle") or "")).lower()
+        return "latino" in txt or "latin" in txt
+    def es_espanol(p):
+        return (p.get("Language") or "").lower() in ("spa", "es", "esp", "spanish")
+    for filtro, motivo in [(lambda p: es_espanol(p) and es_latino(p), "español-latino"),
+                           (es_espanol, "español"),
+                           (lambda p: p.get("IsDefault"), "default-servidor")]:
+        for p in pistas:
+            if filtro(p):
+                return p, motivo
+    return (pistas[0], "primera-pista") if pistas else (None, "sin-audio")
+
+
+def info_pista(p):
+    if not p:
+        return None
+    return {"index": p.get("Index"), "idioma": p.get("Language"),
+            "titulo": p.get("Title") or p.get("DisplayTitle"),
+            "codec": p.get("Codec"), "default": bool(p.get("IsDefault"))}
+
+
+class Probador:
+    def __init__(self, base, ruta_db, salida):
+        self.base = base
+        self.salida = salida
+        self.dir_capturas = os.path.join(salida, "capturas")
+        os.makedirs(self.dir_capturas, exist_ok=True)
+        self.key = key_desde_db(ruta_db)
+        if not self.key:
+            raise SystemExit("sin API key en DB (ruta: " + ruta_db + ")")
+        self.sesion = autenticar(base, ruta_db)
+        if not self.sesion:
+            raise SystemExit("sin sesión web (autenticar devolvió None)")
+        self.token = self.sesion["token"]
+        self.uid = self.sesion["user_id"]
+        self.page = None
+        self.browser = None
+        self.pw = None
+
+    def abrir_navegador(self):
+        from playwright.sync_api import sync_playwright
+        self.pw = sync_playwright().start()
+        self.browser = self.pw.chromium.launch(headless=True)
+        ctx = self.browser.new_context(viewport={"width": 1280, "height": 720})
+        self.page = ctx.new_page()
+        page = self.page
+        page.goto(self.base + "/web/#/login", wait_until="domcontentloaded", timeout=60000)
+        esperar_render(page, "input[type='password'], .card, form")
+        boton = page.locator("button:has-text('manual'), button:has-text('Manual')")
+        if boton.count() and boton.first.is_visible():
+            boton.first.click()
+            page.wait_for_timeout(800)
+        page.locator("input[name='username'], input#txtManualName, input[type='text']").first.fill(self.sesion["username"])
+        clave = page.locator("input[type='password']").first
+        clave.fill(self.sesion["password"])
+        clave.press("Enter")
+        try:
+            page.wait_for_url("**#/home**", timeout=30000)
+        except Exception:
+            page.wait_for_timeout(3000)
+        esperar_render(page, ".homeSectionsContainer, .sectionTitle, .card")
+
+    def cerrar(self):
+        try:
+            if self.browser:
+                self.browser.close()
+            if self.pw:
+                self.pw.stop()
+        except Exception:
+            pass
+
+    def probar_ui(self, item, prefijo):
+        """Detalle + reproductor + botones por Playwright headless."""
+        page = self.page
+        r = {"botones": {}, "errores": []}
+        t0 = time.time()
+        page.goto(f"{self.base}/web/#/details?id={item['Id']}",
+                  wait_until="domcontentloaded", timeout=60000)
+        esperar_render(page, ".detailPagePrimaryContainer, .itemName, .btnPlay")
+        page.wait_for_timeout(1200)
+        r["ms_abrir_detalle"] = int((time.time() - t0) * 1000)
+        ruta = os.path.join(self.dir_capturas, prefijo + "__detalle.jpg")
+        page.screenshot(path=ruta, type="jpeg", quality=70)
+        r["captura_detalle"] = guardar_captura_meta(ruta)
+        r["titulo_en_pantalla"] = page.evaluate(
+            "() => (document.querySelector('.itemName')||{}).textContent || null")
+        # favorito en detalle (presencia; la prueba funcional va por API reversible)
+        r["botones"]["favorito_detalle_visible"] = page.evaluate(
+            "() => !!document.querySelector('.btnUserRating,.btnFavorite,[data-action=\"favorite\"]')")
+        # reproducir
+        t_play = time.time()
+        clic = page.evaluate("""() => {
+          const b = document.querySelector('.mainDetailButtons .btnPlay, .btnPlay');
+          if (!b) return false; b.click(); return true; }""")
+        r["botones"]["play_detalle"] = bool(clic)
+        if not clic:
+            r["errores"].append("sin botón play en detalle")
+            return r
+        # esperar video + avance
+        estado = None
+        for _ in range(30):
+            page.wait_for_timeout(1000)
+            estado = page.evaluate("""() => { const v = document.querySelector('video');
+              if (!v) return null;
+              return {t: v.currentTime, paused: v.paused, ready: v.readyState,
+                      error: v.error ? v.error.message : null,
+                      vol: v.volume, muted: v.muted}; }""")
+            if estado and estado["t"] and estado["t"] > 0.5:
+                break
+            if estado and estado.get("error"):
+                break
+        r["ms_arranque_ui"] = int((time.time() - t_play) * 1000)
+        r["video_ui"] = estado
+        ruta_rep = os.path.join(self.dir_capturas, prefijo + "__reproductor.jpg")
+        try:
+            page.mouse.move(640, 360)
+            page.wait_for_timeout(600)
+            page.screenshot(path=ruta_rep, type="jpeg", quality=70)
+            r["captura_reproductor"] = guardar_captura_meta(ruta_rep)
+        except Exception as e:
+            r["errores"].append(f"captura reproductor: {e}")
+        # botones OSD
+        def clic_sel(sel):
+            try:
+                return bool(page.evaluate("""(s) => { const b = document.querySelector(s);
+                  if (!b) return false; b.click(); return true; }""", sel))
+            except Exception as e:
+                return f"error: {e}"
+        def video_js(expr):
+            try:
+                return page.evaluate(f"() => {{ const v=document.querySelector('video'); return v ? ({expr}) : null; }}")
+            except Exception as e:
+                return f"error: {e}"
+        b = r["botones"]
+        b["pausa"] = clic_sel(".btnPause")
+        page.wait_for_timeout(700)
+        b["pausa_estado"] = video_js("v.paused")
+        b["play_reanudar"] = clic_sel(".btnPlayPause, .btnPause, .btnPlay")
+        page.wait_for_timeout(700)
+        b["reanudar_estado"] = video_js("!v.paused")
+        t_antes = video_js("v.currentTime")
+        b["adelantar"] = clic_sel(".btnFastForward")
+        page.wait_for_timeout(1200)
+        t_despues = video_js("v.currentTime")
+        b["adelantar_delta_s"] = (round(t_despues - t_antes, 2)
+                                  if isinstance(t_antes, (int, float)) and isinstance(t_despues, (int, float)) else None)
+        b["retroceder"] = clic_sel(".btnRewind")
+        page.wait_for_timeout(1200)
+        t_retro = video_js("v.currentTime")
+        b["retroceder_delta_s"] = (round(t_retro - t_despues, 2)
+                                   if isinstance(t_retro, (int, float)) and isinstance(t_despues, (int, float)) else None)
+        b["volumen"] = video_js("(v.volume = 0.5, v.volume)")
+        b["mute"] = clic_sel(".btnMute")
+        page.wait_for_timeout(400)
+        b["mute_estado"] = video_js("v.muted")
+        if b["mute_estado"] is True:
+            clic_sel(".btnMute")
+        b["subtitulos_boton"] = clic_sel(".btnSubtitles")
+        page.wait_for_timeout(800)
+        r["menu_subtitulos"] = page.evaluate(
+            "() => [...document.querySelectorAll('.actionSheetItem, .dialog .listItem')].map(e => e.textContent.trim()).slice(0, 12)")
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(400)
+        b["audio_boton"] = clic_sel(".btnAudio")
+        page.wait_for_timeout(800)
+        r["menu_audio"] = page.evaluate(
+            "() => [...document.querySelectorAll('.actionSheetItem, .dialog .listItem')].map(e => e.textContent.trim()).slice(0, 12)")
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(400)
+        b["pantalla_completa"] = clic_sel(".btnFullscreen")
+        page.wait_for_timeout(800)
+        b["pantalla_completa_estado"] = page.evaluate("() => !!document.fullscreenElement")
+        if b["pantalla_completa_estado"]:
+            page.evaluate("() => document.exitFullscreen()")
+            page.wait_for_timeout(400)
+        ruta_osd = os.path.join(self.dir_capturas, prefijo + "__osd.jpg")
+        try:
+            page.mouse.move(640, 650)
+            page.wait_for_timeout(500)
+            page.screenshot(path=ruta_osd, type="jpeg", quality=70)
+            r["captura_osd"] = guardar_captura_meta(ruta_osd)
+        except Exception as e:
+            r["errores"].append(f"captura osd: {e}")
+        b["salir"] = clic_sel(".btnExit, .btnBack")
+        page.wait_for_timeout(1000)
+        r["url_tras_salir"] = page.url.split("#")[-1]
+        return r
+
+    def probar(self, item_id):
+        t_inicio = time.time()
+        item, ms_detalle_api, _ = api(
+            self.base, f"/Users/{self.uid}/Items/{item_id}", token=self.token)
+        nombre = item.get("Name") or item_id
+        prefijo = f"{slug(nombre)}-{item.get('ProductionYear') or 's-a'}-{item_id[:8]}"
+        r = {"id": item_id, "titulo": nombre, "ano": item.get("ProductionYear"),
+             "tipo": item.get("Type"), "fecha": ahora(),
+             "ms_detalle_api": ms_detalle_api, "errores": []}
+        fuentes = item.get("MediaSources") or []
+        if not fuentes:
+            r["veredicto"] = "🔴 sin fuente reproducible"
+            r["errores"].append("MediaSources vacío")
+            return r
+        fuente = fuentes[0]
+        msid = fuente["Id"]
+        pistas = fuente.get("MediaStreams") or []
+        audios = [p for p in pistas if p.get("Type") == "Audio"]
+        subs = [p for p in pistas if p.get("Type") == "Subtitle"]
+        videos = [p for p in pistas if p.get("Type") == "Video"]
+        r["video_pista"] = info_pista(videos[0]) if videos else None
+        r["audios"] = [info_pista(p) for p in audios]
+        r["subtitulos_pistas"] = [info_pista(p) for p in subs]
+        audio, motivo = elegir_audio(audios)
+        r["audio_elegido"] = info_pista(audio)
+        r["audio_motivo"] = motivo
+        default_srv = next((p for p in audios if p.get("IsDefault")), None)
+        r["audio_default_servidor"] = info_pista(default_srv)
+        if audio and default_srv and audio["Index"] != default_srv["Index"]:
+            r["hallazgo"] = "default del servidor no es la pista elegida (latino/español)"
+        dur_s = (item.get("RunTimeTicks") or 0) / 10_000_000
+        r["duracion_s"] = round(dur_s)
+        seg = int(min(max(dur_s * 0.1, 30), 300)) if dur_s else 60
+        sub_idx = subs[0]["Index"] if subs else None
+        hls = url_hls(self.base, item_id, msid,
+                      audio["Index"] if audio else 1, sub_idx)
+        # PlaybackInfo (arranque medido por API)
+        try:
+            pb, ms_pb, _ = api(self.base, f"/Items/{item_id}/PlaybackInfo",
+                               token=self.token, datos={
+                                   "UserId": self.uid,
+                                   "MediaSourceId": msid,
+                                   "AudioStreamIndex": audio["Index"] if audio else None,
+                                   "SubtitleStreamIndex": sub_idx,
+                                   "MaxStreamingBitrate": 20_000_000})
+            r["ms_playbackinfo"] = ms_pb
+            r["playbackinfo_fuentes"] = len(pb.get("MediaSources") or [])
+        except Exception as e:
+            r["errores"].append(f"PlaybackInfo: {e}")
+        # frames reales + avance
+        t0 = time.time()
+        f1 = stats_frame(hls, self.token, seg,
+                         os.path.join(self.dir_capturas, prefijo + "__frame.jpg"))
+        r["ms_primer_frame"] = int((time.time() - t0) * 1000)
+        raw1 = f1.pop("_raw", None)
+        r["frame"] = f1
+        f2 = stats_frame(hls, self.token, seg + 20,
+                         os.path.join(self.dir_capturas, prefijo + "__frame2.jpg"))
+        raw2 = f2.pop("_raw", None)
+        r["frame2"] = {k: v for k, v in f2.items() if k != "captura"}
+        if raw1 and raw2 and len(raw1) == len(raw2):
+            r["avance_diff_media"] = round(
+                sum(abs(a - b) for a, b in zip(raw1, raw2)) / len(raw1), 2)
+        r["audio"] = audio_stats(hls, self.token, seg) if audio else {"ok": False, "error": "sin pista de audio"}
+        # cambio de idioma: otra pista por HLS y verificar audio presente
+        otras = [p for p in audios if audio and p["Index"] != audio["Index"]]
+        if otras:
+            alt = otras[0]
+            hls_alt = url_hls(self.base, item_id, msid, alt["Index"], sub_idx)
+            r["cambio_idioma"] = {"a_pista": info_pista(alt),
+                                  "audio_tras_cambio": audio_stats(hls_alt, self.token, seg)}
+        else:
+            r["cambio_idioma"] = {"no_aplica": "una sola pista de audio"}
+        # subtítulos: VTT real con cues
+        if subs:
+            try:
+                vtt, ms_vtt, _ = api(
+                    self.base,
+                    f"/Videos/{item_id}/{msid}/Subtitles/{subs[0]['Index']}/Stream.vtt",
+                    token=self.token, crudo=True, timeout=90)
+                texto = vtt.decode("utf-8", "replace")
+                r["subtitulos"] = {"pista": info_pista(subs[0]), "ms_vtt": ms_vtt,
+                                   "bytes_vtt": len(vtt),
+                                   "cues": texto.count("-->")}
+            except Exception as e:
+                r["subtitulos"] = {"pista": info_pista(subs[0]), "error": str(e)}
+        else:
+            r["subtitulos"] = {"no_aplica": "sin pista de subtítulos"}
+        # favorito reversible por API (restaura estado original)
+        try:
+            era_fav = bool((item.get("UserData") or {}).get("IsFavorite"))
+            api(self.base, f"/Users/{self.uid}/FavoriteItems/{item_id}",
+                token=self.token, metodo="DELETE" if era_fav else "POST")
+            item2, _, _ = api(self.base, f"/Users/{self.uid}/Items/{item_id}", token=self.token)
+            cambio = bool((item2.get("UserData") or {}).get("IsFavorite")) != era_fav
+            api(self.base, f"/Users/{self.uid}/FavoriteItems/{item_id}",
+                token=self.token, metodo="POST" if era_fav else "DELETE")
+            r["favorito_api"] = {"ok": cambio, "restaurado": True, "era_favorito": era_fav}
+        except Exception as e:
+            r["favorito_api"] = {"ok": False, "error": str(e)}
+        # UI
+        try:
+            r["ui"] = self.probar_ui(item, prefijo)
+        except Exception as e:
+            r["errores"].append(f"UI: {e}")
+            r["ui"] = {"error": str(e)}
+        # veredicto
+        reproduce = bool(f1.get("ok") and not f1.get("negra")
+                         and r["audio"].get("ok") and not r["audio"].get("silencio"))
+        r["reproduce"] = reproduce
+        if reproduce and not r.get("hallazgo"):
+            r["veredicto"] = "🟢 reproduce"
+        elif reproduce:
+            r["veredicto"] = "🟡 reproduce con hallazgo"
+        elif f1.get("ok") and f1.get("negra"):
+            r["veredicto"] = "🔴 imagen negra"
+        else:
+            r["veredicto"] = "🔴 no reproduce"
+        r["ms_total"] = int((time.time() - t_inicio) * 1000)
+        return r
+
+
+def leer_jsonl(ruta):
+    if not os.path.exists(ruta):
+        return []
+    return [json.loads(l) for l in open(ruta, encoding="utf-8") if l.strip()]
+
+
+def agregar_jsonl(ruta, obj):
+    with open(ruta, "a", encoding="utf-8") as f:
+        f.write(json.dumps(obj, ensure_ascii=False) + "\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--base-url", default="http://127.0.0.1:8096")
+    ap.add_argument("--db", default=r"D:\civer_media\data\data\jellyfin.db")
+    ap.add_argument("--salida", required=True)
+    ap.add_argument("--inventario", action="store_true")
+    ap.add_argument("--cola", action="store_true")
+    ap.add_argument("--lote", action="store_true")
+    ap.add_argument("--cantidad", type=int, default=10)
+    ap.add_argument("--incluir-avengers", action="store_true")
+    ap.add_argument("--item-id", default=None)
+    args = ap.parse_args()
+    if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    os.makedirs(args.salida, exist_ok=True)
+    key = key_desde_db(args.db)
+    if not key:
+        raise SystemExit("sin API key en DB: " + args.db)
+    base = args.base_url
+
+    if args.inventario:
+        info, _, _ = api(base, "/System/Info/Public")
+        conteos, _, _ = api(base, "/Items/Counts", token=key)
+        pelis, ms, _ = api(base, "/Items?IncludeItemTypes=Movie&Recursive=true&Limit=0",
+                           token=key)
+        series, _, _ = api(base, "/Items?IncludeItemTypes=Series&Recursive=true&Limit=0",
+                           token=key)
+        usuarios, _, _ = api(base, "/Users", token=key)
+        avengers, _, _ = api(base, "/Items?SearchTerm=" + urllib.parse.quote("Avengers") +
+                             "&IncludeItemTypes=Movie&Recursive=true&Limit=20"
+                             "&Fields=ProductionYear,Path", token=key)
+        inv = {"fecha": ahora(), "servidor": info.get("ServerName"),
+               "version": info.get("Version"), "id": info.get("Id"),
+               "conteos": conteos,
+               "peliculas_total": pelis.get("TotalRecordCount"), "ms_conteo": ms,
+               "series_total": series.get("TotalRecordCount"),
+               "usuarios": [u.get("Name") for u in usuarios],
+               "avengers": [{"id": i["Id"], "titulo": i.get("Name"),
+                             "ano": i.get("ProductionYear")} for i in avengers.get("Items", [])]}
+        with open(os.path.join(args.salida, "inventario.json"), "w", encoding="utf-8") as f:
+            json.dump(inv, f, ensure_ascii=False, indent=1)
+        print(json.dumps(inv, ensure_ascii=False, indent=1))
+        return
+
+    if args.cola:
+        ruta_cola = os.path.join(args.salida, "cola.jsonl")
+        if os.path.exists(ruta_cola):
+            os.remove(ruta_cola)
+        total = None
+        desde = 0
+        while total is None or desde < total:
+            res, _, _ = api(base, "/Items?IncludeItemTypes=Movie&Recursive=true"
+                            f"&StartIndex={desde}&Limit=500&SortBy=SortName"
+                            "&EnableImages=false&EnableUserData=false", token=key)
+            total = res.get("TotalRecordCount") or 0
+            items = res.get("Items") or []
+            if not items:
+                break
+            for i in items:
+                agregar_jsonl(ruta_cola, {"id": i["Id"], "titulo": i.get("Name"),
+                                          "ano": i.get("ProductionYear")})
+            desde += len(items)
+            print(f"cola {desde}/{total}")
+        print(f"COLA OK {desde} películas -> {ruta_cola}")
+        return
+
+    probador = Probador(base, args.db, args.salida)
+    try:
+        probador.abrir_navegador()
+        if args.item_id:
+            ids = [args.item_id]
+        else:
+            cola = leer_jsonl(os.path.join(args.salida, "cola.jsonl"))
+            hechos = {r["id"] for r in leer_jsonl(
+                os.path.join(args.salida, "resultados.jsonl"))}
+            ids = []
+            if args.incluir_avengers:
+                av, _, _ = api(base, "/Items?SearchTerm=Avengers&IncludeItemTypes=Movie"
+                               "&Recursive=true&Limit=20", token=key)
+                for i in av.get("Items", []):
+                    if i.get("ProductionYear") == 2012 and i["Id"] not in hechos:
+                        ids.append(i["Id"])
+                        break
+            for entrada in cola:
+                if len(ids) >= args.cantidad:
+                    break
+                if entrada["id"] not in hechos and entrada["id"] not in ids:
+                    ids.append(entrada["id"])
+        print(f"LOTE {len(ids)} películas, inicio {ahora()}")
+        for n, item_id in enumerate(ids, 1):
+            try:
+                r = probador.probar(item_id)
+            except Exception as e:
+                r = {"id": item_id, "fecha": ahora(), "veredicto": "🔴 error de prueba",
+                     "reproduce": False, "errores": [str(e)]}
+            agregar_jsonl(os.path.join(args.salida, "resultados.jsonl"), r)
+            if not r.get("reproduce"):
+                agregar_jsonl(os.path.join(args.salida, "cola-reparacion.jsonl"), {
+                    "id": r["id"], "titulo": r.get("titulo"), "ano": r.get("ano"),
+                    "veredicto": r.get("veredicto"), "errores": r.get("errores"),
+                    "fecha": ahora(), "frente_dueno_sugerido": "reproduccion/ventanas 087073f2"})
+            print(f"[{n}/{len(ids)}] {r.get('veredicto')} {r.get('titulo')} "
+                  f"({r.get('ano')}) arranque_frame={r.get('ms_primer_frame')}ms "
+                  f"total={r.get('ms_total')}ms errores={r.get('errores')}")
+    finally:
+        probador.cerrar()
+    print("FIN", ahora())
+
+
+if __name__ == "__main__":
+    main()
