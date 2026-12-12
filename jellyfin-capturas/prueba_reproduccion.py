@@ -206,6 +206,21 @@ class Probador:
             page.wait_for_timeout(3000)
         esperar_render(page, ".homeSectionsContainer, .sectionTitle, .card")
 
+    def reautenticar(self, base, ruta_db):
+        """Sesión invalidada (401): otra corrida rotó la clave del usuario
+        capturas. Nueva sesión + navegador nuevo, sin tocar configuración."""
+        self.sesion = autenticar(base, ruta_db)
+        self.token = self.sesion["token"]
+        self.uid = self.sesion["user_id"]
+        try:
+            if self.browser:
+                self.browser.close()
+            if self.pw:
+                self.pw.stop()
+        except Exception:
+            pass
+        self.abrir_navegador()
+
     def cerrar(self):
         try:
             if self.browser:
@@ -616,6 +631,17 @@ def main():
             try:
                 r = probador.probar(item_id)
             except Exception as e:
+                if "401" in str(e):
+                    print(f"401 en {item_id[:8]}: re-autenticando y reintentando")
+                    probador.reautenticar(base, args.db)
+                    try:
+                        r = probador.probar(item_id)
+                    except Exception as e2:
+                        r = {"id": item_id, "fecha": ahora(), "veredicto": "🔴 error de prueba",
+                             "reproduce": False, "errores": [str(e2)]}
+                    agregar_jsonl(os.path.join(args.salida, "resultados.jsonl"), r)
+                    print(f"[{n}/{len(ids)}] {r.get('veredicto')} {r.get('titulo')}")
+                    continue
                 r = {"id": item_id, "fecha": ahora(), "veredicto": "🔴 error de prueba",
                      "reproduce": False, "errores": [str(e)]}
             agregar_jsonl(os.path.join(args.salida, "resultados.jsonl"), r)
