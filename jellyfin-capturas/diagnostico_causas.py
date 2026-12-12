@@ -15,13 +15,15 @@ from prueba_reproduccion import api, key_desde_db, ahora  # noqa
 FFPROBE = r"D:\Jellyfin\ffmpeg\ffprobe.exe"
 
 def con_timeout(fn, seg):
-    with ThreadPoolExecutor(max_workers=1) as ex:
-        try:
-            return ex.submit(fn).result(timeout=seg)
-        except FTimeout:
-            return {"timeout_s": seg}
-        except Exception as e:
-            return {"error": type(e).__name__ + ": " + str(e)[:160]}
+    ex = ThreadPoolExecutor(max_workers=1)
+    try:
+        return ex.submit(fn).result(timeout=seg)
+    except FTimeout:
+        return {"timeout_s": seg}
+    except Exception as e:
+        return {"error": type(e).__name__ + ": " + str(e)[:160]}
+    finally:
+        ex.shutdown(wait=False)
 
 def estado_ruta(ruta):
     def _():
@@ -46,6 +48,24 @@ def leer_strm(ruta):
         return {"es_url": bool(u.scheme), "host": u.hostname,
                 "ruta_url": u.path[:160], "largo": len(linea)}
     return con_timeout(_, 12)
+
+def probar_resolver(ruta):
+    import urllib.request
+    try:
+        url = open(ruta, encoding="utf-8", errors="replace").readline().strip()
+        req = urllib.request.Request(url, method="GET",
+                                     headers={"Range": "bytes=0-1023"})
+        t0 = time.time()
+        with urllib.request.urlopen(req, timeout=20) as r:
+            datos = r.read(1024)
+            return {"status": r.status, "ms": int((time.time()-t0)*1000),
+                    "bytes_leidos": len(datos),
+                    "content_type": r.headers.get("Content-Type"),
+                    "content_range": r.headers.get("Content-Range"),
+                    "location_host": urllib.parse.urlparse(
+                        r.headers.get("Location") or "").hostname}
+    except Exception as e:
+        return {"error": type(e).__name__ + ": " + str(e)[:160]}
 
 def probe(ruta):
     try:
@@ -88,7 +108,7 @@ def main():
                     fila["ms_detalle"] = ms
                     fila["path"] = res.get("Path")
                     fila["portada_tag"] = bool((res.get("ImageTags") or {}).get("Primary"))
-                    fila["streams"] = [s.get("Type") for s in res.get("MediaStreams") or []]
+                    fila["streams"] = [{k: s.get(k) for k in ("Type","Codec","Width","Height","DisplayTitle")} for s in res.get("MediaStreams") or []]
                     fila["fuentes"] = [{k: f.get(k) for k in
                         ("Protocol", "Container", "SupportsDirectPlay",
                          "SupportsTranscoding", "Size", "RunTimeTicks")}
@@ -101,6 +121,7 @@ def main():
                     fila["disco"] = estado_ruta(ruta)
                     if ruta.lower().endswith(".strm") and fila["disco"].get("existe"):
                         fila["strm"] = leer_strm(ruta)
+                        fila["resolver"] = probar_resolver(ruta)
                     if (fila["disco"].get("existe") and probes < args.probe_max
                             and not ruta.lower().endswith(".strm")):
                         fila["ffprobe"] = probe(ruta); probes += 1
