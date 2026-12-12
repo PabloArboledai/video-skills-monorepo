@@ -68,12 +68,13 @@ def main():
     ap.add_argument("--base-url", default="http://127.0.0.1:8096")
     ap.add_argument("--db", default=r"D:\civer_media\data\data\jellyfin.db")
     ap.add_argument("--probe-max", type=int, default=20)
+    ap.add_argument("--pbi-por-grupo", type=int, default=99)
     args = ap.parse_args()
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     muestra = json.load(open(args.muestra, encoding="utf-8"))
     clave = key_desde_db(args.db)
-    probes = 0
+    probes = 0; pbi_hechos = {}
     with open(args.salida, "w", encoding="utf-8") as out:
         for grupo, items in muestra.items():
             for it in items:
@@ -103,6 +104,12 @@ def main():
                     if (fila["disco"].get("existe") and probes < args.probe_max
                             and not ruta.lower().endswith(".strm")):
                         fila["ffprobe"] = probe(ruta); probes += 1
+                if pbi_hechos.get(grupo, 0) >= args.pbi_por_grupo:
+                    fila["playbackinfo"] = {"omitido": True}
+                    out.write(json.dumps(fila, ensure_ascii=False) + "\n"); out.flush()
+                    print(grupo, fila["titulo"], fila.get("path"), fila.get("disco"), flush=True)
+                    continue
+                pbi_hechos[grupo] = pbi_hechos.get(grupo, 0) + 1
                 t0 = time.time()
                 try:
                     res, ms, st = api(args.base_url,
