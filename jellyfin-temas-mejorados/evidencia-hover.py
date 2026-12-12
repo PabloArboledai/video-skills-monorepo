@@ -54,7 +54,7 @@ with sync_playwright() as pw:
               f"/web/#/details?id={item['Id']}&serverId={info['Id']}",
               wait_until="domcontentloaded", timeout=60000)
     esperar_render(page, ".mainDetailButtons .btnPlay, .btnPlay")
-    page.wait_for_timeout(10000)
+    page.wait_for_timeout(20000)
     print("url:", page.url)
     import urllib.request as _u
     _req = _u.Request(args.base_url + "/media-preview/preferences",
