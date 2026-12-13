@@ -497,7 +497,7 @@ class Probador:
                                    "MediaSourceId": msid,
                                    "AudioStreamIndex": audio["Index"] if audio else None,
                                    "SubtitleStreamIndex": sub_idx,
-                                   "MaxStreamingBitrate": 20_000_000}, timeout=20 if audios else 8)
+                                   "MaxStreamingBitrate": 20_000_000}, timeout=20 if audios else 5)
             r["ms_playbackinfo"] = ms_pb
             r["playbackinfo_fuentes"] = len(pb.get("MediaSources") or [])
         except Exception as e:
@@ -509,7 +509,7 @@ class Probador:
                             f"?MediaSourceId={msid}&Static=true")
             fd0 = stats_frame(url_directa0, self.token, seg,
                               os.path.join(self.dir_capturas, prefijo + "__frame-directo.jpg"),
-                              timeout=30 if audios else 12)
+                              timeout=30 if audios else 8)
             raw_d = fd0.pop("_raw", None)
             r["frame_directo"] = fd0
             r["audio_directo"] = audio_stats(url_directa0, self.token, seg) if audios else {"ok": False, "error": "sin pista de audio"}
@@ -517,10 +517,12 @@ class Probador:
                           and (r.get("audio_directo") or {}).get("ok"))
         if directo_ok and self.via in ("ambas", "directo"):
             f1 = {"ok": False, "error": "HLS no-aplica: directo ya reproduce"}
+        elif not audios and self.via in ("ambas", "directo"):
+            f1 = {"ok": False, "error": "HLS no-aplica: sin audio, evidencia por directo"}
         else:
             f1 = stats_frame(hls, self.token, 2,
                              os.path.join(self.dir_capturas, prefijo + "__frame.jpg"),
-                             timeout=30 if audios else 12)
+                             timeout=30 if audios else 8)
         r["ms_primer_frame"] = int((time.time() - t0) * 1000)
         if not f1.get("ok") and self.via == "hls":
             url_directa = (f"{self.base}/Videos/{item_id}/stream"
