@@ -100,12 +100,12 @@ def ffmpeg(args, timeout=120):
     return p, int((time.time() - t0) * 1000)
 
 
-def stats_frame(url_hls, token, segundo, ruta_jpg):
+def stats_frame(url_hls, token, segundo, ruta_jpg, timeout=30):
     """Frame real desde HLS: jpg + luminancia media/desviación medidas."""
     cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
     p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url_hls,
                     "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4",
-                    "-y", ruta_jpg], timeout=30)
+                    "-y", ruta_jpg], timeout=timeout)
     if p.returncode != 0 or not os.path.exists(ruta_jpg):
         return {"ok": False, "ms": ms, "error": (p.stderr or "")[-400:]}
     p2, _ = ffmpeg(["-i", ruta_jpg, "-vf", "scale=160:90,format=gray",
@@ -125,11 +125,11 @@ def stats_frame(url_hls, token, segundo, ruta_jpg):
             "captura": guardar_captura_meta(ruta_jpg), "_raw": raw}
 
 
-def audio_stats(url_hls, token, segundo):
+def audio_stats(url_hls, token, segundo, timeout=30):
     cab = f'Authorization: MediaBrowser Token="{token}"\r\n'
     p, ms = ffmpeg(["-headers", cab, "-ss", str(segundo), "-i", url_hls,
                     "-t", "8", "-vn", "-af", "volumedetect", "-f", "null", "-"],
-                   timeout=30)
+                   timeout=timeout)
     m_media = re.search(r"mean_volume:\s*(-?[\d.]+) dB", p.stderr or "")
     m_max = re.search(r"max_volume:\s*(-?[\d.]+) dB", p.stderr or "")
     if not m_media:
@@ -497,7 +497,7 @@ class Probador:
                                    "MediaSourceId": msid,
                                    "AudioStreamIndex": audio["Index"] if audio else None,
                                    "SubtitleStreamIndex": sub_idx,
-                                   "MaxStreamingBitrate": 20_000_000}, timeout=20)
+                                   "MaxStreamingBitrate": 20_000_000}, timeout=20 if audios else 8)
             r["ms_playbackinfo"] = ms_pb
             r["playbackinfo_fuentes"] = len(pb.get("MediaSources") or [])
         except Exception as e:
@@ -508,12 +508,19 @@ class Probador:
             url_directa0 = (f"{self.base}/Videos/{item_id}/stream"
                             f"?MediaSourceId={msid}&Static=true")
             fd0 = stats_frame(url_directa0, self.token, seg,
-                              os.path.join(self.dir_capturas, prefijo + "__frame-directo.jpg"))
+                              os.path.join(self.dir_capturas, prefijo + "__frame-directo.jpg"),
+                              timeout=30 if audios else 12)
             raw_d = fd0.pop("_raw", None)
             r["frame_directo"] = fd0
             r["audio_directo"] = audio_stats(url_directa0, self.token, seg) if audios else {"ok": False, "error": "sin pista de audio"}
-        f1 = stats_frame(hls, self.token, 2,
-                         os.path.join(self.dir_capturas, prefijo + "__frame.jpg"))
+        directo_ok = bool((r.get("frame_directo") or {}).get("ok")
+                          and (r.get("audio_directo") or {}).get("ok"))
+        if directo_ok and self.via in ("ambas", "directo"):
+            f1 = {"ok": False, "error": "HLS no-aplica: directo ya reproduce"}
+        else:
+            f1 = stats_frame(hls, self.token, 2,
+                             os.path.join(self.dir_capturas, prefijo + "__frame.jpg"),
+                             timeout=30 if audios else 12)
         r["ms_primer_frame"] = int((time.time() - t0) * 1000)
         if not f1.get("ok") and self.via == "hls":
             url_directa = (f"{self.base}/Videos/{item_id}/stream"
@@ -537,7 +544,11 @@ class Probador:
                     r["frame"] = fa
                     f1 = fa
                     break
-        if f1.get("ok"):
+        if directo_ok and self.via in ("ambas", "directo"):
+            f2 = stats_frame(url_directa0, self.token, seg + 20,
+                             os.path.join(self.dir_capturas, prefijo + "__frame2-directo.jpg"))
+            raw1 = raw_d
+        elif f1.get("ok"):
             f2 = stats_frame(hls2, self.token, 2,
                              os.path.join(self.dir_capturas, prefijo + "__frame2.jpg"))
         else:
@@ -547,7 +558,10 @@ class Probador:
         if raw1 and raw2 and len(raw1) == len(raw2):
             r["avance_diff_media"] = round(
                 sum(abs(a - b) for a, b in zip(raw1, raw2)) / len(raw1), 2)
-        r["audio"] = audio_stats(hls, self.token, 2) if audios else {"ok": False, "error": "sin pista de audio en MediaStreams"}
+        r["audio"] = ({"ok": False, "error": "HLS no-aplica: directo ya reproduce"}
+                      if directo_ok and self.via in ("ambas", "directo")
+                      else audio_stats(hls, self.token, 2) if audios
+                      else {"ok": False, "error": "sin pista de audio en MediaStreams"})
         if audios and not r["audio"].get("ok") and self.via == "hls":
             url_directa = (f"{self.base}/Videos/{item_id}/stream"
                            f"?MediaSourceId={msid}&Static=true")
