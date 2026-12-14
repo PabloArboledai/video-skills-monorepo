@@ -1,0 +1,182 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien el día de hoy
+3|estaremos viendo el Hardware que
+5|necesitamos para montar nuestro servidor
+7|y también te mostraré a cómo conectar
+10|todo así que
+13|[Música]
+15|empecemos para poder crear nuestro
+18|propio servidor necesitaremos algunos
+20|componentes esto es teniendo en cuenta
+23|un servidor con una PC pero también
+25|puedes utilizar una laptop que tal vez
+28|ya no utilices o simplemente estás
+30|utilizando una tarjeta de laptop si es
+33|el caso te puedes saltar este video una
+35|vez dicho esto Comencemos con la pieza
+38|más importante de un
+43|servidor nuestro procesador puede ser un
+46|procesador básico o uno potente en este
+49|caso Yo estaré utilizando un celeron de
+52|décima generación hay que tener en
+54|cuenta que entre más potente sea nuestro
+56|procesador más rápido será nuestro
+59|servidor ya que este realizará procesos
+62|mucho más rápido pero con un procesador
+65|básico podemos montar sin ningún
+67|problema nuestro propio
+69|[Música]
+73|servidor la memoria RAM que necesitamos
+76|como mínimo yo recomiendo 8 GB pero es
+80|posible hacerlo con 4 Gb como muy mínimo
+84|pero Considero que 8 GB es lo más
+87|adecuado esta memoria RAM que estaré
+89|utilizando Es de 8
+96|GB en el disco duro Considero que no es
+99|necesario ser tan exigentes podemos
+102|utilizar un disco mecánico de mínimo 160
+105|GB como el que tengo aquí aunque
+108|recomiendo como mejor opción utilizar un
+110|disco ssd Yo estaré utilizando este
+114|disco ssd recomiendo que este
+117|almacenamiento no sea menor de 100 GB ya
+120|que aquí estaremos instalando el sistema
+123|operativo y las aplicaciones como yelin
+125|y next Clow no recomiendo almacenar los
+128|datos y el sistema operativo en el mismo
+130|disco Pero si ya cuentas con un disco
+133|por ejemplo de 1 tb puedes instalar y
+135|almacenar todo tu contenido en el mismo
+138|disco no lo recomiendo Pero aquí ya es
+140|decisión de cada quien Pero estos
+142|detalles lo veremos más adelante
+145|[Música]
+150|necesitaremos claro una fuente de poder
+153|para alimentar nuestros componentes la
+155|verdad no son muchos componentes aquí ya
+158|depende Qué tan grande quieras hacer tu
+160|servidor como mínimo para alimentar
+162|estos componentes y agregar Hardware a
+164|futuro recomiendo una fuente de al menos
+167|400 watts en adelante Yo estaré
+170|utilizando esta fuente de 700 watts que
+173|pues ya la tenía por ahí pero ya te digo
+176|que esta fuente está sers sobrada porque
+178|como tal no son tan tantos componentes
+180|lo que estamos alimentando y estos
+182|componentes que estamos alimentando O al
+184|menos los que yo te estoy enseñando pues
+186|no jalan tanta energía Entonces esta
+189|fuente de poder de 700 watts está muy
+192|sobrada Yo te recomiendo que utilices
+194|una de 400 watts para alimentar estos
+197|componentes y si quieres agregar más
+199|Hardware a futuro creo que pues está muy
+201|bien pero pues aquí también ya depende
+203|de cada quien Qué tan grande quiera pues
+206|armarse su servidor
+212|también vamos a necesitar cable Sata
+215|para conectar nuestros discos duros y
+218|bueno un gabinete donde podamos montar
+220|todo esto yo ya tengo por aquí uno pero
+223|esto ya es algo más estético ya es
+226|decisión de cada quien Esos son los
+228|componentes mínimos que necesitamos para
+230|poder montar nuestro servidor casero
+233|ahora veremos componentes adicionales
+235|que necesitaremos para continuar con el
+237|curso
+243|para poder continuar necesitaremos
+245|componentes adicionales como un cable de
+248|internet como este para conectar nuestro
+250|servidor a nuestro router y tener acceso
+253|a nuestros servicios como yelin y
+255|nextcloud en nuestra red local este
+258|cable siempre sí o sí debe de estar
+260|conectado a nuestro servidor y a nuestro
+263|router necesitaremos también una memoria
+266|USB de al menos 8 GB esto solo la
+270|usaremos para crear nuestra USB de
+272|arranque y poder instalar nuestro
+274|sistema operativo después de esto ya la
+277|puedes formatear y la puedes seguir
+278|utilizando como normalmente lo hacemos
+281|solo Procura que la memoria esté vacía y
+284|si tienes datos respaldos ya que al
+286|crear una USB de arranque los datos de
+288|su interior se borran entonces hay que
+291|tener cuidado con los documentos que
+292|tengamos en nuestra memoria USB ahora
+295|como dije anteriormente yo recomiendo
+297|que utilicemos dos discos duros uno no
+300|menor de 100 GB para el sistema
+303|operativo y los programas que estaremos
+305|instalando como next Cloud y yelin y el
+308|otro para almacenar nuestros datos
+311|entonces recomiendo utilizar otro
+313|almacenamiento donde podamos guardar
+315|nuestros datos Yo estaré utilizando este
+318|disco de 1 tb para almacenar mis datos
+321|de esta manera podemos tener separado el
+323|sistema operativo de nuestros datos y en
+326|caso de que el sistema operativo se dañe
+328|o el disco que lo contiene se dañe
+331|nuestros datos estarán a salvo en un
+333|disco aparte y no serán afectados por lo
+336|tanto no perderíamos ningún dato para
+339|conectar este disco también vamos a
+341|necesitar otro cable Sata recordemos que
+344|dependiendo la cantidad de discos que
+346|vayamos a conectar en nuestro servidor
+348|va a ser la cantidad de cable Sata que
+350|vamos a necesitar también temporalmente
+353|vamos a necesitar un teclado y un
+355|monitor extra digo temporalmente porque
+358|solo los ocuparemos para instalar el
+360|sistema operativo y conocer nuestra
+363|dirección IP después no serán necesario
+366|ya que nos conectaremos a nuestro
+368|servidor por ssh desde nuestra
+371|computadora principal la que utilizamos
+373|normalmente o nuestra laptop Y desde ahí
+376|podemos configurar nuestro servidor
+378|estos son los componentes adicionales
+380|que necesitamos algunos solo los
+382|ocuparemos por un momento y de ahí
+385|nuestro servidor Solo quedará conectado
+387|al router ahora veamos cómo conectar
+390|estos
+395|componentes bien vamos a conectar
+398|nuestros componentes principales
+400|empezando desde la tarjeta madre claro
+403|aquí yo ya tengo montado el procesador
+405|en este caso pues tú también lo tendrías
+407|que montar después vamos a conectar
+410|nuestra memoria
+416|RAM la fuente de poder serían est dos
+436|cables para conectar el disco duro
+440|simplemente conectamos el cable sata en
+443|el disco duro y la otra punta hacia la
+446|tarjeta madre
+459|ahora Buscamos un conector Sata de la
+462|fuente de poder en este caso es este que
+465|tenemos aquí y conectamos al disco duro
+468|de esta
+476|manera por último solo conectamos
+479|nuestro cable de internet y la otra
+481|punta al router claro todo esto lo
+484|montamos en nuestro gabinete o donde
+487|nosotros vayamos a colocarlo yo pasaré a
+490|montar todo esto en un gabinete pero
+492|básicamente Esta es la conexión de los
+495|componentes principales que necesita
+497|nuestro servidor para funcionar en la
+499|próxima clase empezaremos con la
+501|instalación del sistema operativo si
+503|esta clase te ha gustado No olvides de
+505|dejar tu like y de compartir este video
+507|que eso me ayuda y me motiva a continuar
+510|subiendo más contenido Mi nombre es José
+512|Sánchez o human y nos vemos en la
+515|próxima clase
+517|[Música]

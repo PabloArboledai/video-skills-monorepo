@@ -1,0 +1,127 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en esta clase vamos
+3|a hablar de los principales beneficios
+5|de usar yel ifin como servidor
+7|multimedia ya hemos visto Qué es y la
+10|diferencia que hay entre yelin y otras
+12|plataformas pero tal vez te estés
+14|preguntando por qué debería de elegir
+16|yel lifin vamos a explorar las ventajas
+18|más importantes que lo hacen destacar
+21|como una excelente opción para gestionar
+23|y transmitir tu contenido multimedia
+27|[Música]
+31|el primer y más grande beneficio de
+33|yelin es que es completamente gratuito y
+36|de código abierto eso significa que no
+39|hay costos ocultos suscripciones Premium
+42|ni características bloqueadas todos los
+44|usuarios tienen acceso a todas las
+46|funciones desde el primer momento además
+49|al ser de código abierto la comunidad
+52|puede contribuir al desarrollo lo que
+54|resulta en mejoras constantes y un flujo
+57|continuo de nuevas características
+60|[Música]
+64|en el mundo actual donde la privacidad
+66|es cada vez más importante y elifin se
+69|posiciona como una de las opciones más
+71|seguras A diferencia de otros servidores
+74|multimedia y elifin no recopila tus
+77|datos ni los envía a servidores externos
+79|todo el contenido multimedia y tus
+82|configuraciones permanecen dentro de tu
+84|propia red local esto te ofrece control
+88|absoluto sobre tu servidor tus archivos
+90|y quién puede acceder a ellos si valoras
+93|tu privacidad y no quieres que terceros
+96|gestionen o almacenen tus datos Y elifin
+99|es la opción
+104|ideal otro beneficio clave es la
+107|flexibilidad y la personalización que
+109|nos ofrece yifi como es de código
+112|abierto puedes Modificar el servidor
+114|para adaptarlo exactamente a tus
+117|necesidades desde ajustes en la interfaz
+120|hasta la posibilidad de Añadir nuevas
+122|características a través de plugins y el
+124|ifin te permite crear una experiencia
+127|totalmente personalizada Incluso si
+129|tienes conocimientos de programación
+131|puedes contribuir con tus propios
+133|cambios o crear extensiones para la
+135|plataforma con yel ifin no existen
+140|[Música]
+142|límites y el ifin funciona prácticamente
+146|en cualquier dispositivo puedes
+148|instalarlo en un pc Mac Linux o incluso
+151|en una raspberry pi lo que lo hace ideal
+154|para aprovechar al máximo cualquier
+156|Hardware que ya tengas además sus
+159|aplicaciones cliente están disponibles
+162|en múltiples plataformas como Smart tvs
+165|dispositivos móviles consolas de
+167|videojuegos y más permitiéndote acceder
+170|a tu contenido desde donde tú quieras y
+172|lo mejor de todo es que puedes hacerlo
+174|sin restricciones ya que no necesitas
+177|una suscripción para habilitar estas
+181|[Música]
+184|características uno de los grandes
+186|beneficios de yif fin es un soporte para
+189|múltiples formatos de contenido no solo
+192|puedes organizar y transmitir tus
+194|películas y series sino también soporta
+196|música fotos audiolibros podcast y más
+200|eso te permite centralizar toda tu
+202|biblioteca multimedia en un solo lugar
+205|fácil de gestionar y accesible desde
+207|cualquier dispositivo compatible
+212|[Música]
+214|con yelin tienes la capacidad de
+217|transmitir tu contenido de forma remota
+219|sin ningún costo adicional ya sea que
+222|estés en casa o en cualquier otra parte
+224|del mundo puedes acceder a tu servidor
+227|de manera segura siempre y cuando tengas
+229|acceso a internet eso te permite
+231|disfrutar de tu biblioteca multimedia
+234|sin depender de servicios en la nube ni
+236|pagar por funciones adicionales
+239|[Música]
+243|y elifin tiene una comunidad activa de
+245|usuarios y desarrolladores que
+247|constantemente mejoran el software y
+250|añaden nuevas funcionalidades esto
+252|significa que yellin está constantemente
+255|evolucionando y se adapta rápidamente a
+258|las necesidades de sus usuarios si
+260|encuentras un problema o tienes una idea
+262|para mejorar la plataforma puedes
+264|compartirlo con la comunidad o incluso
+267|contribuir al desarrollo
+269|[Aplausos]
+273|finalmente uno de los grandes beneficios
+276|de yel ifin es que no incluye publicidad
+279|ni interrupciones a diferencia de otros
+282|servidores multimedia gratuitos y elifin
+285|no te bombardea con anuncios o
+287|sugerencias de contenido eso te permite
+289|disfrutar de una experiencia de usuario
+292|limpia y sin distracciones ahora que
+294|conoces todos los beneficios de yel ifin
+297|en la próxima clase vamos a conocer otra
+299|aplicación que nos será de mucha
+301|utilidad para complementar yelin y
+303|después vamos a comenzar con la
+305|configuración de tu servidor Y
+307|aprovechar todas estas ventajas si este
+309|video te ha gustado No olvides de dejar
+311|tu like y de compartir este video que
+314|eso me motiva y me ayuda continuar
+316|subiendo este contenido si no estás
+318|suscrito Pues qué esperas suscríbete que
+320|juntos vamos a crear nuestro servidor
+323|multimedia Mi nombre es José Sánchez o
+325|human y nos vemos en la próxima clase ah
+332|[Música]

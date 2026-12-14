@@ -1,0 +1,237 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|vimos Cómo descargar la imagen ISO de
+5|ubuntu server y a crear nuestra USB de
+9|arranque en esta clase vamos a instalar
+11|el sistema operativo a nuestro servidor
+14|preparado pues
+16|[Música]
+20|empecemos una vez que ya tenemos nuestra
+22|USB de arranque simplemente vamos a
+25|conectarla a nuestro servidor Recuerda
+28|que nuestro servidor de debe de estar
+30|conectado a nuestro router de internet
+33|también vamos a conectar el teclado y un
+36|monitor una vez que ya tenemos esto
+39|conectado simplemente vamos a encender
+41|el servidor y acceder a nuestra bios en
+44|mi caso tengo una tarjeta madre ASUS y
+47|accedemos presionando f2 como podemos
+50|ver en la parte inferior te suele
+52|Mostrar qué tecla presionar para entrar
+54|a la bios aquí ya va a depender de tu
+57|tarjeta madre que tú tengas una vez
+59|dentro de de la vios tenemos que Acceder
+61|al menú de arranque para seleccionar
+64|nuestra USB en mi caso en la parte
+67|inferior derecha podemos observar que
+69|dice menú de arranque como no tengo un
+71|mouse conectado y realmente no es
+74|necesario puedo presionar f8 para
+76|Acceder al menú de arranque como dije
+79|aquí va a depender de la tarjeta madre
+81|de cada quien Procuro Buscar la opción
+84|que diga menú de arranque yo accedo
+86|presionando f8 en este menú seleccionaré
+89|de mi USB la que dice ad Data nos
+92|podemos deslizar con las flechitas en
+95|este caso con la flecha hacia abajo y
+97|daré enter con esto se inicia el
+100|instalador de la USB en esta parte
+103|simplemente le damos enter y vamos a
+106|esperar a que inicie el sistema de
+108|instalación inicialmente Se nos pide que
+111|seleccionemos el idioma en que queremos
+113|proceder con la instalación en mi caso
+115|escogeré español para seleccionarlo
+118|tenemos que utilizar las flechas de
+120|nuestro teclado entonces me moveré con
+123|la flecha hacia abajo o hacia arriba
+125|Dependiendo el idioma que queramos
+127|seleccionar una vez seleccionado
+129|simplemente le vamos a dar en enter aquí
+132|me dice que si Quiero actualizar el
+134|instalador a una versión más reciente
+136|vamos a actualizarlo al nuevo instalador
+139|seleccionando seleccionando la primera
+141|opción Así que presionamos la tecla de
+144|la flecha hacia arriba y una vez
+146|seleccionado damos enter listo ahora
+148|vamos a seleccionar ar la configuración
+150|de nuestro teclado en mi caso mi teclado
+153|es en español entonces para cambiarlo
+156|vamos a presionar la tecla tabulación
+158|varias veces hasta que seleccione en
+161|donde dice disposición una vez
+163|seleccionado podemos presionar enter o
+165|la tecla de espacio y nos muestra las
+168|opciones que tenemos disponibles yo
+170|seleccionaré español latino con las
+172|flechas me voy a deslizar hacia esa
+175|opción y damos enter ahora con la tecla
+178|de tabulación tenemos que movernos a la
+181|opción que dice hecho en la parte
+183|inferior Así que presionamos la tecla de
+186|tabulación hasta seleccionar esa opción
+188|de hecho y solo Vamos a dar enter para
+191|continuar Aquí vamos a dejar todo por
+193|defecto y simplemente damos enter Aquí
+196|vamos a esperar a que se configure la
+198|red recuerda que debe de estar conectado
+200|a tu router como podemos observar a mí
+203|ya me asigna una dirección IP cuando
+205|veamos que sale una IP simplemente vamos
+208|a dar en en esta parte lo vamos a dejar
+211|tal cual y damos enter aquí se empezarán
+214|a buscar espejos de donde nuestro
+216|sistema operativo obtendrá los paquetes
+219|para actualizar el sistema solo
+221|esperamos un momento y cuando veamos que
+223|sale algo de texto podemos dar enter
+226|Aquí es importante contar con conexión a
+229|internet ya que necesitamos actualizar
+231|los paquetes del sistema entonces damos
+234|enter en esta parte se nos dice qué
+236|disco se utilizará para instalar el
+238|sistema opera activo como solo tenemos
+241|conectado un solo disco El sistema lo
+243|selecciona automáticamente verifica que
+246|sea el disco correcto como dije solo es
+249|un disco entonces solo presionamos
+251|tabulación hasta seleccionar la opción
+254|que dice hecho y damos enter ahora se
+257|nos indica có ubuntu server particionar
+260|el disco duro en este caso lo que hará
+263|es que va a formatear nuestro disco duro
+265|y hará estas particiones yo siempre dejo
+268|que ubuntu server realice las
+270|particiones adecuadas por defecto y dejo
+273|todo Tal cual simplemente daré enter
+276|aquí es una pequeña advertencia pues
+278|después de dar continuar el sistema
+281|formatear nuestro disco duro y realizará
+284|las particiones adecuadas recomiendo que
+287|si tu disco tiene datos hagas una copia
+289|de seguridad ya que todo esto se va a
+292|borrar con la flecha hacia abajo
+294|selecciono continuar y damos enter Ahora
+297|nos pide nuestro nombre en mi caso yo
+299|pondré human ahora con tabulación nos
+302|deslizamos a la siguiente casilla aquí
+305|vamos a colocar el nombre de nuestro
+307|servidor Yo te recomiendo que a partir
+309|de aquí todo lo escribamos en minúsculas
+312|Entonces el nombre del servidor es el
+314|nombre que tú le quieras dar a tu
+316|máquina Yo solamente le pondré server
+319|presionamos tabulación y ahora vamos a
+321|escribir el nombre de nuestro usuario Yo
+323|le pondré human Y presionamos nuevamente
+326|tabulación ahora colocaré la contraseña
+329|para el usuario hioma te recomiendo que
+331|coloques una contraseña segura y que sea
+334|fácil de recordar si es posible te
+336|recomiendo que apuntes estas
+338|credenciales el nombre de tu usuario y
+340|la contraseña una vez que ya escribiste
+343|la contraseña presionamos en tabulación
+346|Y repetimos nuevamente la contraseña
+349|ahora damos en tabulación para
+351|seleccionar hecho y damos enter aquí nos
+354|dice si queremos usar ubuntu Pro la
+357|verdad es que no es necesario solo
+359|dejamos todo por defecto y damos enter
+362|en esta opción es importante que
+364|seleccionemos instalar servidor Open ssh
+368|ya que eso nos va a permitir más
+370|adelante conectarnos con nuestro
+372|servidor desde nuestra computadora
+374|principal y así realizar todas las
+377|configuraciones sin necesidad de tener
+379|un monitor y un teclado conectado a
+382|nuestro servidor Entonces lo
+384|seleccionamos con la tecla de espacio
+387|debe de marcarse con una x a Ahora
+389|tabamos hasta seleccionar la opción de
+392|hecho y damos enter esto que vemos aquí
+396|es una lista de las aplicaciones que
+398|podemos instalar automáticamente cuando
+401|se instala el sistema operativo podemos
+403|ver que ya nos ofrec next Cloud esto no
+406|lo recomiendo ya que se instala de
+408|manera automática y es un poco más
+410|difícil después configurarlo es mejor
+413|opción instalarlo por nuestra cuenta
+416|entonces aquí no seleccionamos nada y
+418|tabul vamos a seleccionar la opción de
+421|hecho y damos enter y listo aquí se
+425|inicia la instalación del sistema
+426|operativo solo esperamos a que
+430|[Música]
+437|termine una vez que termine la
+440|instalación podemos ver que dice
+442|reiniciar ahora vamos a tabular para
+445|seleccionar esa opción una vez
+447|seleccionada simplemente vamos a
+449|presionar enter ahora se nos dice que ya
+452|podemos retirar nuestra USB de
+454|instalación entonces la retiramos y
+456|presionamos enter con esto se reinicia
+459|nuestro servidor y ya tendríamos
+461|instalado ubuntu server Una vez que se
+464|reinicie es importante conocer la
+467|dirección IP para poder trabajar desde
+469|nuestra computadora principal Entonces
+472|primero vamos a Iniciar sesión con el
+474|usuario que hemos creado anteriormente
+477|en mi caso mi usuario se llamaba human y
+480|damos enter colocamos la contraseña del
+483|usuario human y puedes observar que a
+486|pesar de colocar la contraseña no
+488|aparece nada en la pantalla no te
+490|preocupes en sí la contraseña si tú ya
+492|la teclast correctamente ya se escribió
+495|Solo que por seguridad no sale nada si
+498|la has escrito correctamente simplemente
+501|Dale enter y nos dejará acceder podemos
+504|ver que en la parte de arriba nos da
+506|información de nuestro servidor entre
+508|esta información está nuestra dirección
+510|IP esta la vamos a apuntar si a ti no te
+514|muestra esta información podemos
+516|utilizar un comando para saber nuestra
+518|dirección IP solo tecleamos El Comando
+521|sudo espacio IP espacio menos menos
+526|brief de esta manera espacio address
+529|espacio show presionamos enter y
+533|colocamos nuestra contraseña y damos
+536|enter podemos observar que nos muestra
+538|nuestra interfaces de red en este caso
+541|mi interfaz de internet es la que se
+544|llama
+545|m3s y adelante aparece nuestra dirección
+549|IP local una vez que ya tenemos la
+551|dirección IP la vamos a apuntar Y si
+553|queremos podemos Cerrar la sesión
+556|ejecutando El Comando exit con esto la
+558|sesión se cierra Y por último podemos
+561|desconectar nuestro teclado y nuestro
+564|monitor solo hay que dejar conectado
+566|Siempre nuestro cable de internet al
+569|router en la siguiente clase vamos a
+571|conectarnos por ssh a nuestro servidor
+575|para empezar con las configuraciones si
+577|lo que quieres es Apagar tu servidor
+579|Solo tienes que Iniciar sesión y
+581|ejecutar El Comando sudo espacio inic
+584|espacio cero colocamos nuestra
+587|contraseña y damos enter con ese Comando
+590|se apagará nuestro servidor si este
+593|video te ha gustado No olvides de dejar
+594|tu like y de compartir este video que
+597|eso me ayuda y me motiva a continuar
+599|subiendo más contenido Mi nombre es José
+602|Sánchez o human y nos vemos en la
+604|próxima clase
+606|[Música]
+613|[Música]

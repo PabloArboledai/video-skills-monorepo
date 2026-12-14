@@ -1,0 +1,93 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en clases anteriores
+3|usamos una USB para crear nuestra USB de
+6|arranque y poder instalar ubuntu server
+9|en nuestra máquina en este video te
+11|enseñaré a Cómo restaurar tu USB para
+14|que puedas volver a usarla como lo que
+16|es una USB de almacenamiento preparado
+20|pues
+25|empecemos inicialmente vamos a conectar
+28|nuestra usb a la comput adora y lo
+30|primero que podemos ver Es todo esto que
+33|nos dice que formateamos la USB que no
+35|tiene un buen formato y cosas así pues
+38|simplemente vamos a cerrar todo esto
+40|vamos a cerrar todo De esta manera
+42|cerramos y cerramos y ya
+48|está uno de los problemas que podemos
+51|encontrar es que si nos abrimos la
+53|biblioteca y damos clic derecho a
+55|nuestra unidad de USB y damos en
+58|formatear podemos observar que solo
+60|formatea el espacio Sobrante que no se
+63|utilizó Al momento de cargar el sistema
+65|operativo en nuestra USB esto pues no es
+68|nada útil lo que queremos es recuperar
+71|el 100% de nuestra
+78|USB existen muchas formas para recuperar
+81|nuestra USB primero si estás en un
+84|sistema Linux ya te digo que es más
+86|fácil y probablemente ya lo sepas
+89|regularmente las distribuciones Linux ya
+91|traen esta herramienta de formateo y lo
+94|hacen muy bien recuperan el 100% de tu
+97|USB pero en Windows no es así en Windows
+101|una opción es abrir la herramienta de
+103|crear y formatear particiones del disco
+106|duro y Aquí vamos a tener que buscar
+108|nuestra unidad de USB y bueno no estaré
+111|utilizando esta opción para evitar tener
+114|algún error o equivocarnos y sin querer
+117|cargarnos alguno de nuestros discos
+120|duros que tengamos conectados en este
+121|caso eh voy a estar utilizando una
+123|opción que considero es más fácil puede
+126|tardar algunos minutos Pero creo que es
+129|más fácil y menos tediosa que estar
+131|averiguando cómo se llama tu unidad USB
+134|y cosas así y también que no nos vayamos
+136|a equivocar y nos carguemos ahí un disco
+139|que tengamos conectado de qué opción te
+141|estoy hablando Pues mira simplemente
+142|vamos a abrir rufus seleccionamos
+145|nuestra USB y después vamos a cargar
+148|cualquier ISO que tengamos por por ahí
+150|descargada en este caso voy a estar
+152|utilizando la ubuntu server que la hemos
+154|descargado en clases anteriores por
+157|último simplemente le damos en empezar y
+159|aquí en vez de seleccionar la opción de
+162|dd presionamos en ISO y damos en Okay
+167|damos en aceptar Y nuevamente en aceptar
+171|aquí pues simplemente hay que esperar a
+173|que termine el proceso esto puede
+175|demorar algunos minutos No más de 5
+178|minutos considero así que bueno
+180|Simplemente hay que esperar
+182|[Música]
+237|una vez que ha terminado cerramos todo y
+241|nos abrimos la biblioteca buscamos
+243|nuestro almacenamiento y le vamos a dar
+246|clic derecho vamos a presionar donde
+248|dice formatear y podemos observar que ya
+251|estamos recuperando el 100% de nuestra
+253|USB le vamos a colocar una etiqueta en
+256|mi caso simplemente le pondré human y
+258|damos en iniciar damos en aceptar y solo
+261|hay que esperar a que
+265|termine y Listo ya tenemos recuperada
+268|nuestra USB sencillo no crees con esto
+272|ya podemos volver a utilizar nuestra USB
+274|como de costumbre hasta este punto
+276|nuestro servidor Ya está listo y en las
+278|próximas clases ya empezaremos a
+280|instalar los servicios si este video te
+283|ha gustado No olvides de dejar tu like y
+285|de compartir este video que eso me
+287|motiva y me ayuda a continuar subiendo
+289|más contenido Mi nombre es José Sánchez
+292|o human y nos vemos en la próxima
+295|[Música]
+298|clase for
+302|[Música]
