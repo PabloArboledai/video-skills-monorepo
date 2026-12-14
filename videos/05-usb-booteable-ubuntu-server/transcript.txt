@@ -1,0 +1,86 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien el día de hoy vamos
+3|a descargar el sistema operativo que
+5|usaremos para nuestro servidor y
+8|crearemos nuestra USB de arranque
+10|preparado pues
+16|empecemos inicialmente necesitamos un
+19|sistema operativo que sea adecuado para
+22|nuestro servidor en este caso estaremos
+25|utilizando ubuntu server porque ya bien
+28|optimizado precisamente para eso para
+31|servidores Por lo cual este sistema
+33|operativo no cuenta con una interfaz
+35|gráfica solo es línea de comando vamos a
+38|descargarlo para ello nos vamos a
+40|nuestro navegador y accedemos a la
+42|página oficial de ubuntu En el menú
+45|superior podemos ver una opción que dice
+47|productos la seleccionamos y presionamos
+50|donde dice ubuntu server ahora damos
+54|donde dice Descargar podemos observar
+56|que el día de hoy diciembre del 2024 es
+60|está la versión 24.04.21
+71|[Música]
+90|en tu USB es recomendable salvarlos ya
+93|que este proceso formatea la USB una vez
+96|dicho esto y conectada la USB a nuestra
+100|computadora vamos a necesitar Descargar
+102|un programa que nos ayude a realizar
+105|este proceso existen muchos pero yo
+107|siempre recomiendo rufus para
+109|descargarlo vamos a nuestro navegador y
+112|buscamos rufus entramos a la página
+115|oficial y dentro nos vamos a deslizar un
+117|poquito hacia abajo hasta llegar a la
+120|sección de Descargar aquí hay varias
+123|opciones yo me descargaré la versión
+125|estándar de Windows de 64 bits solo le
+128|daremos a link y como podemos observar
+131|la descarga empieza automáticamente no
+134|pesa demasiado se descarga muy muy
+137|rápido una vez que lo descargamos lo
+139|vamos a ejecutar inicialmente tenemos
+141|que indicarle la USB que utilizaremos
+144|para crear nuestra USB de arranque si es
+147|la única USB que tienes conectada se
+150|selecciona en automático pero si no
+153|dando clic en dispositivo te aparece una
+156|lista de las USB que están conectadas a
+158|tu computadora simplemente vamos a
+160|seleccionar la que vamos a utilizar
+163|ahora en elección de arranque vamos a
+165|seleccionar nuestra imagen ISO que nos
+168|descargamos de ubuntu server podemos
+171|observar que yo la he colocado en el
+173|escritorio simplemente presionamos en
+175|seleccionar y seleccionamos nuestra
+178|imagen ISO y y listo lo demás lo dejamos
+181|por defecto y solo damos en empezar aquí
+184|tenemos que seleccionar el modo de
+186|imagen yo recomiendo seleccionar dd Así
+190|que seleccionamos dd más adelante te
+192|enseñaré a Cómo restablecer tu USB
+195|cuando ya no la necesitemos para que
+197|puedas utilizarla como una USB normal
+200|ahora solo damos en Okay en esta
+202|advertencia simplemente le damos en
+205|aceptar y esperamos a que termine el
+207|proceso de creación de la Us de
+211|[Música]
+212|[Aplausos]
+214|[Música]
+221|arranque una vez que ha terminado de
+223|crearse la USB ya podemos cerrar rufus y
+226|retirar nuestra USB para no hacer tan
+229|largo el video en la próxima clase vamos
+232|a instalar el sistema operativo por el
+234|momento ya tenemos creada nuestra USB de
+237|arranque con el sistema operativo listo
+239|para instalarse si este video te ha
+242|gustado No olvides de dejar tu like y de
+244|compartir este video que eso me ayuda y
+247|me motiva a continuar subiendo más
+249|contenido Mi nombre es José Sánchez o
+251|human y nos vemos en la próxima clase
+258|[Música]

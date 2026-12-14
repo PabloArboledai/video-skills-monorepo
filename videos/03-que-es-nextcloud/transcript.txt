@@ -1,0 +1,123 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en esta clase vamos
+3|a hablar de next Clow una plataforma muy
+5|potente que quizás hayas oído mencionar
+8|si te interesa el almacenamiento en la
+10|nube la sincronización de archivos o
+12|simplemente tener más control sobre tus
+14|datos esta herramienta nos será de
+16|utilidad para complementar nuestro
+18|servidor multimedia Qué te parece si
+20|vamos a
+22|[Música]
+25|conocerla next Clow es un software de
+28|código abierto que te permite crear tu
+31|propia nube privada es decir tu propio
+34|servidor de almacenamiento en la nube es
+36|similar a servicios comerciales como
+39|Google Drive dropbox o iCloud pero con
+42|una diferencia clave Tú tienes el
+44|control total nextcloud se instala en tu
+47|propio servidor lo que te permite
+49|almacenar gestionar y compartir tus
+51|archivos sin depender de servidores
+54|externos ni de empresas de terceros con
+57|next Clow puedes tener acceso a tus
+59|documentos fotos videos y otros archivos
+62|desde cualquier lugar en cualquier
+64|dispositivo con conexión a internet todo
+67|esto Sin comprometer tu privacidad ni
+69|ceder el control de tus datos a nadie
+72|más Por qué es importante esto en el
+74|mundo de los servicios en la nube la
+76|privacidad es una preocupación cada vez
+79|más grande servicios como Google Drive o
+82|dropbox almacenan tus archivos en
+84|servidores Y aunque se esfuerzan por
+87|proteger tus datos al final no tienes
+90|control total de ellos con next Clow
+91|puedes alojar tus archivos en tu propio
+94|servidor ya sea en un servidor casero en
+97|una raspberry pie o incluso en un
+99|servidor en la nube que controles tú
+102|mismo esto te da control total sobre tus
+104|datos asegurando que nadie más tenga
+107|acceso a ellos a menos que tú lo
+111|[Música]
+113|permitas next Clow es mucho más que solo
+117|un almacenamiento de archivos También
+119|incluye una amplia variedad de
+121|aplicaciones que puedes integrar para
+123|ampliar sus funcionalidades puedes
+125|usarlo para sincronizar y compartir
+128|archivos entre tus dispositivos como lo
+130|harías con Google Drive crear y editar
+133|documentos colaborativos en tiempo real
+136|con aplicaciones como colabora
+138|administrar tus contactos y calendarios
+141|funcionando como un sustituto de
+143|servicios como Google calendar hacer
+146|videollamadas o gestionar proyectos
+148|gracias a las aplicaciones adicionales
+150|que puedes instalar fácilmente
+153|[Música]
+157|nextcloud tiene una comunidad de
+160|desarrolladores muy activa que está
+162|constantemente añadiendo nuevas
+164|funcionalidades y mejorando la seguridad
+166|esto significa que no solo tendrás una
+169|plataforma sólida sino también una
+171|solución que evoluciona con el tiempo
+173|para mantenerse al día con las
+175|necesidades modernas de privacidad y
+178|productividad privacidad y seguridad son
+180|dos de Los pilares fundamentales de next
+183|clou la plataforma ofrece cifrado De
+185|extremo a extremo para que tus archivos
+187|estén siempre protegidos tanto mientras
+190|almacenan como cuando se transfieren a
+192|través de la red además Puedes
+194|configurar next Clow para que solo
+196|ciertas personas o dispositivos tengan
+199|acceso a tus archivos lo que te permite
+201|gestionar permisos y proteger tu
+203|información de manera personalizada
+206|[Música]
+210|nextcloud es una plataforma de
+212|almacenamiento y gestión de archivos en
+215|la nube que te ofrece libertad
+217|flexibilidad y control total de tus
+219|datos si te interesa tener una nube
+222|privada sin depender de servicios
+224|externos y con todas las funcionalidades
+227|que ofrecen las grandes plataformas
+229|comerciales next Clow es una de las
+231|mejores opciones disponibles y lo mejor
+234|es que puedes ampliarla con muchas
+236|aplicaciones para convertirla en una
+238|herramienta todo en uno para tu vida
+241|digital tal vez te estés preguntando
+243|human esto qué tiene que ver con yel
+245|ifin Pues con esa herramienta vamos a
+247|poder subir todo nuestro contenido
+250|multimedia a nuestro servidor a un
+252|almacenamiento externo de una manera muy
+255|sencilla ya sea desde nuestra PC
+258|principal o desde nuestro celular o
+260|desde cualquier dispositivo que tenga
+262|acceso a next Clow Es una herramienta
+264|que nos facilitará la tarea de enviar
+266|contenido multimedia a nuestro servidor
+269|y y que yelin nos pueda mostrar ese
+272|contenido multimedia en las próximas
+274|lecciones te enseñaré a Cómo instalar y
+276|configurar next Clow para que puedas
+279|tener tu propia nube privada funcionando
+281|en poco tiempo y poder complementarlo
+283|con yelin si esta clase te ha gustado No
+286|olvides de dejar tu like y de compartir
+288|este contenido que eso me motiva y me
+290|ayuda a continuar subiendo más contenido
+293|Mi nombre es José Sánchez o human y nos
+296|vemos en la próxima
+298|clase ah

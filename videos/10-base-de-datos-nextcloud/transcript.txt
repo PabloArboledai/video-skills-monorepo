@@ -1,0 +1,142 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien a partir de ahora
+3|empezaremos a instalar next Clow quiero
+6|aclarar que este curso no es específico
+8|de next clou sino de yel ifin pero next
+12|Cloud nos será de utilidad para subir
+14|nuestra multimedia al servidor y poderla
+17|visualizar con yelin por lo que no vamos
+20|a profundizar en nextcloud pero sí que
+23|veremos Cómo instalarlo en esta clase
+26|vamos a instalar paquetes necesarios
+27|para next Clow y vamos a crear su base
+30|de datos preparado pues
+37|empecemos para empezar con la
+39|instalación de nextcloud nos vamos a
+41|conectar a nuestro servidor por
+44|ssh esto ya lo sabemos a hacer abrimos
+47|nuestra terminal o cmd y nos conectamos
+51|recomiendo que siempre que vayamos a
+53|instalar algún programa o servicios a
+56|nuestro servidor primero actualicemos el
+59|sistema para esto vamos a ejecutar El
+61|Comando sudo espacio apt espacio update
+66|espacio colocamos 2 ampers Después otro
+70|espacio y colocamos sudo apt upgrade - y
+75|de esta manera damos enter colocamos
+78|nuestra contraseña y damos enter una vez
+81|que está actualizado vamos a instalar
+83|Apache php y otras dependencias
+86|necesarias esto es un comando algo
+89|extenso por lo que lo estaré mostrando
+91|por pantalla puedes pausar el video para
+94|copiar El Comando una vez que lo tengas
+97|escrito en la terminal simplemente le
+99|vamos a dar enter se nos pregunta si
+101|queremos continuar con la instalación ya
+103|que se van a instalar nuevos paquetes
+106|simplemente colocamos una s y damos
+108|enter solo esperamos a que termine de
+111|instalarse los paquetes
+117|necesarios una vez que ya se han
+120|instalado los paquetes necesarios vamos
+122|a crear una base de datos para next
+125|Cloud para esto vamos a ejecutar El
+127|Comando sudo espacio mysql espacio men u
+132|espacio r de esta manera damos enter y
+136|podemos observar que el pron ha cambiado
+139|Ahora nos encontramos en la consola de
+142|mysql Aquí vamos a colocar código sql
+146|para crear nuestra base de datos ahora
+149|te recomiendo que vayas apuntando estos
+152|datos puedes abrir un bloc de notas o
+155|utilizar una hoja e ir apuntando lo que
+158|será el nombre de la base de datos el
+160|usuario y su contraseña una vez dicho
+163|esto lo primero es crear la base de
+166|datos a esta base de datos yo le voy a
+169|estar poniendo next Clow tú le puedes
+171|poner el nombre que tú quieras pero
+174|apúntalo ya que más adelante lo vamos a
+176|estar ocupando entonces voy a colocar
+179|por aquí El Comando create espacio
+183|database espacio y aquí irá el nombre de
+186|nuestra base de datos en este caso como
+189|te dije yo le voy a estar colocando next
+191|Clow por último colocamos punto y coma y
+194|damos enter podemos observar que se
+197|ejecutó bien sin ningún error ahora
+200|vamos a crear el usuario administrador
+202|de esta base de datos a este usuario le
+205|podemos colocar el nombre que nosotros
+207|queramos Yo te recomiendo que le
+209|coloques al un nombre sencillo que lo
+211|identifique Por ejemplo yo le voy a
+213|estar colocando el nombre next Clow user
+216|Así que una vez que ya sabes el nombre
+218|que le vas a poner a este usuario vamos
+221|a colocar el comando create espacio user
+226|espacio y entre comillas simples vamos a
+229|colocar el nombre del usuario en mi caso
+232|pondré nextcloud user de esta manera
+235|después colocamos un ara y ahora
+238|nuevamente vamos a colocar comillas
+240|simples y dentro de las comillas simples
+243|simplemente vamos a colocar local Host
+246|salimos de las comillas simples y damos
+249|un espacio y escribimos identific by de
+253|esta manera damos otro espacio y
+256|colocamos nuevamente unas comillas
+258|simples y dentro de estas comillas
+260|simples irá la contraseña de nuestro
+263|usuario Pon una contraseña fuerte pero
+266|que sea fácil de recordar Yo te
+268|recomiendo que apuntes en mi caso Yo
+271|estaré colocando una contraseña de
+273|prueba que será del uno al nueve una vez
+276|que colocamos la contraseña nos salimos
+279|de las comillas simples y al final vamos
+281|a colocar un punto y coma y damos enter
+285|ahora vamos a agregarle todos los
+287|permisos a este usuario sobre la base de
+290|datos de next Cloud la que hemos creado
+293|anteriormente para que este usuario
+295|pueda administrar esa base de datos para
+298|esto vamos a estar ejecutando El Comando
+301|Grand all privileges home espacio y aquí
+305|colocamos el nombre de nuestra base de
+308|datos que es next Clow después colocamos
+312|un punto y un asterisco damos un espacio
+316|y escribimos tu espacio y ahora
+319|colocamos entre comillas simples el
+322|nombre de nuestro usuario en mi caso es
+325|nextcloud user nos salimos de las
+328|comillas simples y y colocamos un arroba
+331|nuevamente colocamos comillas simples y
+334|dentro de estas comillas simples
+336|escribimos local Host por último fuera
+339|de las comillas simples simplemente
+341|colocamos punto y coma y damos enter y
+345|listo se ejecutó sin ningún error ahora
+348|vamos a ejecutar El Comando flush
+350|espacio privileges de esta manera punto
+354|y coma y damos enter Y por último para
+357|salirnos de esta consola de mysql vamos
+360|a ejecutar El Comando exit colocando al
+363|final un punto y coma damos enter y ya
+366|está con esto ya tenemos creada nuestra
+369|base de datos y un usuario que tiene
+371|todos los privilegios sobre esta base de
+374|datos te comenté que apuntará estos
+376|datos Porque más adelante los vamos a
+379|estar ocupando en la instalación de next
+381|Cloud para indicarle que esta Será su
+384|base de datos en la próxima clase vamos
+386|a descargar nextcloud y empezar con
+389|algunas configuraciones si esta clase te
+392|ha gustado No olvides de dejar tu like y
+394|de compartir este video que eso me ayuda
+397|y me motiva a continuar subiendo más
+399|contenido Mi nombre es José Sánchez o
+402|human y nos vemos en la próxima clase
+406|[Música]

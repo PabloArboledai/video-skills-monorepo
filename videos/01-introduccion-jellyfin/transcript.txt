@@ -1,0 +1,172 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien Bienvenido al curso
+3|Cómo crear tu propio servidor multimedia
+6|con yelin desde cero Estoy muy
+8|emocionado de que estés aquí para
+10|aprender a Cómo montar tu propio
+12|servidor multimedia Y aprovechar todo el
+15|potencial de yel ifin Pero antes de
+17|entrar en la parte práctica es
+19|importante entender Qué es yel ifin Y
+22|por qué puede ser la solución perfecta
+25|para tus necesidades multimedia
+32|y elifin es una plataforma de servidor
+35|multimedia de código abierto lo que
+37|significa que es completamente gratuita
+39|y no tiene versiones Premium que limiten
+42|su funcionalidad A diferencia de otras
+44|soluciones comerciales como plex o envy
+46|y el ifin no tiene anuncios ni cobros
+49|ocultos y lo más importante es que te
+52|permite mantener el control total sobre
+54|tus datos y contenido multimedia en
+57|esencia y elifin te permite gestionar
+60|organizar y transmitir tus archivos
+63|multimedia ya sean películas series
+66|música o fotos a cualquier dispositivo
+69|dentro de tu red local o incluso de
+72|manera remota si lo configuramos
+74|adecuadamente lo puedes usar en tu PC en
+77|tu móvil en tu Smart TV o incluso en una
+80|raspberry piie probablemente te estés
+83|preguntando Pero qué hace tan especial a
+85|y elifin en primer lugar la privacidad
+87|es una de sus principales ventajas al
+90|ser una solución
+104|autoalusiva
+106|multimedia además y elifin tiene una
+109|comunidad muy activa de desarrolladores
+112|que están constantemente mejorando la
+114|plataforma y añadiendo nuevas
+116|funcionalidades su flexibilidad te
+118|permite personal iar tu servidor a tu
+121|medida adaptándolo a tus gustos y
+124|necesidades específicas a lo largo de
+126|este curso aprenderás a Cómo instalar
+129|configurar y optimizar y elifin para que
+131|puedas disfrutar de tu propia biblioteca
+134|multimedia si te apasiona tener todo tu
+137|contenido en un solo lugar accesible a
+139|todos tus dispositivos y sin depender de
+142|terceros este curso es para ti así que
+145|Comencemos aprendiendo los fundamentos
+147|de yelin
+152|ahora que ya sabes qué es yel ifin y por
+155|qué es una excelente opción como
+157|servidor multimedia es importante
+159|entender cuál es la diferencia de yel
+161|ifin entre otras alternativas populares
+164|como plex o envy esas plataformas
+167|comparten el mismo objetivo que es
+169|gestionar y transmitir tu contenido
+171|multimedia Pero hay diferencias clave
+174|que hacen que yel ifin se destaque así
+176|que qué te parece si vamos a conocerlas
+178|la diferencia más notable entre yel ifin
+181|Y tanto plex como envy es su modelo de
+184|negocio y elifin es completamente
+186|gratuito y de código abierto no hay
+189|versiones Premium ni características
+191|bloqueadas tras un muro de pago todo lo
+193|que yel ifin ofrece está disponible para
+196|todos los usuarios sin ningún costo por
+199|otro lado plex y envy ofrecen versiones
+202|gratuitas con características limitadas
+205|pero muchas de las funcionalidades
+207|avanzadas como la transmisión mota
+210|requieren una suscripción Premium por
+212|ejemplo plex pass en el caso de plex y
+215|envy premiere para envy otra gran
+218|diferencia está en la privacidad y el
+220|control de tus datos y el ifin es
+222|completamente
+225|autoalign que todo el contenido
+227|multimedia que organizas y gestionas
+230|está en tu propio servidor local y no
+232|hay necesidad de enviar datos a
+235|servidores externos esto te da control
+237|absoluto sobre tu contenido Y quién
+240|puede acceder a él y el ifin no recopila
+243|información ni realiza seguimiento de
+245|tus hábitos de uso plex en cambio tiene
+248|integración con servidores externos Y
+251|aunque es posible configurarlo para uso
+253|local muchos usuarios envían sus datos
+256|de uso a plex si bien plex se asegura de
+259|proteger la privacidad Pero al final hay
+262|una dependencia en servidores de
+265|terceros envy también comenzó como
+267|código abierto pero con el tiempo adoptó
+270|un enfoque más comercial Lo que implica
+273|que hay algunos servicios que requieren
+275|una conexión a sus servidores externos
+278|en cuanto a funciones todas estas
+280|plataformas ofrecen características
+282|similares como transmisión de video
+285|gestión de bibliotecas multimedia y
+287|soporte para múltiples dispositivos sin
+290|embargo hay algunas diferencias vamos a
+293|conocerlas y el ifin incluye muchas
+296|funciones desde el principio como
+298|transcodificación en tiempo real soporte
+301|para múltiples usuarios y dispositivos y
+304|opciones de personalización sin costo
+307|adicional plex ofrece una interfaz muy
+310|pulida y algunos extras interesantes
+313|como noticias podcasts y contenido
+316|gratuito bajo demanda sin embargo
+319|algunas de las mejores características
+321|como el acceso remoto y las descargas
+323|sin conexión se encuentran bloqueadas
+326|tras su suscripción Premium que es plex
+329|pass esto quiere decir que para tener
+331|estas ventajas necesitas pagar un costo
+334|extra envy tiene una experiencia más
+337|cercana y el ifi Pero ha empezado a
+339|cobrar por algunas de las funciones que
+341|antes eran gratuitas como la transmisión
+344|remota o el dvr y el ifin tiene una
+348|comunidad muy activa que participa en su
+351|desarrollo eso significa que se
+353|actualiza constantemente con nuevas
+355|características y correcciones y
+357|cualquiera puede contribuir al código o
+360|sugerir mejoras esto es pues muy
+362|agradable porque hay una comunidad que
+365|pues está apoyando constantemente en
+368|cambio plex y envy son desarrollados
+371|principalmente por sus respectivas
+373|empresas lo que significa que el enfoque
+376|está más en lo comercial y en funciones
+379|que puedan generar ingresos para estas
+382|empresas en términos de dispositivos
+384|soportados todas estas plataformas
+387|permiten transmisión en múltiples
+390|dispositivos como televisores
+392|inteligentes celulares consolas de
+394|videojuegos entre otros sin embargo
+397|yelin tiene un soporte excelente para
+400|diversas plataformas y al ser de código
+403|abierto es más fácil para la comunidad
+406|Añadir soporte a nuevos dispositivos o
+409|mejorar las aplicaciones existentes plex
+412|es conocido por tener aplicaciones muy
+414|bien optimizadas para una gran cantidad
+416|de dispositivos desde teléfonos hasta
+419|Smart tvs envy también tiene una buena
+422|compatibilidad pero su ecosistema pues
+425|no es tan amplio como el de plex ahora
+428|que conoces la diferencia entre yelin
+430|plex Y envy estás listo para entender
+433|Por qué vamos a usar yel ifin en este
+435|curso y cómo puedes sacarle el máximo
+438|provecho Espero que esa introducción al
+441|curso te haya gustado si te gustó No
+443|olvides de dejar tu like y de compartir
+446|este video que eso me motiva y me ayuda
+448|a continuar subiendo este contenido si
+451|no estás suscrito Pues qué esperas
+453|suscríbete que juntos vamos a crear
+455|nuestro servidor multimedia Mi nombre es
+458|José Sánchez o human y nos vemos en la
+461|próxima clase

@@ -1,0 +1,170 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|vimos Cómo conectarnos a nuestro
+5|servidor por ssh utilizando el nombre de
+8|usuario y la dirección IP del servidor
+11|en esta clase vamos a colocar una IP
+14|fija a nuestro servidor de esta manera
+16|nuestro servidor siempre tendrá la misma
+19|dirección IP y no Tendremos que estar
+21|averiguando qué IP le asigna el router
+24|en cada reinicio o apagado del servidor
+27|o del router ya que el router suele
+29|asignar un dirección IP cada que el
+31|router se reinicia O cada vez que un
+34|dispositivo se desconecta del router por
+36|lo tanto es importante tener una
+38|dirección IP fija preparado pues
+46|empecemos inicialmente nos vamos a
+49|conectar a nuestro servidor por ssh esto
+53|ya lo vimos en la clase anterior Así que
+55|simplemente nos conectamos una vez que
+58|estamos conectados por csh vamos a
+61|cambiar nuestra dirección IP por una
+63|fija para esto debemos de saber qué
+66|dirección IP necesitamos que sea fija yo
+69|recomiendo una que esté fuera del Rango
+71|del servidor dhcp de nuestro router
+75|regularmente el router asigna
+77|direcciones IP a partir de la dirección
+79|IP número 100 hasta la dirección IP
+83|número 199 esto lo podemos verificar
+86|entrando a nuestro router y para acceder
+89|a nuestro r router desde el navegador
+91|necesitamos la puerta de enlace para
+93|saber la dirección IP de la puerta de
+95|enlace vamos a tecar en nuestra consola
+98|del servidor El Comando IP espacio r
+102|damos enter y podemos observar que en la
+105|parte de arriba aparece una dirección IP
+107|que dice
+118|192.168.0.1login.asp la copiamos nos
+121|abrimos nuestro navegador y la pegamos
+123|en la barra de búsqueda y simplemente
+125|damos enter en mi caso mi router lo
+128|tengo configurado de esta manera pero si
+131|te pide un usuario y una contraseña
+134|estas credenciales Irán variando
+136|Dependiendo el modelo de tu router
+138|tendrías que investigar un poco sobre
+140|las credenciales Pero no te preocupes
+142|regularmente estas credenciales vienen
+145|por debajo de tu router Así que lo único
+147|que tienes que hacer es ir a tu rou
+149|router voltearlo y ver la etiqueta que
+152|tiene por debajo regularmente vas a ver
+154|dos credenciales que dicen user y
+156|password Esas son las credenciales de tu
+159|puerta de enlace entonces simplemente
+161|las tomas y las colocas donde te pida la
+164|contraseña y el usuario una vez que ya
+167|accediste a tu router te vas a ir al
+169|menú y vas a buscar alguna opción que
+171|diga dhcp y le damos clic podemos
+175|observar que tiene una IP de inicio y
+177|una IP de fin Eso quiere decir decir que
+180|nuestro router asignará direcciones IP
+183|desde la IP número 100 hasta la 199 a
+188|los dispositivos que se vayan conectando
+190|el detalle está que si elegimos una IP
+193|Dentro de este Rango el router la
+196|asignará Y si nosotros iniciamos nuestro
+198|servidor y la IP ya está ocupada
+201|tendremos un error entonces Yo te
+203|recomiendo seleccionar una dirección IP
+205|que esté fuera de ese Rango para
+208|asegurarnos que no se le ará a otro
+210|dispositivo podría ser la dirección IP
+213|200 201 202 o 203 tenemos hasta la
+219|254 en mi caso ocuparé la dirección IP
+222|200 entonces para asignar la dirección
+225|IP 200 nos vamos a regresar a nuestra
+228|terminal vamos a buscar un archivo Así
+231|que ejecutamos el comando ls espacio
+235|diagonal etc dial Ne plan y damos enter
+239|Ese es el archivo que vamos a editar y
+241|para editarlo colocamos el comando sudo
+244|espacio Nano espacio diagonal etc
+248|diagonal Ne plan colocamos otra diagonal
+251|y Aquí vamos a presionar tabulador yc
+254|autocompleta y damos enter colocamos
+257|nuestra contraseña y damos enter primero
+260|vamos a cambiar el true de dhcp4 por
+264|false nos vamos a deslizar con las
+266|teclas de las flechitas para poder
+269|editar este valor con esto estamos
+271|desactivando el dhcp ahora al final de
+275|false damos enter para empezar a
+278|escribir debajo de dhcp4 vamos a tabular
+281|para que quede Al mismo nivel que dhcp4
+285|una vez que ya estamos Al mismo nivel
+287|ahora vamos a escribir address colocamos
+290|dos puntos y damos un espacio ahora
+293|colocamos dos corchetes dentro de los
+296|corchetes vamos a colocar la dirección
+298|IP que queremos que sea fija en mi caso
+301|es la
+320|192.168.0.tp y colocamos la dirección IP
+324|de nuestra puerta de enlace Esa es la
+326|dirección IP con la que nosotros
+328|entramos a nuestro router que
+330|regularmente termina en uno entonces en
+333|mi caso sería así
+336|192.168.
+338|0.1 Ahora damos enter y volvemos a
+341|tabular Al mismo nivel ahora vamos a
+344|escribir name servers y colocamos dos
+347|puntos damos enter y vamos a tabular un
+350|nivel más adentro para indicar que esto
+353|pertenece a name servers ahora
+355|escribimos address y colocamos dos
+358|puntos damos un espacio y colocamos dos
+362|corchetes y dentro de los corchetes
+364|vamos a colocar los servidores d ns que
+367|en este caso vamos a estar utilizando
+369|los de Google entonces colocamos
+374|8.8.8 colocamos una coma y damos un
+378|espacio ahora colocamos
+381|8.8.4 4 y listo Ahora solo guardamos los
+385|cambios con control + o y damos enter
+389|para salirnos simplemente presionamos
+391|control + x podemos limpiar la pantalla
+394|presionando las teclas control + L por
+397|último Solo queda aplicar la nueva
+399|configuración de red con el comando sudo
+402|Ne plan appli damos enter y posiblemente
+406|nos desconecte del servidor ya que la
+409|dirección IP con la que nos conectamos
+411|ha cambiado una vez que nos está
+413|desconectado solo hay que volver a
+415|conectarnos Pero ahora con la nueva
+417|dirección IP entonces colocamos
+420|ssh el nombre de nuestro usuario en mi
+422|caso era human un ar y la nueva
+426|dirección IP que en mi caso es
+435|192.168.0.tp nos preguntarán nuevamente
+438|como la primera vez si estamos seguros
+441|de conectarnos solo le ponemos que sí
+443|con un Yes y damos enter colocamos
+446|nuestra contraseña y damos enter y con
+449|esto ya tenemos una dirección IP fija
+451|que no cambiará y no tendremos problemas
+454|a futuro cuando apaguemos o reiniciemos
+456|el servidor o también cuando apaguemos O
+459|reiniciemos Nuestro router teniendo una
+461|dirección IP fija es más cómodo trabajar
+464|con el servidor pues ya no tenemos que
+466|estar averiguando si la IP ha cambiado
+469|ya que siempre estará fuera del Rango
+471|del servidor dhcp y el servidor siempre
+474|se conectará al router con esta IP si
+477|ese video te ha gustado No olvides de
+479|dejar tu like y de compartir este video
+482|que eso me ayuda y me motiva a continuar
+484|subiendo más contenido Mi nombre es José
+486|Sánchez o human y nos vemos en la
+489|próxima clase
+491|[Música]
+493|[Aplausos]
+493|[Música]
+501|[Música]

@@ -1,0 +1,123 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|instalamos ubuntu server y obtuvimos la
+6|dirección IP de nuestro servidor y
+8|dejamos el servidor con solo el cable de
+10|internet conectado a nuestro router en
+13|esta clase vamos a estar conectándonos
+15|por ssh desde nuestra computadora
+18|principal y vamos a actualizar el
+20|sistema de ubuntu server preparado pues
+28|empecemos ssh o secure chill es un
+32|protocolo de red que se utiliza para
+34|establecer una conexión segura entre dos
+37|dispositivos vaya imagina que tienes una
+40|caja mágica que te permite hablar con
+42|otro amigo que está muy lejos pero
+44|quieres asegurarte de que nadie más
+46|puede escuchar lo que están diciendo
+48|esta caja mágica es como ssh permite
+52|esta conversación de forma segura de
+54|Punto a Punto su principal objetivo es
+57|permitir la administración remota de
+60|servidores y sistemas de manera segura
+63|protegiendo los datos transmitidos
+65|mediante
+70|encriptación las principales
+72|características de ssh son ssh utiliza
+76|métodos de autenticación seguros como
+79|claves públicas privadas y contraseñas
+81|para verificar la identificación de los
+84|usuarios toda la comunicación entre el
+86|cliente y el servidor está encriptada lo
+90|que protege la información sensible de
+92|ser interceptada ssh permite la creación
+95|de túneles seguros para dirigir el
+98|tráfico de otros servicios a través de
+100|una conexión segura
+102|ssh se utiliza en la mayoría de los
+105|sistemas operativos incluyendo Linux Mac
+108|os y
+113|Windows para poder utilizar
+115|ssh debemos usar el comando ssh
+120|que tiene la siguiente sintaxis Qué te
+122|parece si entendemos Esta sintaxis ssh
+125|es el comando que nos permitirá la
+127|conexión entre nuestra computadora y el
+130|servidor el usuario es el nombre del
+133|usuario del servidor en donde nos vamos
+136|a conectar después colocamos un ara Y
+139|por último va el servidor aquí podemos
+142|colocar el Host name del servidor o la
+145|dirección IP del servidor hay que poner
+148|esto en práctica conectándonos a nuestro
+155|servidor en la clase anterior dejamos
+157|conectado nuestro servidor solo al
+159|router de internet y también vimos Cómo
+162|obtener la dirección IP Eso quiere decir
+164|que nuestro servidor ya se encuentra en
+166|nuestra red local activo Por lo cual ya
+169|nos podemos Conectar a él por ssh para
+172|esto tenemos que abrir nuestra terminal
+175|si estamos en Linux o cmd si estamos en
+178|Windows en este caso estoy en mi PC con
+181|Windows Por lo cual presionamos las
+183|teclas Windows + r y se abre esta
+186|ventana solo escribimos cmd y damos en
+190|aceptar Se abrirá nuestro cmd si estás
+193|en Linux simplemente abres tu terminal y
+196|ya está es el mismo proceso de conexión
+199|tanto en Windows como en Linux una vez
+202|que tengamos la terminal o cmd abierta
+205|vamos a colocar
+206|ssh espacio el nombre de nuestro usuario
+209|que en mi caso era el usuario human
+212|colocamos un @a y después la dirección
+215|IP de nuestro servidor la que nos
+217|apuntamos en la clase anterior por
+219|último simplemente damos enter aquí se
+222|nos preguntará por seguridad si estamos
+224|seguros de conectarnos a esta
+226|computadora esto aparece siempre que nos
+228|conectamos por primera vez por ssh a una
+232|computadora el ssh te pedirá que aceptes
+235|la clave del servidor simplemente le
+237|decimos que sí escribiendo Yes y damos
+241|enter ahora colocamos la contraseña de
+243|nuestro usuario en mi caso el usuario
+245|human de igual manera como en nuestro
+247|servidor a pesar de escribir la
+249|contraseña no saldrá nada por seguridad
+252|pero si has escrito correctamente la
+254|contraseña simplemente Dale enter y te
+257|permitirá acceder podemos observar que
+260|como lo hicimos en la clase anterior
+262|aparece la información de nuestro
+264|servidor y el prom de ubuntu server y
+267|con esto ya estamos conectados a nuestro
+269|servidor por ssh desde aquí ya podemos
+272|empezar a hacer todas las
+273|configuraciones que nosotros queramos a
+275|nuestro servidor de forma
+278|[Música]
+281|remota algo muy importante siempre que
+284|instalamos un sistema Linux es
+287|actualizarlo para actualizar todo el
+289|sistema simplemente ejecutamos El
+291|Comando sudo apt update espacio
+294|colocamos dos ampers damos otro espacio
+298|y después coloc damos sudo apt upgrade -
+302|y de esta manera damos enter y tal vez
+306|nos pida la contraseña la colocamos y
+309|damos enter solo esperamos a que termine
+311|de actualizarse en la próxima clase
+314|vamos a estar colocando una IP fija para
+316|que nuestro router no la cambie cada que
+319|apagamos O reiniciamos Nuestro servidor
+322|si es video te ha gustado No olvides de
+324|dejar tu like y de compartir este video
+326|que eso me ayuda y me motiva a continuar
+328|subiendo más contenido Mi nombre es José
+331|Sánchez o human y nos vemos en la
+333|próxima clase
+335|[Música]
