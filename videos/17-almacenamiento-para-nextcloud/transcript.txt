@@ -1,0 +1,239 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|aprendimos a Cómo montar nuestro
+5|almacenamiento externo en un directorio
+8|en esta clase vamos a agregar este
+10|almacenamiento a next Cloud preparado
+13|pues
+18|empecemos en la clase anterior
+20|aprendimos a montar el disco duro si has
+23|apagado el servidor probablemente este
+26|disco se ha desmontado podemos
+28|verificarlo colocando El Comando
+31|lsblk podemos observar que el disco no
+34|está montado entonces Simplemente hay
+37|que montarlo nuevamente en el directorio
+39|que creamos en las clases anteriores Y
+42|esto ya lo sabemos hacer simplemente
+44|colocamos el comando sudo espacio mo
+48|espacio diagonal dip y el nombre de
+50|nuestra partición en mi caso
+53|sdb1 un espacio y el directorio que es
+56|diagonal mnt dional disco uno y damos
+61|enter podemos verificar nuevamente
+63|colocando El Comando
+65|lsblk y listo tenemos montado el disco
+71|[Música]
+74|nuevamente una vez que ya tenemos
+76|montado nuestro disco externo vamos a
+79|dirigirnos a next Clow y verificar si lo
+81|está reconociendo correctamente para
+84|esto nos vamos a nuestro navegador y
+86|accedemos a next Cloud aquí nos vamos al
+89|menú que es se encuentra del lado
+90|superior izquierdo vamos a seleccionar
+93|la opción que dice configuración de
+96|administración en esta parte vamos al
+98|menú de la parte izquierda nos vamos a
+101|deslizar hacia la parte de abajo y vamos
+104|a presionar donde dice sistema si nos
+107|deslizamos un poco más hacia abajo
+110|podemos observar un apartado llamado
+112|disco aquí podemos observar las
+114|distintas particiones que existen en
+116|nuestro sistema y aquí se encuentan
+118|nuestro positivo qué montamos en la
+121|clase anterior podemos observar que nos
+123|da información sobre el disco como la
+125|ruta donde está montado el sistema de
+128|archivos el tamaño la capacidad del
+131|dispositivo y el porcentaje de uso esto
+134|quiere decir que next Clow está
+136|reconociendo nuestro almacenamiento
+138|ahora debemos instalar una aplicación
+141|que nos permita interactuar con los
+143|almacenamientos externos Y esa es la
+146|ventaja y lo bueno de nextcloud que nos
+148|permite expandir su funcionalidad
+151|gracias a las aplicaciones que podemos
+153|instalar para instalar esta aplicación
+156|nos vamos a dirigir al menú superior
+158|derecho y seleccionamos la opción que
+161|dice aplicaciones aquí inicialmente nos
+164|muestra unas cuantas aplicaciones que
+167|podemos instalar en el menú del lado
+169|izquierdo podemos encontrar diversas
+171|categorías de estas aplicaciones te
+173|recomiendo que explores cada una de
+175|estas aplicaciones y si es posible que
+178|pruebes algunas no nosotros nos vamos a
+180|dirigir al menú del lado izquierdo y
+183|vamos a seleccionar la opción que dice
+186|tus aplicaciones aquí nosotros podemos
+188|ver las aplicaciones que tenemos en
+190|nextcloud tanto las que están
+192|habilitadas como las que están
+194|deshabilitadas nos vamos a deslizar un
+197|poco hacia abajo y vamos a buscar una
+199|aplicación que se llama soporte de
+202|almacenamiento externo esta aplicación
+204|regularmente siempre viene deshabilitada
+207|por defecto entonces solo debemos
+209|presionar donde dice habilitar
+212|probablemente te pida la contraseña del
+214|usuario si es así Simplemente la colocas
+216|y damos en confirmar en mi caso no me ha
+219|pedido nada así que ya se habrá
+221|habilitado la aplicación podemos
+224|buscarla junto con las que ya están
+226|habilitadas podemos observar que ya se
+228|encuentra habilitada Ahora nos vamos a
+231|regresar a la configuración de
+233|administración nos vamos al menú
+235|superior derecho y damos en
+237|configuración de administración ahora en
+240|el menú izquierdo nos aparece una opción
+243|que dice almacenamiento externo nos
+246|vamos a dirigir a las opciones de
+248|administración
+267|deslizándose Cómo accederá a nuestro
+270|almacenamiento y quiénes pueden acceder
+272|a este primero vamos a colocar un nombre
+274|a la carpeta este nombre es el que next
+277|Clow le mostrará a los usuarios que
+279|tengan acceso a este almacenamiento
+282|claro y también a nosotros ya que
+284|nosotros somos los administradores le
+286|podemos colocar el nombre que nosotros
+288|queramos en mi caso simplemente le
+290|pondré disco uno ahora le vamos a
+293|indicar que es un almacenamiento externo
+296|pero que está localmente O sea que se
+298|encuentra conectado a nuestro servidor
+301|en autenticación lo vamos a dejar como
+303|ninguno en la opción de ubicación vamos
+306|a colocar la ruta absoluta en donde se
+309|encuentra montado nuestro almacenamiento
+312|en el sistema en mi caso si no mal
+314|Recuerdas se encuentra en diagonal mnt
+318|diagonal disco 1 así que colocamos toda
+321|esta ruta en esta parte en la última
+323|parte podemos indicar Quiénes pueden
+326|interactuar con este almacenamiento ya
+328|sea para ver archivos que se encuentran
+330|aquí o para subir archivos aquí nosotros
+333|podemos configurar qué usuarios tendrán
+336|este acceso en mi caso Solo tengo mi
+339|usuario que es el administrador así que
+341|solo seleccionaré que mi usuario tenga
+344|acceso a este almacenamiento pero
+346|también tenemos la opción de indicarle
+349|que todos los usuarios que se encuentran
+351|en nextcloud tengan acceso a ese
+354|almacenamiento ya sea para subir
+356|archivos o modificarlos aquí ya
+358|dependerá de de cada quien Cómo quiere
+361|configurar el acceso a su almacenamiento
+364|por último le vamos a dar a la palomita
+366|podemos observar que nos sale este
+368|pequeño cuadro el cual nos pide una
+371|contraseña esta contraseña en primera se
+374|supone que es la contraseña del
+375|administrador O sea la de nuestro
+377|usuario el detalle está en que si
+379|nosotros colocamos esta contraseña nos
+382|va a marcar error esto pues es un
+384|problema que no sé por qué está Pero
+387|simplemente es un problema que le Ado a
+390|muchos porque a pesar de colocar la
+392|contraseña del administrador siempre va
+394|a marcar error y esto pues no nos
+397|permite realizar ninguna configuración
+399|para solucionarlo nos vamos a regresar a
+402|nuestra terminal y vamos a colocar el
+404|comando sudo espacio Nano espacio menos
+408|L y después vamos a colocar toda esta
+411|ruta hacia este fichero te voy a estar
+414|mostrando esta ruta por pantalla para
+416|que la puedas copiar y puedas editar
+418|este fichero una vez que ya hayas
+421|copiado esta ruta vamos a dar enter y
+424|nos vamos a deslizar hasta la línea
+426|número 80 puedes observar que del lado
+429|izquierdo nos aparece la numeración de
+432|cada línea Entonces nos vamos a deslizar
+435|hasta la línea 80 justo en este If lo
+438|que vamos a hacer es que vamos a
+440|comentar este bloque de código ya que
+443|este bloque de código es el que nos
+446|bloquea esta parte de colocar disco
+448|externo entonces lo que haremos es que
+452|al inicio de cada línea vamos a estar
+454|colocando dos diagonales con esto en el
+457|lenguaje php estamos comentando estas
+461|líneas de código esto quiere decir que
+463|cuando se ejecute este fichero de php
+466|este código no se ejecutará por lo tanto
+469|no nos arrojará ningún error en next
+472|Cloud y nos dejará continuar con nuestra
+474|configuración del disco externo entonces
+477|rápidamente voy a comentar este código
+479|te debe de estar quedando algo así de
+482|esta manera ahora simplemente vamos a
+485|guardar los cambios con control + o
+487|ahora nos vamos a regresar a next Clow
+490|cerramos esta ventana de confirmación y
+493|nuevamente presionamos en la palomita
+495|verás que nuevamente nos pide esta
+498|contraseña pero como hemos quitado el
+501|código que se encarga de confirmar y
+503|verificar esta contraseña si nosotros le
+506|pasamos cualquier texto y le damos en
+509|firmar podemos observar que simplemente
+511|nos deja configurar nuestro
+513|almacenamiento externo sin ningún
+515|problema del lado izquierdo podemos ver
+517|que aparece una palomita indicando que
+520|la configuración que hemos realizado fue
+522|exitosa si nos vamos a la opción de
+525|archivos podemos observar que ya nos
+527|sale nuestro almacenamiento que hemos
+530|configurado si cuentas con más de un
+532|almacenamiento vas a hacer lo mismo pero
+535|ahora para el segundo disco le vas a
+537|colocar un nombre le vas a indicar que
+539|es local le indicas la ruta donde está
+542|montado el almacenamiento en tu sistema
+545|y para quienes estará disponible este
+548|almacenamiento una vez que ya has
+550|terminado de configurar tu disco te
+552|recomiendo que regreses a la terminal al
+555|archivo que hemos editado y que descom
+558|las líneas que hemos comentado
+560|anteriormente para evitar algún error a
+563|futuro En caso de que a futuro queramos
+566|configurar nuevamente otro
+568|almacenamiento simplemente vamos a venir
+571|a este archivo y vamos a comentar estas
+574|líneas nuevamente hacemos nuestras
+577|configuraciones y vuelves a dejar el
+579|archivo tal como lo hemos encontrado sin
+582|estas líneas comentadas una vez que
+585|quitamos los comentarios simplemente
+587|guardamos los cambios con control + o y
+590|salimos con control + x con esta
+592|configuración next Cloud ya es capaz de
+595|acceder a nuestro disco duro pero aún no
+597|está configurado para subir archivos a
+600|nuestro almacenamiento en la próxima
+602|clase vamos a estar agregando los
+604|permisos para que next Clow pueda
+606|realizar acciones en nuestro
+608|almacenamiento externo si ese video te
+610|ha gustado No olvides de dejar tu like y
+612|de compartir este contenido que eso me
+615|ayuda y me motiva a continuar subiendo
+617|más contenido Mi nombre es José Sánchez
+620|o human y nos vemos en la próxima
+628|clase foreign
+630|[Música]

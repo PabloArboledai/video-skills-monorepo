@@ -1,0 +1,173 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|creamos la base de datos para next Cloud
+6|en esta clase empezaremos con la
+8|instalación de nextcloud preparado pues
+12|[Música]
+15|empecemos para descargar next Cloud
+18|abrimos nuestro navegador y buscamos
+20|next Cloud vamos a acceder a la página
+23|principal de next Cloud en el menú
+25|superior podemos observar un botón que
+28|dice descargar nos presionamos en Ese
+30|botón y nos salen tres opciones vamos a
+33|presionar donde dice next Close server
+36|Aquí vamos a presionar donde dice
+38|proyectos comunitarios nos vamos a
+40|deslizar un poquito hacia abajo y vemos
+42|una opción que dice archivo podemos
+45|observar un botón que dice obtener si a
+49|este botón le vamos a dar clic derecho y
+51|vamos a seleccionar la opción que dice
+54|copiar enlace Ahora nos vamos a regresar
+56|a nuestra terminal donde ya deberíamos
+58|de estar conectados por ssh a nuestro
+62|servidor para descargar es archivo.zip
+65|necesitamos utilizar el comando wj
+68|podemos verificar si tenemos instalado
+70|este Comando simplemente vamos a
+72|escribir wje y damos enter si te sale
+76|esto quiere decir que sí lo tienes
+77|instalado en caso de no tenerlo
+79|instalado puedes ejecutar El Comando
+82|sudo apt install wj damos enter nos
+86|pedirá nuestra contraseña la colocamos y
+89|damos enter con eso lo estaremos
+92|instalando una vez que ya lo tenemos
+94|instalado vamos a movernos a una carpeta
+97|del sistema llamada tmp Esta es una
+100|carpeta que almacena archivos temporales
+103|quiere decir que después de un tiempo el
+105|contenido de esta carpeta se borra para
+108|movernos hacia esta carpeta vamos a
+110|colocar el comando CD espacio diagonal
+114|tmp y damos enter Aquí vamos a descargar
+117|el archivo comprimido de next entonces
+120|colocamos el comando wj damos un espacio
+124|y pegamos el enlace que nos hemos
+126|copiado hace un momento de la página de
+128|next Clow te debe de quedar algo así
+131|Ahora simplemente vamos a dar enter y
+134|empezará la descarga de este archivo
+136|comprimido Simplemente hay que esperar a
+139|que termine el proceso de
+141|[Música]
+145|descarga una vez que ha terminado de
+147|descargarse podemos colocar El Comando
+150|ls y damos enter podemos observar que
+153|ahí está nuestro archivo pun zip lo que
+156|vamos a hacer ahora es descomprimirlo y
+158|para descomprimirlo necesitamos una
+161|herramienta llamada um siip esta
+163|herramienta regularmente no viene
+165|instalada en ubuntu server si nosotros
+168|colocamos el comando omip y damos enter
+171|podemos observar que no está instalada y
+174|nos muestra El Comando Para instalarlo
+176|Entonces vamos a escribir el comando
+178|sudo espacio apt espacio install espacio
+182|um siip damos enter y con esto empezará
+186|a instalarse una vez que se ha instalado
+189|podemos descomprimir nuestro archivo
+192|escribiendo El Comando umip damos un
+195|espacio y luego el nombre de nuestro
+197|archivo que se llama La test.zip damos
+200|enter y empezará a
+204|descomprimir una vez que ha terminado de
+207|descomprimir podemos colocar el Comando
+210|ls para ver si se ha descomprimido
+212|correctamente y podemos observar que ahí
+215|está la carpeta que necesitamos se llama
+218|next Clow esta carpeta la vamos a mover
+221|al directorio Público de Apache para que
+224|podamos acceder desde nuestro navegador
+226|web entonces ejecutamos El Comando sudo
+229|espacio muv espacio next Cloud espacio
+234|dional bar dial
+236|www
+238|html y damos enter con este Comando le
+241|estamos diciendo que mueva nuestra
+244|carpeta de next Clow al directorio
+247|html si colocamos ahora ls podemos
+251|observar que la carpeta next Clow ya no
+253|se encuentra aquí ahora se encuentra en
+256|el directorio de
+258|html vamos a movernos a este directorio
+261|con el comando CD espacio dional bar
+264|dial
+265|www
+267|html Aquí vamos a colocar el El Comando
+270|ls y podemos observar que aquí se
+272|encuentra nuestra carpeta next Cloud
+274|ahora next Cloud necesita ciertos
+277|permisos si nosotros ejecutamos El
+279|Comando ls - l podemos observar que dice
+283|que el usuario human es el propietario
+286|de la carpeta de next Clow para que esto
+289|funcione correctamente debemos de
+291|cambiar estos permisos para ello
+293|ejecutamos el comando sudo show espacio
+297|- r mayúscula espacio
+301|www-data dos puntos y nuevamente
+305|www-data espacio nextcloud con esto le
+309|estamos diciendo que ahora el
+310|propietario y el grupo para la carpeta
+312|next Cloud serán del usuario
+316|www-data damos enter y Si volvemos a
+319|colocar el comando ls - l podemos
+322|observar que el usuario propietario y el
+325|grupo de next Cloud ahora es el usuario
+328|w W gu Data ahora vamos a configurar
+332|Apache para que sirva a next Cloud y nos
+335|permita acceder desde el navegador para
+338|esto vamos a ejecutar El Comando sudo
+341|espacio Nano espacio y aquí colocamos
+344|esta
+346|[Música]
+353|ruta damos enter Y en este archivo de
+357|configuración vamos a pegar este
+359|contenido en este punto puedes pausar el
+362|video para copiar este contenido solo
+365|verifica que lo escribas bien para
+367|evitar errores a futuro con esto le
+369|estamos indicando De qué manera Apache
+372|va a servir a next Cloud en este caso
+375|indicando la dirección donde se
+377|encuentra next Cloud el puerto que usará
+380|y otras configuraciones necesarias una
+383|vez que ya lo tenemos escrito vamos a
+385|guardar los cambios con las teclas
+387|control + o y damos enter Ahora nos
+390|salimos con control + X ahora tenemos
+393|que habilitar el sitio de next Cloud con
+396|el comando sudo espacio a2 en site
+400|espaci nextcloud.com de esta manera y
+404|damos enter también vamos a habilitar
+407|los módulos necesarios de Apache con el
+409|comando sudo espacio a2 en mod regrit
+414|headers m dir mime seten bif Y por
+418|último SS l damos enter y ya está por
+422|último simplemente tenemos que reiniciar
+425|el servicio de Apache para que se
+427|apliquen estos cambios con el comando
+430|sudo espacio System stl espacio restart
+434|espacio Apache 2 damos enter y ya está
+437|con esto ya tenemos next Clow
+439|funcionando Y ejecutándose si nosotros
+443|abrimos nuestro navegador y colocamos en
+445|la barra de búsqueda la dirección IP de
+448|nuestro servidor una diagonal al final y
+450|la palabra next Clow cuando damos enter
+453|podemos observar que next Clow ya está
+456|funcionando para no alargar este video
+458|en la próxima clase vamos a terminar con
+460|la instalación de next Cloud en la cual
+463|vamos a resolver algunos errores que si
+465|bien los podemos resolver después pero
+467|es mejor resolverlos desde antes si esta
+470|clase te ha gustado No olvides de dejar
+472|tu like y de compartir este video que
+474|eso me ayuda y me motiva a continuar
+476|subiendo más contenido Mi nombre es José
+479|o human y nos vemos en la próxima clase
+483|[Música]

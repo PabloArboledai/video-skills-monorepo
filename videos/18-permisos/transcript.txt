@@ -1,0 +1,149 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|hemos configurado next Clow para que
+6|tenga acceso a nuestro almacenamiento
+8|externo Pero qué pasa si nosotros
+11|Tratamos de subir documentos a nuestro
+13|almacenamiento a través de next Clow
+33|estás en lo correcto nos marcará error
+36|porque nextcloud no tiene permisos
+39|adecuados para realizar estas acciones
+42|en esta clase aprenderemos sobre los
+44|permisos y Cómo agregar permisos a next
+47|Clow para que tenga acceso a nuestro
+50|almacenamiento externo preparado pues
+57|empecemos en la clase anterior
+60|aprendimos a montar el disco duro si has
+63|apagado el servidor probablemente este
+65|disco se ha desmontado podemos
+67|verificarlo colocando El Comando
+70|lsblk podemos observar que el disco no
+74|está montado entonces Simplemente hay
+77|que montarlo nuevamente en el directorio
+79|que creamos en las clases anteriores Y
+81|esto ya lo sabemos hacer simplemente
+84|colocamos el comando sudo espacio mo
+87|espacio diagonal dip y el n nombre de
+90|nuestra partición en mi caso
+92|sdb1 un espacio y el directorio que es
+96|diagonal mnt dional disco 1 y damos
+100|enter podemos verificar nuevamente
+103|colocando El Comando
+105|lsbk y listo tenemos montado el disco
+114|nuevamente a pesar de que ya está
+116|configurado nextc para que reconozca y
+119|ceda a nuestro almacenamiento externo
+122|aún no tiene permisos para poder
+124|modificar contenido en este
+126|almacenamiento solo tiene permisos de
+129|lectura pero no de escritura esto lo
+131|podemos verificar si vamos a la terminal
+134|y ejecutamos El Comando ls esp - l
+139|espacio dional mnt podemos observar en
+142|primer lugar que el propietario es el
+145|usuario ruc y el grupo también es ruc
+149|ahora estas letras que podemos ver del
+151|lado izquierdo son los permisos cada
+154|letra representa un permiso en
+156|específico la letra r significa que
+159|tenemos permisos de lectura la letra W
+163|indica que tenemos permisos de escritura
+166|y la letra x nos indica que tenemos
+169|permisos de ejecución ahora estos
+173|permisos se dividen en tres grupos el
+175|primer grupo son los permisos para el
+178|usuario propietario del directorio en
+180|este caso el propietario es el usuario
+183|rug por lo tanto este usuario tiene
+186|permisos de lectura escritura y
+189|ejecución sobre este directorio claro el
+193|segundo grupo son los permisos que
+195|tienen los usuarios que pertenecen al
+197|mismo grupo de este directorio en este
+200|caso el grupo de este directorio
+203|pertenece al grupo ruc El tercer grupo
+206|son los permisos que cualquier otro
+209|usuario tiene en este directorio en este
+212|caso next Clow entra en el tercer grupo
+216|entra como otros usuarios por lo tanto
+219|next Close solo tiene permisos de
+222|lectura y ejecución por eso al momento
+226|de nosotros tratar de subir un archivo
+228|nos marca error porque nextcloud no
+231|tiene permisos de escritura pero sí de
+234|lectura para que nextcloud tenga acceso
+236|a este directorio del almacenamiento de
+239|podemos cambiar al propietario de este
+242|almacenamiento para esto vamos a colocar
+244|el comando show espacio men r mayúscula
+249|espacio
+251|www-data do pun
+255|www-data espacio dional mnt dional disco
+260|1 lo que estamos indicando aquí es que
+263|este directorio de disco un le vamos a
+266|cambiar el propietario y el grupo a www
+270|gu Data esto quiere decir que el usuario
+274|rook ya no será el propietario de este
+277|directorio tampoco será parte del grupo
+280|ruc ahora el propietario será el usuario
+284|www-data y el grupo al que pertenecerá
+287|será también el de ww gu Data Esta es la
+292|manera correcta para que next Cloud ya
+294|pueda interactuar con nuestro
+296|almacenamiento externo aquí simplemente
+298|le vamos a dar dar enter si cuentas con
+301|más almacenamientos externos vas a
+304|realizar los mismos pasos con tus otros
+307|almacenamientos les tienes que cambiar
+309|el propietario y el grupo tal como lo
+312|hemos hecho podemos verificar el cambio
+315|ejecutando El Comando ls - l mnt podemos
+321|observar que ya ha cambiado el usuario
+324|propietario y su grupo Entonces estos
+327|permisos de lectura escritura y y
+329|ejecución ya son los adecuados para next
+333|Cloud en este punto solo next Cloud
+336|tiene el permiso de Modificar el
+339|contenido que se encuentra en nuestro
+341|almacenamiento externo otros usuarios No
+345|tendrán permisos con esto ya podemos
+347|regresar a next Clow y verificar si todo
+350|funciona correctamente actualizamos la
+353|página nos vamos a nuestro
+355|almacenamiento y vamos a crear un nuevo
+357|archivo de texto le pondré Hola humano
+362|txt le colocamos un mensaje y podemos
+366|observar que ya no nos marca error como
+368|antes podemos verificar si realmente
+370|esto ha funcionado si nos vamos a
+373|nuestra terminal y ejecutamos El Comando
+376|ls espacio dial mnt dional disco 1
+381|podemos ver que se ha creado
+383|correctamente nuestro archivo de texto
+386|verifiquemos si se ha escrito el mensaje
+388|que hemos ocado en el archivo de texto
+391|con el comando Cat espacio dial mnt dial
+395|disco 1 dional holah humano txt le damos
+401|enter y pues ahí está nuestro mensaje
+404|que hemos escrito desde nextcloud esto
+407|quiere decir que nextcloud ahora tiene
+410|permisos para acceder y Modificar el
+412|contenido de nuestro almacenamiento
+414|externo en las próximas clases vamos a
+417|guardar esta configuración para que Al
+419|momento de nosotros Apagar o reiniciar
+423|nuestra computadora todo el proceso de
+425|montaje y agregar permisos se realice de
+428|manera automática y no tengamos que
+431|estar montando el disco cada que
+434|encendemos o reiniciamos el servidor
+436|como lo hemos hecho en estas últimas
+438|clases si esta clase te ha gustado No
+440|olvides de dejar tu like y de compartir
+443|este video que eso me ayuda y me motiva
+445|a continuar subiendo más contenido Mi
+448|nombre es José Sánchez o human y nos
+451|vemos en la próxima
+460|[Música]
+469|[Música]
+478|clase fore

@@ -1,0 +1,219 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien esta será una clase
+4|un poco rápida Porque todo lo que
+5|hagamos aquí ya lo hicimos en clases
+8|anteriores Así que iré un poco más
+11|rápido en esta clase Solo te quiero
+13|mostrar Cómo conectar otro
+15|almacenamiento extra preparado pues
+22|empecemos lo que te quiero dejar en esta
+25|clase es que veas las grandes
+27|posibilidades que tenemos al montar un
+29|serv en casa Y es que nosotros ponemos
+32|los límites que queramos podemos
+34|conectar una cantidad enorme de
+36|almacenamientos todo dependerá de
+38|algunas cosas número uno la capacidad de
+41|nuestra fuente de poder que ya te digo
+44|que los discos duros no consumen mucha
+46|energía y las fuentes de ahora pueden
+49|con muchos almacenamientos número dos La
+52|cantidad de conexiones exacta que
+54|tengamos en la fuente de poder para mi
+56|caso Solo tengo este cable conectado que
+60|tiene para alimentar tres discos duros
+63|pero mi fuente es modular por lo que le
+66|puedo conectar más cables de estos y
+69|alimentar más de tres discos puedo poner
+72|no sé otros tres discos de 2 tb cada uno
+76|y ya tendría 6 tb de almacenamiento aquí
+79|ya depende de cada quien y número tres
+82|la cantidad de conexion exa que tengamos
+85|en nuestra tarjeta madre aunque en el
+87|mercado venden algunas T tarjetas que
+90|son conexiones pci Express para expandir
+93|aún más las conexiones Sata teniendo en
+96|cuenta esto como ves tienes la
+98|posibilidad de tener un servidor
+100|completo en casa ahora yo conectaré
+103|primero los discos a la fuente de
+107|[Música]
+116|alimentación Ahora hay que conectar los
+119|desata a la tarjeta
+122|[Música]
+130|madre y ahí está solo hay que
+132|acomodarlos para que no se vean mal y
+134|claro cuidando que siempre queden fijos
+137|y que no se vayan a caer o se vayan a
+139|golpear para que no se dañen Y por
+142|último solo hay que encender el
+145|[Música]
+148|servidor muy bien una vez que ya tenemos
+151|todo conectado y ya encendimos el
+153|servidor pues simplemente nos vamos a
+155|conectar por ssh al servidor y vamos a
+159|verificar si nuestro sistema reconoce
+161|los discos duros con el comando
+164|lsblk podemos observar que aquí está
+167|nuestro nuevo disco duro que es de 1 tb
+170|y podemos ver que el otro disco se montó
+174|automáticamente como ya lo habíamos
+176|hecho en la clase anterior en este caso
+178|mi disco ya tiene un formato x4 vamos a
+182|verificarlo me voy a loguear como
+184|superusuario y colocaré El Comando bl
+188|kit espacio dional dip sdc1 que es el
+193|nombre de mi partición podemos ver que
+195|tiene ese sistema de archivo x4 en caso
+199|de que tu disco no lo tenga estos pasos
+202|ya los hicimos anteriormente en la clase
+204|anterior te dejaré la lista de todas las
+207|clases en la esquinita del video en una
+209|pequeña etiqueta ahora ya que tenemos el
+212|disco con el sistema de archivos
+214|adecuado vamos a crear la carpeta de
+216|montaje en el directorio mnt en el cual
+220|ya tenemos el directorio del disco uno
+223|entonces voy a crear el segundo
+225|directorio y le pondré disco 2 con el
+228|comando mkdir espacio dional mnt dial
+232|disco 2 ahora voy a montar mi partición
+236|en este nuevo directorio con el comando
+238|m espacio diagonal dip diagonal sdc1 que
+242|es el nombre de mi partición espacio
+245|diagonal mnt dional disco 2 damos enter
+250|y podemos verificarlo con el comando
+252|lsblk y pues ahí está podemos ver que ya
+256|está montado ahora verifiquemos si el
+258|propietario de ese directorio es ww gu
+262|Data para que next Clow pueda tener
+264|acceso a este nuevo almacenamiento
+267|entonces voy a colocar el comando l s- l
+271|dial mnt tal vez te estés preguntando
+274|por qué me aparece directamente que ya
+276|tengo el propietario ww guion Data si
+280|apenas he creado este directorio Bueno
+283|me aparece así porque este disco yo ya
+286|lo había montado anteriormente en
+288|nextcloud por lo tanto ya contaba con
+291|estos permisos un ejemplo si en caso de
+294|que se te llegara a dañar el sistema
+297|operativo y reinstala todo de desde cero
+300|o sea next Cloud y todo eso tus discos
+303|ya vendrán con el usuario propietario ww
+306|yion dat así que solo tendrías que crear
+310|nuevamente las carpetas en el directorio
+313|mnt y montarlos nuevamente pero el
+317|propietario ya vendría siendo ww gu Data
+321|en tu caso como es un disco que no has
+323|montado en next Cloud recuerda cambiarle
+326|el propietario con el comando show
+329|espacio
+330|www-data 2. ww gu datata y el directorio
+335|donde está montado tu almacenamiento
+337|Recuerda siempre puedes regresar a las
+339|clases anteriores donde realizamos estos
+342|pasos hasta este punto ya está montado
+344|nuestro disco duro Solo falta
+347|configurarlo en next Clow entonces voy a
+350|next Cloud y nos vamos a configuración
+352|de administración en administración
+355|vamos a almacenamiento externo Recuerda
+359|que tienes que Modificar el archivo que
+361|se mencionó en la clase anterior para no
+364|tener problemas con la contraseña que se
+366|nos pide entonces antes de continuar en
+369|esta parte vamos a nuestra terminal y
+372|editamos el archivo que nos pide
+374|confirmación de contraseña yo ya tengo
+377|esas líneas comentadas pero si en tu
+379|caso no las tienes recuerda que en la
+381|clase anterior lo vimos para poder
+383|montar nuestro almacenamiento tenemos
+385|que comentar este bloque de código una
+389|vez que está comentado guardamos los
+391|cambios con control + o Y regresamos a
+394|next Clow y agregamos un nuevo
+398|[Música]
+403|almacenamiento así de fácil y rápido es
+406|Agregar un nuevo disco hay que tener en
+408|cuenta que siempre debemos de tener el
+410|disco con el sistema de archivo x4 y que
+414|tenga el propietario ww kion Data para
+418|que nextcloud no tenga problema al
+420|acceder a este disco Ahora si me voy a
+423|archivos podemos observar que ya salen
+426|mis dos carpetas de los dos discos disco
+428|uno y disco dos si accedo a disco dos
+432|pues no sale nada aún cuando ya tengo
+435|contenido pero mira si tú ya tenías
+437|contenido en este disco o al momento de
+440|querer subir información a tu disco
+443|nuevo eh No te preocupes si te marcan
+446|algún error o te pasa como a mí que no
+448|te s ninguna información que ya tengas
+451|ahí no pasa nada es un problema de
+453|nextcloud que no reconoce en ocasiones
+457|los almacenamientos a pesar de que
+459|hicimos toda la configuración
+461|probablemente te pase o probablemente No
+463|pero si te llega a pasar no te preocupes
+466|no pasa nada hay que continuar con
+468|guardar la configuración en el archivo
+470|fs Tab para que cuando reiniciamos el
+474|servidor el montaje se haga
+476|automáticamente entonces aquí en next
+478|Clow no vamos a hacer nada más si ya
+481|hicimos bien la configuración lo dejamos
+483|así no te preocupes nos regresamos a la
+485|terminal y colocamos sudo Nano diagonal
+489|etc dial fs Tab y en la parte inferior
+493|hasta abajo vamos a colocar el nuevo
+496|almacenamiento indicando primero la
+498|partición que se montará después la ruta
+501|donde se
+504|montará el sistema de archivo y lo demás
+508|lo dejamos por defecto damos control o
+511|para guardar cambios y luego control x
+514|para salir ahora vamos a reiniciar el
+517|sistema y esperamos a que se inicie nos
+519|conectamos nuevamente al servidor y
+522|vamos a verificar si los discos se han
+524|montado
+526|[Música]
+528|correctamente ya que verificamos que los
+530|discos están montados correctamente
+532|vamos a acceder a next Clow
+536|[Música]
+540|y Bueno ahí están montados nuestros dos
+543|discos accederé al disco dos que era el
+546|que no me mostraba la información que ya
+548|tenía y listo como dije yo ya tenía
+551|datos en este disco a veces next Cloud
+554|no reconoce correctamente los
+556|almacenamientos pero como te dije no te
+558|preocupes si tú has montado
+560|correctamente el disco desde el servidor
+563|colocaste bien la configuración en next
+565|Cloud el disco tiene el formato adecuado
+568|y los permisos Simplemente hay que
+570|reiniciar el servidor y lo va a
+572|reconocer y cuando se reinicie el
+575|servicio de next Cloud los va a
+577|reconocer automáticamente de esta manera
+580|Podemos agregar todos los discos que
+582|nosotros queramos y tener más
+584|almacenamiento en el servidor esta clase
+586|fue un poco más rápida pero es lo que ya
+589|hemos visto anteriormente con práctica
+592|esto lo harás en menos de 15 minutos No
+594|es complicado y sé que podrás agregar no
+597|solo un almacenamiento o dos sino muchos
+600|más almacenamientos si esta clase te ha
+603|gustado No olvides de dejar tu like y si
+604|no estás suscrito Pues qué esperas
+606|suscríbete que eso me motiva y me ayuda
+609|a continuar subiendo más contenido Mi
+611|nombre es José Sánchez o human y nos
+614|vemos en la próxima clase
+616|[Música]

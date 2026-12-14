@@ -1,0 +1,113 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|formateamos y le dimos formato a nuestro
+6|disco que utilizaremos como
+8|almacenamiento externo en esta clase te
+10|enseñaré a cómo montarlo ya que
+12|actualmente solo está en el sistema Pero
+15|no lo podemos utilizar preparado pues
+22|empecemos tal vez te estés preguntando
+25|que a qué me refiero Cuando digo a
+28|montar el disco pues mira cuando
+30|nosotros regularmente conectamos una USB
+33|por ejemplo en Windows automáticamente
+36|se abre la biblioteca y podemos pasarle
+38|archivos como también eh eliminarlos o
+41|moverlos a otro lugar del sistema en
+43|ubuntu server no sucede esto nosotros
+46|Tenemos que montar la USB o el disco en
+50|este caso para poder utilizar ese
+52|almacenamiento y poderle pasar archivos
+55|una vez dicho esto eso haremos en esta
+58|clase montaremos nuestro disco para
+60|poder utilizarlo para esto necesitamos
+63|crear un directorio en donde queremos
+65|que se Monte este almacenamiento en mi
+67|caso Solo tengo conectado un dispositivo
+70|de almacenamiento Pero podemos tener
+73|muchos almacenamientos conectados todos
+75|los almacenamientos que nuestra tarjeta
+77|madre soporte en caso de contar con más
+80|de un almacenamiento tenemos que crear
+82|un directorio para cada uno de los
+85|almacenamientos que tengamos conectados
+87|estos directorios los vamos a crear en
+89|el directorio mnt este directorio en
+92|Linux está destinado a usarse como punto
+96|de montaje temporal para montar
+98|dispositivos de almacenamientos como
+101|discos duros o usbs así que Considero
+104|que es el directorio adecuado para poder
+107|montar nuestros discos duros para crear
+110|estos directorios vamos a usar el
+112|comando mkdir entonces colocamos sudo
+116|espacio m cadir espacio dional m nt
+120|diagonal y Aquí vamos a colocar el
+123|nombre de nuestro directorio en mi caso
+126|Yo le pondré disco uno pero tú le puedes
+128|poner el nombre que tú quieras para que
+130|puedas identificar este directorio Dónde
+133|estará montado tu almacenamiento si
+135|tienes más de un almacenamiento y
+137|quieres colocar más directorios puedes
+140|hacerlo en esta misma línea de comando
+143|colocando un espacio y colocando
+145|nuevamente el directorio diagonal mnt y
+149|el nombre del directorio que queremos
+151|crear por ejemplo podría ser disco 2 con
+154|este Comando le estamos diciendo al
+156|sistema créame un directorio en mnt que
+161|se llame disco 1 y también créame este
+164|otro directorio en mnt que se llame
+168|disco 2 en mi caso Solo tengo conectado
+171|un almacenamiento así que solo dejaré
+174|hasta el primer directorio Pero no te
+176|preocupes que más adelante en el curso
+179|te enseña aré agregar otro disco y verás
+182|que es totalmente fácil así que
+185|simplemente le vamos a dar enter
+187|colocamos la contraseña y damos enter
+190|para verificar si se ha creado
+191|correctamente este directorio vamos a
+194|ejecutar El Comando ls espacio diagonal
+197|mnt y damos enter podemos observar que
+201|ya aparece nuestro directorio ahora
+204|vamos a montar nuestro dispositivo en
+206|este directorio Para ello ejecutamos el
+209|com
+210|lsblk para identificar el dispositivo y
+214|la partición que vamos a montar Ese es
+216|el dispositivo y la partición que vamos
+218|a estar montando en este directorio y
+221|para montarlo vamos a colocar el comando
+223|sudo espacio mod espacio diagonal dip
+227|diagonal y el nombre de la partición que
+230|en mi caso es
+232|sdb1 colocamos un espacio y ahora le
+236|vamos a indicar dónde queremos montar
+238|esta partición la vamos a estar montando
+241|en diagonal mnt diagonal disco 1 El
+245|Comando te debe de quedar de esta manera
+248|con ese Comando le estamos diciendo al
+250|sistema que Monte la partición
+252|sdb1 en el directorio disco 1 damos
+256|enter y ya está con esto ya tenemos
+259|nuestro dispositivo montado podemos
+261|verificarlo si ejecutamos El Comando
+265|lsblk podemos observar que ahora delante
+268|de la partición aparece la ruta absoluta
+271|del directorio en donde se encuentra
+273|montado actualmente esta partición con
+277|el disco montado en el sistema ya
+279|podemos empezar a almacenar datos en él
+282|en la siguiente clase veremos Cómo
+284|agregar ese almacenamiento a next Clow
+286|para que todo lo que subamos desde next
+288|Clow se guarde en este almacenamiento si
+291|ese video te ha gustado No olvides de
+293|dejar tu like y de compartir este video
+296|que eso me ayuda y me motiva a continuar
+298|subiendo más con ido Mi nombre es José
+301|Sánchez o human y nos vemos en la
+303|próxima clase
+309|[Música]
