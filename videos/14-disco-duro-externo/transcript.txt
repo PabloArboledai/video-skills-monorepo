@@ -1,0 +1,70 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|Ya dejamos listo y funcionando next Clow
+6|el día de hoy será una clase muy corta
+9|solo te mostraré a Cómo conectar un
+11|disco el cual estaremos utilizando en
+14|las próximas clases como almacenamiento
+16|para nuestros datos para que todo lo que
+19|subamos a través de next Cloud se
+21|almacene en este disco y así tener
+24|separado nuestros datos del sistema
+26|operativo preparado pues empecemos
+34|para conectar el disco duro a nuestro
+36|servidor es necesario apagar el servidor
+39|y para apagarlo en caso de que ya lo
+41|tengas encendido vamos a utilizar el
+44|comando sudo espacio inix 0 de esta
+47|manera y damos enter con esto Solo
+50|esperamos a que se apague por completo
+52|nuestro servidor y ya podremos continuar
+55|con la conexión del disco duro
+62|una vez que ya está apagado nuestro
+64|servidor vamos a necesitar un cable Sata
+67|extra de este tipo lo conectamos al
+70|disco y después a nuestra tarjeta madre
+73|regularmente vamos a poder encontrar
+75|puertos Sata disponibles en nuestra
+78|tarjeta madre en mi caso yo tengo varios
+81|pero casi siempre las tarjetas madres
+83|traen entre dos a cuatro puertos Sata
+86|entonces simplemente lo conectamos a
+89|nuestra tarjeta madre ahora vamos a
+91|buscar una conexión Sata de nuestra
+93|fuente de poder como la que te estoy
+96|mostrando aquí regularmente las fuentes
+98|de poder traen un cable que te permiten
+101|conectar varios discos en uno solo
+103|entonces en mi caso yo tengo este cable
+106|que trae para conectar tres discos duros
+109|en mi caso Yo voy a estar utilizando
+111|este mismo cable para conectar el disco
+114|que es de mi sistema operativo y el
+117|nuevo disco como te estoy mostrando aquí
+119|con esto al encender el servidor se
+121|iniciará este disco duro y lo debería de
+124|reconocer nuestro sistema operativo
+127|cuando lo busquemos vamos a verificar si
+130|el sistema lo reconoce para esto
+132|encendemos nuevamente nuestro servidor y
+134|nos conectamos por ssh aquí en la
+137|terminal simplemente vamos a colocar el
+140|comando
+141|lsblk damos enter y podemos observar que
+145|aparece nuestro disco conectado claro
+148|aún no está montado por Por lo cual no
+150|podemos almacenar datos en él todavía en
+153|la siguiente clase vamos a formatear
+155|este almacenamiento a un formato
+157|adecuado para nuestro servidor te
+160|recomiendo que si tienes datos
+161|importantes primero los guardes ya que
+164|todo este proceso que vamos a realizar
+166|en la siguiente clase borrará todo el
+168|contenido de este disco si esta clase te
+171|ha gustado No olvides de dejar tu like y
+173|de compartir este video que eso me ayuda
+175|y me motiva a continuar subiendo más
+178|contenido Mi nombre es José Sánchez o
+180|human y nos vemos en la próxima clase
+183|[Música]

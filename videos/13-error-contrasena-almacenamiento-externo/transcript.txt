@@ -1,0 +1,362 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien la verdad que Esto
+3|va a ser chistoso porque este es la
+6|segunda vez que grabo el video pero me
+8|di cuenta que ahorita que grabé el video
+10|eh Simplemente no se grabó el audio Así
+14|que fíjate cuánto me tardé hablando así
+16|que rayos lo voy a hacer un poquito más
+18|rápido Esta vez y bueno espero me pueda
+22|explicar Así que esto no es un video
+25|totalmente preparado ni organizado Así
+27|que una disculpa pero quería
+30|compartirles este pequeño este logro que
+33|hubo hoy porque estuve desde la mañana
+36|tratando de resolverlo como desde las 11
+38|Eh no encontraba solución si te fijas
+41|aquí mi pestaña del navegador tengo
+43|demasiados eh demasiadas pestañas porque
+46|estuve buscando buscando información en
+48|foros de hecho hasta le pregunté a hgpt
+50|por aquí lo podemos ver Simplemente no
+52|sirvió de nada al final sí logré
+54|encontrar una solución no es una
+56|solución que tú digas Ah la más óptima
+59|que pensar Pero es una solución y
+62|probablemente te sirva Entonces qué pasa
+65|pasaba que cuando tratábamos de colocar
+68|un almacenamiento externo Al momento de
+71|colocar por aquí una carpeta por ejemplo
+73|aquí disco un y aquí colocamos que era
+77|un almacenamiento local aquí al momento
+79|de colocar la ubicación por ejemplo yo
+81|tengo un disco en mnt diagonal disco 1
+86|Ahí está si yo le doy eh Bueno aquí al
+89|momento de colocar quién tiene acceso si
+91|le doy a todas las personas me pide una
+94|contraseña esta contraseña a pesar de
+96|que nosotros col coloquemos la
+98|contraseña del administrador simplemente
+100|pues nos va a marcar error así
+103|coloquemos 1 veces la contraseña del
+105|administrador la cambiemos la reseteos
+107|nos va a marcar este error ahí está la
+110|puse otra vez y pues bueno simplemente
+112|marca error entonces aquí era el
+114|problema no que simplemente no podemos
+116|eh montar nuestro almacenamiento externo
+120|Cuál era la solución Bueno me quedé
+122|pensando en que next glow como tal Pues
+125|es de software libre y por lo tanto
+128|nosotros podemos hacer lo que queramos
+130|con el software Entonces mi solución que
+133|como les digo tal vez no es la más
+135|óptima fue que si esto me estaba
+137|provocando un problema Por qué no lo
+140|eliminaba digo al final de cuentas si yo
+144|ya inicié sesión como administrador Por
+146|qué no quito esta pequeña brecha de
+148|seguridad que es confirmar nueva ente
+150|que tú eres el administrador aquí no
+151|estoy del todo seguro si esto sea para
+154|esto sea esta confirmación pero quiero
+157|pensar que esta confirmación está por
+159|ejemplo en caso de que tú seas el
+161|administrador y trabajes por ejemplo en
+163|una empresa trabajas en una empresa eres
+165|el administrador y sin querer dejas tu
+169|computadora desbloqueada con la cuenta
+171|de tu next Cloud pues abierta eh una
+174|disculpa si se me oye la voz ronca la
+175|verdad como te dije ya había hecho este
+177|video pero no se grabó el audio entonces
+179|una disculpa Disculpa simplemente
+180|dejaste tu computadora pues desbloqueada
+183|Y también tu cuenta de nextcloud abierta
+185|y viene alguien listo y se quiere
+187|aprovechar de esa pequeña vulnerabilidad
+189|que has dejado supongamos que esta
+191|persona quiere no sé hacer alguna
+194|configuración aquí que más tarde surja
+196|en que te robaron datos o te colocaron
+199|por ahí algún archivo infectado o cosas
+201|así No supongamos eso y en esta persona
+203|y al momento de querer hacer esta
+205|configuración Qué pasa que le pide la
+207|contraseña del administrador esta
+209|persona pues no es el administrador por
+211|lo tanto le va a marcar error que aún
+214|así aunque coloques la contraseña del
+215|administrador te marca error para yo
+217|quiero pensar que para eso está este
+219|hecho esta parte de confirmar nuevamente
+222|la contraseña para que nadie se pueda
+224|aprovechar de que tú hayas dejado pues
+227|tu sistema abierto Entonces si esta
+229|persona no es la administradora pues
+232|simplemente no va a poder implementar
+234|cambios porque te pide nuevamente esta
+236|confirmación El problema es que para
+238|nosotros a pesar de que colocamos la
+241|contraseña del administrador simplemente
+243|pues nos marca error y no podemos hacer
+245|nada entonces lo que pensé fue eso pues
+249|simplemente voy a quitar esta pestaña de
+251|confirmación Porque en mi caso pues yo
+253|lo uso localmente y me está afectando
+256|por el hecho de que no puedo montar mis
+258|discos duros entonces pensando en eso de
+261|que yo soy el administrador ya accedí no
+264|es necesario para mí confirmar
+266|nuevamente que yo soy el administrador
+268|porque ya inicié sesión como administr
+269|ador lo primero que hice fue que me fui
+271|a de este lado al lado izquierdo a una
+274|pestaña que dice registros y aquí
+276|podemos ver que hay un error en esta
+279|parte y podemos ver que el error es este
+281|de aquí qué lo provoca este archivo
+284|específicamente la línea número 82
+288|entonces lo que hice fue que me vine
+291|aquí a mi consola y lo que hice fue que
+293|pues agarré y entré a este archivo que
+297|es el que nos está provocando este error
+300|este fichero pun php entonces aquí lo
+303|que hice fue que puse studo un espacio
+306|Nano espacio - l con este - l nosotros
+310|vamos a poder ver del lado izquierdo la
+312|numeración de cada línea porque si yo no
+315|lo coloco si yo lo pongo así Simplemente
+318|no podemos ver en qué línea estamos en
+321|qué número de línea tendríamos que ir
+323|contando 1 2 3 4 5 entonces con - l
+329|ver la numeración de la línea entonces
+332|después del os l coloqué toda la ruta
+335|absoluta que tenemos aquí hacia este
+338|fichero como puedes ver esto de aquí lo
+342|colocamos como parámetro Aquí está ahora
+345|una vez que ya lo tengas así Simplemente
+347|le vas a dar enter y aquí te vas a
+349|deslizar hasta la línea número
+352|82 Aquí está muy bien entonces
+357|prácticamente lo que nos está marcando
+359|error es esta línea de
+361|aquí no conozco muy bien el lenguaje php
+365|Sé muy poco la verdad pero conozco otros
+368|lenguajes de programación quiero pensar
+371|que lo que hace Bueno aquí sí sé que
+373|está ejecutando una función y esta
+375|función está hasta acá abajo simplemente
+378|la manda a llamar pero bueno no me
+380|quiero meter mucho en código simplemente
+382|que esta línea que está aquí es la que
+385|nos marca error esta línea de aquí pero
+388|esta línea está dentro de de un bloque
+390|If un bloque If a veces va seguido de un
+393|Else el Else nunca puede quedar solo no
+396|podemos borrar solamente el If y dejar
+399|el Else Por qué Porque nos va a marcar
+402|error entonces verificando y checando un
+404|poco de este código me di cuenta que
+407|podía comentar todas estas líneas de
+410|código vamos a comentar todo el bloque
+413|If con el bloque Else te vas a
+416|posicionar aquí en la línea 82 y te vas
+419|a colocar delante de este If aquí en
+423|esta parte o atrás del If donde empieza
+426|y Aquí vamos a colocar estas diagonales
+429|estas diagonales en el lenguaje php son
+432|comentarios eso quiere decir que cuando
+434|se ejecute ese archivo y llegue a esta
+437|línea esto no lo va a tomar en cuenta
+439|porque está comentado todo lo que esté
+441|comentado en un código ya sea en
+444|cualquier lenguaje siempre lo va a
+446|ignorar entonces lo que estamos aquí
+448|haciendo Es que le estamos diciendo que
+451|ignore todas estas líneas de código como
+454|estoy haciendo
+455|aquí Bueno aquí no hay nada es un salto
+459|de línea entonces me sigo al siguiente
+461|que es aquí y aquí termina el If su
+466|llave es este y termina aquí y le sigue
+468|un els muy bien entonces aquí colocamos
+471|esto y seguimos comentando y la llave de
+475|cierre del
+476|els es esta la de apertura y la de
+479|cierre es esta Muy bien Entonces vamos a
+481|comentar
+483|Uy vamos a comentar esto ya está
+486|comentado es una un comentario Así que
+489|lo dejo así comentamos comentamos
+492|comentamos y comentamos ya está una vez
+496|que ya hemos comentado este bloque If
+499|con el bloque Else hasta aquí
+501|simplemente vamos a guardar los cambios
+503|con control má o y ya está no hay que
+507|cerrar todavía esta terminal ahorita te
+509|explico Por qué y nos vamos a regresar a
+511|next Cloud aquí le vamos a dar
+513|nuevamente en almacenamiento externo y
+515|vamos a configurar nuevamente nuestro
+517|almacenamiento externo Aquí le voy a
+519|poner Cualquier nombre disco
+521|uno Aquí le voy a decir que es local
+524|aquí le digo que ninguno y aquí le pongo
+527|la ubicación de mi almacenamiento que lo
+529|tengo en mnt dional disco 1 aquí le digo
+533|que para todos los usuarios Y nuevamente
+535|nos aparece esta pequeña pestaña de
+539|confirmación como hemos eh quitado todo
+542|este bloque de código prácticamente ya
+544|no va a hacer esa verificación de la
+546|contraseña lo sé aquí no la está
+548|pidiendo pero si yo le coloco cualquier
+551|cosa cualquier palabra número lo que yo
+554|quiera y le doy en confirmar Qué pasa
+557|que me lo acepta Por qué Porque esa
+561|simplemente es una ventana que ya está
+563|aquí en el frontend O sea ya está así
+565|programado en la parte del usuario que
+567|el usuario ve pero por detrás lo que
+569|pasa es que esa contraseña o esas
+571|palabras que nosotros le pasamos llegan
+574|a este bloque de código llegan por aquí
+576|pero como ya no se realiza esta
+578|confirmación aquí quiero pensar la
+581|verdad aquí tal vez te estoy mintiendo
+583|No lo sé pero quiero pensar la
+585|contraseña llega aquí y lo que hace este
+588|If es que verifica si esa contraseña
+591|coincide con la que nosotros hemos
+594|agregado cuando iniciamos sesión o con
+597|la que ya está registrada en la base de
+598|datos aquí no estoy muy seguro pero
+601|quiero pensar que así funciona Entonces
+604|no sé por qué razón simplemente este
+607|bloque marca error a pesar de que
+609|colocamos una contraseña correcta Al
+611|momento de que esto ya está comentado
+613|pues la contraseña pongámoslo así la
+616|contraseña llega Por aquí y dice Muy
+618|bien pues aquí nadie me pide esa
+620|contraseña me salto todo esto y pues ya
+623|está se termina la ejecución y no marca
+627|ningún error porque lo que Marc acaba
+629|error era este bloque de aquí por eso le
+632|podemos pasar cualquier palabra que
+634|nosotros queramos porque al final de
+636|cuenta esa validación ya no la realiza
+639|esa validación la realizaba pues este
+641|bloque de código qué te recomiendo hacer
+643|yo por ejemplo aquí ya me funcionó si yo
+645|me regreso aquí A mis archivos podemos
+648|ver que ya me aparece aquí mi disco uno
+650|como lo configuré y aquí está un archivo
+652|que ya tenía pues en ese disco no que lo
+656|hice te lo mostré aquí en este video que
+658|grabé primero pero pues como te dije
+661|todo tonto no activé el micrófono ahora
+664|qué te recomiendo hacer yo Yo te
+666|recomiendo que una vez que ya realizaste
+669|todas tus configuraciones O sea que ya
+671|agregaste tu almacenamiento externo Ya
+673|hiciste lo que tenías que hacer
+674|simplemente vengas nuevamente aquí a tu
+676|archivo Y habilites nuevamente este
+679|bloque de
+681|código eliminamos todas estas diagonales
+684|que hemos
+687|colocado ahí
+698|está ahí está y guardamos cambios y
+702|nuevamente Pues cuando tratemos de
+704|agregar otro disco simplemente pues va a
+707|marcar
+713|error a pesar de que coloquemos la
+716|contraseña pues simplemente va marcar
+719|caer error nuevamente por qué porque
+721|hemos habilitado este bloque de código
+723|otra vez Yo te recomiendo que si estás
+726|en un área donde pues muchos tienen
+728|acceso a nextcloud o sea un área más
+731|empresarial Por así decirlo donde la
+733|seguridad pues es muy importante o si lo
+736|tienes pues conectado a un servicio
+738|externo donde alguien pueda tener acceso
+741|Yo te recomiendo que esto lo dejes así
+744|habilitado para que no tengas ningún
+746|problema de todos modos si tú eres el
+748|administrador pues tú sabes que si
+751|quitas este bloque If y el bloque Else
+754|pues puedes hacer tus configuraciones
+757|aquí en esta parte del usuario en tu
+759|frontend tú siendo administrador pues
+761|Puedes configurar tu servidor te
+764|quitando esta líneas de código de aquí y
+766|volverlas a habilitarlas pero si estás
+769|como yo por ejemplo que simplemente lo
+772|tenemos en casa para guardar nuestras
+773|copias de seguridad y tú eres el único
+776|que tiene acceso a a next Clow pues lo
+781|puedes dejar comentado creo que no no
+783|pasa nada en mi caso Considero que no es
+786|peligroso porque soy el único que tiene
+789|acceso y el único que tiene acceso es el
+791|administrador por lo tanto no veo quién
+794|este me pueda afectar de esa manera
+796|entonces pues ahí guardo los cambios
+798|nuevamente Y si yo aquí trato de
+801|verificar otra vez me pido una
+803|contraseña coloco Cualquier cosa ahí
+805|está confirmo y ahí está ya me deja
+808|nuevamente hacer esta configuración y
+811|también eliminarlo Mira pongo cualquier
+813|cosa no es la contraseña confirmo Ahí
+816|está me deja eliminarlo esa es la
+818|solución como dije no es una solución
+820|quiero pensar que es muy óptima pero es
+822|una solución momentánea que te va a
+824|permitir pues configurar tu
+825|almacenamiento y ya después yo te
+827|recomiendo que vuelvas a habilitar este
+830|bloque de código como dije si eres como
+832|yo que lo utilizas solamente en casa
+834|para poder tener todos sus archivos
+836|organizados y en un disco aparte fuera
+838|de tu comput adora principal creo que lo
+840|puedes dejar comentado Creo que no va a
+842|haber ningún problema porque como tal
+844|pues si eres el único que accede pues no
+846|debería haber ningún problema Esa es la
+848|solución que he encontrado como dije
+850|probablemente Existe alguna persona que
+852|tiene una solución más óptima o mucho
+856|mejor planteada y eh probablemente Pues
+859|nos los pueda compartir en los
+861|comentarios si se llega a topar con este
+862|video por el momento Esa es la solución
+865|que yo he encontrado la verdad eh No
+866|tenía planeado este video lo hice muy
+869|rápido y como puedes ver lo hice
+870|nuevamente porque ya lo había grabado
+872|anteriormente se me olvidó activar el
+874|micrófono así que bueno ya está lo volví
+876|a grabar nuevamente espero me haya
+878|podido explicar si no me expliqué por
+881|favor déjamelo en los comentarios y
+883|trataré de hacer un video pues mucho más
+884|organizado ya sabes que cuando me
+886|emociono trato de compartirte lo que he
+888|logrado en el día hoy logré solucionar
+890|este pequeño error que veo que muchos
+893|han tenido y incluyéndome que hemos
+896|tenido más bien dicho y que nos estaba
+898|provocando Pues hay una molestia o un
+900|dolor de cabeza y pues nada Esa es la
+902|solución quitar este bloque
+906|comentarlo y guardar cambios y realizar
+908|nuestras configuraciones en next Clow en
+912|el navegador Espero que tengas una buena
+913|noche mi nombre es José Sánchez o human
+916|y nos vemos en el próximo
+927|video y

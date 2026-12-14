@@ -1,0 +1,185 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|te enseñé a Cómo conectar tu nuevo
+5|almacenamiento al servidor en esta clase
+7|te enseñaré a formatear nuestro disco
+10|duro en un formato adecuado para nuestro
+12|servidor Pero espera si tu disco duro
+15|tiene datos No olvides respaldarlos ya
+17|que ese proceso borrará todo el
+20|contenido de tu disco duro preparado
+22|pues
+27|empecemos una vez que ya tenemos hemos
+30|conectado nuestro almacenamiento al
+32|servidor vamos primero a conectarnos a
+34|nuestro servidor por
+36|ssh esto ya lo sabemos hacer simplemente
+40|abrimos la terminal o cmd y nos
+43|conectamos una vez que estamos
+44|conectados vamos a buscar nuestro
+46|almacenamiento que hemos conectado
+49|anteriormente para esto vamos a ejecutar
+51|El Comando sudo
+53|lsbk y damos enter aquí podemos observar
+57|los distintos almacenamientos que se
+59|encuentran con conectados en nuestro
+60|servidor nos vamos a dar cuenta Cuál es
+63|el almacenamiento por la capacidad de
+65|almacenamiento en mi caso mi disco es de
+68|160 GB por lo que aquí podemos observar
+72|y también porque nuestro disco no estará
+74|montado podemos ver en esta columna que
+77|no se muestra nada y en las demás
+79|particiones que son del sistema
+81|operativo Sí están montadas en algún
+83|directorio del sistema algo muy
+86|importante es que para que nextcloud
+88|pueda interactuar con nuestro
+90|almacenamiento debe de estar en un
+92|sistema de archivo llamado x4 con ese
+95|sistema de archivo vamos a poder
+97|almacenar nuestros datos sin ningún
+99|problema aparte el formato x4 es el más
+103|adecuado para sistemas Linux No te
+106|preocupes aquí te mostraré a Cómo
+108|colocar tu disco en este sistema de
+111|archivos lo único que tienes que hacer
+113|es rescatar tus datos si es que tu disco
+115|tiene archivos Yo te recomiendo que
+118|hagas una copia de seguridad porque todo
+120|este proceso que vamos a realizar Pues
+123|borrará todo el contenido de tu disco
+125|duro una vez dicho esto pues empecemos
+127|con el formateo de nuestro disco primero
+130|nos vamos a colocar como super usuarios
+133|con el comando sudo su y damos enter
+136|posiblemente nos pida la contraseña Así
+138|que la colocamos y damos enter ahora
+141|busquemos nuestro dispositivo con el
+143|comando
+144|lsblk Si gustas puedes apuntar el nombre
+148|de tu dispositivo que está por aquí
+150|sabemos que este es nuestro disco por el
+152|almacenamiento como dije estoy usando un
+155|disco de 160 GB y regularmente no estará
+159|montado como mencioné anteriormente ya
+162|que ubuntu server no los monta
+164|automáticamente y el único que te debe
+167|de salir montado es el disco donde está
+169|instalado el sistema operativo ahora
+172|vamos a crear una tabla de particiones
+174|en nuestro disco duro primero hay que
+176|ver qué particiones tiene nuestro disco
+179|y yo yo recomiendo eliminar todas estas
+181|particiones y dejar solamente una única
+185|partición ya que solo será un disco de
+187|almacenamiento Entonces vamos a ejecutar
+190|El Comando F dis espacio - l espacio
+195|dional di diagonal y Aquí vamos a
+197|colocar el nombre de nuestro dispositivo
+200|en mi caso es sdb damos enter podemos
+204|observar que tengo solo una partición lo
+207|que haré Es que voy a eliminar esta
+210|partición y voy a crear una nueva para
+212|eliminar esta partición ya sea que
+215|tengas una o varias colocamos el comando
+218|fd espacio diagonal dip diagonal y el
+222|nombre de nuestro dispositivo en mi caso
+224|es sdb y damos enter ahora vamos a
+228|colocar una d para eliminar las
+230|particiones en mi caso Solo tengo una
+233|partición y al colocar una d ya la
+236|selecciona automáticamente y la elimina
+240|en caso de tener más particiones te
+242|pedirá que ingreses el número de la
+244|partición que quieres eliminar tendrás
+247|que ir eliminando una por una tienes que
+249|colocar el número de la partición que
+251|vas a eliminar das enter Y de nuevo te
+254|pedirá un comando como aquí simplemente
+257|vuelves a colocar la d y así hasta que
+260|elimines todas tus particiones Cuando
+262|solo te quede una única partición al
+265|colocar la d te dirá como a mí que se
+268|seleccionó la par parti y se ha
+270|eliminado una vez eliminadas todas las
+273|particiones vamos a colocar una W para
+276|escribir los cambios y damos enter una
+279|vez que ya las eliminamos podemos
+281|comprobar con el comando F dis espacio -
+285|l espacio diagonal dip diagonal y el
+287|nombre de tu dispositivo en mi caso se
+290|llama sdb damos enter y podemos observar
+294|que ya no aparecen las particiones que
+296|anteriormente aparecían en mi caso
+298|solamente tenía una partición Entonces
+301|ahora ya podemos crear las nuevas
+303|particiones para crear una nueva
+306|partición vamos a ejecutar El Comando F
+308|dis espacio diagonal dip diagonal y el
+311|nombre de nuestro dispositivo que en mi
+313|caso es sdb ahora vamos a colocar una n
+318|para crear una nueva partición y damos
+320|enter nos pregunta el número de la
+323|partición en este caso como no tengo
+325|ninguna partición por defecto es la
+328|primaria entonces dejamos todo Tal cual
+331|y damos enter Aquí también lo dejamos
+333|todo por defecto y damos enter ahora se
+336|nos pregunta qué capacidad tendrá esta
+339|partición que estamos creando por
+341|default abarca todo el espacio
+343|disponible en el disco duro como solo
+346|será una partición lo dejaré Así que
+349|ocupe todo el espacio Así que
+351|simplemente le damos enter en ocasiones
+354|te puede pedir que confirmes si te pide
+357|alguna confirmación solo coloca la letra
+360|y y damos enter por último colocamos una
+363|W para escribir los cambios y reiniciar
+366|el sistema muy bien ya está si colocamos
+368|ahora
+369|lsblk podemos observar que ya tenemos
+373|nuestra partición si colocamos el
+375|comando bl kit espacio diagonal di
+378|diagonal y el nombre de nuestra
+380|partición podemos observar que por ahora
+383|nuestra partición aún no cuenta con un
+385|tipo de formato esto quiere decir que
+388|hemos eliminado correct amente las
+390|particiones anteriores Y hemos creado
+392|una nueva ahora hay que formatear esta
+395|nueva partición que hemos creado en el
+397|formato
+398|x4 para ello vamos a ejecutar El Comando
+403|mkfs x4 espacio diagonal dip diagonal y
+407|el nombre de tu partición en mi caso es
+410|sdb1 damos enter y bueno Esto podría
+414|tardar en ocasiones todo depende de la
+416|capacidad de tu disco duro pero pues
+419|simplemente hay que esperar a que
+420|termine no hay que presionar nada más
+422|Simplemente hay que
+424|[Música]
+427|esperar una vez que ha terminado podemos
+430|comprobar si nuestra partición tiene el
+432|formato correcto con el comando bl kck
+436|espacio diagonal dip diagonal y el
+438|nombre de nuestra partición en mi caso
+440|es
+441|sdb1 y por aquí podemos ver el formato
+444|de la partición podemos ver que ya está
+446|en x4 con esto ya tenemos nuestro disco
+450|duro con el formato adecuado y listo
+453|para empezar a usarse en la próxima
+455|clase vamos a crear un directorio de
+457|montaje para nuestro almacenamiento y
+460|también te enseñaré a cómo montarlo en
+462|nuestro servidor si ese video te ha
+464|gustado No olvides de dejar tu like y de
+466|compartir este video que eso me ayuda y
+469|me motiva a continuar subiendo más
+471|contenido Mi nombre es José Sánchez o
+474|human y nos vemos en la próxima
+478|clase al
+480|[Música]

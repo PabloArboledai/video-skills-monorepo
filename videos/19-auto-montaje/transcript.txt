@@ -1,0 +1,136 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien hasta este punto ya
+3|tenemos next Clow funcionando e
+5|interactuando de manera correcta con el
+8|almacenamiento externo Pero existe un
+11|pequeño detalle y es que hasta ahora si
+14|reiniciamos o apagamos nuestro servidor
+17|al encenderlo los dispositivos que hemos
+20|montado pues se encuentran desmontados y
+23|next Clow no tendría acceso al
+25|almacenamiento que hemos colocado por lo
+28|que constantemente tendríamos que
+30|realizar todo este proceso que hicimos
+32|en las clases anteriores de montar y
+34|posiblemente colocar permisos para
+37|evitar realizar todo este proceso cada
+39|vez que reiniciamos nuestro servidor
+42|vamos a automatizar el montaje de los
+44|discos externos para que cuando
+46|reiniciemos el servidor los
+48|almacenamientos externos se monten
+52|automáticamente preparado pues
+55|[Música]
+58|empecemos en la clase anterior
+61|aprendimos a montar el disco duro si has
+64|apagado el servidor probablemente este
+67|disco se ha desmontado podemos
+69|verificarlo colocando El Comando
+72|lsblk podemos observar que el disco no
+75|está montado entonces Simplemente hay
+78|que montarlo nuevamente en el directorio
+80|que creamos en las clases anteriores Y
+83|esto ya lo sabemos hacer simplemente
+85|colocamos el comando sudo espacio mo
+88|espacio di di y el nombre de nuestra
+91|partición en mi caso
+93|sdb1 un espacio y el directorio que es
+97|diagonal mnt dional disco 1 y damos
+101|enter podemos verificar nuevamente
+104|colocando El Comando lsblk y listo
+108|tenemos montado el disco
+112|[Música]
+115|nuevamente antes de empezar Es
+117|importante saber qué partición vamos a
+120|automatizar el montaje por lo que
+122|podemos ejecutar El Comando
+125|lsblk Aquí vamos a estar buscando la
+128|partición que queremos montar en mi caso
+130|es este que está aquí que está montado
+132|en mnt nos vamos a apuntar este nombre
+136|una vez que ya sabemos qué partición
+138|queremos que se Monte automáticamente
+141|tenemos que Modificar un fichero del
+143|sistema Así que aquí en la terminal
+146|vamos a colocar el comando sudo espacio
+150|Nano espacio dial
+152|etc fs Tab de esta manera Nano es un
+157|editor de texto de línea de comandos por
+160|lo que nos permitirá Modificar el
+162|fichero fs Tab damos enter y dentro
+166|vamos a dirigirnos hasta la parte
+168|inferior del archivo presionando la
+171|tecla de la flecha hacia abajo en esta
+174|parte primero vamos a colocar el nombre
+176|de la partición que vamos a estar
+178|montando de esta manera ahora vamos a
+181|colocar una tabulación para dejar un
+184|espacio después vamos a colocar la ruta
+187|donde vamos a montar esta partición que
+190|es diagonal mnt dional disco 1
+194|recordemos que este directorio de disco
+197|1 ya le hemos colocado los permisos que
+200|necesita para que next Clow acceda a
+204|este directorio por lo tanto debemos de
+206|tener eso en cuenta que el directorio
+208|que coloquemos en esta parte ya deben de
+211|estar colocados los permisos adecuados
+214|como lo hicimos en el video anterior una
+216|vez colocada esta ruta vamos a tabular
+220|nuevamente y vamos a colocar el sistema
+222|de archivos que tiene nuestro disco que
+225|es x4 tabul nuevamente y colocamos la
+229|palabra defaults de esta manera tabul y
+233|colocamos un cero Y por último volvemos
+235|a tabular y colocamos otro cero vamos a
+239|guardar los cambios presionando las
+241|teclas control + o y damos enter si
+245|cuentas con más almacenamientos aquí
+247|colocarás otra línea al final dando
+250|enter Y colocarás nuevamente la
+253|partición la ruta del directorio de
+255|montaje el sistema de archivos y lo
+258|demás por defecto que es default cer y
+262|cero y claro guardamos los cambios con
+265|control + o por último salimos del
+267|editor con control + X ahora si nosotros
+271|reiniciamos el servidor este
+273|almacenamiento se montará
+275|automáticamente vamos a comprobarlo
+277|vamos a reiniciar el servidor ejecutando
+280|El Comando sudo rebu y damos enter
+283|Simplemente hay que esperar que se
+285|reinicie el servidor y el servicio de
+288|next Clow una vez que ya se han
+290|reiniciado pues vamos a dirigirnos a
+292|next Clow inicialmente en archivos ya
+296|podemos observar que está nuestra
+298|carpeta configurada
+300|pero para comprobar si se ha montado
+302|correctamente vamos al menú de la
+304|izquierda vamos a las configuraciones de
+307|administración y después nos vamos a la
+309|opción que se encuentra del lado
+311|izquierdo hasta la parte de abajo que
+313|dice sistema en la sección que dice
+316|disco podemos observar que nuestro
+318|almacenamiento ya está montado
+320|correctamente En caso de que no fuera
+323|así de que no estuviera montado
+324|correctamente simplemente next Clow no
+327|lo reconocería ahora ya podemos subir
+330|todos nuestros archivos a nuestro disco
+333|externo sin ningún problema y podemos
+336|estar seguros de que nuestros datos
+338|están separados del sistema operativo
+341|siempre y cuando coloquemos los datos en
+344|la carpeta del disco externo en la
+346|próxima clase te estaré mostrando Cómo
+348|colocar un segundo disco externo y verás
+351|que es muy sencillo si ese video te ha
+354|gustado No olvides de dejar tu like y de
+355|compartir este video que eso me ayuda y
+358|me motiva a continuar subiendo más
+360|contenido Mi nombre es José Sánchez o
+363|human y nos vemos en la próxima clase
+367|[Música]
