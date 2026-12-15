@@ -32,9 +32,16 @@ compras, no indexers de copias no autorizadas. Credenciales solo por ruta
    `civerplay-arr/movies` montado en Lenovo como ruta extra de la
    biblioteca Películas Locales; (b) sincronización programada
    HP One→Lenovo a `F:\Peliculas` con verificación hash/tamaño;
-   (c) rootfolder Radarr apuntando a share de Lenovo. Ninguna aplicada
-   en esta tanda: tocar shares/biblioteca viva exige snapshot y ventana
-   sin escaneo en curso.
+   (c) rootfolder Radarr apuntando a share de Lenovo. APLICADA 2026-12-15 opción (b): `tools/puente-hp-lenovo.py` en HP One
+   (`~/civerplay-puente/`, cron */2 min con flock, crontab previo respaldado
+   en `crontab-antes-20261215.txt`): sync incremental scp solo
+   nuevos/cambiados (Windows sin rsync), sha256 verificado en destino,
+   sin borrado, escaneo Jellyfin al haber cambios. Reversión: quitar
+   línea cron. E2E puente: archivo propio 216.109 B HP One→
+   `F:\Peliculas\Prueba Puente Automatizacion (2026)\` sha256
+   ec0a0509… idéntico en Lenovo; escaneo/play 🟡 Jellyfin 503/refused
+   intermitente bajo carga al medir (200 en una lectura), reintentar
+   `tools/e2e-puente-lenovo.py` en Lenovo.
 
 ## Prueba E2E (archivo propio)
 
