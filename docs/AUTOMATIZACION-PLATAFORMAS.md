@@ -39,9 +39,9 @@ compras, no indexers de copias no autorizadas. Credenciales solo por ruta
    sin borrado, escaneo Jellyfin al haber cambios. Reversión: quitar
    línea cron. E2E puente: archivo propio 216.109 B HP One→
    `F:\Peliculas\Prueba Puente Automatizacion (2026)\` sha256
-   ec0a0509… idéntico en Lenovo; escaneo/play 🟡 Jellyfin 503/refused
-   intermitente bajo carga al medir (200 en una lectura), reintentar
-   `tools/e2e-puente-lenovo.py` en Lenovo.
+   ec0a0509… idéntico en Lenovo; escaneo dirigido `POST /Library/Media/Updated` 204, apareció en
+   biblioteca intento 7 y **play 206** verificado 2026-12-15 ~16:42 MST
+   con `tools/e2e-puente-lenovo.py` en Lenovo. 🟢 E2E puente cerrado.
 
 ## Prueba E2E (archivo propio)
 
@@ -59,3 +59,18 @@ carpeta de prueba y reescanea. No se afirma play hasta ver 206.
 `tools/plataformas-chequeo.py` en HP One: versiones, rootfolders,
 download clients, notificaciones y mapeos, sin imprimir claves.
 Skill: `skills/plataformas-automatizacion/SKILL.md`.
+
+## Jellyseerr (ventanilla de pedidos)
+
+Orden Rubén 2026-12-15 16:16 MST: enlace propio
+`jellyseerr-hp.inea.mx` (patrón plataformas HP One, HTTPS público con
+login, LAN/Tailscale libre), usuario Admin misma contraseña que las
+demás plataformas (valor solo bóveda/ruta), conectado CiverPlay +
+Radarr + Sonarr + Prowlarr + qBittorrent + puente Lenovo.
+Contenedor `civerplay-jellyseerr` :5055 en HP One,
+config `~/jellyseerr/config`, conexión por
+`tools/jellyseerr-configurar.py` (API keys leídas de config.xml en
+HP One, nunca impresas), ingress por `tools/jellyseerr-ingress.py`
+con respaldo de `/etc/cloudflared/config.yml`. Reversión: quitar
+contenedor, restaurar respaldo cloudflared y reiniciar
+`plataformas-hp-cloudflared`.
