@@ -1,0 +1,377 @@
+/* Catppuccin — fork mejorado CiverPlay
+ * Autor original: catppuccin | Licencia: MIT (verificado en clon 2026-12-09) | Repo: https://github.com/catppuccin/jellyfin
+ * Origen CSS: https://jellyfin.catppuccin.com/theme.css
+ * Cambios nuestros: cadena @import resuelta en un solo archivo local (sin CDN), capa UX CiverPlay al final.
+ * Generado: 2026-12-15T14:19:52 */
+/**
+ * Catppuccin for Jellyfin
+ * Copyright (c) 2021 Catppuccin
+ * Licensed under the MIT License
+ * https://github.com/catppuccin/jellyfin/blob/main/LICENSE
+ */
+
+* {
+  scrollbar-color: var(--hover-background) var(--second-background);
+}
+
+.inputLabelFocused,
+.selectLabelFocused,
+.textareaLabelFocused,
+.button-link,
+.button-flat:hover,
+.itemAction:focus,
+.emby-tab-button-active > .emby-button-foreground,
+.emby-button-foreground:focus,
+.mdl-slider,
+.headerRight,
+.headerLeft,
+.button-link,
+.upNextDialog-countdownText {
+  color: var(--main-color);
+}
+
+.buttonActive,
+.button-accent-flat,
+.metadataSidebarIcon,
+.layout-tv .paper-icon-button-light.show-focus:focus,
+.mdl-radio.show-focus .mdl-radio__button:focus + .mdl-radio__circles .mdl-radio__inner-circle,
+.mdl-radio.show-focus .mdl-radio__button:focus + .mdl-radio__circles .mdl-radio__outer-circle {
+  color: var(--main-color) !important;
+}
+
+.mdl-radio__focus-circle {
+  background: var(--main-color);
+}
+
+.layout-tv .emby-button:not(.emby-tab-button).show-focus:focus {
+  background: var(--main-color) !important;
+}
+
+.iconOsdProgressInner,
+.mdl-slider-background-lower,
+.sliderMarker.watched {
+  background-color: var(--main-color);
+}
+.mdl-slider::-moz-range-thumb {
+  background-color: var(--main-color);
+}
+.mdl-slider::-webkit-slider-thumb {
+  background-color: var(--main-color);
+}
+
+.itemProgressBar.playbackProgress .itemProgressBarForeground {
+  background-color: var(--main-color) !important;
+}
+
+.emby-checkbox:focus:not(:checked) + span + .checkboxOutline,
+.mdl-spinner__layer,
+.itemSelectionPanel {
+  border-color: var(--main-color);
+}
+
+.emby-input:focus,
+.emby-textarea:focus,
+.emby-select-withcolor:focus {
+  border-color: var(--main-color) !important;
+}
+
+.emby-checkbox:checked + span + .checkboxOutline,
+.itemProgressBarForeground {
+  color: var(--main-text);
+  background-color: var(--main-color);
+  border-color: var(--main-color);
+}
+
+.button-cancel,
+.button-cancel:focus {
+  color: var(--main-color);
+  background: var(--main-background);
+}
+
+.paper-icon-button-light:hover:not(:disabled),
+.paper-icon-button-light:active:not(:disabled),
+.listItem:hover,
+.listItem:focus,
+.navMenuOption:hover,
+.navMenuOption:focus {
+  color: var(--main-color) !important;
+  background-color: var(--hover-background-transparent) !important;
+}
+
+.selectionCommandsPanel > button > .material-icons,
+.checkboxOutline .checkboxIcon-checked {
+  color: var(--main-background);
+}
+
+.selectionCommandsPanel .itemSelectionCount,
+.layout-tv .emby-button:not(.emby-tab-button).show-focus:focus .listItem,
+.layout-tv .emby-button:not(.emby-tab-button).show-focus:focus .listItemBodyText {
+  color: var(--main-background) !important;
+}
+
+.button-submit,
+.button-submit:focus,
+.button-alt,
+.button-alt:focus,
+.submit,
+.submit:focus,
+#btnAddPerson,
+#btnAddPerson:focus,
+.btnAddTrigger,
+.btnAddTrigger:focus,
+.btnAddUser,
+.btnAddUser:focus,
+::selection {
+  color: var(--main-background);
+  background: var(--main-color);
+}
+::-moz-selection {
+  color: var(--main-background);
+  background: var(--main-color);
+}
+
+.indicator,
+.selectionCommandsPanel,
+.btnRefresh,
+.programCell:focus,
+div[data-role="controlgroup"] a.ui-btn-active {
+  color: var(--main-background) !important;
+  background-color: var(--main-color) !important;
+}
+
+#btnShutdown,
+#deviceDeleteAll,
+.btnDeleteImage,
+.btnResetPassword {
+  color: var(--main-background) !important;
+  background: var(--red-color) !important;
+}
+
+.playedIndicator {
+  color: var(--main-background);
+  background-color: var(--green-color);
+}
+
+.backdropContainer,
+.mainDrawer,
+.cardBox,
+.paperList {
+  background: var(--main-background);
+}
+
+.emby-select-withcolor > option,
+.backgroundContainer,
+.nowPlayingPlaylist,
+.collapseContent {
+  background-color: var(--main-background);
+}
+
+.formDialogHeader,
+.dialog,
+.dashboardGeneralForm,
+html {
+  color: var(--main-text);
+  background-color: var(--main-background);
+}
+
+.detailRibbon,
+.backgroundContainer.withBackdrop {
+  background-color: var(--main-background-transparent);
+}
+
+.playlistSectionButton,
+.noBackdropTransparency .detailPagePrimaryContainer {
+  background: var(--second-background);
+}
+
+.emby-input,
+.emby-textarea,
+.emby-select {
+  background: var(--second-background);
+  border-color: var(--second-background);
+}
+
+.iconOsd,
+.logoScreenSaver,
+.programCell-active,
+.cardContent.defaultCardBackground,
+.cardContent .defaultCardBackground,
+.detailPageSecondaryContainer {
+  background-color: var(--second-background) !important;
+}
+
+.sliderBubble,
+.skinHeader:not(.osdHeader),
+.listItemIcon:not(.listItemIcon-transparent),
+.infoBanner,
+.nowPlayingBar {
+  color: var(--main-text);
+  background-color: var(--second-background) !important;
+}
+
+div[data-role="controlgroup"] .emby-button,
+.fab,
+.toast,
+.raised {
+  color: var(--main-text) !important;
+  background-color: var(--second-background) !important;
+}
+
+.alphaPickerButton {
+  color: var(--hover-background);
+}
+
+.mediaInfoText {
+  background: var(--hover-background);
+}
+
+.iconOsdProgressOuter,
+.mdl-slider-background-flex,
+.formDialogHeader:not(.formDialogHeader-clear),
+.formDialogFooter:not(.formDialogFooter-clear),
+.cardBox:not(.visualCardBox) .cardPadder {
+  background-color: var(--hover-background);
+}
+
+.itemProgressBar.backgroundProgress .itemProgressBarForeground {
+  background-color: var(--hover-background) !important;
+}
+
+.listItem-border {
+  border-color: var(--hover-background) !important;
+}
+
+.sectionTitle,
+.cardText,
+.pageTitle,
+.detailSectionContent,
+.trackSelections,
+.emby-input,
+.checkboxLabel,
+.itemDetailsGroup,
+.checkboxOutline,
+.emby-textarea,
+.emby-select,
+.label,
+.selectLabel,
+.sidebarHeader,
+.listItem,
+.listItemBodyText,
+.dashboardGeneralForm,
+.dashboardSections,
+.navMenuOption,
+.inputLabel,
+.content-primary,
+.itemName,
+.searchfields-icon,
+.paper-icon-button-light,
+.emby-button-foreground,
+.iconOsd .iconOsdIcon,
+.upNextContainer,
+.selectionCommandsPanel > button:hover > .material-icons,
+.paperListLabel,
+legend {
+  color: var(--main-text);
+}
+
+.mediaInfoOfficialRating,
+.guideProgramNameCaretIcon,
+.mediaInfoItem,
+.listItemButton,
+.checkboxListLabel,
+.lnkMediaFolder {
+  color: var(--main-text) !important;
+}
+
+.alphaPickerRow,
+.devices-subheader,
+.cardText-secondary,
+.nowPlayingBarSecondaryText {
+  color: var(--dimmer-text);
+}
+
+.fieldDescription,
+.alphaPickerButton-selected,
+.secondary {
+  color: var(--dimmer-text) !important;
+}
+
+.mdl-slider-background-upper {
+  background-color: var(--dimmer-text);
+}
+
+.osdTextContainer,
+.osdTimeText,
+.transparentDocument .paper-icon-button-light,
+.transparentDocument .pageTitle,
+.cardOverlayContainer .paper-icon-button-light,
+.sessionAppName,
+.sessionNowPlayingInfo,
+.sessionNowPlayingTime {
+  color: var(--white-text);
+}
+
+.playstatebutton-icon-played,
+.ratingbutton-icon-withrating {
+  color: var(--red-color);
+}
+
+.notification_important {
+  color: var(--red-color) !important;
+}
+
+.notifications {
+  color: var(--blue-color) !important;
+}
+
+.starIcon {
+  color: var(--yellow-color);
+}
+
+/* ===== Capa UX CiverPlay (mejoras propias, 2026-12-11) ===== */
+/* Foco visible para teclado y control de TV */
+:focus-visible { outline: 3px solid #e8b33d !important; outline-offset: 2px; }
+.card:focus-visible, .emby-button:focus-visible { border-radius: 8px; }
+/* Estados claros */
+.card:hover .cardBox { transform: translateY(-2px); }
+.cardBox { transition: transform .15s ease; }
+/* Táctil móvil: objetivos mínimos 44px */
+@media (max-width: 700px) {
+  .emby-button, .headerButton, .navMenuOption { min-height: 44px; }
+  .cardText { font-size: .95em; line-height: 1.35; }
+  /* blur caro fuera en móvil: mismo look, menos GPU */
+  .backgroundContainer, .backdropContainer { filter: none !important; }
+  * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+}
+/* Legibilidad: texto secundario con contraste suficiente */
+.cardText-secondary, .itemMiscInfo, .overview { color: #d7d7d7 !important; }
+/* Menos movimiento si el usuario lo pide */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+/* Detalle estilo Netflix (orden Rubén 2026-12-11 12:07): Play GRANDE
+   blanco con texto, protagonista y primero; familia sin explicación */
+.mainDetailButtons { display: flex; flex-wrap: wrap; gap: .6em; align-items: center; }
+.mainDetailButtons .btnPlay, .mainDetailButtons .btnResume {
+  background: #fff !important; color: #000 !important;
+  font-size: 1.35em !important; font-weight: 700;
+  padding: .55em 1.5em !important; border-radius: 6px !important;
+  min-height: 56px; order: -1;
+}
+.mainDetailButtons .btnPlay::after { content: " Reproducir"; }
+.mainDetailButtons .btnResume::after { content: " Reanudar"; }
+.mainDetailButtons .btnPlay .material-icons,
+.mainDetailButtons .btnResume .material-icons { font-size: 1.5em; }
+.mainDetailButtons .emby-button:not(.btnPlay):not(.btnResume) {
+  background: rgba(109,109,110,.7) !important; color: #fff !important;
+  border-radius: 6px !important; min-height: 48px; padding: .4em 1.1em !important;
+}
+.detailPageContent .itemName, .detailLogo { font-size: 2.6em; }
+.detailPageContent .overview { font-size: 1.1em; line-height: 1.5; max-width: 42em; }
+@media (max-width: 700px) {
+  .mainDetailButtons .btnPlay, .mainDetailButtons .btnResume {
+    width: 100%; justify-content: center; font-size: 1.5em !important;
+  }
+}
+/* OSD del reproductor: controles grandes y legibles */
+.videoOsdBottom .emby-button { min-width: 48px; min-height: 48px; }

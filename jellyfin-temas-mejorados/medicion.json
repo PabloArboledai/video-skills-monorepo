@@ -1,183 +1,82 @@
 {
- "ultrachromic": {
-  "peticiones_cadena": 15,
-  "bytes_cadena": 30227,
-  "ms_descarga_cadena": 11569,
-  "bytes_mejorado": 31887,
+ "jellyfin-icons": {
+  "peticiones_cadena": 1,
+  "bytes_cadena": 904,
+  "ms_descarga_cadena": 452,
+  "bytes_mejorado": 3804,
   "peticiones_mejorado": 1,
   "archivos": [
    {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css",
-    "bytes": 1267,
-    "ms": 2060
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/jf_font.css",
-    "bytes": 251,
-    "ms": 831
-   },
-   {
-    "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
-    "bytes": 1250,
-    "ms": 191
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fixes.css",
-    "bytes": 2553,
-    "ms": 474
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/base.css",
-    "bytes": 5044,
-    "ms": 440
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/rounding.css",
-    "bytes": 2702,
-    "ms": 659
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/smallercast.css",
-    "bytes": 4064,
-    "ms": 886
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/episodelist/episodes_compactlist.css",
-    "bytes": 1061,
-    "ms": 536
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/header/header_transparent-dashboard.css",
-    "bytes": 617,
-    "ms": 656
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/login/login_minimalistic.css",
-    "bytes": 626,
-    "ms": 663
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fields/fields_border.css",
-    "bytes": 1580,
-    "ms": 732
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/cornerindicator/indicator_corner.css",
-    "bytes": 697,
-    "ms": 739
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/type/dark.css",
-    "bytes": 7210,
-    "ms": 715
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/titlepage/title_simple.css",
-    "bytes": 950,
-    "ms": 457
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/overlayprogress.css",
-    "bytes": 355,
-    "ms": 1521
+    "url": "https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Outline.css",
+    "bytes": 904,
+    "ms": 452
    }
   ]
  },
- "monochromic": {
-  "peticiones_cadena": 15,
-  "bytes_cadena": 30227,
-  "ms_descarga_cadena": 1836,
-  "bytes_mejorado": 31902,
+ "abyss": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 70837,
+  "ms_descarga_cadena": 505,
+  "bytes_mejorado": 73555,
   "peticiones_mejorado": 1,
   "archivos": [
    {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css",
-    "bytes": 1267,
-    "ms": 112
+    "url": "https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/abyss.css",
+    "bytes": 68705,
+    "ms": 320
    },
    {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/jf_font.css",
-    "bytes": 251,
-    "ms": 111
-   },
-   {
-    "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
-    "bytes": 1250,
-    "ms": 186
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fixes.css",
-    "bytes": 2553,
-    "ms": 109
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/base.css",
-    "bytes": 5044,
-    "ms": 114
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/rounding.css",
-    "bytes": 2702,
-    "ms": 118
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/smallercast.css",
-    "bytes": 4064,
-    "ms": 123
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/episodelist/episodes_compactlist.css",
-    "bytes": 1061,
-    "ms": 113
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/header/header_transparent-dashboard.css",
-    "bytes": 617,
-    "ms": 121
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/login/login_minimalistic.css",
-    "bytes": 626,
-    "ms": 127
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fields/fields_border.css",
-    "bytes": 1580,
-    "ms": 113
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/cornerindicator/indicator_corner.css",
-    "bytes": 697,
-    "ms": 111
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/type/dark.css",
-    "bytes": 7210,
-    "ms": 137
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/titlepage/title_simple.css",
-    "bytes": 950,
-    "ms": 112
-   },
-   {
-    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/overlayprogress.css",
-    "bytes": 355,
-    "ms": 121
+    "url": "https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap",
+    "bytes": 2132,
+    "ms": 185
    }
   ]
+ },
+ "better-jellyfin-ui": {
+  "peticiones_cadena": 1,
+  "bytes_cadena": 83087,
+  "ms_descarga_cadena": 170,
+  "bytes_mejorado": 85955,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/theme.css",
+    "bytes": 83087,
+    "ms": 170
+   }
+  ]
+ },
+ "catppuccin": {
+  "peticiones_cadena": 1,
+  "bytes_cadena": 6940,
+  "ms_descarga_cadena": 115,
+  "bytes_mejorado": 9795,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://jellyfin.catppuccin.com/theme.css",
+    "bytes": 6940,
+    "ms": 115
+   }
+  ]
+ },
+ "darkflix": {
+  "peticiones_cadena": 0,
+  "bytes_cadena": 118765,
+  "bytes_mejorado": 121347,
+  "nota": "desde clon local, CDN 403"
  },
  "elegantfin": {
   "peticiones_cadena": 2,
   "bytes_cadena": 82959,
-  "ms_descarga_cadena": 661,
+  "ms_descarga_cadena": 658,
   "bytes_mejorado": 85762,
   "peticiones_mejorado": 1,
   "archivos": [
    {
     "url": "https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css",
     "bytes": 78810,
-    "ms": 479
+    "ms": 476
    },
    {
     "url": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
@@ -186,55 +85,618 @@
    }
   ]
  },
- "netfin": {
+ "evergarden": {
   "peticiones_cadena": 2,
-  "bytes_cadena": 132058,
-  "ms_descarga_cadena": 358,
-  "bytes_mejorado": 134725,
+  "bytes_cadena": 7820,
+  "ms_descarga_cadena": 359,
+  "bytes_mejorado": 10624,
   "peticiones_mejorado": 1,
   "archivos": [
    {
-    "url": "https://cdn.jsdelivr.net/gh/ya0903/NetFin@main/netfin.css",
-    "bytes": 129908,
-    "ms": 179
+    "url": "https://evergardentheme.github.io/jellyfin/evergarden-winter.css",
+    "bytes": 880,
+    "ms": 249
    },
    {
-    "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap",
-    "bytes": 2150,
-    "ms": 178
+    "url": "https://jellyfin.catppuccin.com/theme.css",
+    "bytes": 6940,
+    "ms": 110
    }
   ]
  },
- "netflin": {
+ "finimalism": {
   "peticiones_cadena": 2,
-  "bytes_cadena": 164349,
-  "ms_descarga_cadena": 376,
-  "bytes_mejorado": 167088,
+  "bytes_cadena": 204089,
+  "ms_descarga_cadena": 685,
+  "bytes_mejorado": 206849,
   "peticiones_mejorado": 1,
   "archivos": [
    {
-    "url": "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css",
-    "bytes": 162994,
+    "url": "https://cdn.jsdelivr.net/gh/tedhinklater/finimalism@main/Finimalism11.css",
+    "bytes": 201170,
+    "ms": 493
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&display=swap",
+    "bytes": 2919,
+    "ms": 191
+   }
+  ]
+ },
+ "finity": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 47476,
+  "ms_descarga_cadena": 627,
+  "bytes_mejorado": 50228,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/prism2001/finity@main/complete/finity-complete.css",
+    "bytes": 45772,
+    "ms": 443
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400..700;1,400..700&display=swap",
+    "bytes": 1704,
+    "ms": 184
+   }
+  ]
+ },
+ "flow": {
+  "peticiones_cadena": 1,
+  "bytes_cadena": 9849,
+  "ms_descarga_cadena": 262,
+  "bytes_mejorado": 12714,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-Compatibility-Legacy.css",
+    "bytes": 9849,
+    "ms": 262
+   }
+  ]
+ },
+ "ijelly": {
+  "peticiones_cadena": 1,
+  "bytes_cadena": 167094,
+  "ms_descarga_cadena": 488,
+  "bytes_mejorado": 169926,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly.css",
+    "bytes": 167094,
+    "ms": 487
+   }
+  ]
+ },
+ "infinitv": {
+  "peticiones_cadena": 14,
+  "bytes_cadena": 203388,
+  "ms_descarga_cadena": 2903,
+  "bytes_mejorado": 205198,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://buesche87.github.io/infinitv/infinitv-dev-v12.css",
+    "bytes": 1874,
+    "ms": 268
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-base.css",
+    "bytes": 20161,
+    "ms": 218
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-system.css",
+    "bytes": 26823,
+    "ms": 202
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-home.css",
+    "bytes": 5877,
     "ms": 193
    },
    {
-    "url": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap",
-    "bytes": 1355,
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-library.css",
+    "bytes": 13516,
+    "ms": 202
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-media.css",
+    "bytes": 11550,
+    "ms": 210
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-settings.css",
+    "bytes": 17848,
+    "ms": 195
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-sections.css",
+    "bytes": 11187,
+    "ms": 189
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-cards.css",
+    "bytes": 16124,
+    "ms": 213
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-listitems.css",
+    "bytes": 9812,
+    "ms": 186
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-dynamicsize.css",
+    "bytes": 45001,
+    "ms": 227
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-player.css",
+    "bytes": 9811,
+    "ms": 198
+   },
+   {
+    "url": "https://buesche87.github.io/infinitv/dev/infinitv-boxes.css",
+    "bytes": 12554,
+    "ms": 212
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
+    "bytes": 1250,
     "ms": 182
+   }
+  ]
+ },
+ "jamfin": {
+  "peticiones_cadena": 11,
+  "bytes_cadena": 26366,
+  "ms_descarga_cadena": 5509,
+  "bytes_mejorado": 28226,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/complete.css",
+    "bytes": 1273,
+    "ms": 814
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/base.css",
+    "bytes": 17552,
+    "ms": 750
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/static-sidebar.css",
+    "bytes": 882,
+    "ms": 414
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/central-libraries-small.css",
+    "bytes": 331,
+    "ms": 267
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/change-logo.css",
+    "bytes": 380,
+    "ms": 276
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/count-indicators.css",
+    "bytes": 637,
+    "ms": 274
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/forgot-password.css",
+    "bytes": 309,
+    "ms": 284
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/hide-my-media.css",
+    "bytes": 365,
+    "ms": 723
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/moving-cards.css",
+    "bytes": 435,
+    "ms": 593
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/smaller-cast.css",
+    "bytes": 2694,
+    "ms": 515
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/modules/floating-progress.css",
+    "bytes": 1508,
+    "ms": 593
+   }
+  ]
+ },
+ "jellyfish": {
+  "peticiones_cadena": 6,
+  "bytes_cadena": 264427,
+  "ms_descarga_cadena": 2159,
+  "bytes_mejorado": 266889,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/theme.css",
+    "bytes": 202860,
+    "ms": 350
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/n00bcodr/Jellyfish/fonts/quicksand.css",
+    "bytes": 1177,
+    "ms": 460
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/Druidblack/jellyfin-icon-metadata/public-icon.css",
+    "bytes": 43425,
+    "ms": 146
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/n00bcodr/Jellyfish/fonts/materialSymbolsRounded.css",
+    "bytes": 782,
+    "ms": 442
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/loginpage.css",
+    "bytes": 14462,
+    "ms": 647
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/n00bcodr/Jellyfish/colors/jellyblue.css",
+    "bytes": 1721,
+    "ms": 111
    }
   ]
  },
  "jellyflix-prayag17": {
   "peticiones_cadena": 1,
   "bytes_cadena": 45373,
-  "ms_descarga_cadena": 664,
+  "ms_descarga_cadena": 585,
   "bytes_mejorado": 48276,
   "peticiones_mejorado": 1,
   "archivos": [
    {
     "url": "https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@latest/default.css",
     "bytes": 45373,
-    "ms": 664
+    "ms": 585
+   }
+  ]
+ },
+ "jellyskin": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 44438,
+  "ms_descarga_cadena": 492,
+  "bytes_mejorado": 47113,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/main.css",
+    "bytes": 40307,
+    "ms": 305
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap",
+    "bytes": 4131,
+    "ms": 186
+   }
+  ]
+ },
+ "jellythemes": {
+  "peticiones_cadena": 1,
+  "bytes_cadena": 89004,
+  "ms_descarga_cadena": 461,
+  "bytes_mejorado": 91876,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Solaris/Solaris.css",
+    "bytes": 89004,
+    "ms": 461
+   }
+  ]
+ },
+ "monochromic": {
+  "peticiones_cadena": 15,
+  "bytes_cadena": 30227,
+  "ms_descarga_cadena": 6207,
+  "bytes_mejorado": 31902,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css",
+    "bytes": 1267,
+    "ms": 425
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/jf_font.css",
+    "bytes": 251,
+    "ms": 427
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
+    "bytes": 1250,
+    "ms": 242
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fixes.css",
+    "bytes": 2553,
+    "ms": 271
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/base.css",
+    "bytes": 5044,
+    "ms": 266
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/rounding.css",
+    "bytes": 2702,
+    "ms": 416
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/smallercast.css",
+    "bytes": 4064,
+    "ms": 430
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/episodelist/episodes_compactlist.css",
+    "bytes": 1061,
+    "ms": 433
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/header/header_transparent-dashboard.css",
+    "bytes": 617,
+    "ms": 401
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/login/login_minimalistic.css",
+    "bytes": 626,
+    "ms": 997
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fields/fields_border.css",
+    "bytes": 1580,
+    "ms": 429
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/cornerindicator/indicator_corner.css",
+    "bytes": 697,
+    "ms": 266
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/type/dark.css",
+    "bytes": 7210,
+    "ms": 432
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/titlepage/title_simple.css",
+    "bytes": 950,
+    "ms": 323
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/overlayprogress.css",
+    "bytes": 355,
+    "ms": 441
+   }
+  ]
+ },
+ "nebula": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 94869,
+  "ms_descarga_cadena": 676,
+  "bytes_mejorado": 97627,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/nebula.css",
+    "bytes": 93953,
+    "ms": 485
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+    "bytes": 916,
+    "ms": 190
+   }
+  ]
+ },
+ "netfin": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 132058,
+  "ms_descarga_cadena": 665,
+  "bytes_mejorado": 134725,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/ya0903/NetFin@main/netfin.css",
+    "bytes": 129908,
+    "ms": 470
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap",
+    "bytes": 2150,
+    "ms": 194
+   }
+  ]
+ },
+ "netflin": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 164349,
+  "ms_descarga_cadena": 685,
+  "bytes_mejorado": 167088,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css",
+    "bytes": 162994,
+    "ms": 503
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap",
+    "bytes": 1355,
+    "ms": 181
+   }
+  ]
+ },
+ "neutralfin": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 82824,
+  "ms_descarga_cadena": 340,
+  "bytes_mejorado": 85590,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/KartoffelChipss/NeutralFin@latest/theme/neutralfin-minified.css",
+    "bytes": 78675,
+    "ms": 155
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
+    "bytes": 4149,
+    "ms": 185
+   }
+  ]
+ },
+ "scyfin": {
+  "peticiones_cadena": 1,
+  "bytes_cadena": 35819,
+  "ms_descarga_cadena": 449,
+  "bytes_mejorado": 38698,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/scyfin-theme.css",
+    "bytes": 35819,
+    "ms": 449
+   }
+  ]
+ },
+ "ultrachromic": {
+  "peticiones_cadena": 15,
+  "bytes_cadena": 30227,
+  "ms_descarga_cadena": 1799,
+  "bytes_mejorado": 31887,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/presets/monochromic_preset.css",
+    "bytes": 1267,
+    "ms": 109
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/jf_font.css",
+    "bytes": 251,
+    "ms": 111
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap",
+    "bytes": 1250,
+    "ms": 190
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fixes.css",
+    "bytes": 2553,
+    "ms": 108
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/base.css",
+    "bytes": 5044,
+    "ms": 111
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/rounding.css",
+    "bytes": 2702,
+    "ms": 110
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/smallercast.css",
+    "bytes": 4064,
+    "ms": 109
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/episodelist/episodes_compactlist.css",
+    "bytes": 1061,
+    "ms": 111
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/header/header_transparent-dashboard.css",
+    "bytes": 617,
+    "ms": 123
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/login/login_minimalistic.css",
+    "bytes": 626,
+    "ms": 109
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/fields/fields_border.css",
+    "bytes": 1580,
+    "ms": 123
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/cornerindicator/indicator_corner.css",
+    "bytes": 697,
+    "ms": 123
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/type/dark.css",
+    "bytes": 7210,
+    "ms": 110
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/titlepage/title_simple.css",
+    "bytes": 950,
+    "ms": 123
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/CTalvio/Ultrachromic/overlayprogress.css",
+    "bytes": 355,
+    "ms": 121
+   }
+  ]
+ },
+ "zesty": {
+  "peticiones_cadena": 3,
+  "bytes_cadena": 103793,
+  "ms_descarga_cadena": 1174,
+  "bytes_mejorado": 106437,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/theme.css",
+    "bytes": 101763,
+    "ms": 170
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/colorschemes/cyan.css",
+    "bytes": 905,
+    "ms": 806
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap",
+    "bytes": 1125,
+    "ms": 198
+   }
+  ]
+ },
+ "zombie": {
+  "peticiones_cadena": 2,
+  "bytes_cadena": 190184,
+  "ms_descarga_cadena": 543,
+  "bytes_mejorado": 192920,
+  "peticiones_mejorado": 1,
+  "archivos": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/zombie_revived.css",
+    "bytes": 188248,
+    "ms": 351
+   },
+   {
+    "url": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&display=swap",
+    "bytes": 1936,
+    "ms": 191
    }
   ]
  }
