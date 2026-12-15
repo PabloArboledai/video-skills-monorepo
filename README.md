@@ -20,11 +20,14 @@ cat docs/INDICE.md             # los 43 videos y sus tutoriales
 |---|---|
 | `videos/` | Un folder por video: metadata, descripción, transcripción, fuentes |
 | `tutorials/` | Un tutorial ejecutable por video (43) |
-| `skills/` | 11 skills: Jellyfin, Ubuntu, Nextcloud, discos/fstab, Docker… |
+| `skills/` | 35 skills: Jellyfin, Ubuntu, Nextcloud, discos/fstab, Docker, nombres de medios, NFO, operación servidor… |
 | `jellyfin/` | Integración con CiverPlay real (Lenovo 192.168.1.86:8096): skills, tools, docs |
 | `yt-dlp-youtube/` | yt-dlp + transcripciones (lo dictado como "YETEP"/"YT de LP" = yt-dlp) |
 | `tools/` | CLIs + generador de tutoriales |
-| `mcp-servers/` | MCP video-analysis y jellyfin (Python stdlib, sin dependencias) |
+| `mcp-servers/` | 4 MCP: video-analysis, jellyfin, jellyfin-docs, jellyfin-catalogo (Python stdlib) |
+| `jellyfin-personalizacion/` | Catálogo 301 entradas (290 con repo), clones en Lenovo, presets |
+| `automation/` | Absorción docs Jellyfin 100/100 + absorbidos con checklist |
+| `tutorials/` | 58 tutoriales |
 | `video-analysis-pipeline/` | `pipeline.sh <url>` reproduce todo el análisis |
 | `sources/` | Fuentes y enlaces verificados por video |
 | `docs/` | INDICE, RESUMEN, ARQUITECTURA, BOOTSTRAP, INTEGRACIONES |
