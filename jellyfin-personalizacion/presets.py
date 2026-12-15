@@ -23,6 +23,9 @@ import sys
 import urllib.request
 from datetime import datetime
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 SNAP_DIR = os.path.join(BASE, "presets-snapshots")
 URL = os.environ.get("JELLYFIN_URL", "https://civerplay.inea.mx").rstrip("/")
