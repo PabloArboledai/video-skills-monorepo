@@ -1,9 +1,9 @@
 {
-  "absorbidos": 27,
+  "absorbidos": 47,
   "fallos": [],
-  "next_doc": 27,
+  "next_doc": 47,
   "nota": "Puntero del loop crear-probar-absorber. Lo avanza absorber-docs.py; los ciclos lo retoman. No editar a mano salvo para reanudar tras un fallo.",
   "probados": 0,
   "ultimo_head_upstream": "9a73aca",
-  "ultima_absorbida": "jellyfin-docs/general/getting-help.md"
+  "ultima_absorbida": "jellyfin-docs/general/post-install/networking/8_reverse-proxy/haproxy.md"
 }
