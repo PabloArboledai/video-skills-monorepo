@@ -17,7 +17,12 @@ def req(ruta, metodo="GET", datos=None, cab_extra=None):
     return urllib.request.urlopen(r, timeout=60)
 
 
-print("refresh", req("/Library/Refresh", "POST", b"").status)
+import json as _j
+datos = _j.dumps({"Updates": [{"Path": r"F:\Peliculas\Prueba Puente Automatizacion (2026)", "UpdateType": "Created"}]}).encode()
+try:
+    print("media-updated", req("/Library/Media/Updated", "POST", datos, {"Content-Type": "application/json"}).status)
+except Exception as e:
+    print("media-updated error", e)
 item = None
 for intento in range(30):
     time.sleep(10)
