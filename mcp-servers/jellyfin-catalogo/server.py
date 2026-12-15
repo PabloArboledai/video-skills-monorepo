@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """MCP server: jellyfin-catalogo (stdlib). Consulta la base de
-personalización (261 entradas): buscar, ver, css, manifest, resumen.
+personalización (301 entradas): buscar, ver, css, manifest, resumen.
 Sin red, solo lee jellyfin-personalizacion/catalogo.json."""
 import json, os, sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
