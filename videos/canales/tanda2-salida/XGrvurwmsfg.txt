@@ -1,0 +1,314 @@
+1|Bueno, esto me voló la cabeza, mis
+2|amigos. Es de otro planeta
+3|prácticamente. Contamos ahora con un
+6|sistema operativo basado en Android para
+7|recuperar cualquier máquina que te
+9|funciona todo, el Wi-Fi, el teclado, el
+12|ratón o los juegos, el audio perfecto,
+15|sin errores. La tienda abre como si
+17|estuvieras en el teléfono. Puedes
+18|descargar juegos grandes y funcionan sin
+20|tener una tarjeta de video dedicada,
+22|solo con la que te viene en la compu.
+25|Estamos usando ahora un i3 de 11 años de
+28|antigüedad con 4 GB de RAM y no tiene
+31|nada más.
+32|Y solo con eso eh funciona perfecto esta
+35|versión de Android. Vale muchísimo la
+37|pena, así que te invito a ver el video.
+39|Para instalar este sistema operativo, lo
+41|que tienen que hacer es muy simple,
+42|simplemente van al navegador y aquí van
+44|a poner
+50|Bueno, y ahí lo tenemos, ¿ven?
+53|Yo les dejo cualquier cosa esta página
+55|en la descripción, ustedes no se
+56|preocupen. Ahí tienen el sistema y
+58|simplemente bajan un poco más y aquí les
+61|va a decir dónde descargarlo.
+63|Pueden descargarlo de Son forge o desde
+66|Google Drive. Pueden ir de aquí, Son
+68|forge. Y aquí le dan descarga la ISO, 3
+72|GB, le dan click aquí.
+74|Para los que son muy nuevos, descargan
+75|la ISO ahí, ¿verdad? Y lo que son muy
+76|nuevos ponen
+80|Rufus
+81|y simplemente van a la página de Rufus.
+85|Se descargan la versión portable de
+87|Rufus que está aquí con la P, la
+88|descargan ahí, la ejecutan,
+92|le contestan que sí y simplemente
+95|van a detecta automáticamente el
+98|pendrive, aquí arriba, después ponen
+100|seleccionar, van a descargas y
+103|seleccionan el el sistema operativo,
+105|¿verdad? Ahí le ponen abrir, después le
+108|ponen empezar y ahí esperan un ratito y
+110|ya les crea eh el pendrive. Aceptan
+113|todo, por supuesto, los carteles que
+115|aparezcan y con eso está listo.
+117|Bueno, ahora ya tenemos el pendrive, así
+119|que a vamos a instalarlo en la máquina.
+123|Encendemos la máquina y yo me voy a
+124|quedar apretando F12, que es como bootea
+126|la mía, ¿verdad?
+128|Tenés que saber cómo bootea tu
+130|computadora.
+131|Estoy con un i3 con 4 GB de RAM,
+133|generación 6, tiene 11 años este equipo.
+136|Y aquí simplemente en el USB voy a usar
+139|la opción UEFI, podés usar la otra si es
+142|demasiado pequeña la máquina.
+147|Y ahí arranca automáticamente, tenés la
+148|opción de Nvidia, si tenés Nvidia puedes
+150|arrancar con Nvidia también. Yo en este
+152|caso es todo Intel, así que no tengo
+154|cómo. Y simplemente así se presenta cómo
+156|se está cargando el USB.
+158|Ahí está cargando ya el sistema desde la
+161|memoria USB.
+164|Esto es totalmente normal, te muestra
+166|todos los archivos que están cargando.
+173|Y vamos a blanquear todo lo que tenga la
+175|computadora para no complicarnos.
+177|También se puede instalar junto a
+178|Windows y eso, pero no. Vamos a no
+180|complicarnos, hacerlo sencillo. Vamos a
+182|considerar que tenés una máquina en el
+183|armario, la querés recuperar para que
+185|los chicos jueguen y se diviertan un
+187|rato. Lo podés conectar al televisor y
+189|bueno, tenés buena pantalla para los
+191|juegos, etcétera, ¿no?
+193|Bueno, ahí se muestra, ahí se carga. Lo
+195|primero que tenemos que hacer nosotros,
+197|y ya de paso te sacás la duda si va a
+199|funcionar en tu computadora, porque
+201|estos videos míos no te están asegurando
+203|de que va a andar en tu computadora.
+206|Yo tengo una computadora normal y
+207|funcionó perfecto. Puede que en tu
+210|modelo específico de máquina no
+211|funcione, pero para eso está el Live
+214|USB. Esto que estamos haciendo ahora, no
+216|estamos instalando nada. Y te da la
+218|oportunidad el sistema de que tú puedas
+220|probarlo sin instalarlo para ver si
+222|estás conforme con él. Simplemente vas a
+225|ir aquí donde está Wi-Fi.
+227|Y simplemente con esto ya tienes aquí el
+229|Wi-Fi. Haces clic a ver si te lo
+231|reconoce. Ahí me lo reconoció
+233|perfectamente, ¿ven? Yo voy a entrar
+237|a mi red.
+240|Ahí está, conectado, ¿ven? Ahí
+244|Bueno, una vez estamos conectados a
+245|internet, podemos testear si funciona.
+247|Vamos a abrir Chrome, que ya viene por
+248|defecto.
+252|Está en inglés, pero ya va a quedar en
+253|español.
+255|Simplemente estamos abriendo páginas
+258|para que veas que funciona internet.
+260|Está perfecto. También podés probar el
+262|audio, a ver si te funciona. También vas
+265|aquí y ahí tenés el audio, ¿no? Entonces
+267|vas a subir aquí, pones un video de
+268|YouTube o lo que sea, subes el audio, si
+271|lo escuchás, está todo bien. Si tenés
+273|algo Bluetooth, lo mismo. Y tú
+275|compruebas ahí que el sistema te
+277|funciona realmente, ¿no? Que te haya
+278|reconocido tu máquina correctamente.
+282|Una vez haya sido así, como me pasó a
+284|mí, simplemente vamos a instalarlo.
+285|Vamos a ir aquí.
+287|Acá tenemos que cliclear para verlo más
+290|mejor, ¿no?
+292|Y aquí simplemente nos podemos ir a
+294|sistema.
+297|Y aquí nos aparece install.
+300|Después va a quedar en español, no se
+301|preocupen. Simplemente vamos a start.
+311|Vamos aquí a open disk.
+315|Y aquí lo que vamos a hacer es borrar el
+316|sistema, ¿verdad? Cuidado que este es el
+318|USB, ¿verdad? Este es el disco duro.
+321|Y nosotros marcamos aquí y simplemente
+326|acá tenés la papelera, le pones aquí,
+328|borrás el disco. Borrás esa partición.
+332|Te movés hacia arriba, te parás en la
+334|siguiente partición, le das click, bajás
+337|un poquito y borrás también esa
+339|partición.
+340|Así desaparecés todas las particiones de
+342|tu disco duro hasta que te quede así,
+344|todo el espacio libre sin ningún
+346|problema. Una vez que hacés esto, puedes
+349|ir para atrás incluso.
+351|Para no complicarte y hacer vos todo el
+353|tema de la partición, vamos a hacer que
+356|el sistema lo haga él.
+363|Entonces podés cerrar si querés esto.
+367|Simplemente es un truco para andar
+369|rápido. Entonces ahora, acá te dice que
+373|relea de nuevo.
+378|Acá dice format y use, entonces hacemos
+381|click. Y nos dice que va a borrar todo,
+384|dale que sí. Botón rojo. Y ahí está
+387|borrando absolutamente todo el disco y
+388|lo va a usar todo para él. Listo, con
+390|esto simplemente hacemos click aquí. Le
+393|ponemos continuar.
+395|Install. Y de esta manera arranca la
+397|instalación sin ningún problema.
+398|Entonces bueno, de esta manera se está
+400|instalando, ya vamos a ver cómo queda en
+401|español, cómo conectarnos a la tienda.
+404|No te preocupes, pero tenés que ver los
+406|pasos.
+408|Es muy bueno este sistema operativo, te
+410|permite sin ningún problema conectarte
+412|con tu cuenta Google, acceder a la
+413|tienda y descargar todas las
+414|aplicaciones que te gusten.
+416|Simplemente con esto quedó listo la
+419|instalación.
+425|Hacemos ahí.
+427|Ahora restart.
+431|Esto automáticamente reinicia el equipo,
+432|yo voy a quitar el USB para que no
+434|arranque desde el USB y arranque el
+436|disco duro. Esto es mi capturadora de
+438|video, lo que se ve ahí, estas líneas no
+439|te van a aparecer. Ahora sí está
+441|arrancando.
+448|Y bueno, ahí se presenta como si fuera
+450|un Linux perfectamente, él va a arrancar
+452|solo. O le podemos dar enter para
+456|acelerarlo.
+463|Y ahí ya está preparando el sistema. La
+465|primera vez que entra demora un poquito
+466|más porque se ve que termina de
+468|configurar algunas cosas. Pero de todas
+470|maneras es rápido y anda muy bien.
+472|Bueno, en este punto vamos a elegir por
+474|fin nuestro idioma. Yo siempre elijo
+476|español de España, por más que esté en
+477|Uruguay, porque es un tema de
+479|diccionarios y eso a veces me complica.
+481|Así que le damos siguiente.
+485|Damos siguiente.
+489|Acá me consulta también el teclado. Esto
+492|es lo de siempre, pero hay que hacerlo.
+496|Porque si no después no nos funcionan.
+500|No sale el arroba, ese tipo de cosas,
+502|¿no? Español.
+509|Me dice que no estoy conectado, pero
+510|detecta las redes automáticamente. Yo
+512|pincho la mía.
+514|Y vamos a pasar la contraseña.
+525|Él se conecta automáticamente. Le doy
+527|siguiente. Justo estoy yo ahí, pero no,
+528|es el botón siguiente.
+531|Acá me pide la zona horaria para
+533|mantener la fecha y hora.
+537|Le coloco Montevideo. Ustedes le colocan
+541|la capital de su país, ¿verdad?
+544|Clic.
+545|Siguiente.
+549|El nombre. Yo le voy a poner
+553|mis iniciales. Le puedo dar enter.
+556|Siguiente.
+561|No quiero ninguna copia de seguridad.
+562|Omitir.
+564|Omitir el pin por ahora. Me pide cómo se
+567|presenta en pantalla, si está bien por
+569|defecto tipo Mac.
+572|Claro, oscuro o automático. Yo le voy a
+575|poner siguiente, siguiente y con esto ya
+580|el último siguiente.
+582|Y ya tenemos nuestro sistema operativo
+583|por fin andando y totalmente en español.
+587|Lo primero que vamos a hacer nosotros,
+588|vamos a aparentemente uno mira entramos
+591|aquí a la tienda, parece que hubiera
+593|pocas aplicaciones, pero aquí te muestra
+595|todas organizadas de otra manera.
+598|Aquí tenés la Play Store. El sistema
+601|puede estar terminándose de actualizar.
+603|Vamos a poner sistema. Tenemos una
+605|terminal también, aunque te parezca
+607|mentira.
+608|Y en esta terminal podemos instalar una
+610|distribución de Linux sin ningún
+612|problema y ejecutarla.
+614|Puedes instalar una distribución
+616|cualquiera. Supongamos que quiero
+617|instalar Mint.
+623|Instalamos y automáticamente tendríamos
+625|a Linux Mint también en este sistema.
+629|Una mini instalación de Mint.
+633|Bueno, y aquí ya tendríamos
+634|automáticamente la instalación. Se puede
+637|hacer sudo PT
+641|apt install
+644|OBS
+646|Studio, por ejemplo, guion i. A ver si
+649|lo instala.
+653|Sí, está instalando OBS, aunque te
+654|parezca mentira, la versión Linux. Así
+657|como instalo esta aplicación, ¿verdad?
+658|en Linux, puedo instalar cualquier
+661|aplicación que yo desee y mi mi equipo
+664|me lo permita, ¿verdad? por los
+666|recursos.
+668|Lo primero que hay que hacer cuando
+669|instalamos una aplicación es actualizar
+671|el sistema.
+672|Yo lo que yo pensé que me iba a pedir
+674|alguna clave y le largué el comando así
+675|de una y bueno, está, lo está
+677|instalando. Bueno, listo. Si yo coloco
+679|OBS aquí, ya estaría ejecutando
+683|automáticamente el programa de OBS. Ven,
+685|aquí está. Ahí está OBS, ¿ven?
+687|Increíble. Tengo OBS aquí,
+691|que es un programa de Linux funcionando
+694|en Android.
+695|Puedo ejecutar cualquier aplicación que
+697|yo quiera de aquí. Ahí ya me quiere
+700|calcular, ¿no? OBS ya está trabajando
+703|perfecto. Observen, tiene todos los
+704|menús, todo perfecto porque es Linux, es
+706|perfecto.
+708|Y bueno, simplemente ahora para
+710|disfrutarlo, entras a la tienda, te
+711|suscribes ahí, entras a la tienda aquí,
+714|simplemente
+718|como si fuera en tu teléfono. No tiene
+720|misterio. Simplemente le escribís aquí,
+723|simplemente tu correo electrónico. Y de
+725|esta manera tan simple, ya estás dentro
+727|sin ningún problema, sin ninguna
+729|complicación.
+730|Como que si estuvieras
+732|en tu teléfono.
+739|Y ahí, sin más, ante tus ojos tienes tu
+742|hermosa tienda de Android para descargar
+745|lo que quieras. Y ya viste que los
+747|juegos funcionan perfecto, anda todo
+749|bien. Con una tarjeta normal que trae la
+751|computadora, es una Intel 530, no tengo
+753|tarjeta de video como Nvidia ni nada de
+756|eso, normal. Y me anduvo hasta Roblox.
+760|Yo juego para los chicos, así que si
+761|querés tenés una computadora por ahí
+763|tirada y querés aprovecharla para que
+764|los chicos la usen, bueno, con esto
+768|tenés una buena oportunidad para
+769|hacerlo.
+770|Amigos, como siempre, el placer es mío
+772|por estar aquí. Nos vemos en el
+773|siguiente video.

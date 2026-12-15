@@ -1,0 +1,504 @@
+0|Qué tal muchachos, cómo están, sean
+1|ustedes bienvenidos. Hoy vamos a usar
+4|Android TV, como están viendo ustedes en
+6|pantalla. Esto es código libre, Android
+8|es un código libre dispuesto en la
+10|comunidad para que nosotros podamos
+12|acceder a todas estas cosas, en la
+14|tienda de Google, viene con la tienda
+17|donde tú puedes instalar los juegos que
+18|instalas en el teléfono, lo vas a poder
+20|instalar todo en la PC. Te reconoce el
+23|Wi-Fi, te reconoce el sonido, te
+25|reconoce el mando que puedes usar para
+28|jugar a los juegos. Es una muy buena
+31|versión de Android para que pruebes en
+33|una PC vieja antes de tirarla. Te
+35|recomiendo mucho esto, me gustó
+37|bastante. Este, los chicos pueden estar
+40|jugando a Roblox en una pantalla más
+42|grande. Yo qué sé, lo que quieras, vos
+44|ya sabes de esto mejor que yo. Solo lo
+45|único que sé es cómo instalar esto en
+48|una PC vieja y te voy a mostrar cómo
+50|hacerlo. Vamos a empezar. Eso, vamos a
+52|suponer nosotros que en esta computadora
+54|vieja que tenemos yo tengo Windows, por
+57|ejemplo, como ahora, ¿no? Entonces, lo
+58|que tenés que hacer, si te importan los
+61|datos, los guardás, los te los guardás
+63|en un disco externo, lo copiás en una
+65|nube casera que hicimos en nuestro canal
+67|y que guardás todas tus cosas ahí. El
+69|tema es que, bueno, esta es la
+70|computadora vieja, la que estás viendo
+71|ahora, y yo tengo dos opciones, borrar
+74|todo lo que tiene el Windows y quedarme
+77|solo con eh
+79|Google TV o mantener este Windows y
+82|también quedarme con el Google TV, los
+84|dos en uno, ¿no? Yo te voy a mostrar las
+86|dos opciones muy rápido porque las dos
+88|son prácticamente lo mismo,
+91|para que, si te importa una o la otra,
+93|puedas resolverlo tú, cualquiera de los
+95|dos casos. Vamos a suponer, ahora vamos
+97|a entrar aquí a la lupita,
+100|vamos a poner aquí disco,
+104|y ahí tenés crear y por, crear y
+106|formatear particiones de disco, te
+107|aparece, pinchás ahí, y aquí tenemos la
+110|unidad C, que es el disco duro de la
+111|computadora viejita que queremos pasar a
+115|Android TV. Vamos a dar botón derecho
+117|aquí, le vamos a poner reducir volumen.
+121|Por ejemplo, ¿no?
+124|Y esperamos un poquito que piense.
+126|Mientras piensa puedo eh ejecutar la
+128|calculadora aquí.
+131|Ejecuto la calculadora y voy a elegir
+133|más o menos unos 50 GB para esto darlo
+136|más bien, así que voy a poner 1024
+142|por
+144|50
+146|y esto me va a dar un total de 51200,
+149|51200 que es lo que serían 50 GB, ¿no?
+153|Así que en este, aquí mismo donde estoy
+154|marcando, activo el teclado numérico y
+157|voy a poner
+160|52200 y pongo reducir. De esta manera se
+163|me va a crear un espacio libre aquí que
+165|ustedes vean vean aquí.
+167|Tengo un espacio libre. La mayoría de
+169|las versiones de Linux con tener el
+171|espacio libre ya te da y te sobra para
+172|instalar otra versión. En este caso,
+174|esta versión de Android tenés que tener
+176|una partición para que se sea más fácil
+179|de instalarlo, así que vamos a dar botón
+180|derecho y vamos a poner nuevo volumen
+182|simple.
+183|Vamos a poner siguiente,
+185|siguiente, siguiente
+188|y si querés acá en etiqueta de volumen
+190|le podés poner
+193|TV, por ejemplo, ¿no? Si querés. Y le
+196|ponés siguiente y siguiente. De esta
+198|manera nos
+199|[música]
+200|se activa, nos crea una partición aquí
+202|que se llama TV con 50 GB. Esto está
+204|totalmente libre, por lo tanto no vamos
+206|a perder nada de nuestros datos de
+208|Windows.
+209|Correcto.
+211|Bueno, hecho esto, ahora lo que vamos a
+213|hacer nosotros es ir al navegador.
+216|Vamos a escribir aquí ni más ni menos
+218|que Android
+220|Android TV
+224|X86
+227|_64
+229|y aquí le damos enter.
+231|La primera opción que nos aparece está
+233|impecable, eh repito, esto es un código
+235|libre que está dispuesto a la comunidad
+237|usar código Android. Así que vamos a
+240|entrar aquí, vamos a ir a files, files,
+243|acá dice ATV 14, Android 14, ¿verdad?
+247|Ves aquí, date cuenta que tiene 6000 y
+250|pico descargas.
+251|Aquí ATV 14, este mismo es el que tienes
+254|que cliquear.
+255|Y después de cliquear ese, cliqueas el
+257|primero que tienes 3 gigas con 2 aquí,
+259|el primero lo cliqueas de nuevo.
+262|De esta manera comienza la descarga de
+264|este maravilloso sistema.
+267|Una vez que este sistema se descargue.
+270|Eh, también puedes descargar Rufus, no
+272|no puedes, es imprescindible descargar
+274|Rufus, vas a poner aquí Rufus.
+279|Rufus tiene una magia muy especial para
+281|hacer arrancar estos sistemas sin
+282|errores. Así que vamos a cliquear aquí
+285|donde dice Rufus.
+287|Y vamos a bajar la versión portable,
+289|vamos a bajar un poquito más, ¿ves que
+290|tiene la P ahí? Es de portable,
+292|significa que no tienes que instalar
+293|nada y ya lo ejecutas de una.
+296|Bueno, vemos aquí el control de
+297|descarga, está descargando, ya descargó
+299|Rufus, está descargando el sistema.
+302|Yo, como ya lo tengo descargado, estoy
+304|casi seguro que lo tengo, voy a
+306|suspender, para un momentito a ver si lo
+307|tengo.
+310|Sí, sí, lo tengo descargado, así que voy
+312|a suspender la descarga.
+314|Tú, por supuesto que no la suspendes,
+315|¿no? Tú sigues descargando esto.
+318|Yo la suspendo porque ya la bajé.
+320|Y bueno, entonces nos vamos ahora a la
+322|carpeta descargas, donde bajamos todo y
+324|vamos a ejecutar Rufus.
+326|Ejecutamos Rufus, le decimos que sí.
+330|Y en ese momento vamos a buscar un
+331|pendrive de nuestra preferencia, mínimo
+333|de 8 gigas.
+335|De 4 te debe funcionar.
+337|Te puede funcionar de 4 gigas también.
+340|Yo tengo uno de 8, 4 como mínimo, bueno,
+342|vos elegís ahí lo que tengas a mano.
+344|Y bueno, ahí me detectó, ¿ves ahí está?
+347|Detecta automáticamente el pendrive.
+349|Y aquí [resoplido] en seleccionar
+350|nosotros le vamos a decir la imagen que
+352|bajamos, ¿verdad? Ahí está la imagen de
+354|Android. Que nosotros bajamos, damos
+355|doble clic y ya se nos ubica ahí.
+358|Nosotros no vamos a tocar absolutamente
+360|nada más que esto, simplemente vamos a
+362|usar una tecla especial, una tecla
+364|oculta. que beneficia para que Rufus le
+367|dé la capacidad de arrancar sin ningún
+370|problema tanto en UEFI como en Legacy.
+372|Vos, si esto te suena a un ruido,
+374|olvidate, simplemente
+377|presionamos Alt, la tecla Alt, y junto a
+380|la tecla E. Fíjate lo que va a pasar
+383|aquí, donde dice usando la imagen. ¿Ves
+384|acá, mira?
+385|Alt E, y me dice Dual Boot desactivado.
+389|Alt E, me dice Dual Boot activado. ¿Ves?
+392|Ahí que resultas y lo dejas quietito,
+394|que el Dual Boot quede activado. Ese es
+397|el gran truco
+398|este para que te funcione todo. Entonces
+401|ahora simplemente con esto le pones
+402|empezar.
+404|Contestas okay, contestas okay,
+408|y simplemente hay que aguardar que el
+410|sistema nos cree este USB, que es el que
+413|nos va a permitir tanto usarlo desde el
+416|USB como instalarlo en la máquina. Vamos
+418|a hacer todas las opciones y vos vas a
+420|elegir la que más te guste. Yo hago una
+422|pequeña pausa mientras esto termina y ya
+424|seguimos con más.
+427|Bueno, así que ya terminó. ¿Ves que dice
+429|preparado ahí? Bueno, le damos cerrar,
+431|botón cerrar, click.
+433|Y ahora ya tenemos pronto el pen driver
+436|para arrancar la instalación o
+437|ejecutarlo, pero antes que nada tenemos
+439|que ver una cosa bastante importante.
+440|Vamos a la lupa aquí, vamos a poner
+442|sistema.
+447|Al poner sistema te aparece aquí
+449|información del sistema, ¿no? Haces
+451|click.
+453|Y ahora tienes que fijarte solamente en
+454|esto, no te dejes apabullar por todo
+456|esto, lo único que tienes que hacer es
+458|fijarte en esto acá, modo BIOS.
+461|Esto es muy importante porque determina
+463|cómo vamos a arrancar nuestro pen
+465|driver.
+466|Acá dice UEFI.
+468|Puede decir modo heredado acá.
+471|UEFI o modo heredado. Si te dice UEFI,
+474|tienes que arrancar el pen driver como
+476|UEFI.
+477|Si te dice modo heredado, tienes que
+479|arrancar el pen driver como el Legacy.
+482|Ya lo vamos a hacer ante tus ojos, así
+484|que no te preocupes. Consideramos que yo
+486|tengo UEFI, así que voy a hacerlo tipo
+488|UEFI.
+489|Entonces vamos a reiniciar la máquina,
+491|el pendrive está conectado a esta
+492|máquina que viene siendo el PC que
+494|queremos reformar.
+496|Le voy a poner simplemente reiniciar
+498|aquí y voy a estar apretando F12. Hay
+501|máquinas más antiguas que butean no con
+504|F12 sino con F9, F11, algunas con
+507|escape. Tenés que ver bien tu modelo y
+510|cómo butea, le preguntás a Google o a la
+512|IA, cómo buteo con la máquina tal y cual
+515|y te va a decir la tecla. La mayoría de
+517|las veces es F12, pero no siempre,
+520|entonces bueno.
+522|Aquí ya me está mostrando el USB, ves
+524|que lo ves clarito ahí, dice USB key.
+526|Ahí tengo el modo Legacy, ves con la
+528|flechita me muevo y modo UEFI. En mi
+531|caso, yo te mostré que estaba con el
+533|modo UEFI, así que tengo que hacer enter
+535|acá.
+536|Si a vos no tenés modo UEFI y tu Windows
+538|está instalado en modo heredado, le vas
+541|a dar ahí en Legacy.
+543|Es lo que tenés que prestar atención.
+545|Vamos a darle yo en UEFI porque tengo
+546|UEFI, tú en Legacy o en lo que lo
+548|tengas, damos enter.
+551|De esta manera podemos avanzar en la
+553|instalación.
+555|Este sistema vos lo podés usar así,
+557|perfecto.
+558|O lo podés instalar. Si yo aquí mismo,
+560|donde dice Android TV Live, le doy
+563|enter, de esta manera yo ejecuto
+565|mi Android TV
+567|en la computadora sin instalar
+569|absolutamente ni perder nada. Lo podés
+571|ejecutar, lo probás, ves si te gusta y
+574|si te gusta
+576|o eh recién vas acá donde dice install
+578|options.
+580|Acá si tenés una tarjeta Nvidia en tu
+582|máquina, bueno, pinchás acá para que te
+584|aproveche los gráficos de la Nvidia.
+586|La mayoría de los casos no tenemos nada
+588|de eso, le damos acá al primero. Si
+589|querés verlo live, live significa en
+591|vivo.
+593|Entonces nosotros, como yo ya lo vi en
+595|vivo y me encantó cómo se usaba, lo voy
+597|a instalar. Entonces aquí vos lo podés
+599|probar primero a esto y después vas para
+601|atrás el video y después ves cómo
+603|instalarlo si te gusta. La ventaja de
+604|instalarlo es que cuando ponés tu
+606|usuario de Google y contraseña, todo
+608|eso, ya te lo guarda, no tenés que
+609|ponerlo rato. Si le pones la live, cada
+612|vez que vos entres vas a tener que poner
+613|usuario y contraseña,
+615|¿no? Y todas esas cosas. Y si te bajas
+617|un juego no te lo va a almacenar, lo vas
+619|a bajar, lo vas a jugar, pero no te lo
+620|va a dejar para la próxima sección.
+623|Entonces lo mejor es instalarlo.
+624|Entonces vamos a ir aquí a opciones tal
+626|y vamos a darle enter.
+629|Acá tengo una opción de auto install.
+632|Al ponerle esto, sin saber nada, se te
+635|instala solo en el PC sin ningún
+637|problema. El único tema es que perdés tu
+638|Windows y todas las cosas que tengas
+640|dentro del PC. De repente tu PC viejo no
+642|lo querés borrar del todo y bueno, en
+644|este caso le das aquí instalación
+647|para conservar el Windows le damos acá
+649|arriba.
+650|Podemos tomar un matecito mientras
+652|estamos viendo cómo funciona todo esto,
+654|bastante interesante, de paso.
+657|Bueno, y aquí tenemos esto que parece
+659|complejo para las personas que no son
+660|informática, pero vas a ver que es
+663|simple. Vos lo único que tenés que mover
+664|son las flechitas del teclado.
+666|Y te vas a ir abajo de todo donde dice
+668|50 gigas. ¿Te acordás que en Windows le
+671|hicimos una partición de 50 gigas para
+673|instalar esto? Bueno, justamente y le
+675|pusimos TV, ¿viste? Ahí dice TV,
+678|¿no? Entonces esa misma de 50 gigas, ahí
+681|mismo le damos enter.
+684|Acá
+685|en lo puedes dejar así y darle enter
+688|o formatearlo, la partición más
+690|recomendada para Linux, porque ustedes
+693|saben que Android es una bifurcación de
+695|Linux, entonces como que anda mejor en
+697|es cuatro.
+698|Así vamos a ponerle es cuatro, vamos a
+700|darle enter, pero no digo que no ande
+701|acá, solo que no lo he probado.
+703|Ponemos es cuatro ahí y le damos enter
+705|para que formate. Ahora flecha izquierda
+707|y le decimos que sí.
+709|Con enter le decís que sí, ¿no? Flecha
+711|izquierda, enter.
+714|De esta manera está formateando de nuevo
+716|esa partición a un formato más
+718|compatible con Linux.
+720|Ya dijimos que Android es una
+722|bifurcación de Linux.
+723|Bueno, entonces aquí simplemente enter
+726|donde dice yes.
+734|Guardamos un momento, que lo que está
+735|haciendo es ni más ni menos que
+737|instalándonos
+738|lo que es este Android en la
+740|computadora.
+742|Para que lo podamos usar y guardar todas
+744|las partidas, el usuario de la cuenta,
+746|todo, ¿no? Todo lo vamos a tener ahí,
+748|así que
+750|está muy bueno.
+752|Vamos a guardar un momentito.
+761|Terminando ya.
+762|Bueno, parece que instaló la la la
+765|nuestro Android, así que simplemente
+766|vamos a darle enter, ahí te dice reboot,
+768|quiere decir que va a reiniciarse.
+770|Le ponemos reboot, enter, simplemente.
+774|Y se reinicia. Ahora voy a quitar el
+776|pendrive. Quito el pendrive rápidamente.
+778|Estas líneas no las ves vos, es mi
+780|tarjeta. Le doy F12.
+782|Esas líneas de colores son la tarjeta
+783|capturadora de vídeo que tengo, que te
+784|me muestra a mí eso, pero a vos no te no
+786|te va a mostrar esas líneas, así que no
+787|te preocupes. Y bueno, y aquí
+789|simplemente bajas
+791|a donde dice, acá me muestra otras
+792|cositas aquí porque yo estuve probando
+794|con mi Windows, ¿no? Pero a vos te va a
+795|aparecer ese Android TV con F12,
+798|¿verdad? Para bootear de ahí. Y
+799|simplemente Android TV, donde está ahí,
+802|lo tenés clarito, le das enter.
+806|Recordad que entramos con F12, porque
+809|así no no perjudicamos el Windows.
+811|Entonces ahí ya está, simplemente entra
+813|solo.
+814|Eh si tenés Nvidia, le das a la flechita
+816|para abajo que entre con Nvidia, para
+818|que use los drivers de Nvidia y pueda
+819|andar todo más rápido y los juegos más
+821|grandes. Si los juegos son muy grandes,
+823|va a precisar la Nvidia. Si son juegos
+824|normalitos, normales, este, bueno, los
+827|jugás así nomás con una cualquier
+829|computadora que vos tengas, ¿no? Con
+830|alguna computadora vieja, con lo que
+831|sea,
+832|van a funcionar muchos juegos, no todos,
+835|¿verdad? Porque algunos son muy
+836|exigentes en en capacidad de máquina,
+839|pero cantidad sí funcionan y te
+841|funcionan todos y YouTube,
+843|te funciona todo, ¿verdad? Como ya sabes
+846|vos, como si tuvieras tu teléfono puesto
+848|básicamente en la PC.
+851|Bueno, ahí está cargando.
+854|Yo mientras carga voy a ir buscando una
+857|un usuario que tengo para ver TV, para
+859|TV, para Android TV.
+863|Vamos a ver cómo se llama. Te recomiendo
+865|crear un usuario para para esto,
+867|¿verdad? Bueno, para un momentito que
+869|ahora
+870|eh con la flechita para abajo vamos a
+872|elegir el idioma nuestro. Vamos a bajar
+875|a bajar y yo le voy a poner español
+877|España.
+878|Poner enter.
+879|Y aquí llegamos a nuestra red Wi-Fi. La
+882|detecta perfectamente. Vamos a darle
+884|enter aquí.
+886|Y aquí vamos a poner ni más ni menos que
+888|la contraseña.
+891|Bajamos a donde dice okay con la
+893|flechita, ¿verdad? Para aceptar y le
+894|damos enter.
+897|De esta manera se está conectando al
+899|Wi-Fi.
+902|Para de ahí obviamente bajar las
+903|aplicaciones, los juegos, todo, ¿verdad?
+907|Acá podemos iniciar
+909|sesión de una si queréis, si queréis lo
+911|saltáis. Yo voy a ingresar porque así ya
+913|salgo de eso.
+915|Voy a ver pues yo lo voy a usar también
+916|a este, está buenísimo. Entonces le voy
+918|a poner un correo que tengo para mirar
+920|TV.
+921|Acá no des enter, ponés la contraseña y
+923|después bajás.
+925|Y hasta que no llegues a este control no
+927|no des enter porque si no te almacena
+929|otra cosa en la contraseña.
+931|Ponés la contraseña y te movés con las
+933|flechitas hasta acá y le das enter.
+935|De esta manera sin problemas ya estás
+937|conectado a tu cuenta Google para poder
+940|acceder a la tienda. Vamos a aceptar los
+942|términos. Enter a todo, tranquilo, que
+945|no te va a pasar nada, para eso hicimos
+947|una cuenta
+948|especial para mirar TV.
+950|Todo enter.
+953|Aquí te muestra algunos videos de
+955|YouTube, puedes moverte arriba, poner
+956|aplicaciones y aquí en aplicaciones tú
+959|ya sabes, vas a la tienda Play Store
+962|y podés instalar lo que vos quieras.
+964|Tenés una lupita aquí para buscar el
+966|juego que vos quieras, mira.
+970|Lo que no encuentres aquí lo puedes
+971|buscar con la lupa.
+974|Ahí en buscar, ¿ve? Ahí en el das
+976|escape, en el teclado te aprendés a
+978|manejar un poquito esto, le podés
+979|enchufar el mando de juegos y te
+982|funciona perfecto también. Y aquí en
+983|buscar, si hacés un click, reconoce voz
+985|también, si tenés un micrófono instalado
+987|en la máquina,
+990|te lo podés instalar. Está un poquito
+993|raro esto. Acá al principio parece que
+995|no anda, pero anda, eh. Ahí en buscar, a
+997|ver si aprieto una tecla,
+999|ah,
+1000|le doy enter en buscar,
+1002|dejo el cursor aquí
+1005|y ahí ya puedo escribir, ¿ve? Por
+1006|ejemplo, Roblox.
+1011|¿No? Y ahí puedo instalar Roblox, por
+1012|ejemplo, ¿no?
+1016|Y listo, y ahí instalás los juegos para
+1017|los chicos, es lo que vos quieras, tenés
+1019|aplicaciones, tenés todo.
+1021|Y bueno, con eso es más que suficiente
+1023|para tener una buena tarde de lluvia
+1026|para esos chicos que andan todo el día a
+1028|la vuelta. Para los chicos está
+1029|buenísimo.
+1030|Hay miles de juegos, pero quiero
+1031|mostrarte simplemente lo fluido que es,
+1035|lo lo bueno que se puede.
+1038|Fíjate, esto es solo una prueba, no
+1040|vayas a pensar que sé manejar ni nada,
+1041|pero bueno.
+1043|Y ahí vamos.
+1052|Bueno, y ahí vas eligiendo el juego que
+1054|te guste y listo.
+1058|Al principio no sabía cómo salir de este
+1060|juego.
+1061|Le das escape,
+1063|parece que no hace nada, le das enter,
+1064|te movés con enter, te seguís moviendo
+1066|con enter.
+1070|Y ahí en hay un momento que le ponés
+1072|escape y te movés aquí y le ponés salir
+1074|del evento,
+1075|marcás que sí ahí.
+1078|Y después para que yo estoy ahí justito,
+1080|para le voy a poner ocultar.
+1083|Y aquí le das escape de nuevo, escape de
+1086|nuevo,
+1088|escape de nuevo y ahí sale.
+1090|Hay que agarrarle un poquito la mano,
+1091|pero bueno, listo.
+1093|Bueno, espero que lo disfruten bastante
+1095|a esto como yo y nos vemos en el
+1097|siguiente video, amigos.

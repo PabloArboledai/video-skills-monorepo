@@ -1,0 +1,392 @@
+0|Este video está buenísimo, prestá
+1|atención. ¿Sabés lo que le pasó a un
+2|suscriptor del canal? Estaba mostrando
+5|cómo actualizar de Windows 10 a Windows
+7|11, te está apareciendo el video.
+8|Entonces él hizo eso, lo actualizó lo
+10|más bien y lo que más le entusiasmó fue
+13|que podía desinstalar todos los
+14|programas, que antes algunos no se
+16|podía, ¿te acordás?
+17|Cortana, cantidad de programas no los
+20|podía sacar, no te dejaba.
+22|Y ahora puede sacar todo con la nueva
+23|actualización. Entonces, ¿qué hizo este
+25|tipo?
+27|Agarró y borró todo,
+28|todo borró y se quedó sin navegadores de
+31|internet.
+32|Fue aquí a configuraciones, él fue a
+35|aplicaciones aquí y empezó acá a borrar
+38|todo a mansalva. Vino acá,
+40|borró Brave, por ejemplo, ¿no? Yo lo voy
+42|a borrar ahora para que tú veas lo que
+44|este hizo, esta persona,
+46|para que si algún día te pasa lo puedas
+48|solucionar. Ponemos desinstalar.
+51|Entonces este tipo fue y borró
+52|absolutamente todo. Acá tengo Google
+54|Chrome, lo voy a borrar también.
+58|Entonces fue impresionante, ¿no? Se
+60|queda sin navegar y dice, yo tengo que
+62|ir a a una a otra computadora, agarrar
+64|este archivo, no tengo una computadora
+66|en este momento, estoy encerrado en el
+67|apartamento y me quedé sin nada.
+69|¿Cómo soluciono? Me dice.
+72|Bueno, vamos a ver. Acá tengo un
+73|Mozilla, vamos a borrarlo también, me
+75|voy a quedar sin ningún navegador en la
+76|máquina.
+78|Siguen desinstalar. Yo estoy
+80|desinstalando todos los navegadores para
+82|ponerme en la situación de que se puso
+84|esta persona,
+85|¿no?
+86|Entonces esta persona se quedó sin
+87|ningún navegador, yo voy a hacer
+89|exactamente lo mismo para recrear la
+91|situación real de la persona esta, que
+93|estaba encerrada en un apartamento
+95|trabajando y se quedó sin eso.
+98|Bueno, entonces se quedó sin eso.
+101|Entonces antiguamente,
+103|aunque te parezca mentira, tú abrías el
+104|explorador de archivos
+106|y aquí en inicio podías digitar una URL
+110|y te abría una página web, por ejemplo,
+111|Google.
+114|.com
+115|Esto en otros Windows te abre
+117|la internet y vos de ahí puedes
+119|descargar por ejemplo, pero ahora ya no
+121|te deja, Windows 11. Esto no está
+123|permitido ahora. Entonces, ¿cómo hago yo
+126|para navegar si no tengo navegadores?
+129|Resulta, mis queridos amigos, que hay un
+131|truco más que interesante que todos
+134|ustedes deben tener como repuesto, como
+138|salvavidas. Mira lo que tenemos acá.
+141|Vamos aquí a buscar y vamos a poner CMD.
+144|Estamos en Windows 11, recuerden eso,
+146|¿eh?
+147|Doy enter
+149|y aquí accedo a la famosa consola. Esto
+151|mucha gente le tiene miedo,
+153|pero no hay que tenerle miedo porque es
+154|supersimple lo que vamos a hacer, es más
+156|fácil que la tabla del uno. Lo único que
+159|tienes que hacer vos si querés buscar un
+160|navegador es poner win de window,
+163|win acá de window, y get de tráeme.
+167|Entonces, window, tráeme tal cosa, le
+169|decís vos. Pero como no sabes qué traer,
+171|vamos a buscar a ver qué navegador
+172|tenemos. Entonces, vamos a poner search.
+176|Ponemos search en vez de buscar porque
+177|esto los yankis hicieron todo, nosotros
+179|no hicimos nada. Entonces, bueno, vamos
+180|a poner espacio acá en search y le voy a
+182|poner algo como
+183|hm
+184|Firefox, por ejemplo, ¿no?
+186|Firefox y doy enter.
+189|De esta manera, window está buscando en
+192|unos repositorios que no no en realidad
+194|son repositorios como en Win Linux, sino
+197|que son como manifiestos. Son links
+200|verificados de páginas web que tienen el
+203|programa original.
+205|Es increíble esto porque son verificados
+207|y Windows verifica que el programa que
+209|estamos bajando es el auténtico y no es
+211|una copia. Recuerden que ahora está muy
+213|de moda el tema de hacer ingeniería
+215|inversa y clonar los programas y todo el
+217|mundo clona ahora con la inteligencia un
+219|programa y vos te vas a bajar Firefox y
+222|de repente no es y es un programa
+223|hacker. Entonces, se va a poner difícil
+225|la internet en los en los próximos
+227|tiempos con esto de clonar los
+228|programas.
+229|Entonces, con esto
+231|eh eh Windows verifica que es el
+233|original usando los hash
+235|y listo, me estás bajando el programa
+237|original. Bueno, vamos al tema. Vas a
+239|subir acá para arriba con la ruedita del
+240|ratón porque es un listado larguísimo,
+242|hay cantidad de de
+244|de programas de
+245|con todos los lenguajes, ¿no? Entonces,
+246|lo que tenés que hacer acá es
+247|simplemente ver qué lenguaje es el tuyo.
+249|Entonces, vamos a buscar acá en qué
+250|lenguaje lo queremos descargar hasta que
+252|me encuentro con es. Acá dice es, ¿ves?
+255|Y yo aquí me es español Argentina,
+257|español Chile y español España, español
+260|México y tú bajas el que te gusta y solo
+262|marcás acá.
+264|¿Viste que estoy marcando en la columna
+265|que dice id? Precisa el id el comando.
+268|Bajas, esto es súper simple, vos no te
+269|preocupes.
+270|No te dejes llevar porque las cosas son
+272|complejas porque no son complejas las
+274|cosas.
+275|Solo parecen complejas cuando no la
+277|sabemos.
+278|Entonces, aquí vamos a marcar esto. Por
+279|ejemplo, yo quiero español España,
+281|siempre instalar español España por un
+282|tema de diccionario que a veces pongo
+284|otro español y no me no me corrige las
+286|ortografías y cosas así, ¿no?
+288|Entonces, marco todo esto y le pongo
+290|control C.
+292|Control C, entonces me copié el id del
+294|programa, la identificación del
+296|programa. Entonces, yo vengo acá abajo,
+298|donde estaba trabajando,
+300|bajo todo.
+301|Esto es digamos mal porque ahí tiene
+303|cantidad de
+304|Pero acá ponemos de nuevo
+307|y le voy a poner
+308|install
+309|y aquí simplemente le pongo control V,
+312|entonces pego el id del programa y me va
+314|a instalar Mozilla, así así como lo ves.
+317|Doy enter.
+318|Así tan fácil como lo ves, está
+320|instalando Mozilla.
+323|Y lo peor es que puedes instalar
+324|cualquier programa de esta manera.
+326|Y lo mejor es que el programa no va a
+328|ser pirata, va a ser totalmente el
+330|programa original, entonces es la manera
+331|más segura de instalar un software hoy
+334|en día.
+336|Siempre lo fue.
+337|Pero hoy en día por el problema ese que
+339|te mencionaba, cuando estás que sí
+340|porque Mozilla te dice que se quiere
+341|instalar,
+343|por lo que te mencionaba que están
+344|clonando los programas y en una de esas
+346|vas a bajar algo y vas a pensar que es
+348|el original y es un programa pirata
+351|que te puede robar tus datos. Entonces,
+353|es muy interesante bajar de esta manera
+355|hoy en día
+357|los programas. Ahí ya tienes Mozilla,
+359|fíjate, está en el escritorio, ¿ves? Ahí
+360|lo tenemos. Voy a hacer doble clic
+363|y simplemente ahí me abrió Mozilla. Ahí
+365|está, tenemos Mozilla.
+367|No se me abrió desde cero porque como yo
+369|lo tenía instalado y lo desinstalé, me
+370|deja el usuario, me deja las cosas, ¿no?
+373|Me deja lo que yo tenía antes.
+375|Entonces por eso pasó eso, pero si es
+377|por primera vez te aparece Mozilla para
+379|configurarlo por primera vez.
+381|¿Y qué más hay acá? ¿Qué más podemos
+382|hacer? Bueno, podemos bajar cualquier
+384|navegador. Por ejemplo, yo puedo hago lo
+385|mismo con Chrome, si me gusta Chrome.
+388|Acordate que tengo que ponerse arch.
+390|Repito con la flecha para arriba del
+392|teclado. ¿Ves que yo me muevo con la
+394|flecha ahí del teclado? Puedo repetir y
+396|no tengo que ir ver de nuevo. Entonces
+397|simplemente borro lo último acá y le
+399|pongo
+401|Chrome, si te gusta Chrome.
+404|Y él está buscando Chrome
+405|automáticamente en la base de datos.
+406|Entonces yo busco acá arriba a ver dónde
+408|está Chrome y aquí encuentro Google
+410|Chrome sin más.
+412|Así, Chrome Chrome.
+414|Dice que bueno, bueno, control C para
+417|copiarme el ID,
+418|me vengo acá abajo, repito el comando de
+421|nuevo hasta que diga install, borro el
+422|último programa, el ID del último
+424|programa, hago control V
+427|y ya pegué el otro y le doy enter.
+429|De esta manera estoy instalando el
+431|Google Chrome totalmente original
+434|de
+436|los
+437|manifiestos de Windows. El manifiesto es
+439|como
+440|es un lugar donde tiene las URL, donde
+442|están los programas auténticos y él le
+444|hace una una verificación usando unos
+447|hash
+448|para saber que es el original. Eso lo
+450|hace Windows por vos y te ya te el que
+452|te suelta aquí es el original
+454|totalmente. Así que estás totalmente
+457|seguro de bajar el software original.
+467|Me acaba de decir que el hash del
+469|instalador no coincide, por lo tanto
+471|esta versión de Chrome podría ser
+473|pirata.
+475|Es justo lo que estaba diciendo, el hash
+477|es el método de comprobación que usa
+478|Windows para saber si un programa
+480|realmente es auténtico.
+483|Fíjate, me acaba de decir que el hash no
+485|coincide. Esto es y no me lo instaló a
+487|Chrome.
+488|Si es pirata, no te lo instala.
+491|Impresionante.
+493|Ahí la tenés, te quedó picando.
+496|Me dan otras versiones que hay de Chrome
+497|también que puedes experimentar, por
+499|ejemplo aquí, Chrome Google Chrome exe.
+504|A ver si este en definitiva, a ver qué
+505|versión iba arriba.
+507|Mirá, este estaba en la versión 157.
+510|Bajamos aquí
+515|a este exe
+516|y está en la 158, fíjate.
+519|Yo podría
+521|probar este programa, control C.
+525|Vamos a probarlo, a ver si realmente es
+526|pirata o no es pirata. Vamos a venir
+528|acá,
+531|espacio, control B y vamos a probarlo, a
+533|ver qué pasa. ¿O qué decís?
+535|¿Será pirata? No será pirata. Vamos a
+538|ver qué hace. Sí, Microsoft no es
+540|responsable ni tampoco consiente ninguna
+542|licencia de paquetes de terceros. Lo que
+544|hace es comprobar
+546|que sea el auténtico.
+548|Ahí está.
+549|Ahí lo está descargando, ¿ves?
+552|Vamos a ver qué pasa ahí.
+554|Y sin más, aquí tenemos al verdadero
+557|Chrome
+558|que no es pirata instalado en el
+559|escritorio. ¿Qué te parece? Un dato
+562|bastante perturbador, dijera Luisito.
+566|Vamos a abrirlo, a ver qué pasa con este
+568|Chrome.
+569|Ahí lo tenemos al Chrome que me vino en
+570|inglés,
+573|pero no hay ningún problema.
+574|Configuración. Ah, no, pero está bien.
+578|Está bien. A mí siempre en iniciar me
+579|gusta
+581|diseño, aspecto. En aspecto me gusta
+583|tener la casita aquí, entonces le pongo
+585|la casita y listo, me quedó. Ahí tenés
+587|Google Chrome.
+588|Listo, instalado original. ¿Qué te
+590|parece?
+592|Sin problemas. Bueno, estábamos
+593|trabajando aquí en la terminal y
+594|nosotros pues también podemos,
+596|por ejemplo, cualquier otro programa que
+598|necesitemos. Yo doy la flechita para
+600|arriba y pongo un search
+602|y puedo buscar, por ejemplo, VLC.
+606|Si quiero reproducir algún video,
+607|necesito VLC y me encuentra VLC. Ahí lo
+610|tienen, ahí está, parece ser el original
+612|este, vengo aquí,
+614|le doy control c,
+617|voy acá abajo, simplemente le coloco
+619|donde está el install, le borro el id,
+622|le pego, eh perdón, install,
+625|control v, doy enter y esto me está
+627|instalando VLC, el original y no el
+630|clonado ni el copiado.
+633|Entonces estoy seguro de que a cada
+636|software que coloco en mi máquina es el
+639|verdadero.
+640|Esto es brutal, vamos a poner siguiente,
+642|sí, para que se instale
+644|y de esta manera, bueno, se está
+646|instalando VLC. Esto es un ejemplo, tú
+648|lo puedes hacer con cualquier programa.
+652|Yo todos mis programas los instalo así
+653|últimamente por el tema de la clonada de
+656|software que vengo repitiendo,
+658|porque están con la IA haciendo
+660|ingeniería inversa y te clonan las
+663|cosas. Entonces vos crees que estás
+665|bajando Mozilla Firefox y te vas a
+667|llevar una sorpresa.
+669|O cualquier otro programa, ¿verdad?
+671|Entonces bueno, esto simplemente lo está
+673|copiando y listo.
+677|Lo está instalando y listo.
+679|Bueno, correcto, aquí tenemos ni más ni
+680|menos que a VLC en el escritorio, ¿ven?
+682|Ahí está, vamos a abrirlo
+686|y aquí está nuestro VLC sin ningún
+688|problema.
+689|Bueno, ahora ¿qué pasa si yo lo quiero
+690|desinstalar? ¿Tengo que hacer todo el
+692|proceso de Windows? No, ya no, es mucho
+694|más fácil hacer esto, mira.
+696|Vamos aquí en vez de install,
+698|yo tengo el VLC que lo quiero
+699|desinstalar, ya lo tengo ahí,
+701|simplemente en vez de install le pongo
+702|remove.
+704|Remove,
+705|quítamelo. Entonces hago enter y él ni
+707|más ni menos que me borra el VLC del
+709|sistema, contesto que sí
+714|y sin más he desinstalado VLC tan rápido
+718|y tan efectivo desde aquí no más, ¿ves?
+720|A lo último Windows también tenía una
+723|terminal como Linux. Es extraño, ¿no? Y
+726|por si fuera poco viene aquí el plus, el
+728|final, lo más esperado,
+731|que es
+732|si Linux con un comando podía actualizar
+735|todos los programas, ¿yo podría hacer lo
+737|mismo en Windows? Claro que sí.
+739|Simplemente tienes que usar el famoso
+741|winget
+742|y ahora vamos a poner ni más ni menos
+744|que
+746|date, igual que en Linux.
+748|Acá guion guion all,
+751|que significa todos en inglés. Este
+753|comando tan simple como eso nos va a
+755|actualizar todos los programas que
+757|tengamos en la computadora de una, así,
+759|enter.
+762|Tenías que saberlo, ¿eh? Diga que yo
+763|tenía todo actualizado porque ya lo
+765|había hecho.
+766|Pero es impresionante, te actualiza
+768|absolutamente todo. Incluso me actualizó
+771|el editor de video que estoy usando, que
+773|es CapCut, me lo actualizó
+775|así, como lo que pasa que yo lo había
+777|hecho.
+778|De esta manera puedes mantener tu
+780|Windows solo con esta famosa terminal al
+782|que antes tú le tenías miedo. cls,
+785|enter
+786|y borras la terminal y puedes seguir
+788|escribiendo tus comandos, buscando tus
+790|programas, haciendo lo que más te guste
+791|por aquí, practicándolo para no
+793|olvidarte, que te puede ayudar esto
+796|mucho en el futuro cuando empiecen a
+798|clonar todos los programas con esta IA.
+801|Amigos, un fuerte abrazo desde aquí. Nos
+803|vemos en el siguiente video.

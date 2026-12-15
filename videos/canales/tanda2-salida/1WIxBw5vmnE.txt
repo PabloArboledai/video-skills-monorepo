@@ -1,0 +1,203 @@
+0|Bueno, muchachos, cómo están. Sean
+2|ustedes bienvenidos. Tuvimos un éxito
+5|tremendo en lo [música] que fue el video
+7|anterior de cómo actualizar una máquina
+9|vieja a Windows 11.
+12|Una máquina que no cumplía los
+13|requisitos ni por lejos. 4 GB de RAM, un
+16|i3 de 15 años, generación 6, viejísima
+20|la máquina.
+21|Sin embargo, es la máquina [música] que
+22|estás viendo ahora, este Windows que
+24|estás viendo está ahí. Estamos aquí con
+26|Windows 11 y la última versión, por
+28|supuesto. La última versión de Windows
+30|11 es maravillosa, te lo digo de
+32|corazón. Yo estuve muchísimos años con
+34|Linux, no abandoné nunca eh Windows
+37|completamente porque siempre alguna
+39|tarea tenía que hacer en Windows, además
+40|como hago service y eso, muchísima gente
+43|reparo que tiene Windows, ¿no? ¿Qué
+44|ventajas tiene el Windows, por ejemplo,
+47|ahora? ¿Qué pasa ahora con Windows?
+50|Resulta que Windows recibió un tirón de
+52|oreja muy fuerte de parte de Linux.
+56|Mucha gente empezó a migrar a Linux y
+58|eso no le gustó mucho a Windows y
+61|Windows se puso a trabajar. [música] Y
+63|cuando Windows se pone a trabajar,
+65|agarrate
+66|porque todos sabemos el potencial que es
+69|Microsoft
+71|y
+72|bueno, si lo querés negar, lo podés
+74|negar, pero si abrís los ojos te das
+77|cuenta la potencia que toda la vida fue,
+79|más nosotros que empezamos a usarlo
+81|desde Windows 3.1.
+83|Así que imagínate, sabemos perfectamente
+85|lo que es Microsoft de toda la vida
+88|y es brutal.
+89|Entonces eh estaba invasivo, estaba
+91|feísimo,
+93|pero debido al tirón de oreja que le dio
+95|Linux, ahora limpiaron de programas que
+97|no te sirven.
+99|Ahora está limpio, está rápido.
+107|Está impresionante, te voy a
+109|mostrármela.
+110|Estamos en el i3 con 4 GB de RAM, fíjate
+113|cómo abre el menú inicio.
+115|Fíjate. Tic, tic, tic, tic.
+118|Impresionante la velocidad. Fíjate abre
+121|el explorador de archivos.
+123|Tic.
+125|Fíjate. Cuando hago tic es para que veas
+127|cuando hice el clic. Hago tic.
+129|Ahí lo tenés.
+131|Impresionante eh por ejemplo, ¿no?
+133|Entonces yo incluso llegué a instalarle
+135|aplicaciones pesadas como puede ser
+138|CapCut para editar vídeo.
+140|Eh, para una máquina nueva no es pesado
+143|CapCut, pero para una máquina de 15 años
+146|atrás es un editor de vídeo, ¿verdad?
+148|Entonces bueno, mira cómo lo abre aquí
+150|con 4 GB de RAM este Windows, fíjate.
+154|Que hice clic, fíjate ahora cómo va a
+157|abrir este editor. Impresionante. Todo
+159|es fluido.
+161|Pero quédate hasta el final que viene el
+162|postre. Al final está el postre
+164|definitivo. Impresionante. Fíjate cómo
+167|abre
+171|este CapCut. Fíjate acá, DaVinci
+175|Resolve. Yo llegué a usar DaVinci
+176|Resolve con 16 GB y un i7
+180|y andaba ahí a ir, ¿no? Entonces fíjate
+183|ahora con 4 RAM DaVinci Resolve. Te voy
+185|a dar botón derecho para que veas cuando
+186|lo abro, mira.
+189|Mira, DaVinci Resolve en un i3 con 4 de
+193|RAM. Fíjate cómo abrió.
+196|Esto parece un sueño, esto parece un
+198|sueño eh de no creer. O sea, te digo la
+200|verdad, es impresionante la agilidad que
+203|tiene hoy en día Windows, Windows 11.
+206|Fíjate cómo lo abrió.
+209|Fíjate.
+210|Nuevo proyecto, cargo, pumba, mira.
+214|Ahí tenés a DaVinci Resolve, lo puedes
+216|estar trabajando, trabajando sin
+217|problema, de no creer.
+221|Honestamente es increíble, pero lo que
+222|más me llamó la atención, que me voló la
+224|cabeza totalmente, fue ahora lo que te
+226|voy a mostrar, fíjate. Vamos a ir aquí,
+229|vamos a ir a configuración y te voy a
+232|mostrar esto que me voló la cabeza.
+234|Vamos a ir a aplicaciones. Lo que más me
+236|molestó toda la vida de Windows era que
+238|yo no pueda quitar aplicaciones. Si yo
+241|no la quiero usar, ¿por qué las tengo
+242|que tener?
+244|Bueno, no fui el único, se ve, y Windows
+246|lo escuchó. Fíjate, aplicaciones
+248|instaladas.
+250|Vamos a entrar aquí.
+251|Yo pude desinstalar todas las
+254|aplicaciones, pero no yo, tú, todo el
+256|mundo. Ahora le das a los tres puntitos
+258|aquí,
+259|desinstalás lo que vos quieras.
+261|Podés desinstalar absolutamente
+264|todos los programas, ya es libre.
+267|Es libre, tú lo puedes desinstalar,
+269|todo.
+271|Ojo, porque puedes entrar, por ejemplo,
+272|la terminal que la puedes precisar
+274|o puedes instalar algo que precises como
+277|la tal como los drivers de video,
+279|etcétera, ¿no? Cuidate un poquito en
+280|desinstalar, pero vos puedes desinstalar
+282|todo.
+283|Antes te acordás lo que pasaba,
+286|que no podíamos desinstalar los
+287|programas, que eran invasivos, que tú lo
+289|otro, bueno, todo. Puedes sacar la
+290|inteligencia que trae
+292|Edge, ni más ni menos, que estaba
+294|trancada tu máquina, que tenías Edge ahí
+297|y no lo podías sacar con nada. Le das a
+298|los tres puntitos acá, desinstalar Edge
+301|y punto. Yo ya la limpié a esta máquina,
+303|lo que pasa que la voy a precisar para
+304|trabajar
+305|y fíjate, no tiene un programa de
+308|Windows. Todos los juegos, Xbox,
+310|absolutamente todo. Estos archivos que
+313|ves acá son librerías que instaló mi
+315|DaVinci Resolve, que es el el editor
+317|este de video que es pesadísimo.
+319|Este es lo único, de más no tenés
+322|absolutamente nada de más. Vos tenés
+324|solo el software que querés en tu
+326|máquina.
+327|Esto es libertad, esto es monstruoso,
+329|esto
+330|es Windows 11 hoy en día, mis amigos.
+334|Así que bueno, con la mano en el corazón
+336|porque amo también lo que es Linux y
+338|todo el ecosistema y el trabajo que
+340|llevan y son maravillosos.
+342|Pero también sé, porque he tenido
+343|problemas hace muchos años con las
+345|máquinas, yo fui técnico muchísimos
+347|años, reparé millones de máquinas,
+349|millones con Windows, por supuesto, ¿no?
+352|Y te puedo decir que los drivers, por
+354|ejemplo, drivers de tarjetas de video,
+357|de sonido, son hechos justamente para
+360|Windows.
+361|Eh, Microsoft tiene un convenio con los
+363|fabricantes de equipos y los fabricantes
+366|de los drivers. Por lo tanto, ellos
+368|están casados y trabajan al unísono para
+371|tener la mejor experiencia con el fierro
+374|y con el software.
+375|Linux tiene que emular muchas veces esas
+378|cosas y ajustar para que salga casi todo
+380|bien y maravillosamente lo logran y sale
+383|buenísimo.
+384|Pero
+386|vamos a entendernos. Los drivers son
+388|hechos para Windows la mayoría de los
+389|casos.
+391|De Digo, repito, soy amante de Linux
+393|también. Esto no es un casamiento.
+395|Podemos querer a los dos perfectamente
+398|de la misma medida, pero lo justo es
+400|justo y hay que hablar lo que es.
+402|Windows 11 hoy en día es maravilloso,
+405|amigos. Y actualizá tranquilo del 10 al
+408|11 con el método que yo te voy a estar
+410|dejando al final de este video porque no
+412|te vas a arrepentir y te vas a acordar
+414|de mí.
+415|Y vas a ver que somos un canal con más
+417|de 40.000 seguidores y no vamos a hablar
+420|cualquier cosa para perder credibilidad.
+423|No lo voy a hacer.
+424|Si te digo algo es porque
+427|es así o al menos estoy 100% convencido.
+431|Te mando un abrazo y nos vemos en el
+433|siguiente video.
+477|[música]
+484|[música]
+485|It's a needle climbing and it's passing
+487|up the main clock. Got the focus in the
+489|eyes and it's nothing but the finish
+491|line.
+492|coming and we cutting through the finish
+494|line.

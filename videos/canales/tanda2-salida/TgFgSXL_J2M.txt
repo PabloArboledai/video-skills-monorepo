@@ -1,0 +1,328 @@
+0|¿Qué tal, muchachos? ¿Cómo están? Sean
+1|bienvenidos. Hace dos semanas hicimos
+4|este video, el cual está muy bueno, se
+6|los recomiendo, y les encantó. Hay mucha
+9|gente que está muy interesada en esto.
+11|Ya lo vieron 126,000 personas.
+14|Es por algo.
+15|Entonces, resulta que esta gente que
+17|creó esta aplicación
+19|se actualizaron. Ahora está mejor
+21|todavía. Ahora ya funciona hasta en Arch
+23|Linux, en todas las versiones de Linux,
+25|sin ningún problema ninguno y también es
+27|mucho más fácil de entrar. Ahora solo
+29|con un QR que te genera la aplicación
+32|desde tu teléfono, le das permiso, ya
+34|entra automáticamente sin escribir nada
+36|en la computadora. Bien fácil.
+39|Entonces, te quiero mostrar un poquito
+40|cómo funciona, lo fácil que es de usar
+42|ahora. Así que sin más voy a mostrar el
+45|código fuente que tienen ellos, que vos
+47|lo puedes editar, ver. Si tienes alguna
+48|duda sobre el código fuente y tienes
+50|conocimientos de programación, puedes
+52|abrirlo, leerlo, compilarlo, cambiarlo,
+55|hacer lo que quieras con él. El código
+57|está ahí libre para nosotros. Es de
+59|código libre, repito, para que tú
+61|puedas, si quieres, editarlo y
+63|modificarlo. Pero si no quieres hacer
+66|nada de esto, simplemente lo usas y
+67|listo. Y con esto tienes tu propia nube
+70|totalmente gratis y totalmente libre
+73|con espacio ilimitado.
+75|Así que bueno, vamos a mostrar un
+76|poquito cuáles fueron los cambios que
+78|hubieron.
+80|Compu Center.
+81|Entramos al canalcito y ponemos videos.
+84|Ahí está.
+85|Y aquí a ustedes les va a aparecer aquí
+87|la nube infinita. En realidad era esta
+89|acá, esta acá, el fin de Google Drive.
+92|Esta es la nubecita que ustedes vieron,
+93|les gustó bastante, la vieron 126,000
+96|personas, le gustó bastante. Por eso
+99|vamos a traerle hoy la actualización.
+101|Muy bien. Esa es la nube infinita que
+102|vamos a estar viendo, la que suplanta a
+104|Google Drive.
+105|Bueno, para ver esta nube, si no sabes
+107|nada de lo que estoy hablando, vos no te
+108|preocupes, vas a tener una nube
+109|totalmente gratis y ilimitada para vos.
+111|El archivo más grande que vos puedas
+113|meter ahí tiene que pesar 2 GB. Más
+116|chico puede ser, pero no más grande.
+118|Bueno, vas a poner TeleDrive en
+120|navegador y vamos a ir a la opción de
+123|SourceForge aquí. Ahí está. La opción de
+126|SourceForge nos lleva también si
+127|queremos a la opción aquí de GitHub.
+129|¿Ven aquí? Dice GitHub. Tú pinchas ahí y
+133|ahí vas a ver el código fuente. Este es
+134|un código libre que tú incluso puedes
+136|bajar el código fuente y reformarlo para
+138|vos.
+139|Aquí está, esto es el código fuente. Si
+141|tú sos programador, te bajas el código
+142|fuente, lo bichas, lo reformas, haz lo
+146|que quieras con él porque está libre
+147|para la comunidad. Es un código libre
+150|para tus
+151|Perfecto.
+153|Bueno, además de que si no lo quieres
+154|reformar, lo usás así como está. Listo.
+157|Entonces aquí tienes las descargas.
+158|Tienes cargas para Windows, tienes la
+160|opción de exe, msi,
+162|tienes la opción para Mac, aquí lo
+164|tenés, tenés para Linux, un app image.
+167|Esto quiere decir que no lo tenés que
+168|instalar, es portable.
+170|Acá tenés para Linux también en el caso
+172|de estar basado en Debian, .deb. Acá
+174|tenés rpm si lo tienes Fedora.
+178|Para Android tienes el apk
+181|y para iOS tenés aquí el punto ipa. Así
+186|que lo que preguntan para iOS se puede,
+187|sí, se puede. Descargás esto y lo
+189|instalás en el tuyo.
+190|Bueno, muy bien. Yo ahora lo primero que
+193|voy a hacer es probar aquí el Linux.
+195|Andaba un poco mal el sistema. Te lo voy
+197|a probar ahora en Linux de gusto para
+198|mostrarte. Aquí me bajo la app, hago
+200|clic.
+202|Esto funciona en cualquier Linux porque
+204|es auto ejecutable. ¿Ven que está
+206|descargando ahí? Bueno, yo lo bajo aquí
+209|y acá lo tengo en descargas, ¿no?
+211|Entonces yo le voy a poner en
+212|propiedades, te voy a No te preocupes
+214|que ya vamos para Windows. Si vos no
+215|sabés lo que estás viendo acá, vos no te
+217|asustes que lo tenés para Windows, para
+218|todo.
+220|Yo ahí le di permisos al programa para
+222|que se ejecute, ¿ve? Le puse ejecutar
+224|como un programa y simplemente le doy al
+225|botón derecho, ejecutar.
+227|Y ahí se me abre la interfaz
+229|automáticamente, cosa que no estaba
+231|pasando en Arch Linux, ¿ven? Ahí ya lo
+233|tengo abierto.
+235|Aquí está abierto, sin problema ninguno.
+237|Estoy en Arch Linux, que la vez pasada
+240|no abría Arch Linux. Voy a actualizar
+242|programa.
+243|Perfecto. Yo aquí tengo algunas cositas
+245|de prueba para este video.
+248|Y listo. Esta es nuestra nube.
+250|Entonces, para entrar acá, una de las
+252|ventajas que tiene es que podemos usar
+254|el código QR ahora.
+256|Aquí me puede pedir número de teléfono,
+259|me puede pedir cosas, pero también tengo
+260|aquí algo muy interesante, un QR,
+262|fijate. Esto tampoco estaba funcionando.
+265|Voy a actualizar. Código QR.
+267|La aplicación te genera un código QR ahí
+270|para que yo pueda entrar sin complicarme
+272|la vida, solo con un QR. ¿De dónde sacás
+274|el QR?
+276|De tu celular, donde tenés instalado
+278|Telegram. Abro mi Telegram
+280|y voy a ir a un lugar de Telegram. Voy a
+283|ir a Ajustes en Telegram, aquí pongo
+285|Ajustes y voy a ver una carpetita ahí
+288|que dice Dispositivos. Entonces, vas ahí
+290|a Dispositivos ahí y pinchás en
+293|Dispositivos. Dispositivos, ¿ves?
+296|Después que pinchaste acá te dice añadir
+298|un nuevo dispositivo, ¿ves?
+300|Yo pincho ahí y me aparece el scanner
+304|para escanear ese código.
+306|Lo estoy escaneando ahora.
+310|Ya escaneé el código, ¿ves?
+312|Entonces, al escanear el código
+313|automáticamente se abre mi aplicación
+315|sin más. No tengo que poner teléfono, no
+318|tengo que poner absolutamente nada, solo
+320|con ese QR estoy dentro de mi nube
+323|privada infinita. Impresionante, mis
+326|amigos.
+327|Hay gente que ya lleva más de 6 años
+329|usando Telegram
+331|como su propia nube privada y tiene aún
+333|los datos ahí. Si tú quieres dudar de
+335|esta nube, puedes hacerlo, puedes dudar
+337|de todo el mundo, de tu sombra, de quien
+340|vos quieras. Pero hay gente que dice que
+342|no quiere poner la cuenta bancaria. Acá
+344|no es para poner cuentas bancarias. Esta
+346|nube es para poner tus fotos del fin de
+347|semana, recuerdos que si los perdés no
+350|se termina el mundo y todo ese tipo de
+352|cosas. Vos tenés cuentas en los bancos,
+354|no las guardes acá. Así que bueno, eh
+358|simplemente con esto ya tienes tu propia
+359|nube. Esto aquí tú puedes subir igual
+361|que Google Drive, por eso no pierdo
+362|tiempo, nueva carpeta, subir archivo,
+364|subir lo que vos quieras, puedes
+366|discriminar por documento, imágenes.
+368|Esto es igual que Drive. Si vos conocés
+369|esto, no precisa ni que lo explique. Y
+371|se actualizó en tres volando y tenés tu
+373|nube privada y gratis para siempre. Esto
+375|fue desde Linux. De nuevo aquí en
+377|Windows, mis amigos queridos, aquí
+379|simplemente vas a hacer lo mismo,
+381|exactamente lo mismo.
+383|Teledrive.
+385|Bajamos un poquito hasta que encontramos
+386|Sonforce Teledrive, ahí, pum.
+390|Clic ahí, acá vamos a GitHub para
+392|hacerla más fácil.
+393|Tenemos la última actualización aquí en
+395|GitHub, lo que pasa. Ahí es donde se
+396|suben las cosas, ahí es donde los
+398|programadores trabajan. Este es el
+400|código fuente, repito. Tú te bajas este
+402|código, lo editas, lo modificas, ves
+405|todo lo que tiene adentro, así que no me
+406|digas que tiene virus, que tiene nada,
+407|vos revisalo.
+409|Revisalo, revisa el código, usalo,
+411|modificalo, es tuyo el código.
+414|¿Entendés? Bueno, es totalmente libre,
+416|tuyo y abierto para que lo puedas
+418|editar.
+419|Pero si no lo querés editar, puedes
+421|usarlo así como está. Entonces puedes
+422|instalarlo aquí, por ejemplo el exe de
+423|Windows, haces clic.
+426|Y bueno, ahí se va a descargar.
+427|Aguantamos un momentito y se descarga.
+429|Yo lo voy a poner en el escritorio ahora
+430|como prueba.
+433|Lo descargo al escritorio.
+435|Ahí ya se me descargó, mis amigos.
+437|Entonces puedo cerrar esto y aquí tengo
+439|ya
+440|el setup para instalar mi propia nube
+442|privada.
+443|Bueno, de nuevo me dice que el PC puede
+446|estar en riesgo porque no conoce
+449|el programador.
+451|Resulta que esto no hay que alarmarse
+453|demasiado, me decía un suscriptor,
+455|porque es cuando sos independiente
+459|y vos creas una app. Te va a decir esto
+461|porque no
+462|es como Android, ¿no? Como que tenés que
+464|pagar para salir en la tienda y un
+466|montón de cosas y si sos
+468|independiente, lo hiciste y listo, te
+470|aparece este cartel, porque no ha sido
+472|verificado por ellos el código, ya que
+474|tú no pagaste
+476|algo que tenés que pagar, que no la
+478|tengo muy clara. En Android sí lo hice
+479|en el pasado, tenías que pagar 25
+481|dólares por año
+483|y bueno, y ellos te daban todas las
+484|condicionantes para poder ir a revisar
+486|en el código y ahí lo colocan ellos en
+487|la tienda, ¿no?
+489|Bueno, algo así es. Vos seguí adelante.
+490|Ejecutar de todas formas. Vamos arriba.
+495|Bueno, entonces le ponemos siguiente
+498|y next.
+500|De esta manera se nos está entrando el
+501|programita aquí para que yo pueda
+503|entrar. Este y se me va a abrir
+504|automáticamente. Ahí lo tenemos. Yo
+506|puedo poner el teléfono y todo eso como
+508|antes, ¿verdad? Pero no voy a poner
+509|nada. Voy a usar mi propio teléfono para
+512|entrar ahí. Muy fácil con el código QR.
+515|Voy a Telegram y aquí tengo que ir a un
+517|lugarcito escondido donde dice ajustes.
+520|Y en ajustes vas aquí donde dice
+522|dispositivos.
+523|Y en dispositivo le tenés que poner
+525|añadir dispositivo y le y le escaneas
+527|este código, ¿no? Le pongo añadir
+528|dispositivo y
+530|escaneo ni más ni menos que este QR que
+532|está aquí. Listo.
+534|Ya lo escaneé.
+535|En el momento que yo lo escaneo la
+537|aplicación entra automáticamente, cero
+539|problema, cero código, cero nada. Se
+541|actualizó y quedó brutal. Acá le voy a
+543|poner cerrar
+545|y simplemente acá tengo mi propia nube
+547|que estaba mirando antes, ¿te acuerdas?
+548|Cuando estábamos en Arch Linux. Acá
+550|tenés tu nube, tus cosas. Bajás, mirás
+552|lo que quieras, hacés lo que vos
+553|quieras, igual que Google Drive,
+555|prácticamente, no?
+556|No es exactamente igual, tiene sus
+558|diferencias, pero esta es totalmente
+560|libre para siempre y listo. Muchos me
+563|decían que era muy chica porque tenías
+566|los archivos podían tener solamente 2 GB
+568|de como mayor tamaño, ¿no?
+572|Vamos a hacer simplificar esto porque ya
+574|veo que hay gente que no quiere
+575|entender.
+577|Si yo tengo un archivo de 2 GB con 5 no
+580|lo puedo subir.
+583|Tengo que hasta 2 GB por archivo, pero
+586|puedo subir 25 millones de archivos que
+588|pesen menos de 2 GB.
+590|Espero haber sido claro. Y por si fuera
+592|poco
+594|puedes subir archivos de cualquier
+595|tamaño si usás WinRAR para cortar esos
+598|archivos.
+599|Vos tenés un juego que pesa 120 GB.
+603|Podés usar WinRAR para comprimir ese
+605|juego
+606|y que que en cada parsión te lo haga de
+609|1 GB y medio ponerle, ¿no? Entonces, va
+611|a partir de todos sus archivos
+614|de 1,5 GB y vas a subir los todos.
+616|Entonces, en definitiva, vas a tener
+618|todos los juegos de 150 GB subido a tu
+621|nube gratis.
+622|Lo podés hacer. Lo que tenés que usar un
+624|poquito la imaginación.
+627|Bueno, muchachos, espero te haya servido
+629|esta nube totalmente privada, totalmente
+631|libre. Y si tenés dudas de que te va a
+633|pasar algo, de que dudas mucho del
+636|código, de que si algún hacker te va a
+638|hacer algo, bueno, es muy sencillo, mis
+639|amigos. Lo único que tenés que hacer, te
+641|repito, tenés el código fuente aquí. Acá
+645|está todo como fue hecho el código. Tú
+647|puedes bajar este código, le das acá,
+649|¿verdad?
+650|Aquí en código, te lo bajas tipo formato
+653|ZIP.
+654|Le pones aquí, te descargas el código
+656|ZIP,
+657|el el todos los archivos, lo editas en
+660|Visual Studio Code y ahí los aminas, lo
+663|modificas y después lo usas. O sea, está
+666|todo ahí a la mano. Si tú quieres lo
+667|usas, si quieres no lo usas. Nos estamos
+670|viendo en el siguiente video, queridos
+671|amigos.
