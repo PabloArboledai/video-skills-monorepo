@@ -17,4 +17,5 @@ Siguiente: tandas de transcripciones por canal con pausa >=5 s, rotando HP CPU/T
 - Curso Human Technology: transcripciones completas en GitHub (44 transcript.txt en videos/, incluye Docker/Kaggle y Compucenter33 Radarr/Sonarr).
 - Tanda canales 1: 20/20 vía HP CPU (pausa 6 s). Después HP CPU quedó IpBlocked; fleet-1/fleet-3 RequestBlocked; Lenovo/HP One/ThinkPad sin responder por malla.
 - Tanda 2 lista en `tanda2-ids.txt` (20 Compucenter33 recientes): correr `bajar-tanda-canales.py` en el primer nodo que responda/desbloquee, pausa >=6 s, rotando nodos.
+- Reintento 2026-12-15 ~02:00 MST: Lenovo/HP One/ThinkPad/fleet-2/4/5 sin responder; fleet-1 tanda completa 0/20 RequestBlocked; fleet-3 prueba 0/3 RequestBlocked; HP CPU responde pero IpBlocked. Reintentador con enfriamiento instalado en HP CPU: tarea `CiverPlayTanda2Reintentador` cada 30 min (`~/tanda2/reintentador-tanda2.py`, log `~/tanda2/reintentador.log`); al desbloquear corre la tanda a `~/tanda2/salida2`.
 - Pendiente enumerado sin transcript: Compucenter33 173, Human Technology ~259 fuera de playlist, Hector Pulido 102.
