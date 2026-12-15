@@ -724,7 +724,7 @@
    "ultima_actualizacion": null,
    "compat_jellyfin": {
     "jf12": null,
-    "nota": "herramienta externa del ecosistema, no plugin"
+    "nota": "upstream revenz/FileFlows 404 verificado en clon Lenovo 2026-12-15; imagen Docker revenz/fileflows sigue publicada; no reintentar clon hasta que vuelva"
    },
    "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
    "css_import": null,
@@ -732,7 +732,7 @@
    "comandos": [],
    "reversion": "Detener servicio/contenedor y quitar clon.",
    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
-   "estado_prueba": "sin-probar",
+   "estado_prueba": "roto-upstream-404-2026-12-15",
    "captura": null,
    "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin"
   },
