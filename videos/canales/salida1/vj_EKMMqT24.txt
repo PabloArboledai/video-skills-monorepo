@@ -1,0 +1,201 @@
+0|Hola, ¿qué tal, humano? Espero que te
+1|encuentres muy bien. En la clase
+3|anterior te mostré cómo agregar tus
+5|series y organizarlas. En esta clase te
+7|mostraré agregar tus libros de manera
+10|correcta para obtener los mejores
+12|metadatos y así tener tu propia
+14|biblioteca virtual. Pero espera, si
+16|estas clases te gustan, no olvides de
+18|dejar un buen like, suscribirte y
+20|activar la campanita para no perderte
+22|las próximas clases. Ahora sí, ¿qué te
+24|parece si empezamos?
+27|[Música]
+30|Lo primero que tenemos que tener en
+32|cuenta son las extensiones de archivos
+35|que admite Yelifin, las cuales son
+37|muchísimas y tenemos una gran variedad.
+40|Esas extensiones son las siguientes:
+43|AZW,
+44|AZW3, CB7, CBR, CBT, CBZ, EPUT, Mobi y
+52|el más general PDF. Como puedes
+55|observar, admite la gran mayoría de los
+57|formatos famosos. Es una gran ventaja
+60|que nos proporciona Yifin. Para poder
+62|organizar de manera eficiente nuestros
+65|libros y sacar el mayor provecho a
+67|Jelly, es recomendable que en nuestra
+70|carpeta de multimedia creemos una
+72|carpeta general llamada libros, tal como
+75|lo hicimos con películas y series.
+77|Dentro de nuestra carpeta de libros, lo
+80|más común es la separación de este
+82|contenido por audiolibros y libros de
+85|texto. En caso de contar con ambos
+87|formatos, crearemos ambas carpetas
+90|llamadas audiobooks y books. Ahora,
+93|dentro de cada carpeta iremos agregando
+96|nuestros audiolibros o libros, pero por
+99|autor y cada libro es recomendable que
+102|esté en su propia carpeta. Por lo tanto,
+105|si tienes tres libros de un autor y tres
+108|audiolibros de otro autor, quedaría de
+111|esta
+116|manera. Esta sería la estructura que
+118|tendría nuestra carpeta de libros
+120|dividida en dos subcarpetas, audiolibros
+124|y libros. Dentro de cada una se
+126|organizan por autores y dentro de cada
+129|autor se organizan por nombre de libro.
+132|Si queremos ser más precisos en los
+134|metadatos, podemos agregar a la carpeta
+136|del nombre de cada libro el año de
+138|publicación. Pero esto es opcional. En
+141|mi caso, no los colocaré y verás que
+144|todo funciona correctamente. Lo sé, lo
+146|sé. Parece que creamos un exceso de
+149|carpetas para cada libro, pero créeme y
+151|confía en mí cuando te digo que esta
+153|organización es la mejor para obtener
+156|buenos metadatos. Ahora, si eres un fan
+159|de los cómics, para este caso tendrías
+161|una tercera subcarpeta llamada como tal
+164|Cics. Siguiendo esta estructura,
+167|colocando dentro de la carpeta cómics
+170|una carpeta con el nombre del cómic,
+172|seguido del año de lanzamiento. Y dentro
+174|de esta carpeta vamos a colocar el cómic
+177|de esta manera, cómo se ve en esta
+180|estructura. ¿Qué te parece si ponemos
+182|todo esto en práctica? Iré a Next Clow y
+185|crearé la carpeta general
+193|libros. Dentro crearé las dos
+196|subcarpetas, una llamada Audiobooks y
+199|otra llamada
+202|Books. Ahora, para este ejemplo, yo
+205|tengo este libro llamado Project. Es
+208|totalmente gratis, así que no hay
+210|problema en que lo abramos y que lo
+212|podamos visualizar. Bien, dentro de esta
+215|carpeta llamada Books, vamos a crear una
+218|nueva carpeta con el nombre del autor.
+221|Para este libro podemos observar que son
+223|dos autores, por lo tanto crearé una
+226|carpeta con estos nombres de esta
+237|manera. Ahora dentro de esta carpeta
+241|vamos a crear una nueva carpeta. con el
+243|nombre del libro. En este caso, este
+246|libro se llama
+250|Project. Y dentro de esta carpeta vamos
+253|a agregar el libro que ya tengo
+254|descargado, que en este caso es un
+257|archivo PDF. Ahora vamos a y para crear
+261|nuestra biblioteca de libros.
+266|[Música]
+268|Primero nos vamos a panel de control y
+270|antes de crear nuestra biblioteca de
+272|libros vamos a instalar un plugin que
+274|nos va a permitir recolectar los
+276|metadatos de cada libro que subamos. No
+279|te preocupes, más adelante hablaremos de
+281|los plugins. Por ahora, solo sigue mis
+283|pasos. Aquí en panel de control nos
+286|vamos a la sección de complementos y hay
+289|dos opciones, una que dice mis
+291|complementos y otra que dice catálogo.
+294|Presionamos en catálogo. Aquí nos vamos
+297|a deslizar hacia abajo en la sección de
+300|metadatos y vamos a buscar una que se
+302|llama Bookchield. La seleccionamos y
+305|vamos a dar en el botón que dice
+308|instalar.
+311|Una vez que se ha instalado, vamos a la
+313|opción del panel de control y vamos a
+315|reiniciar el servicio de Yelifin. Solo
+318|esperamos alrededor de 2 minutos más o
+321|menos para que se reinicie correctamente
+324|el servicio de Yelifin. Una vez que
+326|esperamos ese tiempo, vamos a actualizar
+328|la página. Ahora, en caso de que no te
+331|salga este plugin, probablemente ya lo
+333|tengas instalado. Lo puedes verificar en
+336|la opción de mis complementos. Y aquí te
+339|aparecen los plugins que ya tienes
+341|instalados. Puedes observar que ya me
+343|sale el de Book Shield. Ahora nos vamos
+346|a bibliotecas y damos en más. El tipo de
+349|contenido será libros. Dejaré el nombre
+352|por defecto. Ahora agregamos la carpeta
+355|con el botón más.
+364|Lo que nos permite este plugin que hemos
+366|instalado anteriormente es habilitar
+368|todas estas opciones que vemos aquí, que
+370|son opciones de configuración para
+372|recolectar metadatos de cada libro.
+375|Entonces, aquí te recomiendo que
+377|configures cada una de estas opciones,
+380|como el idioma, el país y todo lo demás.
+395|Una vez que ya tengas todo configurado,
+398|vamos a dar en el botón. Esperamos a que
+401|se escaneen las
+403|carpetas y ya está. Vamos a inicio,
+406|accedemos a libros y podemos observar
+409|nuestras dos subcarpetas, una llamada
+412|Audiobooks y otra llamada Books. Yo he
+415|colocado el libro en Books, así que le
+418|daré click. Aquí podemos observar que
+420|aparece la carpeta del autor. Le vamos a
+422|dar click y aparece la carpeta de libro.
+425|También le daremos click y aquí está
+428|nuestro libro. Podemos observar todos
+430|los metadatos que nos recolecta y tanto
+433|la imagen, la puntuación, el año y la
+436|descripción, entre otras cosas. Si le
+438|damos en play, aquí está nuestro libro.
+441|Con las flechas de la izquierda y
+443|derecha podemos ir cambiando de
+448|páginas. Si lo cierro y vuelvo a entrar,
+451|podemos ver que nos coloca en la página
+453|que nos quedamos. Tal vez digas que son
+456|muchas carpetas, pero es la manera más
+459|precisa para que Yelifin nos traiga los
+461|metadatos correctos. Si no me crees, hay
+464|que hacer otra prueba. Crearé una
+466|carpeta en books llamada Robin
+473|Charma. Dentro voy a crear otra carpeta
+476|de uno de sus libros, por ejemplo, El
+479|Club de las 5 de la mañana.
+486|Dentro de esta carpeta solo crearé un
+489|archivo vacío, ya que no tengo este
+491|libro, solo es para el
+499|ejemplo. Ahora vamos a Yelifin y vamos a
+502|resescanear las bibliotecas.
+510|Vamos a inicio a libros y books.
+513|Accedemos al autor y al libro. Y puedes
+516|observar como Jellyfin me trae los
+519|metadatos de este libro. A pesar de que
+521|solo es un archivo vacío. Y a través de
+524|la organización de carpetas y también
+527|gracias al plugin que hemos instalado
+529|sabe qué libro es y recolecta toda esta
+532|información y la muestra. Si le doy en
+534|play, pues simplemente no pasa nada
+537|porque es un archivo vacío. De esta
+539|manera tú puedes tener tu propia
+541|biblioteca virtual en casa. Regularmente
+544|cuando compras un libro virtual te dan
+545|la opción de descargar, así que puedes
+548|descargarlo y cuando no tengas internet
+551|tenerlo en tu servidor de Yelifen. Y así
+554|cuando no tengas internet siempre vas a
+556|tener una buena lectura en tu servidor
+559|de Yelifin. Si esta clase te ha gustado,
+561|no olvides de dejar un buen like y si no
+563|estás suscrito, pues, ¿qué esperas?
+565|Suscríbete y activa la campanita para no
+567|perderte las próximas clases. Mi nombre
+570|es José Sánchez o Human y nos vemos en
+573|la próxima clase. Sí.
+576|[Música]
+582|[Música]

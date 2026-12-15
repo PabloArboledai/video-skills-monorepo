@@ -1,0 +1,426 @@
+0|¿Qué tal muchachos, cómo están? Sean
+2|ustedes bienvenidos. Nos escribe Shawn,
+4|es un miembro del canal, nos consulta
+5|por qué las películas de Radarr se las
+7|descarga solamente en inglés, que él
+10|quiere, por supuesto, que aparezca todo
+11|en español, como yo. Bueno, yo te voy a
+13|contar el truco que uso yo para que
+14|todas las películas se descarguen en
+16|español.
+17|Eh, cuando usamos Jellyfin, que es el
+20|catálogo de películas, también va a
+22|quedar autoconfigurado, porque se
+24|configuran Radarr y el otro Lerradarr,
+26|así que ya, solamente configurando un
+28|Radarr, tienes absolutamente todo. Si
+31|alguno esto le suena a un ruido, ¿de qué
+33|estoy hablando? Bueno, a mi derecha está
+35|apareciendo el video de cómo crear un
+37|sistema de series y películas mejor que
+39|Netflix totalmente gratis para compartir
+41|con tu familia.
+43|Bueno, sin decir mucho más, vamos a
+45|comenzar con este truco que es super
+46|simple, pero es como siempre digo,
+49|es fácil después que ya lo sabes, como
+51|todas las cosas, así que vamos a
+53|empezar. Un abrazo, Shawn.
+55|Bueno, muchachos, aquí nos encontramos
+57|ni más ni menos que en Radarr, aquí lo
+59|tenemos. Vamos a prestar mucha atención
+61|ahora, como decían en la escuela, fíjate
+63|lo que dice acá debajo de esta película,
+66|Ani, ¿ves?
+68|Fíjate lo que dice acá, Ani copia. Si yo
+70|entro a la película Ani, y le hago
+72|click,
+74|¿viste que esto me permite hacer
+75|búsquedas manuales si yo quisiera?
+77|Yo pongo editar acá, y ahí dice Ani,
+80|¿verdad?
+82|Bueno, el perfil Ani o Ani copia, ¿ves?
+85|Yo Ani copia lo configuré para que
+87|descargue en español, y si por ahí
+89|quiero ver una película sí o sí y no
+91|está aún traducida, le doy en Ani y me
+93|la baja en inglés.
+96|Pero nosotros tenemos que configurar
+97|este Ani copia para que eso sea posible,
+100|mis amigos, y es lo que vamos a estar
+102|haciendo justo en este video.
+104|Básicamente, vos te puedes olvidar de
+106|esto que estás viendo en pantalla,
+107|porque acá puede pasar solo, simplemente
+110|que
+111|si no la encuentras en español, como
+113|digo, la puedes encontrar en inglés,
+114|pero bueno.
+116|Vamos entonces a configurar Para
+118|configurar esto, lo que tenemos que
+120|hacer es ir a ajustes.
+122|En ajustes tenemos que ir a formatos
+125|personalizados o perfiles, no recuerdo,
+127|para un poquito.
+129|Perfiles, perdón.
+131|Bueno, en perfiles yo ya lo tengo
+132|configurado. ¿Qué hice yo?
+135|Any es la que viene por defecto, que
+136|significa todos. En Any copia yo te lo
+138|voy a editar para mostrarte lo que hice.
+141|Aquí en idioma le seleccionas español
+143|latino.
+145|Le puedes seleccionar el lenguaje que
+147|vos quieras, obviamente.
+150|Tenés español normal, español latino.
+155|Listo. Entonces ahí yo elegí el español
+157|latino y cada vez que
+159|lo que pasa es que te hace una copia,
+160|¿ves que dice copia, copia?
+162|Esto te enloquece un poquito, ¿eh? Te
+164|digo la verdad.
+165|Te enloquece un poquito porque cada vez
+167|que yo edito me hace otra copia. Para un
+169|poquito que vamos a borrar este.
+171|A ver si puedo. Ahí dice spanish normal,
+173|¿viste?
+176|Lo bueno es que yo le pueda cambiar de
+177|nombre. Para un poquito voy a tratar de
+179|cambiarle nombre. Vengo acá
+180|y le voy a poner solo un español.
+184|Español. Ahí va.
+185|Entonces de esta manera yo voy a saber
+187|cuando le de guardar aquí
+189|que la que diga español, aquí está, ¿ve?
+192|Estas se te quedan ahí. Tengo un
+193|español, ¿ve?
+195|Yo lo edito a español y tengo español
+197|latino.
+199|Le puedo ponerle aquí español
+203|latino.
+205|Lo guardo.
+206|Pero lo que no me gusta es que me siga
+207|haciendo copias, ¿ve?
+210|Español latino y español España. Voy a
+212|editar español España.
+213|Le pongo español.
+218|España.
+219|Esto simplemente es el título que yo le
+221|pongo para identificarlo dentro del
+222|programa, pero en realidad lo dijo acá
+224|el idioma, ¿verdad? Acá tengo que elegir
+226|español España.
+229|Venga, español España, ¿dónde estás?
+231|Aquí está, Spanish. Ahí está.
+234|Le pongo guardar.
+236|Listo. Así que yo ya me quedo con
+237|español, español, España.
+240|Bueno, español lo podía borrar.
+242|Si quiero entro aquí, no me deja
+243|borrarlo. Ves que tiene sus cositas,
+245|¿no?
+247|A ver, español, España, este sí me
+249|permite borrarlo.
+251|No me permite borrarlo.
+253|Ves que esas son las pisaditas que tiene
+255|que no me gustan mucho.
+256|Pero bueno, yo porque lo estoy haciendo
+258|doble acá para mostrarte eh eh para el
+260|video. Si lo hacés de primera vez tenés
+262|Ani y Ani copia y en copia le pusiste
+264|español latino y listo.
+267|Ahora sí, este lo puedo borrar.
+268|Déjame que lo puedas borrar, por Dios.
+272|Bueno, no lo puedo borrar. Eh me igual
+274|me está diciendo que tengo
+275|actualizaciones, quizás al actualizarlo
+277|corrijan esto, pero
+279|si querés no le hacés mucho caso a esto.
+280|El único tema es que vos en Ani tenés
+283|que entrar
+284|y y le ponés español latino y español
+286|España en otro.
+288|Español latino, ¿no? Vamos vamos a poner
+290|así. Y él te hace una copia y te pone
+292|español latino ahí.
+294|Listo. Yo ahora hice esto simplemente
+296|español, español latino para
+299|tenerlos claro que le puedes cambiar el
+300|nombre y todo, ¿no? Pero si yo edito,
+302|mirá, voy a editar español latino, hago
+303|clic.
+306|¿No?
+307|Si yo lo cambio me saca una copia. Si
+308|pongo cancelar
+310|no me saca una copia.
+312|¿Viste?
+313|Pero no importa esto, vos ya lo tenés
+315|configurado, español España, español
+317|latino. El resto no lo podemos borrar,
+319|olvidate.
+320|Entonces, a la hora de yo descargar una
+322|película,
+323|¿qué hago yo?
+325|Voy a buscar la película si quiero
+326|buscarla por acá, ¿verdad? Para
+328|mostrarte simplemente lo vamos a hacer
+330|desde el catálogo de Sherlizard.
+332|Supongamos que yo busco esta, ¿no?
+335|Entonces aquí
+337|le puedo poner en vez de Ani, que son
+339|todos los lenguajes, yo elijo acá y le
+341|voy a poner español España, español
+343|latino.
+344|Y ahí le pongo buscar. Entonces él pum,
+348|arranca a buscar la película
+349|automáticamente, la está buscando ahí.
+352|Aguardemos un segundito, a ver si
+354|existe, si la tengo, si la si mis
+356|indexadores la tienen.
+358|Vamos a actividad y vemos que
+359|automáticamente está descargando la
+361|película que le dije, ¿ves?
+363|Y ahí me dice, ni más ni menos que
+364|español latino. Fíjate, si vos querés
+367|ver una película y no está, bueno, ahí
+369|la cliqueas aquí, te la abre y vas a
+372|editar. Entonces, como en español latino
+375|quizás no esté, después de un rato, yo
+377|ni siquiera esperé mucho rato,
+379|vas acá y le cambias y le pones español
+381|España.
+382|Por ahí la ves igual en español España y
+384|le pones guardar.
+385|Entonces, al ponerle aquí, le puedo
+387|poner buscar de nuevo, hm.
+390|Actualizar escanear le pongo si quiero.
+394|Buscar película
+396|y él va a demorar un poquito, porque
+397|tengo 20 indexadores, pero bueno.
+399|Y ahí la estaría buscando en español
+400|España.
+403|Ahí está.
+405|Entonces, ves eso, vamos a ver si si
+406|arranca a buscar, lo que va a hacer,
+407|porque yo ya estoy cambiando esta, ahí
+409|está ya como que quedó ahí, voy a tener
+411|que borrar esta
+413|para que me busque la otra, ¿verdad?
+415|Borro esa a ver si aparece esta otra
+416|ahora.
+418|Está buscando, lo que pasa todavía.
+420|Ahora en español España.
+423|Aguardemos. Esta, por ejemplo, que está
+424|bajando aquí, está en inglés, pero ¿por
+426|qué? Porque yo cuando la la quería ver,
+428|mira, ¿viste?
+429|Ahí aparece Spanish.
+431|En vez de español España ya por defecto
+433|español ya se asume que es España,
+435|y ahí la encontró y la va a descargar.
+438|Listo.
+439|Y esta, que está en inglés, es porque yo
+440|no la encontré en español y como no la
+442|encontré, ¿qué hice yo?
+444|Fui a editar y le puse Ani, que es en
+446|todos los que bajen el el idioma
+448|original en que fue hecha la película.
+451|Y listo, de esta manera ya dominaste
+453|cómo poner en español, español latino y
+456|realmente te baja porque te lo acabo de
+457|mostrar aquí.
+459|Bueno, entonces ya aprendiste cómo
+460|buscar, pero ahora tenemos otro tema
+461|nosotros,
+463|que es desde catálogo. Nosotros cuando
+464|nos gustaba clicar aquí y de aquí mismo
+467|se elegía la película, no andar buscando
+469|en radar. Si queréis lo hacéis, pero
+471|entonces de la misma manera nosotros
+473|vamos a entrar aquí a a Sheliser
+476|y aquí no tenemos que hacer nada, porque
+477|la configuración, como te decía en la
+479|intro
+480|la tiene radar. Entonces de acá ¿qué qué
+482|hago yo? Mira, películas.
+486|Aquí en películas supongamos que quiero
+488|ver esta.
+490|Creo que la solicité y es un estreno que
+491|todavía no está. Para un poquito, alguno
+493|que exista, ponle esta acá.
+498|Bueno, entonces yo busco esta y cuando
+499|le ponga solicitar aquí
+502|para que me traiga la película, aquí
+503|tengo Ani copia predeterminado porque yo
+505|lo configuré, pero aquí puedo elegir
+508|por supuesto español latino.
+510|Y cuando yo le de solicitar, esto está
+512|casado con radar
+514|hace lo mismo.
+515|Hago aquí y lo baja en latino.
+517|Nada más que eso. Y si no la baja porque
+519|puede que no esté en latino y esté en
+521|español solo o que ni siquiera esté en
+522|español solo y esté en inglés, pero
+524|bueno, ahí vos te revuelves para
+525|encontrar tus películas.
+527|Y listo.
+528|Y esto está por defecto porque yo lo
+529|tengo configurado por defecto.
+533|Verdad que no me acuerdo.
+535|Por aquí si entramos en servicios y
+537|entramos a radar, editamos.
+540|Ahí está, ¿ve?
+542|Ahí lo lo lo encontramos. En Ani copia
+544|yo vengo aquí, le voy a poner que me
+546|baje por defecto español latino.
+549|Entonces bajamos un poquito. Bueno, ¿por
+552|qué no me deja Ahora sí, la ruedita del
+554|ratón mía te digo que está como Bueno,
+556|guardar cambios. Entonces ahora cuando
+558|yo vaya a descargar cualquier película,
+561|supongamos que voy es esta, cualquiera
+563|y cuando le ponga solicitar ya por
+565|defecto tengo en español latino.
+567|Y ya te digo, si no te la encuentra,
+569|bueno, busca en español España y si no
+570|la inglés y después
+572|podemos usar subtítulos también que las
+574|podemos bajar desde Shelifin también.
+576|Pero bueno, eso es otro caso.
+578|Bueno, entonces muchos de ustedes van a
+580|decir, ¿y qué pasa con sonar? Bueno,
+581|sonar tiene un misterio, sonar tiene
+584|Vamos a entrar a sonar ahora. Sonar es
+585|para series, ¿verdad?
+588|Sonar trabaja con las series, pero sonar
+590|no lo tiene tan fácil. Resulta que en
+591|ajustes, en perfiles, sonar tiene acá,
+595|voy a Ani, por ejemplo,
+597|pero no tiene el tema del lenguaje.
+601|Entonces te dice que tenés que hacer un
+603|formato personalizado.
+605|Formatos personalizados, podés ir aquí,
+608|también, ir a más.
+610|Aquí le podés poner
+613|español le podés poner.
+616|Después le ponés más,
+618|lenguaje,
+620|aquí ponés de nuevo
+623|español,
+625|idioma y aquí le elegís tu lenguaje. Por
+628|ejemplo,
+630|vamos a poner español latino,
+632|poner español,
+634|guión,
+635|latino. Ahí está, español latino, ahí
+638|está. Entonces ponemos que
+642|guardar por defecto. Entonces ya tenemos
+643|español latino, vengo a otra, le pongo
+645|lenguaje
+649|España. Ahí está. Entonces acá venimos
+652|aquí, le ponemos Spanish, Spanish
+654|normal,
+655|y le ponemos guardar. De esta manera
+657|tenemos los dos lenguajes que queremos y
+658|la el formato personalizado
+661|sería
+664|mis
+668|lenguajes, poné L, ¿no?
+671|Poné guardar.
+673|Ahí está. Entonces ahí tenés el formato
+675|personalizado, mis lenguajes,
+677|y listo. Español latino y español
+679|España. Entonces en Ani,
+683|¿ve? Ahora en Ani sí me aparece mis
+686|lenguajes, ¿ve?
+689|En Ani copia quedó ahora. Vamos poner
+694|Español.
+696|Entonces ahí sí, ya ve que me apareció
+698|lo que no me aparecía, después me
+699|apareció. Entonces le pongo guardar.
+701|Pero bueno, la cosa es que ahora
+702|tenemos, igual que el otro, tenemos un
+706|En perfiles tenemos un perfil español.
+709|Y listo.
+710|Con ese perfil español dentro tiene dos
+712|lenguajes, español español España. Esto
+714|que yo puse acá, olvídalo, fue un
+715|intento anterior, si quieres no pongas
+717|nada, con que te quede aquí ya está.
+719|Para que te aparezca aquí en español,
+720|primero tienes que hacer el formato
+722|personalizado, ¿de acuerdo?
+724|Mil puse en vez de mis, pero no importa,
+726|no quiero editar vaya que me haga una
+727|copia, vos me entendiste bien.
+729|De esta manera lo mismo, cuando yo voy a
+731|buscar una serie, por ejemplo, que la
+732|buscara de acá
+734|A poner
+735|Añadir nueva.
+738|Este
+742|Cualquier cosa voy a poner acá, ¿va?
+747|Ya no sé ni qué es esto, ¿verdad? Yo he
+749|buscado Black Mirror y no he encontrado
+750|nada, pero no importa.
+751|Em, supongamos que Black Mirror, no sé
+754|qué es esto, pero bueno, dice inglés
+756|pero no importa. Acá tenemos Prison
+758|Break, esto es una serie impresionante.
+760|Vamos por Prison Break, entonces aquí
+763|Le voy a poner que busque ni más ni
+765|menos que en español. Está, porque llama
+768|la lo que hicimos antes.
+770|De esta manera yo le pongo aquí que
+771|busque, cliqui.
+773|¿No? Y yo no quiero bajarme toda la
+775|serie ahora.
+776|Tipo de serie estándar.
+780|Sí, estándar sí, pero todos los
+781|episodios no podemos bajar en el disco
+782|duro.
+784|Le voy a poner que
+786|[carraspeo]
+786|Episodio piloto, que es el primer
+788|capítulo nada más para no llenar el
+790|disco. Vos le pones normal como viene
+792|por defecto y te baja toda la serie.
+793|Vamos a poner añadir, para pruebas esto.
+797|A ver vamos a ver si aparece una
+798|actividad. Uh, una actividad tenemos,
+800|mira, ah, no, mira lo que estoy bajando
+801|para los chicos, Alf.
+803|Espera un poquito que
+805|Que ahí está pensando, a ver si lo
+806|encuentro. Ahí ves, ahí.
+809|Vamos a ver si encuentra una
+810|coincidencia, mis amigos queridos.
+813|Que tengo, ya te digo, cantidad de
+814|indexadores ahí, eh.
+817|Sin que
+818|dice 59 ahí, coincidencia, no sé qué.
+821|Encontró un reporte, mira, lo encontró
+822|acá. Bueno, vamos a actividad aquí
+826|y tiene que aparecer Prison Break por
+827|aquí. ¿Qué no apareció? Está en la otra
+829|página,
+830|claro, estaba en la otra página, Prison
+832|Break.
+833|sé por qué me tomó que me va a bajar
+835|todas, ¿no? O sea, no sé, la voy a
+836|cancelar después.
+838|Pero ahí tenés
+839|Prison Break
+841|y ves que dice mi lenguaje, ¿no?
+846|Mis lenguajes, por defecto lo va a bajar
+848|en español.
+850|Justamente, Prison Break.
+853|Y yo lo edito.
+855|Lo que está en español y bueno, listo. Y
+857|dejarlo que baje, si lo encuentra te lo
+859|baja al toque.
+861|Bueno, amigos, espero que les haya
+862|gustado mucho este truco y los veo en el
+864|siguiente video. Un abrazo desde
+866|Uruguay. Chao, chao.

@@ -1,0 +1,70 @@
+0|Hola, ¿qué tal humano? Espero que te
+1|encuentres muy bien. En la clase
+3|anterior ya dejamos listo y funcionando
+5|Next Clow. El día de hoy será una clase
+8|muy corta, solo te mostraré a cómo
+11|conectar un disco, el cual estaremos
+13|utilizando en las próximas clases como
+15|almacenamiento para nuestros datos para
+18|que todo lo que subamos a través de Next
+20|Clow se almacene en este disco y así
+23|tener separados nuestros datos del
+26|sistema operativo. ¿Preparado? Pues
+28|empecemos.
+34|Para conectar el disco duro a nuestro
+36|servidor es necesario apagar el
+39|servidor. Y para apagarlo, en caso de
+41|que ya lo tengas encendido, vamos a
+43|utilizar el comando sudo espacio inic de
+47|esta manera y damos enter. Con esto solo
+50|esperamos a que se apague por completo
+53|nuestro servidor y ya podremos continuar
+55|con la conexión del disco duro.
+62|Una vez que ya está apagado nuestro
+64|servidor, vamos a necesitar un cable
+67|SATA extra de este tipo. Lo conectamos
+70|al disco y después a nuestra tarjeta
+73|madre. Regularmente vamos a poder
+75|encontrar puertos SATA disponibles en
+78|nuestra tarjeta madre. En mi caso, yo
+80|tengo varios, pero casi siempre las
+82|tarjetas madres traen entre dos a cuatro
+85|puertos SATA. Entonces, simplemente lo
+88|conectamos a nuestra tarjeta madre.
+90|Ahora vamos a buscar una conexión SATA
+93|de nuestra fuente de poder, como la que
+95|te estoy mostrando aquí. Regularmente
+98|las fuentes de poder traen un cable que
+100|te permiten conectar varios discos en
+103|uno solo. Entonces, en mi caso, yo tengo
+105|este cable que trae para conectar tres
+109|discos duros. En mi caso, yo voy a estar
+111|utilizando este mismo cable para
+113|conectar el disco que es de mi sistema
+115|operativo y el nuevo disco, como te
+118|estoy mostrando aquí. Con esto, al
+120|encender el servidor, se iniciará este
+123|disco duro y lo debería de reconocer
+125|nuestro sistema operativo cuando lo
+128|busquemos. Vamos a verificar si el
+130|sistema lo reconoce. Para esto
+132|encendemos nuevamente nuestro servidor y
+135|nos conectamos por SSH. Aquí en la
+138|terminal simplemente vamos a colocar el
+140|comando lsblk.
+142|Damos enter y podemos observar que
+145|aparece nuestro disco conectado. Claro,
+148|aún está montado, por lo cual no podemos
+151|almacenar datos en él todavía. En la
+153|siguiente clase vamos a formatear este
+155|almacenamiento a un formato adecuado
+158|para nuestro servidor. Te recomiendo que
+161|si tienes datos importantes, primero los
+163|guardes, ya que todo este proceso que
+165|vamos a realizar en la siguiente clase
+167|borrará todo el contenido de este disco.
+170|Si esta clase te ha gustado, no olvides
+172|de dejar tu like y de compartir este
+174|video, que eso me ayuda y me motiva a
+176|continuar subiendo más contenido. Mi
+179|nombre es José.

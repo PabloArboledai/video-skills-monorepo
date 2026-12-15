@@ -1,0 +1,104 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|te mostré a Cómo instalar yifi hoy vamos
+6|a terminar es instalación en la interfaz
+9|web Qué te parece si
+12|[Música]
+15|empezamos recordemos que yellin instala
+18|dos componentes claves el servidor y el
+21|cliente web con el que podemos
+23|interactuar con yel ifin eso ya lo
+25|expliqué en una clase anterior si no la
+27|has visto siempre puedes regresar a las
+30|clases anteriores dejaré el enlace a la
+32|Playlist en la esquinita del video para
+35|que puedas ir a verlos para Acceder al
+37|cliente web vamos a abrir nuestro
+40|navegador en la barra de búsqueda vamos
+42|a colocar nuestra dirección IP del
+44|servidor en mi caso es la
+55|192.168.0.tp pués vamos a colocar el
+58|puerto por defecto de yifi que es
+61|8096 la url te debe de quedar de esta
+65|manera tu dirección IP dos puntos y el
+68|puerto por defecto que es
+71|8096 damos enter y con esto ya estamos
+74|accediendo al cliente web de yel ifin
+77|desde aquí Vamos a continuar con la
+79|instalación en primer lugar nos da la
+81|bienvenida y nos pregunta el idioma que
+84|preferimos en mi caso seleccionaré
+86|español México y damos en siguiente
+90|Aquí vamos a configurar el usuario
+92|administrador de yelin es importante que
+95|apuntemos estas credenciales ya que
+97|serán las del usuario administrador y
+100|las estaremos ocupando más adelante en
+102|nombre de usuario puedes poner el que
+104|más te agrade yo solo pondré human
+107|colocamos una contraseña fuerte y la
+110|repetimos
+116|ahora damos en siguiente aquí y nosotros
+120|podemos configurar inicialmente nuestras
+123|bibliotecas Por el momento no lo haremos
+126|No te preocupes que más adelante te
+128|estaré hablando sobre este tema y la
+130|manera correcta de configurarlas
+132|Dependiendo el contenido multimedia que
+134|vayamos a subir entonces Dejaré esto por
+138|defecto y solo presionaré en siguiente
+140|aquí nos pregunta el idioma que nosotros
+143|preferimos para los metadatos los
+146|metadatos son los títulos los subtítulos
+149|y los datos que complementan nuestro
+151|contenido multimedia yo seleccionaré en
+154|idioma español
+157|latino en país seleccionaré en mi caso
+166|México y damos en siguiente ahora se nos
+170|pregunta si queremos permitir las
+172|conexiones remotas para acceder desde
+174|fuera de nuestra red local esto lo
+177|dejaré deshabilitado ya que lo objetivo
+180|es tener un servidor local y de hecho la
+183|página oficial de yel ifin nos
+185|recomienda no hacer conexiones externas
+187|ya que para esto se requiere tanto una
+190|configuración extra en nuestro servidor
+193|como en nuestro router que si no lo
+195|hacemos correctamente podemos llegar a
+197|ser atacados por hackers ya que
+200|estaríamos abriendo los puertos de
+202|nuestro router dejándonos expuestos a
+205|internet y comprometer nuestra
+207|información entonces yo lo dejaré
+210|deshabilitado ya cada quien es libre de
+212|configurar su servidor como quiera pero
+214|el objetivo de este curso y del servidor
+217|es tener un servidor local pero no te
+220|desanimes y no te preocupes que más
+223|adelante en el curso te mostraré una
+225|forma para acceder de forma remota a tu
+228|servidor sin necesidad de
+229|configuraciones abrumadoras ni
+231|comprometer tu red una vez dicho esto le
+234|daré en siguiente y listo hemos
+237|terminado fue sencillo no crees solo le
+240|damos en terminar y ya podemos acceder
+242|con nuestras credenciales que hemos
+244|creado anteriormente en este caso mi
+247|usuario era homan y colocamos la
+255|contraseña por último damos en Iniciar
+258|sesión y listo tenemos instalado yel
+261|ifin en la próxima clase Te hablaré un
+264|poco sobre las bibliotecas en yelin te
+266|recomiendo que explores toda la interfaz
+269|web de y el ifin si esta clase te ha
+271|gustado No olvides de dejar un buen like
+273|y de compartir con tus amigos si no
+275|estás suscrito Pues qué esperas
+277|suscríbete que estaré subiendo más
+279|contenido Mi nombre es José Sánchez o
+282|human y nos vemos en la próxima clase
+285|[Música]
+293|[Aplausos]
+295|[Música]

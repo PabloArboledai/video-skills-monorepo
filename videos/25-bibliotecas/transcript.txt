@@ -1,0 +1,71 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|ya instalamos nuestro servidor de yel
+5|ifin y también accedimos al cliente web
+8|de yel ifin en esta clase te quiero
+10|hablar de las bibliotecas una de las
+12|características más importantes de yel
+14|ifin Qué te parece si
+20|empezamos cuando hablamos de bibliotecas
+22|en y elifin nos referimos a los lugares
+26|donde organizamos y guardamos nuestros
+28|archivos multimedia como películas
+31|series música o fotos es básicamente el
+34|almacén donde yelin accede para
+37|mostrarte todo tu contenido dicho de
+40|otra manera Es simplemente una carpeta
+42|en tu sistema que contiene tu contenido
+45|multimedia y el ifin accede a esa
+48|carpeta para mostrarte ese contenido de
+51|manera más organizada y
+57|agradable imagina que tienes tu
+60|colección de películas fotos música pero
+63|todo está desordenado en tu computadora
+66|una biblioteca y en gelif fin te permite
+68|organizar todo ese contenido para que
+71|sea más fácil de encontrar y disfrutar
+73|además yelin se encarga de darle un
+76|toque visual más agradable como
+79|mostrarte carátulas de
+82|[Música]
+85|películas en yelin puedes crear
+88|diferentes tipos de biblioteca según el
+90|contenido que tengas por ejemplo tenemos
+93|bibliotecas de películas donde vas a
+96|almacenar pues todas tus películas
+98|tenemos bibliotecas de series de TV
+101|tenemos bibliotecas de música y
+104|bibliotecas de fotos para tus álbumes de
+107|fotos familiares o de
+113|viaje lo mejor de las bibliotecas de Y
+116|elifin es que no solo organizan tus
+118|archivos y lifin también descarga
+121|automáticamente metadatos como
+124|descripciones el año de lanzamiento
+127|actores principales y las portadas de
+129|las películas o series así tu biblioteca
+133|no es solo una carpeta con archivos sino
+136|un catálogo multimedia completamente
+139|detallado Aunque siendo honesto no todas
+142|las bibliotecas te mostrarán los
+144|metadatos correctamente más
+146|específicamente en la música o libros
+149|pero ya te digo que en películas y
+151|series Funciona muy bien la recolección
+154|de metadatos las bibliotecas son el
+157|corazón de yel ifin te permiten
+159|organizar todo tu contenido multimedia
+162|de forma ordenada visual y accesible
+166|desde películas y series hasta música y
+169|fotos y el ifin se encarga de darle vida
+172|a tu colección ahora que ya sabes qué
+174|son las bibliotecas Y cómo funcionan en
+177|la próxima clase te enseñaré a crear tus
+179|bibliotecas Y cómo combinar next Clow
+182|con yel lifin si esta clase te ha
+184|gustado No olvides de dejar tu like y de
+186|activar la campanita para que no te
+188|pierdas la próxima clase Mi nombre es
+191|José Sánchez o human y nos vemos en la
+194|próxima clase
+196|[Música]

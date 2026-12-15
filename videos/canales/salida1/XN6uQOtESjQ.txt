@@ -1,0 +1,291 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien Hoy vamos a hablar
+3|sobre una función increíble pero a
+5|menudo pasada por alto las tareas enel
+8|ifin vamos a ver qué son dónde los
+10|podemos encontrar y Cómo configurar te
+12|interesa pues
+14|[Música]
+24|empecemos las tareas en yeling son esas
+27|pequeñas operaciones silenciosas que
+30|trabajan detrás de escena para mantener
+32|tu biblioteca multimedia en perfecto
+34|estado están programadas para ejecutarse
+37|periódicamente aunque también se pueden
+39|activar manualmente imagínalo como tener
+42|un equipo de expertos en organización de
+45|medios trabajando para ti las 24 horas
+48|del día estas tareas realizan una
+50|variedad de funciones desde actualizar
+52|la biblioteca de medios hasta la
+54|optimización de la transcodificación de
+56|video y la descarga de metadatos las
+59|tareas pueden realizar acciones como
+61|buscar metadatos para tus archivos
+64|multimedia Descargar arte de álbumes y
+66|portadas de películas e incluso escanear
+69|tu biblioteca para detectar y eliminar
+71|archivos duplicados por ejemplo digamos
+74|que acabas de agregar una nueva película
+76|en tu biblioteca las tareas se
+78|encargarían automáticamente de buscar la
+80|información de la película los actores y
+83|la carátula para ti La mejor parte es
+86|que todo esto ocurre sin que tengas que
+88|levantar un dedo das a tareas en yellin
+90|están diseñadas para funcionar de manera
+93|automática y sin problemas para que
+95|puedas disfrutar de tu contenido
+97|multimedia sin preocuparte Pero espera
+99|hay más si quieres personalizar aún más
+102|el comportamiento de las tareas y elifin
+104|te permite ajustar su configuración
+107|según tus preferencias y vamos a ver
+109|cómo se
+112|[Música]
+114|hace para poder acceder a las tareas
+117|primero debemos de acceder a yifi una
+120|vez que estemos dentro de yeling con el
+122|usuario administrador nos vamos a ir a
+124|la parte del menú en la parte superior
+127|izquierda y nos vamos a panel de control
+130|en panel de control podemos ver que
+132|están todas las opciones nos vamos a
+134|deslizar hasta la parte de hasta abajo
+137|nos deslizamos y en la parte de avanzado
+140|podemos ver que tenemos en la parte de
+143|hasta abajo tareas programadas le damos
+145|clic en yel lifin tenemos tareas que ya
+148|vienen configuradas por defecto estas
+151|tareas son de aplicación biblioteca y
+155|mantenimiento vamos a ver en qué
+156|consiste cada una de estas
+160|[Música]
+162|tareas esta tarea nos permite actualizar
+167|automáticamente todos nuestros
+169|complementos o plugins algo que debemos
+171|de tener en cuenta es que solamente se
+174|van a actualizar aquellos complementos
+177|que estén configurados para
+178|actualización automática entonces lo que
+181|va a hacer y elifin es que va a tratar
+183|de actualizar aquellos complementos que
+185|tengan esta configuración que permitan
+188|una actualización automática Cómo
+190|podemos ver su configuración pues
+192|simplemente le vamos a dar clic a esta
+194|tarea le damos clic y podemos ver que
+196|aquí nos dice de qué se trata dice que
+199|va a descargar e instalar
+200|actualizaciones en complementos que
+203|estén configuradas como actualización
+206|automática podemos ver que tenemos dos
+208|disparadores deal una se va a ejecutar
+211|cada 24 horas y la otra se va a ejecutar
+214|cada vez que nosotros iniciemos la
+216|aplicación nosotros si queremos podemos
+219|eliminar estas tareas dándole clic al
+221|botón del icono de la basurita Y si
+224|nosotros queremos implementar otro
+225|disparador para que se ejecute esta
+227|tarea simplemente le vamos a dar clic en
+229|el más le voy a dar clic al botón de la
+232|basurita para eliminar este disparador y
+235|aquí le voy a decir que si estoy seguro
+236|de eliminarlo lo elimino y podemos ver
+239|que se ha terminado ahora le voy a dar
+241|clic en el botón más aquí en más me
+243|pregunta qué tipo de disparador va a ser
+245|esto quiere decir que vamos a colocar En
+248|qué tiempo queremos que se ejecute por
+250|ejemplo quiero que se ejecute todos los
+252|días quiero que se ejecute cada semana
+254|quiero que se ejecute en un intervalo de
+256|tiempo o cuando se inicie la aplicación
+258|por ejemplo aquí ya tenemos una que se
+260|ejecuta cuando se inicia la aplicación
+263|en este caso lo que yo voy a hacer Es
+264|que quiero que se ejecute cada semana
+266|qué día de la semana quiero que se
+268|ejecute por ejemplo un día que casi
+270|nadie utiliza esto supongamos que un
+273|lunes entonces con esto yo ya le puedo
+276|indicar Qué día por ejemplo un día que
+278|nosotros sepamos que casi no se utiliza
+280|y elifin podemos colocar ese día y aquí
+283|le decimos a qué hora por ejemplo yo
+285|quiero que se ejecute a partir de las 12
+287|de la mañana y aquí me dice el límite de
+290|tiempo claro Esto va a ser en horas por
+292|ejemplo quiero que esa actualización
+294|dure por ejemplo máximo una hora o dos o
+297|tres o igual lo podemos dejar así y ya
+300|queda nuestro disparador que se va a
+302|estar ejecutando cada semana Los días
+304|lunes a las 12 de la mañana y así
+308|nosotros Podemos agregar más tareas en
+310|este caso esas tareas son para
+313|actualizar nuestros
+316|[Música]
+319|complementos qué otras tareas tenemos
+321|Pues tenemos la tarea de bibliotecas las
+324|tareas de bibliotecas se van a encargar
+325|de actualizar casi la mayoría de los
+328|metadatos de nuestras bibliotecas por
+331|ejemplo de nuestras películas de
+333|nuestras series canciones y todo eso
+335|todo lo que sea multimedia se va a
+337|encargar de actualizar todos estos metod
+340|datos ya sea la portada ya sea también
+342|los subtítulos eh los actores todo esto
+345|toda esa información se puede actualizar
+348|de manera automática con estas tareas
+350|por ejemplo tenemos la primera que dice
+353|actualizar personas esa tarea se encarga
+355|de actualizar lo que son los actores los
+357|directores de nuestras películas y
+360|series si yo le doy clic Bueno pues aquí
+362|nos dice que actualiza los metadatos de
+364|actores y directores y en este caso hay
+367|un disparador que hace que se ejecute
+370|cada 168 horas pero nosotros aquí le
+373|podemos decir por ejemplo No yo quiero
+374|que se ejecute todos los días a las 12
+377|de la mañana y le doy en agregar y con
+380|eso ya le estoy diciendo que quiero que
+381|se ejecute todos los días a las 12 de la
+385|mañana pero también se va a ejecutar
+387|cada 168 horas porque están activos los
+390|dos disparadores Entonces si nosotros
+392|tenemos activados dos disparadores o más
+395|todos estos disparadores se van a
+397|ejecutar dependiendo su condición en
+399|este caso esta condición es que se va a
+401|ejecutar cada 168 horas y esta Otra
+404|condición es que se va a ejecutar todos
+406|los días a las 12 de la mañana ahora
+409|tenemos más tareas esta tarea se va a
+411|encargar de pues lo que dice aquí
+413|Descargar subtítulos faltantes en este
+416|caso dice que se ejecuta cada 24 horas y
+419|nosotros de igual manera aquí podemos
+421|configurarlo qué otras tareas tenemos
+423|tenemos la de escanear las bibliotecas
+425|de medio en este caso la última
+427|ejecución se hizo Hace 13 minutos y
+430|Bueno aquí dice que se ejecuta cada 12
+433|horas Tenemos también eso extractor de
+436|de cuadros claves que la verdad no sé
+438|qué sea Pero bueno no está ninguna tarea
+441|activa porque dice que esto es algo
+443|tardado pues bueno si no viene activada
+446|por defecto quiere decir que es por
+448|alguna razón y Realmente no estoy muy
+450|seguro para qué sea así que yo lo voy a
+452|estar dejando así totalmente estas son
+454|tareas para las
+458|[Música]
+460|bibliotecas estas tareas de
+462|mantenimiento para mí sin duda son las
+465|más importantes porque hacen que tu
+467|servidor de yellin se mantenga en orden
+470|y actualizado en este caso por ejemplo
+472|tenemos una tarea que se encarga de
+474|limpiar el directorio caché que lo único
+476|que va a hacer es pues va a eliminar
+478|datos que ya no son necesarios y esta se
+481|ejecuta cada 24 horas Entonces está
+484|perfecto Porque si hay datos que ya no
+486|necesitamos simplemente los va a
+488|eliminar y está bien tenemos limpiar
+491|directorios de registro limpiar
+492|directorios de transcodificación limpiar
+495|registro de actividades este registro de
+497|actividades es lo que tenemos por acá
+499|arriba en panel de control esto de aquí
+502|tenemos este cuadro que dice actividades
+505|y bueno por ejemplo aquí dice que yo
+506|estoy iniciando en línea desde este na
+509|ador cuando yo realizo una acción Estas
+512|actividades se van colocando aquí una
+514|tras otra Entonces lo que hace este esta
+518|pequeña tarea que tenemos aquí es que va
+520|a limpiar ese registro Y por último
+522|tenemos una de las importantes que es
+524|optimizar la base de
+527|[Música]
+530|datos así es y el ifin le permite a
+533|ciertos plugins que puedan gestionar sus
+536|propias tareas en este caso podemos ver
+538|que yo tengo tengo el de playback
+540|reporting nos permite gestionar de una
+542|manera más eficiente lo que es y elifin
+545|ver qué dispositivos se conectan esta
+548|este plugin cuenta con dos tareas que
+550|tenemos aquí si yo le doy clic aquí
+552|podemos ver que están configuradas para
+554|que se ejecuten cierto día y la otra
+557|pues también bueno la otra está
+559|configurada para que se ejecute
+561|diariamente a las 12 de la mañana ahora
+563|podemos ver que esas tareas pues están
+565|configuradas para que se ejecuten
+568|automáticamente y nosotros no tenemos
+570|que estar metiendo mano aquí por qué
+572|Porque se van a estar ejecutando sin que
+574|nos demos cuenta pero qué pasa si
+576|nosotros queremos ejecutar una de estas
+578|tareas simplemente le vamos a dar en el
+580|botón de Play que tenemos aquí con es
+584|botón nosotros vamos a estar ejecutando
+586|esa tarea Pero eso no quiere decir que
+589|ya no se va a ejecutar automáticamente
+591|Por ejemplo supongamos ahorita son la
+593|1:30 de la tarde pero supongamos que
+596|este de limpiar registro se ejecuta a
+598|las 2 de la tarde qué va a pasar si yo
+600|lo ejecuto ahorita pues simplemente nada
+602|se va a ejecutar ahorita esta tarea a la
+604|1:30 Pero cuando llegue a las 2 de la
+607|tarde nuevamente se va a volver a
+609|ejecutar ya que su disparador va a est
+611|configurado para que se ejecute a esa
+613|hora no importa si tú lo ejecutas
+616|ahorita si su disparador ya está
+618|configurado para que se ejecute a cierta
+620|hora ese disparador se va a ejecutar a
+623|esa hora que ya está configurado no
+625|importa si tú anteriormente ya lo has
+627|ejecutado esa tarea ya está programada
+630|Pero tenemos esta opción de iniciar la
+633|ejecución manualmente regularmente
+635|pasamos por alto estas tareas que la
+638|verdad son muy importantes para nuestra
+641|plataforma ya que mantendrá nuestra
+643|plataforma más optimizada por el hecho
+645|de que va a ejecutar tareas que nos va a
+647|permitir actualizar ya sea nuestra
+650|plataforma nuestros metadatos o otros
+653|aspectos de yifi Yo te recomiendo que
+656|vengas a esta sección de tareas y las
+659|configures a tus necesidades También te
+662|recomiendo que cada vez que instales un
+664|plugin verifiques las tareas que se
+667|generan si es que este plugin genera
+669|tareas ya que ciertos plugins pueden
+671|generar tareas que probablemente afecten
+674|el rendimiento de yel ifin por lo tanto
+677|Yo te recomiendo que cada vez que
+678|instales algún plugin vengas a esa
+680|sección de tareas y verifiques si este
+683|plugin está generando algunas tareas y
+686|qué tipo de tarea están generando para
+688|que no vayan a afectar el rendimiento de
+690|tu plataforma Espero que este video te
+692|haya gustado si te ha gustado No olvides
+694|de dejar tu like y si no estás suscrito
+696|suscríbete que estaré subiendo mucho más
+698|contenido Mi nombre es José Sánchez o
+701|human y nos vemos en el próximo
+709|[Aplausos]
+713|video

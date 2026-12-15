@@ -1,0 +1,552 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien si bien ya sabemos
+3|que yifi nos Funciona muy bien para ver
+5|películas y nuestras series favoritas
+8|pero no solo es para reproducir
+10|cualquier tipo de video también nos
+12|sirve para escuchar música un poco al
+14|estilo Spotify en este video vamos a ver
+17|cómo subir nuestra música a yifi veremos
+20|los metadatos que traen consigo estos
+22|archivos de música Y de dónde podemos
+24|obtener más metadatos para tener una
+27|mejor experiencia si te gusta la música
+29|sin anuncios tanto como a mí entonces
+41|empecemos lo primero es que tenemos que
+44|tener Nuestras canciones que vamos a
+47|estar subiendo a nuestro servidor en
+49|este caso Yo aquí tengo cuatro para
+52|hacer el ejemplo ahora pues tenemos que
+54|subir estas canciones a nuestro servidor
+57|hay muchas maneras de subir estas
+59|canciones o pasar estas canciones a
+61|nuestro servidor una de las maneras que
+64|yo he utilizado y las he estado
+66|mencionando en todos mis videos es
+68|utilizar nextcloud para subir de manera
+70|fácil nuestros archivos al servidor si
+74|tú aún no sabes o no tienes instalado
+76|next Clow te voy a estar dejando por
+78|aquí Arribita en la esquinita mi video
+80|donde te explico a cómo instalarlo Y
+82|cómo configurarlo Entonces yo aquí voy a
+84|estar creando una carpeta que se llame
+87|música ahora voy a acceder a la carpeta
+90|música en música voy a estar agregando
+92|Pues todo mi contenido que sea solamente
+95|MP3 o formato de audio lo que voy a
+97|hacer Es que voy a subir estos archivos
+100|voy a subir estos dos primeros entonces
+102|voy a agarrar el primero y lo voy a
+104|subir una vez que ya subimos nuestro
+106|contenido voy a venir aquí a y elifin y
+110|voy a crear una nueva biblioteca me voy
+112|al menú de acá arriba le doy en panel de
+115|control y en panel de control me voy a
+118|bibliotecas en
+120|le voy a dar en el botón de más aquí en
+122|más me pregunta qué tipo de contenido y
+125|podemos ver que hay muchas opciones en
+127|este caso la opción que queremos es la
+129|de música y me dice que le ponga un
+131|nombre el cual va a estar mostrando a
+133|nuestros usuarios yo le puedo poner
+135|música le puedo poner audios o lo que yo
+138|quiera muy bien en este caso yo le voy a
+140|dejar así tal cual música le vamos a
+142|indicar qué carpeta es la que va a estar
+144|analizando en este caso la carpeta que
+146|va a analizar es esta de aquí la que se
+148|llama música la que hemos creado y donde
+151|hemos subido nuestros archivos entonces
+153|aquí le doy en más y vamos a indicarle
+156|esa ruta en el caso de esta carpeta se
+159|encuentra en mi disco externo y mi disco
+162|externo está montado en la raíz en la
+165|carpeta mnt y aquí está disco dos le doy
+169|clic tengo mi carpeta y elifin y por
+172|aquí está música ahora le doy en Okay
+175|listo con eso le estoy diciendo a elifin
+178|que analice la carpeta música Ahora me
+180|voy abajo y tenemos más configuraciones
+183|aquí dice que especifiquemos un idioma
+186|en que va a descargar Pues los metadatos
+189|en este caso yo le voy a decir que sea
+191|en español y le podemos indicar el país
+194|en este caso yo le voy a a poner México
+197|Ahora nos pregunta de dónde queremos que
+199|recolecte los metadatos para los
+202|artistas en este caso solamente nos
+204|marca uno que es music brains soy malo
+207|en inglés ya lo he dicho muchas veces
+209|podemos indicarle que solamente esta o
+212|también la otra página que es esta de
+214|aquí yo voy a activar las dos en caso de
+217|que no encuentre los metadatos aquí pues
+219|los va a buscar acá abajo muy bien De
+221|hecho nosotros podemos priorizar En
+224|dónde queremos que busque estos
+225|metadatos por ejemplo le puedo decir que
+227|los busque Primero aquí y luego los
+230|busque acá entonces aquí nosotros
+232|podemos configurar eso ahora aquí
+234|podemos activar esto también en este
+236|caso podemos decirle Por ejemplo aquí
+238|que ponga esta de AC arriba y aquí
+240|también así y que después los Busca acá
+242|abajo también aquí dice que de dónde
+244|queremos recolectar las imágenes en este
+247|caso como yo tengo un plugin que es de
+249|fanar eh Me pone primera opción como
+251|fanar pero eh si yo quiero puedo poner
+255|primero este y dejarlo así por ejemplo
+257|Aquí también las imágenes de los álbumes
+259|y lo puedo dejar así de esta manera
+261|ahora dice recolector de imágenes para
+263|los videos eh De igual manera me aparece
+265|así pero eso sí lo dejaré de esta manera
+267|y ya está es toda la configuración Yo te
+270|recomiendo que aquí tú vayas checando
+271|detalle a detalle cada uno de estos
+274|entonces aquí le doy en Okay y listo
+277|aquí ya está mi biblioteca y se empieza
+279|a escanear automáticamente la bueno
+281|todas las bibliotecas en busca de nuevo
+284|contenido Ahí está ya terminó entonces
+287|si yo me voy a inicio podemos ver que
+289|aparecen aquí las dos canciones que he
+291|subido si yo me voy aquí a música
+293|podemos ver Bueno aquí no aparece nada
+295|porque estoy en la sección de álbumes
+297|hay varias secciones acá arriba como
+299|pueden emos ver en este caso
+301|inicialmente Te ponen la de álbumes esas
+304|sugerencias y aparecen pues las últimas
+306|canciones y todo esto están álbumes de
+309|artistas y ya aparecen configurados Dos
+311|artistas y aquí artistas listas de
+315|reproducciones canciones y Aparecen las
+318|dos canciones que hemos
+321|[Música]
+328|subido ahora te quiero hablar un poco
+331|sobre los metadatos que traen los
+333|archivos que hemos subido regularmente
+336|cuando nosotros tenemos un archivo de
+338|música ya cuenta con metadatos que le
+342|van a servir a yel ifin para mostrarte
+345|información Qué tipo de datos puede
+347|traer un archivo de música Bueno pues
+350|puede venir el artista puede venir una
+352|imagen puede venir este en este caso la
+355|duración del archivo puede venir el
+357|nombre de la canción Entre otra otras
+359|cosas Si yo me vengo aquí al escritorio
+362|las dos canciones que yo he subido son
+364|estas de aquí si te fijas el nombre de
+366|esta segunda canción le voy a dar en
+369|cambiar nombre podemos ver que solamente
+371|viene con guiones y aquí y elifin la
+374|interpreta de otra manera de igual
+376|manera podemos ver que esta canción
+378|solamente dice Sofía y acá y elifin ya
+381|me pone el nombre del artista que en
+384|este caso vendría siendo este de aquí y
+387|abajo es el nombre de esta persona
+389|podemos ver que y elifin ya extrae
+391|metadatos a partir de los metadatos que
+393|trae nuestro archivo Por ejemplo si yo a
+396|este de Sofía le doy clic derecho y le
+399|doy en propiedades podemos ver que aquí
+402|aparecen algunos datos Pero si yo le doy
+405|aquí en detalles podemos ver que
+407|aparecen más datos estos son los
+409|metadatos que yelin ocupa para mostrarte
+413|la información como puedes ver aquí dice
+416|título en título aparece el nombre de el
+419|artista y la canción y podemos ver que
+422|ese título es el que se muestra acá en
+424|gelif ahora podemos ver que aquí dice
+426|intérpretes colaboradores y podemos ver
+429|que aparece el nombre del artista como
+431|podemos ver ahí y ese nombre lo agarra y
+434|elifin y te lo muestra por acá arriba
+437|como puedes ver y el ifin agarra estos
+439|metadatos que ya trae pues consigo la
+442|canción como tal y te los viene a
+444|mostrar aquí de una forma pues más
+446|organizada ahora qué más podemos ver en
+448|estos met datos podemos ver la duración
+451|podemos ver el año que es 2019 si nos
+454|deslizamos un poquito más abajo aquí
+456|viene lo del origen el copyright y todo
+460|esto acá podemos ver más información
+462|sobre el archivo muy bien aquí no se ve
+465|o al menos no veo que lo diga pero esta
+468|canción o ese archivo trae consigo
+471|también esta imagen que podemos ver por
+474|aquí arriba lo que hace yelin es que
+476|analiza los metadatos que ya traen estas
+479|iones para mostrártelo aquí y poderlos
+482|Reproducir y mostrártelo de una manera
+484|correcta como tal lo único que hace yel
+486|ifin es que analiza los metadatos que
+489|traen esos archivos y trata de Pues
+493|mostrártelo de esta manera era
+494|importante que supiéramos cómo funcionan
+497|estos metadatos porque por ejemplo yo
+500|aquí tengo dos canciones más estas dos
+502|canciones lo que hice fue eliminarle
+505|todos esos metadatos por ejemplo tengo
+507|esta canción de aquí y si le doy en
+509|propia edades Y le doy en detalles
+511|podemos ver que no tiene ningún metadato
+513|no tiene imagen no tiene el nombre del
+516|álbum no tiene nada Qué pasa si yo subo
+519|un archivo así totalmente vacío pues
+522|vamos a averiguarlo así que me voy aquí
+524|a next Clow y voy a subir este archivo
+527|le voy a dar en copiar podemos ver que
+529|ya se subió aquí no va a aparecer va a
+531|aparecer Solamente que yo me vaya aquí a
+533|menú panel de control y escanear todas
+537|las bibliotecas Una vez que se escane
+539|voy a regresar al inicio podemos ver que
+541|ya aparece aquí la canción Me voy aquí a
+543|música a canciones y podemos ver que no
+546|me muestra nada no me muestra ni el
+548|artista no me muestra ninguna imagen
+551|solamente toma el nombre del archivo
+554|Pues bueno y el ifin funciona de esta
+556|manera con los archivos de música si el
+559|ifi no encuentra metadatos simplemente
+561|toma el nombre del archivo y te lo
+563|muestra como título de la canción En
+566|este caso esta canción Pues sí se llama
+567|así pero si yo Yo le doy por ejemplo le
+570|doy Play a esta de Sofía y le doy clic
+573|aquí podemos ver que me aparece Pues
+575|todo esto se ve muy personalizado con la
+578|imagen y si le doy clic al nombre del
+580|artista pues me muestra más contenido no
+583|me muestra un logo de su nombre otra
+586|foto de ella por qué me muestra ese
+588|contenido bueno y el ifin lo que hace es
+590|que toma los metadatos que y TR consigo
+593|este archivo de música y lo que hace es
+595|que empieza a buscar más metadatos en
+598|las páginas que no nos mostraba al
+600|inicio al configurar la biblioteca en
+603|este caso lo que hace jellin es que
+604|busque información sobre este artista si
+607|yo le doy click aquí me aparece Pues
+609|esta foto que encontró y aparece este
+612|logo y podemos ver aquí abajo Dónde es
+615|que está buscando esta información si yo
+618|le doy clic aquí me manda a la página de
+621|donde él sacó esta información como
+623|podemos ver aquí y el ifin una vez que
+626|ya tiene el nombre del artista Busca
+628|informa
+630|sobre ese artista y te lo muestra de
+632|esta manera Por eso cuando nosotros
+634|vamos aquí a música y le damos aquí en
+637|artistas podemos ver que nos aparece más
+639|información sobre ese artista Qué pasa
+642|por ejemplo con estos archivos que no
+645|tiene nada podemos ver si yo le doy clic
+647|aquí y quiero ver más de su información
+649|pues podemos ver que no aparece
+651|absolutamente nada sobre el artista Pues
+654|en este caso nosotros tendríamos que
+657|configurar los metadatos de esta canción
+661|cómo hacemos
+665|[Música]
+671|eso primero que nada tendríamos que
+673|buscar estos metadatos dónde podemos
+676|Buscar más metadatos sobre un artista o
+680|una canción estos metadatos los vamos a
+682|buscar en estas páginas estas páginas
+685|son las que utiliza y elifin para poder
+688|extraer met datos yo te las voy a estar
+690|dejando en la descripción de este video
+692|para que tú Aquí puedas venir a buscar
+694|metadatos y poder configurar tu música
+697|voy a estar utilizando estas dos páginas
+700|y ahorita te voy a estar enseñando Cómo
+701|se hace aquí tenemos estas canciones
+704|estas canciones ya traen metadatos
+705|consigo y traen hasta una imagen no si
+708|yo le doy clic al primero y lo expando
+710|podemos ver que me da información del
+713|artista Pero si yo me vengo aquí a
+716|música en la canción que no tiene
+718|metadatos podemos ver que si yo lo
+720|expando no me da información del artista
+722|ni nada Entonces vamos a configurar el
+725|artista le vamos a dar click aquí a los
+727|tres puntitos y nos vamos a donde dice
+730|editar metadatos en esta parte de aquí
+733|lo que nos importa es esta parte de aquí
+736|nos pregunta el artista o los artistas
+739|que realizaron esta canción en este caso
+742|el artista Es solamente una persona que
+746|es esta persona muy bien cuál Cuáles son
+749|los artistas del álbum en este caso el
+751|artista del álbum Pues también es cuo
+754|con esto ya le estamos diciendo a y
+756|elifin que este es el artista Entonces
+759|yo le voy a dar en guardar cambios una
+761|vez que le dimos en guardar cambios le
+763|voy a dar otra vez en los tres puntitos
+765|y le voy a dar en actualizar metadatos y
+768|aquí le damos en actualizar bueno dice
+771|que la actualización está en cola pero a
+772|ver vamos a reproducirlo y le damos clic
+775|otra vez acá y podemos ver que ya nos
+777|aparece el lista ahora lo que vamos a
+780|hacer es que bueno aquí todavía no
+782|aparece le voy a dar
+784|f5 canciones y aquí está ya aparece el
+787|artista si yo le doy clic aquí a la
+789|canción y lo expando dándole clic aquí a
+792|La Barrita esta de Aquí le voy a dar
+794|clic al artista Y qué aparece No aparece
+797|absolutamente nada porque y elifin no ha
+800|recolectado ningún metadato sobre este
+803|artista entonces hay que indicarle a y
+806|elifin que recolecte estos metadatos en
+809|este caso Yo le voy a dar clic aquí y le
+811|voy a dar en identificar en esta parte
+814|de aquí aquí le vamos a decir el nombre
+817|del artista yo le voy a decir que se
+818|llama Cuco de esta manera y aquí nos
+822|pide dos cosas importantes nos pide que
+826|coloquemos el ID ya sea de la página de
+828|music brains o de la otra página que te
+832|estoy mostrando acá Arribita Cómo
+834|encontramos estos ids que tenemos aquí
+837|pues fácil mira nos vamos a la primera
+839|primera página aquí en esta parte de acá
+841|arriba en la esquinita podemos ver que
+843|ya dice artistas por aquí Arribita y
+846|aquí le vamos a poner el nombre del
+848|artista podemos ver que aparecen muchos
+851|artistas que llevan este nombre en este
+853|caso nosotros necesitamos el primero
+856|Ahora nos vamos a donde dice detalles y
+859|podemos ver que aquí aparece el ID Bueno
+861|aquí dice MB ID muy bien lo vamos a
+864|seleccionar todo y lo vamos a copiar
+868|Ahora aquí donde dice music brains le
+871|vamos a dar en control V o clic derecho
+873|pegar y le vamos a dar en Buscar podemos
+876|ver que yifi no encontró ningún dato
+879|sobre ese artista en esta página como
+882|aquí no encontró ningún dato vamos a
+885|tratar de buscarlo ahora en esta página
+888|entonces Aquí le voy a dar otra vez en
+890|Identificar y le voy a colocar otra vez
+892|el nombre que es Cuco y aquí le voy a
+895|poner el ID entonces aquí me voy a ir
+899|directamente acá esta página y aquí voy
+902|a colocar de igual manera el nombre del
+904|artista puede ser aquí o aquí abajo Aquí
+907|le voy a poner Cuco Y le doy en buscar y
+910|ahí está podemos ver que aquí aparece
+912|una foto de él y su nombre le doy clic
+915|aquí como podemos ver aquí no nos
+917|aparece como tal el ID directamente lo
+920|que vamos a hacer es que lo vamos a
+921|copiar de la barra de dirección muy bien
+924|el ID es esto de aquí lo que está
+928|después de diagonal Entonces lo
+930|seleccionamos le damos clic derecho
+933|copiar y nos vamos a yelin en yifi nos
+936|ubicamos en la parte de abajo donde está
+938|el nombre de la página que es esta de
+940|aquí y le vamos a dar en control v y le
+942|damos en buscar y Bueno podemos ver que
+945|aquí no entiendo por qué hace esto y
+947|elifin cuando colocamos el ID de esta
+950|página de esta y le damos en Buscar nos
+954|muestra eh información en la otra página
+958|si te fijas en music brains no no
+960|entiendo por qué podemos ver que
+961|aparecen varios Este artistas que llevan
+964|este nombre y yo voy a escoger el
+966|primero Así que le voy a dar clic aquí
+968|al primero y le damos que reemplace
+970|todas las imágenes existentes en este
+972|caso pues no hay ninguna imagen y le voy
+974|a dar que
+975|Okay y ahí está podemos ver que ya nos
+978|reemplaza esta imagen con esto ya
+982|estamos mandando traer los metadatos de
+984|estas páginas ahora el único detalle que
+987|yo veo de yelin es que por ejemplo aquí
+989|en canciones podemos ver que aún esta
+991|canción no muestra una imagen a pesar de
+994|que yo configure aquí los metadatos y yo
+997|le ponga aquí el álbum y le ponga
+998|también los ids externos pues
+1001|simplemente no me va a mandar a traer
+1003|ninguna imagen es lo único malo de yel
+1006|ifin o bueno lo único que Noté que a
+1008|pesar de que yo le coloque las
+1009|direcciones para extraer los metadatos
+1011|no me muestra ninguna imagen sobre estas
+1014|canciones no sé por qué si a ti te
+1016|funciona puedes dejarlo en los
+1018|comentarios Qué podemos hacer para
+1020|mejorar la experiencia de yel ifin y que
+1023|me muestre mejor los metadatos pues
+1025|fácil vamos a venir aquí a estas páginas
+1028|podemos Buscar metadatos aquí o
+1030|metadatos acá me gusta más esta página
+1033|porque está más organizada y acá pues
+1035|está un poco más disperso Aunque siento
+1038|que tiene más información más metadatos
+1040|music brains que esta página pero en
+1043|esta página está todo más organizado o
+1046|así lo siento yo yo voy a estar buscando
+1048|metadatos aquí por ejemplo voy a buscar
+1050|esta canción Esta canción pertenece a
+1053|este álbum y ahí está entonces cómo se
+1056|llama el álbum el álbum se llama de esta
+1058|manera yo puedo copiar el nombre del
+1060|álbum y puedo venir aquí y le puedo dar
+1063|en editar metadatos aquí me dice el
+1066|nombre del álbum nombre del álbum es
+1068|este de aquí me pregunta cuál es el
+1072|número del disco el disco es el número
+1074|uno por lo que veo si yo me regreso aquí
+1077|podemos ver que es el número uno uno
+1079|entonces Aquí le voy a dar en uno y aquí
+1082|me dice el número de la pista Esta
+1084|canción es la número uno como podemos
+1086|ver aquí entonces Aquí le voy a decir
+1088|que es el número uno Bueno aquí la
+1090|calificación la puedo dejar así fecha de
+1092|estreno Pues solamente tenemos el año
+1095|que es 2016 lo podemos colocar Si
+1097|queremos aquí ya nosotros podemos
+1099|empezar a colocar eh los metadatos que
+1102|nosotros queramos para esta canción muy
+1104|bien y bueno en este caso no aparece
+1106|ninguna imagen pero vamos a ver aquí en
+1109|los links externos si aparecen
+1112|imágenes podemos ver que no aparece nada
+1114|pero le voy a dar clic al álbum y
+1116|podemos ver que acá aparece una imagen
+1119|que es la imagen del álbum entonces lo
+1122|que yo puedo hacer es que le puedo dar
+1123|un clic derecho y le puedo dar en
+1125|guardar imagen y no sé la vamos a
+1127|guardar en el escritorio por ejemplo la
+1129|guardamos y ahora lo que voy a hacer
+1131|fácilmente es venir aquí a a yelin y
+1135|simplemente le damos en los tres
+1136|puntitos y le damos en editar Im
+1139|podemos ver que no me da la opción aquí
+1141|para buscar una imagen en los metadatos
+1143|de acá que tienen estas páginas entonces
+1146|lo que nosotros podemos hacer es que
+1147|podemos subir una imagen propia por lo
+1150|tanto yo le doy aquí en el más aquí
+1152|nosotros podemos arrastrar una imagen en
+1155|es caso la imagen que voy a arrastrar es
+1156|la que está aquí la que está en music
+1159|brains por lo tanto aquí yo arrastro
+1161|esta imagen que ya he descargado y ahí
+1163|está y aquí nos pregunta cómo queremos
+1166|colocar esa imagen como principal eh
+1169|banner eh de fondo como nosotros
+1172|queramos yo le voy a poner que como
+1173|principal y le voy a dar en subir Ahí
+1177|está entonces ya está como principal si
+1180|yo me salgo le doy un f5 me voy a
+1183|canciones podemos ver que ahora sí mi
+1185|canción ya aparece con una imagen y si
+1188|le doy aquí clic para que me la
+1190|reproduzca podemos ver que si yo expando
+1193|este reproductor podemos ver que ya me
+1196|aparece acá una imagen muy bien me
+1198|aparece álbum y todo esto como podemos
+1200|ver aquí porque nosotros como tal le
+1202|hemos colocado Pues esta información No
+1204|ahora lo que también podemos hacer es
+1206|que podemos poner una imagen de fondo si
+1209|yo le vuelvo a dar aquí en Editar
+1211|imágenes aquí le doy en más y de igual
+1214|manera pues arrastro la misma imagen
+1216|ahora le voy a decir que en vez de que
+1218|sea la principal le voy a decir que sea
+1219|la imagen de fondo Y le doy en subir Ahí
+1222|está ahora si yo le doy un f5 Ah bueno
+1225|aquí se hizo todo feo pero me regreso en
+1228|canción Y le doy en Reproducir expando
+1230|el reproductor podemos ver que ahí está
+1233|se trata de poner Pues esta imagen de
+1235|fondo pero pues no se ve muy bien ya que
+1238|pues este tema que tengo hace que se
+1240|vean un poco difuminados de esta manera
+1242|nosotros podemos ponerle más metadatos a
+1245|estas canciones estas canciones que ya
+1248|traen metadatos si yo le doy aquí clic
+1250|en Editar imágenes en este caso le doy
+1253|en más igual podemos subir nuestras
+1256|propias imágenes Así es como nos
+1258|nosotros podemos ir configurando cada
+1260|una de nuestras canciones en caso de que
+1262|nuestros archivos no contengan metadatos
+1266|Por ejemplo ese archivo pues no contenía
+1268|metadatos y lo que hicimos Es que le
+1270|agregamos nuestros propios metadatos que
+1273|fue el nombre del artista el nombre del
+1275|álbum Eh bueno el nombre de la canción
+1277|ya venía aquí en el aquí en el nombre
+1280|del archivo colocamos una imagen
+1283|colocamos una imagen de fondo y ya está
+1286|como podemos ver pues el ifin no nos da
+1289|Pues digamos que de alguna manera un
+1292|poco de facilidad a leer los metadatos
+1294|de los archivos cuando nosotros lo
+1296|subimos el problema viene cuando el
+1298|archivo no cuenta con metadatos pero
+1301|regularmente los archivos siempre vienen
+1303|con metadatos Así que tú no te preocupes
+1305|solamente te mostré este archivo que no
+1307|contenía metadatos para que tú vieras
+1310|cómo es la manera en que tú puedes ir
+1311|configurando estos metadatos Pero bueno
+1314|con este video te quería Mostrar que es
+1316|posible escuchar música en y el ifin lo
+1319|mejor es que si tienes la aplicación en
+1321|Android vas a poder utilizar la
+1323|aplicación como un reproductor de música
+1325|al estilo Spotify vas a poder bloquear
+1327|el teléfono y la música se va a estar
+1329|reproduciendo automáticamente sin ningún
+1332|problema de igual manera tú puedes crear
+1334|tus álbumes listas de reproducciones y
+1337|todo eso es una alternativa digamos que
+1339|un poco cómoda el problema son los
+1342|metadatos pero como vimos nosotros
+1344|mismos podemos ir configurando estos
+1346|metadatos y para obtener más más
+1348|metadatos tenemos estas dos páginas que
+1351|nos facilitan los metadatos de las
+1354|canciones Y estos links te los voy a
+1357|estar dejando en la descripción de este
+1358|video para que tú Aquí puedas pues
+1360|Buscar más metadatos podemos Buscar
+1362|desde artistas canciones álbumes y todo
+1366|tanto aquí como en esta otra página si
+1369|te ha gustado el video No olvides de
+1370|dejar tu like y si no estás suscrito
+1372|suscríbete que estaré subiendo mucho más
+1374|contenido Mi nombre es José Sánchez o
+1377|human y nos vemos en el próximo
+1380|[Aplausos]
+1380|[Música]
+1389|video

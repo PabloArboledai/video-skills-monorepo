@@ -1,0 +1,179 @@
+0|Hola, ¿qué tal, humano? Espero que te
+1|encuentres muy bien. En la clase
+3|anterior vimos cómo organizar nuestras
+5|películas. En esta clase te enseñaré a
+8|cómo agregar y organizar tus series.
+10|Pero espera, si estas clases te gustan,
+12|no olvides de dejar un buen like y
+14|activar la campanita para no perderte
+16|las próximas clases. Una vez dicho esto,
+19|pues empecemos.
+22|[Música]
+25|Inicialmente nos vamos a nuestro
+28|almacenamiento de Next Clow. Nos vamos a
+30|nuestra carpeta de Yelifin y aquí vamos
+33|a crear una nueva carpeta llamada
+36|series. Dentro de esta carpeta vamos a
+38|agregar todas las series que tengamos.
+40|Para que Yifin reconozca correctamente
+43|tus series es crucial seguir un orden
+46|específico en los nombres y la
+48|estructura de carpetas. El esquema de
+51|nomenclatura más común para las series
+53|es categorizar los archivos por nombre
+56|de la serie y después por temporada. Por
+59|ejemplo, la serie de Office. Creamos una
+62|carpeta con su nombre. Después vamos a
+65|crear una carpeta por temporada
+67|nombradas de esta manera, seguido del
+70|número de temporada, por ejemplo, 01.
+74|Ahora, cada archivo del episodio de esa
+76|temporada debe de seguir un formato
+79|específico, que es el siguiente, donde
+82|las dos primeras X indican la temporada
+86|y las siguientes dos X indican el número
+89|del episodio. Por ejemplo, para el
+92|primer capítulo de la serie de Theo
+94|Office de la primera temporada, lo
+96|nombraríamos así, indicando que es el
+99|episodio número uno de la temporada 1,
+103|por lo que el segundo episodio se vería
+105|así. Con este formato, Yelifin
+108|organizará y obtendrá los metadatos
+111|correctos. Hagamos la prueba. Estaré
+113|creando, ya sabes, un archivo vacío,
+116|solo para el ejemplo, pero aquí ya tú
+118|irías organizando tus series. Primero
+121|vamos a crear nuestra carpeta de series
+123|que ya la habíamos creado al inicio de
+125|la clase. Dentro vamos a crear la
+128|carpeta de la serie que tengamos. En mi
+130|caso pondré de Office para seguir con el
+133|ejemplo
+137|anterior. Ahora dentro de la carpeta
+140|colocaré mi primera temporada, que sería
+143|de esta manera.
+150|Esta información la estoy obteniendo de
+152|esta página, así que rápidamente voy a
+155|crear todas las carpetas de todas las
+157|temporadas.
+159|[Música]
+177|Una vez que ya tengo todas las carpetas
+180|de todas las temporadas creadas, dentro
+182|de la temporada uno, voy a agregar los
+184|capítulos de esta temporada. Así que voy
+187|a acceder y crearé un archivo vacío. En
+190|mi caso, tú aquí ya pondrías pues tu
+193|primer capítulo. A este archivo lo vamos
+196|a nombrar de esta manera. Primero vamos
+198|a colocar
+200|S01 indicando que pertenece a la
+202|temporada número uno. Después vamos a
+205|colocar
+206|E01 indicando que es el capítulo número
+210|uno y al final su extensión punp.
+214|Ahora, según esta página, la primera
+217|temporada tiene seis capítulos, así que
+220|rápidamente voy a agregar los demás
+222|capítulos.
+224|[Música]
+239|[Música]
+246|Una vez que ya tenemos todos los
+248|capítulos de la primera temporada, vamos
+251|a Yellfin para agregar nuestra
+253|biblioteca de series y ya sabemos, nos
+256|vamos a nuestro panel de control y a
+258|bibliotecas. Damos en agregar
+261|biblioteca. En tipo de contenido vamos a
+264|seleccionar programas. En nombre a
+266|mostrar yo le cambiaré a series. Ahora
+269|seleccionamos nuestra carpeta de series
+271|y podemos observar que sale nuestra
+273|carpeta de de Office que hemos creado
+276|anteriormente. Simplemente le vamos a
+278|dar en okay. Aquí vas a configurar según
+281|tus especificaciones qué es lo que
+283|quieras para tu carpeta de series. En
+286|idioma, por ejemplo, yo colocaré español
+288|y país México. En este caso, yo lo voy a
+291|dejar todo por defecto, así que
+294|simplemente le voy a dar en okay. Pero
+296|yo te recomiendo que aquí leas todo
+298|detenidamente para que configures tu
+301|biblioteca de manera correcta a tus
+304|necesidades. Entonces, simplemente le
+306|daré en OK y esperamos a que termine de
+309|escanear nuestra biblioteca de series.
+315|Una vez que ha terminado de escanear
+317|toda la biblioteca, nos vamos a inicio y
+320|damos en series. Y como podemos ver, ahí
+324|está nuestra serie y el if en automático
+327|nos descargó los metadatos. Le vamos a
+329|dar clic. Podemos observar que gracias a
+332|la estructura que colocamos nos ordena
+334|todas las temporadas. Vamos a dar clic
+337|en la primera temporada, que es donde yo
+340|agregué algunos capítulos. Podemos
+342|observar que están todos los episodios y
+345|esto es lo mejor de Yelifi, que gracias
+348|a la estructura que hemos usado
+349|anteriormente nos descarga los metadatos
+352|correctos como nombres de los capítulos,
+355|descripciones y mucho más. Algo muy
+358|importante a tener en cuenta es evitar
+360|los caracteres especiales. Tampoco hay
+363|que abreviar el nombre de la carpeta de
+365|la temporada. Siempre hay que colocar
+368|este nombre y el número de temporada.
+371|Esto ayuda a que Yelfin nos muestre los
+373|metadatos correctos y organice todo de
+376|manera más
+382|eficiente. En ocasiones las series
+384|suelen tener episodios especiales como
+387|extras detrás de cámaras o escenas
+390|eliminadas. Estos son recomendables que
+392|tengan su propia carpeta. Para este tipo
+395|de episodios, la carpeta se colocará en
+398|la carpeta principal de la serie. con el
+401|nombres. El formato que deben seguir
+404|estos capítulos puede ser el siguiente,
+407|donde por naturaleza el capítulo trae su
+410|propio nombre y
+412|con indicamos que como tal no es de
+416|ninguna temporada, pero con E00 iremos
+420|indicando el número del episodio. Por
+423|ejemplo, esta serie tiene unos episodios
+426|especiales. El primer episodio se llama
+429|el préstamo de Kevin, por lo tanto, el
+431|archivo quedaría de esta
+434|manera. Pero bueno, hay que hacerlo.
+437|Vamos a crear la carpeta llamada
+442|specials y dentro vamos a agregar este
+445|capítulo especial.
+451|[Música]
+463|Ahora vamos a regresar a Yellfin y
+466|actualizaremos la
+475|biblioteca. Me regreso a inicio y a
+478|series. Si me deslizo hacia abajo,
+481|podemos observar como Yelifing clasifica
+483|el nuevo capítulo. Vamos a acceder. Y
+486|bueno, ahí me descarga una imagen del
+489|episodio y lo marca como especial. No me
+492|trae los mejores metadatos, pero bueno,
+495|en mi caso para mí esto es más que
+497|aceptable porque latinó a la imagen del
+500|episodio número uno. Siguiendo esa
+502|estructura, Yelfin organiza tus series
+505|de manera óptima, mostrando
+508|correctamente los episodios, temporadas
+510|y contenido extra. Eso también te puede
+513|ahorrar tiempo y posibles errores de
+515|reconocimiento en el futuro. Si esta
+518|clase te ha gustado, no olvides de dejar
+519|un buen like. Y si no estás suscrito,
+522|pues, ¿qué esperas? Suscríbete que
+524|estaré subiendo mucho más contenido. Mi
+526|nombre es José Sánchez o Human y nos
+528|vemos en la próxima clase. Sí.
+532|[Música]
+538|[Música]
