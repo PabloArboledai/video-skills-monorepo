@@ -1,3 +1,8 @@
+---
+name: jellyfin-reporting-issues
+description: "Cuando hay que reportar un bug de Jellyfin en GitHub, pedir una función nueva, o saber qué etiqueta le toca a un issue. Todo sale de la doc oficial; nada inventado."
+---
+
 # jellyfin-reporting-issues
 
 ## Cuándo usarla

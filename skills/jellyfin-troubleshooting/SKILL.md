@@ -1,3 +1,8 @@
+---
+name: jellyfin-troubleshooting
+description: "Cuando algo falla en Jellyfin y hay que diagnosticar sin adivinar: reproducción, red, logs, biblioteca que no identifica, DB bloqueada, cuenta bloqueada, permisos rotos, dispositivos sin progreso, tex"
+---
+
 # jellyfin-troubleshooting
 
 ## Cuándo usarla

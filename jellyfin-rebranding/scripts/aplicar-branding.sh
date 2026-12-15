@@ -110,7 +110,7 @@ if [ -n "$SPLASH_FILE" ]; then
   if [ "$DRY_RUN" = 1 ]; then
     echo "[dry-run] POST /Branding/Splashscreen (base64 de $SPLASH_FILE):"
     echo "  base64 -w0 \"$SPLASH_FILE\" > splash.b64"
-    echo "  curl -s -X POST \"$BASE_URL/Branding/Splashscreen\" -H \"Authorization: MediaBrowser Token=\"***\"" -H \"X-Emby-Token: ***\" -H \"Content-Type: image/png\" --data-binary @splash.b64"
+    echo "  curl -s -X POST $BASE_URL/Branding/Splashscreen (auth por header) --data-binary @splash.b64"
   else
     echo "== Subiendo splash $SPLASH_FILE"
     base64 -w0 "$SPLASH_FILE" > splash.b64

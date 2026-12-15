@@ -1,3 +1,8 @@
+---
+name: jellyfin-server-configuration
+description: "Cuando hay que saber dónde vive cada cosa en un Jellyfin o cambiar una ruta, una variable o un ajuste estático antes de arrancar. No confundir con los ajustes del Dashboard (runtime): esto es configur"
+---
+
 # jellyfin-server-configuration
 
 ## Cuándo usarla
