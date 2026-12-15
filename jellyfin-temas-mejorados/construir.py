@@ -113,7 +113,13 @@ def main():
         url = m.group(1)
         registro = []
         t0 = time.time()
-        css = resolver(url, set(), registro)
+        try:
+            css = resolver(url, set(), registro)
+        except Exception as ex:
+            medicion[tema_id] = {"error": f"{type(ex).__name__}: {ex}",
+                                 "url": url}
+            print(tema_id, "ERROR", ex, flush=True)
+            continue
         ms_cadena = int((time.time() - t0) * 1000)
         cabecera = (
             f"/* {e['nombre']} — fork mejorado CiverPlay\n"
@@ -147,7 +153,8 @@ def main():
               ms_cadena, "ms cadena", flush=True)
     json.dump(medicion, open(os.path.join(BASE, "medicion.json"), "w",
                              encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("CONSTRUIDOS", len(medicion))
+    ok=[k for k,v in medicion.items() if "error" not in v]
+    print("CONSTRUIDOS", len(ok), "ERRORES", len(medicion)-len(ok))
 
 
 if __name__ == "__main__":
