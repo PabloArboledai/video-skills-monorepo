@@ -1,0 +1,5 @@
+name: "plataformas-verificacion-total"
+title: "Plataformas — verificación total 39/39"
+description: "Verificar las 39 plataformas HP One/Lenovo/AWS y sus credenciales con las 5 skills de grupo, consolidar 39/39 sin secretos e integrar skills/tools/inventario/tabla a sus repos con push con recibo."
+category: "Work and knowledge"
+include_in_prompt: true

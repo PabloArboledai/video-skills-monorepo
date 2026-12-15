@@ -1,0 +1,5 @@
+name: "plataformas-hp-arr"
+title: "Plataformas Hp Arr"
+description: "Verificar en vivo las plataformas *arr + qBittorrent de HP One (Prowlarr, Sonarr, Radarr, qBittorrent, Lidarr/Bazarr paradas y ausentes): HTTPS *-hp.inea.mx, LAN 192.168.1.134, Tailscale 100.104.166.73, API/health y credencial Admin con máximo 1 intento, sin imprimir secretos. Use cuando se pida probar plataformas/credenciales de HP One o antes de reportar que funcionan."
+category: "Work and knowledge"
+include_in_prompt: true

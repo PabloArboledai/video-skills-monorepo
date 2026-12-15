@@ -1,0 +1,5 @@
+name: "plataformas-lenovo-servicios"
+title: "Plataformas Lenovo Servicios"
+description: "Verify Lenovo service platforms (mail send/control, Honor helper, gRPC sidecar, volume panel, OmniRouter/OpenClaw stopped, vault liveness, mesh-control/exec/NATS, downloads/Syncthing/UMS/Docker, cloudflared tunnels): public HTTPS, LAN/Tailscale, local ports/health via mesh SSH, and gates/credentials by route only. Use when checking any of these 12 inventory rows or their logins."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "plataformas-aws-cero"
+title: "Plataformas Aws Cero"
+description: "Verify the AWS rows of the platforms inventory (fleet-1/3/5) and 39/39 coverage: zero media platforms in AWS, mesh-control :20199/health, one mesh SSH credential check per node, never revive fleet-2/4, never deploy or spend. Use when auditing plataformas.json AWS rows or coverage of verification reports 01-05."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "plataformas-lenovo-civerplay"
+title: "Plataformas Lenovo Civerplay"
+description: "Verificar en vivo, solo lectura, las 10 filas Lenovo CiverPlay de la tabla de plataformas (Jellyfin/CiverPlay, Perfiles API, Bridge, Registro, Avatares, Inventario/tablero, Catálogo, Receptores, rclone mounts, *arr ausentes): HTTPS público, LAN 192.168.1.86, Tailscale 100.74.186.103, sonda local en Lenovo vía mesh y 1 login con cuenta de agente sin imprimir el valor. Use cuando Rubén pida probar plataformas/credenciales Lenovo o el estado real de CiverPlay."
+category: "Work and knowledge"
+include_in_prompt: true

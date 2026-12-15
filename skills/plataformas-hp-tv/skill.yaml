@@ -1,0 +1,5 @@
+name: "plataformas-hp-tv"
+title: "Plataformas Hp Tv"
+description: "Verificar en vivo las plataformas TV de HP One (Threadfin, ErsatzTV, Tvheadend y las paradas Dispatcharr/Jellyfin viejo/Sonarr-Radarr viejos): HTTPS *-hp.inea.mx con gate Admin, LAN/Tailscale sin contraseña, API/health y credencial basic-auth (máx 1 intento, valor nunca impreso). Use cuando haya que probar acceso/credenciales TV de HP One o antes de reportar que están vivas."
+category: "Work and knowledge"
+include_in_prompt: true
