@@ -1,0 +1,605 @@
+0|Bueno, así es como te viene el sistema.
+2|Uno recién lo instala y lo tiene así por
+4|defecto. Ya está.
+6|Aquí tenemos entonces lo que viene
+7|siendo el menú inicio, y aquí tenemos lo
+10|lo principal para las primeras cosas que
+12|tenemos que hacer, ¿no? Principalmente
+14|aquí
+15|tenemos el panel de control o centro de
+17|control donde aquí podemos cliquear y
+19|ahí vemos todo lo referente a la
+20|máquina, pantalla, sonido,
+21|notificaciones. Notificaciones, por
+23|ejemplo, está buenísimo porque vos si
+25|alguna aplicación te está notificando
+28|mucho, le decís no me notifique, igual
+30|que el teléfono,
+31|y no te notifica más. Así que eso está
+34|bastante bueno
+35|para no interrumpir el trabajo, ¿verdad?
+37|Después fecha y hora, lenguaje y región,
+39|aplicaciones predeterminadas.
+42|Tenés el el menú de buteo también que le
+45|puedes decir como se crees que se vea.
+48|Después tenés opciones de
+50|desarrolladores, respaldar y restaurar.
+53|Respaldar y restaurar es impresionante.
+55|Esto es impresionante. Windows tenía que
+58|aprender de esto,
+60|pero lo voy a dejar para último porque
+61|antes tenemos que hacer algunas cositas
+62|más. Primero, la interfaz del sistema
+65|uno pincha aquí y si anda medio chicato
+67|y no quiere usar lentes, le hace así,
+69|clic acá.
+70|Y ahí automáticamente se hace despliegan
+73|todas las aplicaciones de una manera
+74|perfecta y clara. Hay muchas
+76|aplicaciones que nosotros no necesitamos
+78|y no las queremos tener.
+80|Entonces lo primero que vamos a hacer es
+81|una pequeña limpieza rápida. ¿Cómo vamos
+84|a nosotros para hacer una limpieza
+85|rápida? Muy sencillo, simplemente nos
+87|vamos aquí a la tiendita, ¿ven ahí?
+89|Tienda de aplicaciones.
+90|Aquí abajo, tienda de aplicaciones,
+92|hacemos clic aquí.
+94|Bueno, me dice que no estoy conectado a
+96|internet, así que lo que tengo que hacer
+97|es conectarme. Para conectarme tengo ahí
+99|chiquitito al lado del parlante el Wi-Fi
+101|y aquí le dices tú,
+104|le indicas tu contraseña y el sistema se
+106|conecta como si nada a
+109|a internet. Correcto. Así que vamos a
+111|poner actualizar y de esta manera ya la
+113|tienda empieza a trabajar.
+115|Abre la tienda
+117|y lo primero que nos dice que
+119|actualizaciones. Entonces, nosotros ahí
+121|nos muestra que quiere actualizarse.
+123|Esto es la IA que usa ellos. Y a
+125|nosotros no nos gusta usar esta IA.
+127|Puedes usarla si vos querés, pero a mí
+129|no me gusta.
+130|Entonces, lo que voy a hacer es limpiar
+133|primero que nada
+135|dos programas que no voy a usar, los
+137|limpio, los desaparezco.
+139|Vamos a ir aquí, aquí.
+142|Y ahí nosotros tenemos los programas que
+145|queremos o no queremos tener. Por
+146|ejemplo, bienvenida. Acá le pongo
+148|desinstalar, desaparece. Centro de
+151|comentarios, desinstalar. Vieron qué
+153|fácil.
+154|Correo, no lo uso, yo uso correo de la
+156|web.
+158|Vieron qué fácil. Acá tenemos un juego,
+159|desinstalar. Otro juego, desinstalar.
+162|Esto hasta Debian debería permitirnos
+164|tan fácil todo, porque a veces no deja.
+166|Este navegador web es de ellos. No me
+169|gusta mucho, le pongo desinstalar. Esto
+172|sí porque es para capturar la pantalla.
+173|Vídeo también, visor de imágenes
+175|también. A ver qué más tenemos por aquí.
+178|Bienvenida lo quitamos. Administrador de
+180|fuentes está bien. Descargador, hm está
+184|todo bien, está todo bien. Office lo
+185|dejamos. Notas de voz no las voy a usar.
+189|Tú si quieres la dejas. Y aquí tenemos
+191|la IA esa que la vamos a desaparecer.
+193|Esta IA no la queremos nosotros que esté
+195|vigente. ¿Ves que está aquí?
+196|En el panel de ahí abajo está. Bueno, y
+198|ahí también. Entonces, cuando yo la
+199|desaparezca de ahí desaparece todo sin
+201|problema. De esta manera
+203|hemos limpiado el sistema prácticamente.
+206|Y acá vamos a update, ¿ves? Ahí ya
+209|desapareció la la IA que teníamos ahí.
+212|Draw ese para dibujar, si quieres lo
+214|actualizas, si quieres no.
+216|Y aquí viene de cómo instalamos
+217|aplicación nosotros. Nosotros vamos ahí
+221|y aquí en aplicaciones uno puede buscar
+223|perfectamente, por ejemplo, Firefox.
+225|Colocamos Firefox y automáticamente él
+228|nos va a buscar en la tienda y va a
+230|encontrar las coincidencias con Firefox
+233|y algunos otros navegadores que él nos
+234|va a recomendar. Acá tenemos,
+236|¿ves? Firefox. Cuando yo lo puedo
+238|instalar de una,
+240|pero también puedo cliquear ahí justo en
+242|el
+243|justo en el programa, justo en el
+245|programa ahí, aquí. Porque tengo dos
+247|ratones,
+249|y [bufido] ahí me va a decir el origen
+251|de dónde se va a instalar. Fíjate acá,
+253|Lin Apps. Esto es una tienda parecida a
+257|Flatpak, donde encapsula las
+259|aplicaciones para que no tengan que ver
+261|con el sistema. Entonces no hay
+262|conflictos de librerías entre programa y
+265|cantidad de cosas un poquito complejas.
+267|Entonces nosotros podemos el deb, ahí
+269|podemos instalar el de toda la vida, el
+271|deb o de la tienda esta. No cuenta con
+275|Flatpak de una, pero nosotros sí que
+277|podemos instalar Flatpak aquí para tener
+280|otra tienda y no usar esta. Si vos no
+283|querés usar esta, usás la de Flatpak.
+285|Yo te recomendaría usar la de Flatpak
+288|porque, honestamente, no conozco esta
+290|tienda y cuando he probado instalar
+292|Firefox en esta tienda me queda más
+294|pesado el Firefox. He visto que demora
+296|más en abrir. Entonces vamos a instalar
+299|Flatpak, que es otra tienda que ya
+301|conocemos y la usamos siempre en Linux.
+303|Pero hay un problema, ya no tengo más
+305|navegador porque se lo borré, a ver.
+308|Sí, no tengo más navegador. No he
+309|actualizado la barra de tareas, pero no
+311|tengo navegador. Entonces lo que voy a
+312|hacer, vamos a la tienda
+314|y momentáneamente podemos bajar Firefox.
+318|Bueno, lo podemos bajar para que sea más
+320|rápido. Yo voy a cliquear aquí, voy a
+322|cliquear aquí y para que sea más rápido
+324|lo voy a instalar tipo deb. Entonces ahí
+326|vuela. Funciona mucho más rápido las
+328|aplicaciones deb que las aplicaciones
+330|porque tienen que cargar todas las
+331|librerías.
+333|Y bueno, entonces vamos a poner a
+334|instalar acá.
+335|Ahí vemos cómo se está instalando
+337|Firefox, nuestro Mozilla. Entonces de
+339|esta manera vamos a instalar otra tienda
+341|que personalmente confío mucho más. No
+344|es que desconfíe de esta tienda ni nada,
+345|pero simplemente la conozco y un poco
+347|más rápido este lo que viene siendo
+349|Flatpak, me parece,
+352|por lo que he visto. Bueno, una vez está
+354|instalado Firefox simplemente podemos
+356|abrirlo de acá, podemos cerrar todo o
+358|simplemente podemos abrir aquí y
+360|encontrarlo acá. Le podemos dar botón
+362|derecho y le ponemos anclar a muelle y
+364|automáticamente nos queda aquí en el
+366|dock. Si la calculadora no la suelo
+368|usar, doy botón derecho y le pongo
+370|desanclar.
+372|Editor de texto de aquí no lo no lo uso,
+374|desanclar. Música en este momento no voy
+376|a escuchar.
+378|Tampoco me gusta el calendario para
+380|tenerlo aquí y dejo solamente lo
+381|fundamental yo aquí. Esto me gusta
+384|tenerlo acá y dejar la configuración
+385|para lo último. Esta configuración que
+387|entramos acá,
+389|centro de panel de control, mucho más
+390|fácil entrar de acá. Y listo y tienes
+392|exactamente lo mismo de una manera más
+394|fácil de entrar. Correcto.
+397|Así que ya tenemos Mozilla, ahí está, se
+398|nos plantea en el escritorio, podemos
+400|dar doble clic o como quieran entrar
+402|ustedes. Y ahí abre Mozilla, va a estar
+404|muy rápido porque lo instalamos tipo
+406|deb. Pero tenemos la contra que al
+408|instalarlo tipo deb nos apareció en
+410|chino. Pero nosotros no nos va a
+413|importar demasiado, simplemente lo vamos
+414|a cerrar ahí. A entrar otra vez. Vamos a
+417|poner que tácate. Y vamos a poner aquí
+422|vamos a poner nosotros esto en el y va a
+425|estar en chino esto, ¿eh?
+428|Entramos a
+430|Vamos por una tienda normal que no esté
+431|en chino, mis amigos. Pongo
+434|aquí. Voy a poner Debian, me vengo acá,
+437|tiqui, copio el comando.
+439|Me voy a ir a la terminal, busco la
+441|terminal, a ver dónde estará la
+442|terminal, pongo buscar, pongo terminal y
+444|me aparece. Si quisiera buscar un
+446|programa, ¿verdad? O si no la tengo aquí
+448|a mano. Y vamos a dar botón derecho,
+450|pegamos aquí y ahí tenemos un apt y
+454|Tácate. 1 2 3 contraseña y tácate. Y
+457|automáticamente ahí se nos instala ni
+459|más ni menos que sudo apt
+462|ampersand sudo apt
+465|Esto es lo que nosotros tenemos que
+466|hacer para instalar la tienda, ¿eh? Ahí
+468|está el comando. Primero actualicé y
+470|después simplemente
+473|De esta manera vamos a tener una tienda
+475|maravillosa en nuestro sistema. Damos
+477|enter.
+478|Que nos pregunta algo, le das enter, que
+480|por defecto es la s de sí, de aceptar. Y
+484|ahora ya la quedaste.
+487|Bueno,
+487|lo hice perfecto, ya tenemos Flatpak,
+490|pero tenemos un problemita nosotros.
+492|Tenemos un problemita nosotros que
+495|tenemos queremos la tienda también
+496|nosotros. Entonces, venimos acá, en la
+498|parte de Debian, ¿verdad? Y aquí yo le
+500|voy a decir que instale los
+502|repositorios, pegamos en la terminal,
+505|¿verdad?
+506|Me pide contraseña y luego de los
+508|repositorios voy a instalar el bazar,
+510|que es la tienda de Flatpak,
+512|la nueva tienda maravillosa que tenemos
+514|nosotros. Pegar.
+517|Van a ver ustedes, muchachos. Doy enter,
+519|doy enter para no complicarme con la I y
+521|ya acepta todo, es lo mismo que apretar
+523|la I
+524|y mucho más rápido, mis amigos.
+526|Perfecto, ya tenemos nuestra maravillosa
+527|tienda. En la mayoría de los casos hay
+530|que reiniciar la computadora para que
+531|tome los cambios después de instalar
+533|todo esto. Así que lo vamos a tener que
+535|hacer, pero antes, ven que ahí ya me
+537|aparece señal de actualizaciones, ¿ven
+539|ahí? Yo hago clic ahí y ya veo que
+542|el sistema está comprobando las
+544|actualizaciones, así que esperamos un
+545|momentito que compruebe y ya cuando
+547|reiniciemos vamos a tener la nueva
+549|tienda que ahí sí vamos a poder instalar
+552|todo lo que queramos nosotros sin
+553|problemas.
+555|Aquí me aparece la nueva actualización,
+557|así que yo le voy a poner descargar. Él
+559|te consulta si querés hacerlo o no.
+561|Aguardamos un momentito, está
+563|descargando y ahora me dice si la quiero
+565|instalar o no. Le damos clic y la
+568|instalamos, le ponemos que sí, que
+570|apague la computadora, pero ahora sí,
+572|que la apague, que la reinicie. Ahí
+574|está. Entonces, ahí se va a reiniciar
+577|automáticamente el sistema. ¿Ven? Se
+579|está actualizando ahí como si fuera
+581|Windows prácticamente.
+583|Este proceso puede haber tardado unos
+585|cuatro, cinco minutos dependiendo de la
+587|máquina.
+588|Estoy ahora en un i3 con 4 GB de RAM
+591|de generación 6, es una máquina
+594|relativamente chica también, ¿no? Que es
+596|la que tengo justamente para probar los
+597|sistemas, para que ustedes vean si una
+599|máquina moderada, una máquina humilde,
+601|puedan ejecutar este programa sin ningún
+603|problema. No tenés por qué tener la
+605|última computadora ni 16 procesadores ni
+609|32 GB de RAM, estamos hablando de cosas
+611|que todo el mundo puede tener. Bueno,
+613|parece que sí, que ya se actualizó y
+616|automáticamente se va a resetear. Estas
+618|líneas son de la capturadora mía de
+620|vídeo que cuando pierde la señal
+622|queda con esas líneas, ¿no? No les va a
+625|aparecer a ustedes. Ahí simplemente se
+627|reinicia la máquina y no tenemos nada
+629|que hacer más que esperar.
+630|Bueno, y ahí listo, ya podemos entrar.
+633|Impecable. Aquí estamos de nuevo. ¿Ves
+635|que detecta el Bluetooth, absolutamente
+637|todo? Cero problema de driver, todo
+639|bien.
+640|Y bueno, ya tenemos básicamente
+643|pinchamos aquí el menú inicio, ya
+644|tenemos la tienda bazar, ¿ven? Ahí está
+647|bazar. Observen ustedes qué maravilla
+649|esta tienda.
+651|Repito, tengo 4 GB de RAM, un i3 de
+653|generación 6 y aquí tienes aplicaciones
+656|de la que pidas, de cualquier clase y
+658|color. Yo lo que voy a hacer es instalar
+660|Mozilla y algún navegador aquí, ¿verdad?
+663|Le puedo poner buscar
+665|y simplemente puedo poner Brave, por
+667|ejemplo, y ahí me lo muestra, ¿ve? Ahí
+668|lo tengo. Simplemente le hago clic ahí y
+671|le doy a instalar y ya tendremos Brave
+673|sin ningún problema y totalmente en
+675|español. Mientras tanto, mientras este
+677|proceso termina, yo podría ir a la otra
+680|tienda, a la normal esta aquí, la que
+681|venía con el sistema
+683|y ir aquí a manage
+686|y me encuentro con mi Mozilla que está
+688|en chino y voy a desinstalarlo. Le hago
+690|clic aquí, puedo cerrar esto que se va a
+693|desinstalar igual, incluso me va a
+695|informar ahí del cuando se desinstale y
+698|también me va a informar cuando se
+699|instale Brave. Vamos a ver. Ahí está,
+702|ahí me avisó que se había desinstalado
+703|lo otro, pero justo estoy yo ahí en la
+704|cámara. Debería poner algo que se oculte
+707|ahí. Me olvidé de eso. Bueno. Listo,
+709|Brave ya se encuentra ahí.
+712|Podemos cerrar esto si queremos y
+714|podemos venir aquí, menú inicio, y
+716|simplemente Brave, botón derecho, anclar
+718|a muelle y ya lo tenemos, ni más ni
+721|menos que lo podemos desplazar acá
+723|y lo tenemos para navegar tranquilamente
+725|aquí y ahí tenemos nuestro maravilloso
+728|Brave para navegar cuando queramos. Muy
+730|bien.
+731|¿Qué más tenemos que hacer? Por aquí yo
+733|puedo hacer aquí el engranaje,
+736|simplemente aquí, y puedo venirme a
+738|personalización y aquí ya puedo
+740|cambiarle automáticamente toda la
+743|fisonomía al sistema solamente
+745|cliqueando aquí, por ejemplo, tratar de
+747|que me quede lindo acá, más fácil de
+750|Si yo claqueo aquí, ven como cambia todo
+752|el sistema, ¿no?
+754|Cliqueo aquí y por defecto, que es el
+756|Nirvana es el por defecto, y ahí vas
+759|eligiendo el que más te guste. Yo por
+761|ahora voy a dejar Nirvana, me parece,
+763|y también puedes ponerlo de aquí mismo
+765|oscuro, ¿verdad? Entonces, de esa manera
+768|queda mejor para la vista,
+770|pero para el vídeo no queda tan bien
+772|porque no se ve no se ve tan claro, así
+774|que bueno,
+775|seguimos con eso, ¿no?
+777|Tenemos energía, ¿verdad? Igual que
+778|Windows, tú le decís ahí en general
+780|cuando quieres que se te apague, que
+782|bueno, ya sabes todo eso, ¿no? Esto aquí
+784|del PIN ID no lo tenemos que tocar
+787|porque esto son cosas de
+789|de gente asiática que tienen un número
+791|de identificación. Entonces, ellos
+794|colocan su número de identificación ahí,
+796|cada persona tiene su propio número y
+799|ellos acceden a sus nubes, a sus cosas
+802|este bueno, con esa identificación,
+804|¿verdad? Nosotros no tenemos nada de
+806|eso, así que no necesitamos usarlo. Las
+808|ventajas que tiene, por ejemplo, con
+810|respecto a Windows y a otros sistemas
+812|Linux, más que nada a otros sistemas
+814|Linux, la practicidad de uso que tiene.
+816|Yo voy derecho aquí nomás y pongo nueva
+818|carpeta, nuevo documento sin conflicto
+820|de Office, hoja de cálculo,
+822|presentación, documento plano. Vean
+825|ustedes como inmediatamente creas un
+827|documento. Es super práctico de usar.
+830|Ahí ya tienes el documento. Podés
+832|también botón derecho y documento de
+836|Office. En cualquier lugar donde te
+837|encuentres puedes hacer lo mismo y ahí
+840|ya tendrías para comenzar a escribir tu
+842|documento. Fíjate la extensión que
+844|tiene.
+846|Documento de hoja de cálculo
+848|y ahí se nos abre automáticamente para
+849|hacer documentos de hoja de cálculo y de
+852|esa manera tan fácil ya lo tenemos.
+854|Presentación.
+856|Ahí tenemos para crear presentaciones
+858|sin problema.
+859|Solo desde el escritorio, sin más. O sea
+861|que para la oficina esto está brutal.
+864|Si querés ver más en grande esto, ahora
+866|justo estoy yo ahí tic tic tic. Ahí
+870|está, ahí lo vemos en grande, ¿no?
+872|Cualquier aplicación que no te guste,
+874|supongamos que yo tengo una aplicación
+875|cualquiera que no quiero usar, ¿no? Por
+877|ejemplo, a ver qué podía ser. Este
+881|manual, ¿no? Acá tenés el manual. Yo le
+883|doy botón derecho y puedo desinstalarlo.
+885|En este caso no porque no te lo permite
+886|porque es el manual del sistema.
+888|Pero con botón derecho puedes instalar
+890|cualquier aplicación. Mira Brave, yo
+891|hago botón derecho y le pongo
+892|desinstalar.
+894|De esta manera ya puedo desinstalar
+896|cualquier aplicación solo con botón
+898|derecho.
+899|Monitor del sistema, por ejemplo,
+901|podemos ver también cómo se muestra.
+904|Está usando 1.7 GB de cuatro. Servicios,
+908|usuario, proceso.
+911|Ahí tienes la CPU. Y bueno, ahí
+913|diseminas todo, ¿no? Lo que no tiene es
+915|la CPU no tiene temperatura, ¿eh?
+918|Si no pusieron temperatura, ¿eh?
+920|Sí, temperatura no tiene. Yo quería que
+922|tuviera temperatura como lo tenía Big
+925|Linux, que está apareciendo ahora.
+928|Big Linux tenía en la CPU medidor de
+931|temperatura.
+932|Eso está buenísimo porque bueno, cuidas
+935|tu PC, ¿verdad? Si tienes que poner
+937|pasta térmica o algo. Bueno, y después
+939|tienes algo lo más importante que tiene
+941|este sistema es la posibilidad de los
+942|respaldos del sistema que tiene. Observa
+945|esto, cuando yo vengo aquí, al final de
+947|todo me encuentro con backup and
+948|restore.
+950|Backup and restore aquí. Hago clic aquí
+953|y de esta manera yo puedo hacer mis
+954|copias de seguridad y puedo restaurar
+955|las copias de seguridad, como lo dice el
+957|nombre, ¿no?
+958|Aquí en respaldar yo puedo respaldar el
+960|sistema,
+961|respalda particiones y carpetas de
+963|almacenamiento. Hago aquí y le pongo
+964|siguiente.
+966|Me me pide la contraseña de
+968|administrador, ¿verdad?
+970|Y aquí me pregunta dónde quiero yo la
+972|ubicación del archivo respaldo.
+975|Si vos estás en mi canal y ya creaste tu
+977|propio NAS y lo tienes conectado a la
+979|red, cuando hagas así, vas a ir a red y
+981|vas a ver dónde queréis guardar las
+983|cosas. Por ejemplo, aquí, equipos LAN. Y
+987|te va a aparecer tu NAS donde puedes
+989|guardar las cosas. En este caso, como no
+991|tenemos ahora conectado eso, simplemente
+993|en documentos puedo guardarlo ahí. Le
+996|pongo así
+997|y simplemente en documentos puedo hacer
+998|mi copia y después la puedo sacar a un
+1001|disco externo. Puedes ponerle iniciar
+1004|y esto me está iniciando automáticamente
+1006|el respaldo de todas mis cosas. Bastante
+1009|interesante. Bueno, la copia de
+1011|seguridad fue exitosa.
+1013|Le ponemos aceptar y simplemente con
+1015|esto nosotros
+1017|ya tenemos nuestra copia. Si nosotros
+1019|quisiéramos restaurar, ya tendríamos acá
+1021|una copia. Una hice yo y la otra la hizo
+1024|el sistema automáticamente. Ante una
+1026|actualización grande, el sistema crea
+1028|una copia de seguridad automáticamente
+1030|para estar protegido siempre por si algo
+1033|sale mal. En respaldar también tenemos
+1035|otra opción de respaldo
+1037|que te dice que especifique los archivos
+1039|y las carpetas que desea respaldar. Tú
+1040|le dices, respaldame documentos, todo, y
+1043|ahí lo guardas también, ¿no? Esto fue un
+1045|respaldo total, ¿verdad? Un respaldo
+1048|total que hicimos.
+1049|Esto es un respaldo solo de mis cosas y
+1052|esto es un clon. Acá podemos clonar el
+1054|sistema totalmente. Cuando hacemos así y
+1057|clonamos el sistema, van a ver ustedes.
+1061|Me pregunta también dónde quiero
+1063|colocarlo. Lo voy a poner también en
+1065|documentos por ahora. Ahí tengo el
+1067|backup y ahora voy a poner siguiente y
+1069|simplemente estoy clonando todo el
+1072|sistema. Esto Windows debería aprender
+1075|mucho de este sistema operativo,
+1077|ya que me permite todos estos respaldos
+1079|de una manera tan simple, que es lo que
+1081|complica a la gente, principalmente.
+1084|¿Qué hago con mis cosas cuando tenga que
+1085|cambiar de computadora? Se me rompió la
+1088|computadora, no tengo un respaldo, cómo
+1090|respaldo las cosas. Es un poquito más
+1092|embarazoso en Windows hacer respaldos.
+1095|Y, sin embargo, de esta manera es más
+1097|fácil que la tablet el uno.
+1098|Impresionante. ¿Vieron? Ya hizo el
+1100|respaldo automáticamente. Vamos a poner
+1103|iniciar respaldo aquí, tic. Me pide la
+1106|contraseña, 1 2 y 3, y de esta manera
+1109|arranca automáticamente a hacer el
+1111|respaldo, a hacer el clonado.
+1114|Ahí arrancó a hacer el clonado.
+1116|Esto puede demorar un poquito y observen
+1117|esto, te está haciendo una imagen, pero
+1119|en vez de ser IMG es UIMG, usuario IMG,
+1124|imagen del usuario. Entonces esto no
+1126|significa que yo pueda guardar esta
+1128|imagen en un pendrive para arrancar
+1130|desde cero y tener todo como estaba.
+1132|Lamentablemente no significa eso, pero
+1134|anda muy parecido a eso porque necesitas
+1136|tener
+1137|[bufido] en un en un pendrive como este
+1140|podés tener el sistema live, el sistema
+1143|operativo
+1144|de Deeping. En otro pendrive o en un
+1147|disco externo podés tener este clonado
+1149|que estamos haciendo ahora. Entonces vas
+1152|a arrancar con este live
+1154|y eh y llega un momento cuando empieza
+1156|la instalación que te pregunta si querés
+1157|hacerlo desde la ISO o querés hacerlo de
+1160|la imagen
+1161|UIMG, que la tenés acá.
+1164|Entonces le decís de la UIMG
+1166|y levanta los archivos de acá y se te
+1168|instala todo tal cual tenías tu sistema
+1171|cuando hiciste el clonado. En vez de
+1174|instalar todo el sistema
+1176|desde cero para que tengas que
+1177|configurar todo vos, ya instala
+1180|absolutamente todo el sistema tal cual
+1183|lo tenías antes, por eso lo clona,
+1184|¿verdad? Impresionante eh el trabajo que
+1187|hacen con eso y lo que te puede llegar a
+1189|ahorrar en tiempo es maravilloso. Ya
+1192|tenés tu sistema clonado como a vos te
+1194|gusta con todos los programas que usás.
+1196|Impresionante, ¿no?
+1198|Está demás decirte que todos los
+1199|programas normales están todos en
+1201|nuestra tienda Bazaar y también está en
+1203|la tienda de ellos. Simplemente que yo
+1206|decido
+1207|la tienda Bazaar porque ya la conozco,
+1209|pero tú puedes instalar donde vos
+1211|quieras las cosas. No hay nada que no
+1214|hay pruebas de que diga que este sistema
+1216|sea inseguro por algo, no hay pruebas.
+1218|Es sistema immutable, en teoría
+1221|indestructible en teoría,
+1223|ya que permite que ni ni nosotros
+1226|podamos acceder al sistema. Mira lo que
+1228|te voy a mostrar. Si yo vengo aquí al
+1230|navegador de archivos
+1232|y estoy en equipo, me doy cuenta lo que
+1234|hizo, instaló el sistema en un disco
+1236|duro y guardó un disco de datos. Creó
+1239|una partición para mí que que yo guarde
+1242|los datos. Entonces, en este disco de
+1244|sistema, que es donde se encuentra
+1246|realmente el Linux, es intocable. Si yo
+1249|entro aquí, por ejemplo, veo que todo
+1251|está con candado acá. Por más que entre
+1254|como root, yo no podría borrar una
+1257|carpeta de estas. No tengo permiso para
+1259|hacerlo.
+1261|Es un sistema inmutable.
+1263|Por lo tanto, si nosotros no podemos
+1265|romperlo, tampoco lo hará un virus.
+1268|Ya sé que alguien me va a decir, bueno,
+1269|que existe una manera de romperlo igual.
+1270|Quizás ya sí, no te digo que no. Pero
+1273|por lo menos es mucho más difícil que un
+1275|sistema normal. Los sistemas inmutables
+1278|son mucho más difíciles de romper que
+1280|los otros. Y además tiene con eso que te
+1282|digo el sistema de restauración.
+1285|Cualquier cosa que hagas en la máquina
+1287|una vez arrancado el sistema puedes
+1289|restaurarlo. Casi cualquier cosa.
+1295|[música]

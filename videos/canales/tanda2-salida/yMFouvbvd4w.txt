@@ -1,0 +1,242 @@
+0|Bueno, muchachos, entonces, vamos a ver
+2|esta famosa nube de qué se trata, si
+5|vale la pena o no. Es una nube
+6|totalmente gratis, totalmente ilimitada
+10|y usa como base lo que es Telegram.
+13|Significa esto que nuestro storage o
+16|nuestra capacidad de almacenamiento la
+17|va a usar de Telegram
+20|y nosotros vamos a tener un software
+22|que, bueno, se va a encargar de guardar
+23|ahí. Así que vamos a ver cómo le
+25|hacemos. Es un proyecto totalmente
+28|gratis, totalmente open source, es
+31|decir, un proyecto libre, esto no es
+32|piratería, es hecho por la comunidad
+35|para la comunidad. Así que nosotros
+37|vamos a tener este una dirección que yo
+39|se las puedo dejar. Ustedes también
+40|podrían poner en el buscador este
+43|nombre, se llama TeleDrive.
+48|Por ejemplo, si ustedes van al buscador,
+49|¿verdad?, y colocan TeleDrive,
+53|Tele de Telegram, Drive, ni más ni menos
+55|que de Google Drive. Bueno, entonces,
+58|nosotros escribimos eso, por ejemplo, y
+61|les va a aparecer algunas, pero el tema
+63|es que aquí puede que no esté
+64|actualizado o algo por el estilo,
+66|¿verdad? Entonces, nosotros
+69|también podíamos buscar en GitHub, que
+71|es la fuente donde los programadores
+73|dejan sus cosas ahí. Por lo tanto, es la
+76|mejor. Entonces, nosotros
+78|podríamos pinchar algunas de ellas. La
+81|sorpresa mía fue que pinché algunas de
+83|ellas y no me funcionaban.
+85|Entonces, hay una que te funciona y hay
+87|otra que no.
+88|Es decir, funciona de una manera muy
+89|mediocre. ¿Ves el icono de esta? Esta
+92|funciona re mediocre,
+94|funciona, pero re mal, para arrastrar
+96|las cosas y todo, no me gustó
+98|absolutamente nada, que es la que te
+100|aparece por defecto cuando estás
+102|buscando en Google, básicamente.
+105|Entonces, hay otra más que también está
+108|en GitHub, pero no es esa. La tengo
+111|apuntada por aquí. Para no perdernos, yo
+114|te puedo dejar esta también en la en el
+116|primer comentario fijado.
+123|Entonces, yo la apunté ahí para no
+126|perder la dirección y la voy a a colocar
+128|aquí, ¿verdad?
+132|De esta manera sí entramos a GitHub de
+135|nuevo, un proyecto totalmente libre,
+137|esto no es piratería, es un proyecto
+138|open source para la comunidad, dispuesto
+142|en 11 idiomas diferentes. La nube no va
+145|a estar en tu computadora.
+147|La nube va a estar en Telegram.
+150|Vos simplemente vas a tener un acceso a
+153|tu computadora, a tu propia nube. Vos
+155|podés instalar este software en Linux,
+158|en Windows, en Mac,
+160|en tu teléfono.
+162|Tenés todas las descargas posibles para
+164|tener tu nube en cualquier parte, pero
+166|esto, repito,
+167|no convierte una computadora en una
+169|nube, esto usa la nube de Telegram para
+172|poder almacenar tus cosas. Bueno, aquí
+174|tenemos entonces
+176|lo que vendría siendo las descargas.
+178|Tenés el APK, si lo querés instalar en
+181|Android, tenés el AppImage, si lo querés
+183|ejecutar sin instalarlo,
+186|en Linux,
+187|tenés los punto deb para todas aquellas
+189|distribuciones de Linux que tienen que
+191|ver con vienen de Debian, digamos,
+194|por eso deb de Debian, todo lo Ubuntu,
+196|Linux Mint, muchos otros,
+199|usás este y lo instalás automáticamente.
+202|Tenés el DMG, que es para Mac,
+205|y tenemos algunos otros que no tenemos
+206|ni idea y pa, no sé para qué es. Acá
+208|tenés el MSI, que es el instalador de
+210|Windows,
+211|como yo estoy en Windows, voy a clicar
+212|aquí
+214|y me voy a descargar el programita.
+216|Podés descargarte este, que es para 64
+218|bits, setup exe también.
+221|Lo descargás y, bueno, le das clic para
+223|instalarlo, simplemente. Windows ya
+225|automáticamente te está diciendo que
+227|este software podría ser malicioso.
+231|Personalmente pienso que el Windows sabe
+233|mucho más que nosotros cuando un
+235|software puede ser malicioso.
+237|Pero bueno, de todas maneras yo estoy
+238|usando una máquina ahora de pruebas,
+241|no estoy arriesgando mi máquina de
+242|trabajo, ¿verdad? Por las dudas, estamos
+243|probando a ver si esta nube realmente
+245|funciona o es puro humo.
+247|Vamos a clicar aquí y ahí nos dice
+251|que es un editor desconocido.
+253|Básicamente, no sabe quién creó este
+257|software. Bueno, vamos a darle a
+258|ejecutar de todas formas.
+260|Vamos a darle a next, next, next, next.
+264|Y llega un momento que, bueno, se te
+265|crea la aplicación en el escritorio. Acá
+267|te dice, vos dejás quieto todo que cree
+270|su directo en el escritorio. Aquí en el
+271|escritorio ya tenemos TeleDrive.
+274|Vamos a doble clic, clic y te aparece ni
+276|más ni menos que el login para entrar,
+277|¿verdad? Tenés que usar la
+279|característica de tu país, no te me
+280|olvides de eso, tenés que usar el signo
+282|de más. Le vas a poner 598
+285|si estás en Uruguay.
+288|Y bueno, tú le pones la característica
+289|de tu país a con y su número de
+290|teléfono, ¿no? Y le pones siguiente.
+293|En ese momentito,
+295|vas a ver que te van a enviar un código
+298|a tu Telegram de tu
+300|teléfono.
+301|76.
+304|Tú ingresas el código que te llega a tu
+308|Telegram y le pones verificar.
+312|De esta manera ya estás dentro de tu
+313|propia nube. Y bueno, y aquí yo tengo un
+316|archivito que subí, pero puedes subir
+317|cualquier cosa hasta 2 GB, hasta 2 GB de
+321|tamaño.
+323|Es decir, vos podés subir archivos hasta
+325|el siglo que viene, pero cada uno de
+327|esos archivos no puede pasar el tamaño
+330|de 2 GB.
+331|Si tiene 4, ya tenés que usar la versión
+333|paga de
+336|de Telegram.
+337|Bueno, entonces, ¿cómo sabemos esto?
+339|Bueno, nos vamos a formar ni más ni
+340|menos de lo que yo te estoy hablando. Te
+341|está diciendo siempre que la nube es
+344|totalmente ilimitada en en espacio,
+348|pero cada archivo debe tener 2 GB
+351|de tamaño como máximo.
+354|Y bueno, y si [resoplido] no, 4 si usás
+355|el Telegram Premium. Correcto.
+357|De esta manera, tenés una nube
+359|parecidísima a la que de Google Drive,
+362|salvando sus fuertes diferencias,
+364|¿verdad? Esto no le llega ni al talón de
+366|lo que es en realidad Google Drive,
+368|porque no puedes compartir archivos ni
+370|nada, pero bueno.
+371|Lo importante es que acá tienes lo
+372|mismo, puedes subir carpetas, subir
+374|archivos,
+376|crear carpetas, hacer lo que vos quieras
+379|acá, ¿no? Le pones subir acá
+380|simplemente, subir archivo, marcas lo
+383|que quieras subir y listo, lo subiste,
+385|pumba. Y ya tienes todo ahí. Eh yo subí
+388|muchos videos y no hay problema ninguno,
+390|lo puedes subir, después los borré como
+392|prueba, ¿no? Pero muchos videos que
+394|siempre y cuando sean más chicos que 2
+396|GB, ya sube todo, puedes respaldar tus
+398|videos, tus cosas, todo lo que te guste
+401|y tan fácil como esto.
+404|Igual que Google Drive.
+405|Bueno, esto fue la instalación en en
+408|Windows. Tenés la instalación también el
+410|APK, lo tenés que copiar en tu teléfono
+412|y darle doble clic, instalar, darle los
+413|permisos para que instale y tal. ¿Y en
+415|Linux cómo se instala en Linux esto? Muy
+418|fácil.
+419|Lo único que tenés que hacer aquí es ir
+421|a la página, ¿verdad? Eh lo descargas el
+423|archivo {punto} deb,
+425|que lo tengo aquí y simplemente le das
+427|doble clic. De esta manera se te abre el
+430|instalador y le pones install. En el
+431|caso mío yo le pongo reinstall porque ya
+433|lo tengo instalado.
+437|Tú le pones solamente install y ahí
+439|esperas un momentito que se va a
+441|instalar el programa. Tan fácil como
+442|esto y tienes tu nube en cualquier
+444|parte. Recuerda que yo puse unos
+445|archivos de prueba en mi nube, vamos a
+448|ver si realmente están aquí o es puro
+450|humo.
+451|Bueno, parece que la instalación ya se
+453|dio con éxito, así que puedo buscarlo
+455|tranquilo aquí, a ver si tengo mi famoso
+458|programa.
+460|Tele Drive, ahí está.
+463|Bueno, vamos a ver qué pasa. Bueno, ya
+465|entré obviamente para no demorar mucho.
+469|Bueno, y ahí se encuentra, ¿ve? Mi
+471|unidad con el archivito que yo tenía
+473|dentro.
+475|Por lo tanto, siempre voy a tener mis
+477|cosas en cualquier sistema operativo,
+479|porque te repito, usa la nube, usa el
+482|servidor de Telegram para guardar tus
+484|cosas, tu propia cuenta de Telegram para
+487|guardar tus cosas.
+489|Lo único que no me gustó, por ejemplo,
+491|es que cuando tengo videos
+493|queda un poco lento el tema de la
+495|reproducción. Pongamos que aquí yo voy a
+498|ejecutar un video, normal, un video
+500|liviano,
+501|y veo que demora cargando un poquito.
+504|Demora cargando. En la en las nubes que
+506|hacemos nosotros es instantáneo la
+508|ejecución.
+509|Es mucho más lento, sí, pero bueno,
+511|tenés las cosas, las podés bajar.
+514|Ese terabyte,
+516|bueno, funciona, está todo bien. Ahora,
+518|si es segura, si te va a durar mucho
+520|tiempo o después te van a querer cobrar
+523|o todas esas cosas, lamentablemente no
+525|tengo ninguna bola de cristal a mano en
+527|ese momento, no puedo contestarte
+529|ninguna de esas preguntas. Yo soy un
+532|usuario igual que tú, simplemente que me
+534|peché con esta nube y quise compartirla
+536|con ustedes. Así que nos vemos en el
+539|siguiente video.

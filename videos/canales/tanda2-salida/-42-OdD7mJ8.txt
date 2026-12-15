@@ -1,0 +1,1009 @@
+0|Bueno, muchachos, ¿cómo están? Sean
+1|ustedes bienvenidos. Para hoy tenemos
+4|algo bastante maravilloso, como siempre.
+6|Se trata de una versión para recuperar
+8|máquinas antiguas. ¿Cómo podés traer a
+11|la vida a una máquina de hace 20 años
+14|atrás? ¿Existe un sistema operativo hoy,
+17|actual, que pueda hacerlo? Pues sí,
+19|señores.
+20|Se llama ni más ni menos que Lord
+24|OS.
+26|Lord significa señor o amo, entre otras
+30|cosas.
+31|Este es el amo y el señor de los
+34|sistemas operativos.
+36|Lo más impresionante de este sistema
+38|operativo es que es creado en Argentina,
+42|mis amigos.
+43|Entonces, estos tipos crearon un
+45|escritorio para Linux
+48|basado en el lenguaje C, que tiene una
+50|velocidad impresionante y no consume
+52|recursos de la máquina.
+54|No sé si ustedes saben, queridos amigos,
+56|que casi todos los Linux son iguales
+58|porque tienen el mismo kernel.
+60|El kernel es el motor, lo que maneja los
+62|fierros. Esos todos son iguales en eso.
+64|El que detecta tu tarjeta de video, tu
+66|tarjeta de audio, son todos iguales.
+69|Después el tema es la interfaz,
+71|que es lo que interactúa con nosotros,
+74|lo que es pesado, como puede ser GNOME,
+76|KDE Plasma.
+78|Son interfaces que llevan muchos
+81|recursos, que comen mucha RAM.
+84|Estos tipos, estos genios de Argentina
+87|ya
+89|pensaron en esto y digo, vamos a hacer
+90|un escritorio desde cero
+92|programado en C
+94|y vamos a terminar con estas lentitudes
+97|y estos usos de RAM desmedidos que
+99|tienen los otros escritorios, algunos de
+101|los escritorios de Linux.
+105|Bueno, entonces se dedicaron a trabajar.
+107|Aún está en beta, pero ya está reusable.
+109|Yo lo voy a probar en todo hoy para que
+111|tú lo veas.
+113|Hay que darle para adelante a un
+114|proyecto de este tipo porque son
+116|proyectos innovadores de gente
+118|con un talento impresionante, que están
+121|dispuestos a cambiar las cosas. Y eso es
+123|lo que más me maravilla de todo este
+126|sistema. Entonces, bueno, nosotros para
+129|instalar este sistema y probarlo ya
+131|mismo en una máquina antigua, lo único
+133|que tenemos que hacer es entrar a la
+134|página lordos.org
+137|y te encuentras aquí en esta página como
+139|yo y le vamos a dar descargar lord.
+142|PC y ARM tenemos acá. Simplemente
+146|voy a descargar la ISO aquí. Tenemos
+148|para Raspberry Pi también. Raspberry Pi
+150|5 va a volar con esto, eh.
+152|Tiene hasta un control de temperatura
+153|para los procesadores. Esto es groso,
+155|brutal.
+157|Entonces, eh vamos a descargar la ISO.
+161|Vamos a ver qué tan desierto hay en todo
+163|esto. Yo estoy seguro que sí,
+165|porque ya tiene un nivel esta página
+167|web, ya tiene un nivel bastante
+169|impresionante. Me gusta muchísimo
+172|eh la apariencia que tiene esta página
+174|web y estoy seguro que el sistema
+175|operativo se las trae. Está brutal.
+178|Aparentemente vi que parece Mac
+181|este y bueno, tiene la fineza la de Mac.
+185|Vamos a verlo. Vamos a descargarlo y
+187|está descargando. Yo voy a ir
+188|introduciendo un pendrive de aquí
+191|para ir ganando tiempo. La La imagen
+194|pesa 1 GB con uno. Fíjate, es ínfima.
+198|Reducida esta imagen. 1 GB con uno,
+202|¿no? Esto está basado en Debian 13.
+206|Así que tiene la fortaleza de Debian por
+209|detrás y una apariencia maravillosa
+212|sin comer recursos de tu máquina. Bueno,
+215|vamos entonces a abrir esta
+218|esta lord y lo que vamos a hacer
+219|nosotros es usar Rufus. Si tú no sabes
+222|lo que es Rufus,
+224|bienvenido a al conocimiento. Y aquí vas
+227|a poner Rufus.
+229|Tú pones Rufus rapidito. Para los que no
+231|lo saben, entras a la página de Rufus y
+233|aquí te vas a bajar la versión que tiene
+234|la P,
+236|que es la versión portable. Haces clic y
+237|te la descarga. Una vez que te la
+239|descargó,
+240|simplemente la ejecutas, vas ahí, pasas
+242|a navegador, vas a descargas y ahí
+245|tienes la Rufus.
+246|Doble clic, ahí se ejecuta Rufus, le
+249|contestamos que sí y ahora simplemente
+251|vamos a seleccionar eh la ISO, pues ya
+253|te detecta el pendrive automáticamente.
+255|Yo estoy usando uno de 8 GB, le pongo
+257|seleccionar y pongo Lord o es Esto se
+261|las trae, mis amigos. Para mí este
+263|proyecto es impresionante. Vamos a poner
+265|empezar y no tienes okay y nada más
+268|tienes que hacer. Contestamos que sí
+270|y listo, déjalo que trabaje, okay, todo
+272|que sí, todo okay
+275|y él empieza a trabajar automáticamente.
+277|Bueno, esto es maravilloso por muchas
+279|causas.
+281|Eh ya había un escritorio llamado Cosmic
+284|que no usaba los escritorios
+285|tradicionales de Linux porque los
+287|escritorios tradicionales de Linux nos
+289|comen muchísima memoria, muchísimo
+291|procesador,
+293|entonces ya dejaron de ser livianos, ya
+295|a no ser que uses un escritorio antiguo,
+297|¿verdad? Un escritorio más antiguo, ¿no?
+299|Pero lo que es KDE Plasma y GNOME están
+303|siendo pesaditos, la verdad que están
+304|siendo pesaditos. Hoy en día tenemos
+306|máquinas buenas, todo muy lindo, pero si
+308|vos querés recuperar una máquina
+309|antigua, fuiste por Shilda.
+312|Y sin embargo, esta esto viene a cubrir
+315|todo ese aspecto de máquinas antiguas,
+317|justamente cuando vio que
+319|Windows 11 se iba a poner muy estricto
+321|con requisitos y si vamos a sacar un
+323|escritorio liviano que pueda moverlo en
+325|cualquier computadora existente. Ya
+327|habíamos eh visto en en algunos otros
+329|por ahí en internet que habían creado un
+332|escritorio llamado Cosmic usando un
+334|lenguaje de programación
+336|diferente a lo normal, usando lenguaje
+339|de programación Rush o Rash, como
+340|quieras pronunciarlo. El Ya era brutal
+342|Cosmic.
+344|Ah hay unas cositas que no me gustaban
+345|de Cosmic, que es la el navegador de
+347|archivos y eso no me gustó mucho, pero
+349|de más eh vuela, está buenísimo, ¿no?
+351|Entonces hoy es la oportunidad para
+353|probar este sistema, este gran sistema
+356|operativo
+358|que apunta a hacer lo máximo, ¿no?
+360|porque en C, para todos aquellos que
+362|fuimos programadores,
+364|programar en C es brutal, porque tiene
+367|una velocidad brutal, una velocidad
+368|tremenda. Estás muy cerca de los
+371|fierros, como le llaman. Es un lenguaje
+373|de bajo nivel que está más cerca de los
+375|fierros. Más bajo bajo nivel quiere
+377|decir más cerca del fierro, sin tanta
+380|librería, sin tanta cosa que enlentece y
+382|ocupa muchísima memoria y procesador de
+385|tu máquina. Entonces esto es poco menos
+387|que en assembler, le faltó poquito para
+389|hacerlo en assembler al sistema.
+391|Lo hicieron en C. Entonces vamos ni más
+394|ni menos a ver qué pasa,
+396|qué tan interesante pueda llegar a ser
+399|este sistema operativo. Yo creo que es
+400|brutal y lo voy a empezar a usar todos
+402|los días.
+403|Vamos a ver entonces, espera un
+404|momentito que termine Rufus.
+407|Este y se habla muy bien el tamaño de la
+409|imagen. Imagínate, Bloodware no va a
+411|tener nada, eh
+413|Telemetría cero, me imagino, porque
+416|con 1 GB
+417|uno no hay mucho espacio para poner
+420|mucha cosa sacando lo mínimo.
+423|Y ni que hablar que está basado en
+424|Debian 13, así que bueno. Con esto ya
+426|tenés todas las actualizaciones y tenés
+428|la robustez de Debian, así que vamos a
+431|esperar que termine esto y ya
+432|continuamos con más. Bueno, parece ser
+434|que nuestro pendrive ya ha sido grabado
+436|con éxito, así que vamos a poner cuando
+437|dice preparado le pones cerrar.
+439|Ya tenemos nuestro pendrive pronto, así
+442|que ahora lo que voy a hacer yo
+443|es pre quitar el pendrive de la PC que
+446|estoy trabajando ahora y me lo voy a
+447|llevar a otra PC, a una PC que quiero
+450|recuperar. Se me trancó el pendrive.
+452|Ahora sí.
+454|Entonces voy a poner la PC que quiero
+455|recuperar en enchufar la en esa PC el
+458|pendrive.
+460|Y ahora lo que voy a hacer es tratar de
+461|prender esta PC y tratar de que ustedes
+463|la vean. Entonces cuando yo le dé al
+465|power va a encenderse en ese momento.
+468|Vos no te preocupes, esas líneas que ves
+470|ahí es la capturadora
+471|de de video que que me muestra eso. Voy
+474|a prenderla
+477|y voy a estar presionando F12. Si vos no
+479|sabes con qué tecla butea tu máquina, te
+482|dejo un cartel para que te informe en
+484|este momento. Yo estoy dando F12 como
+486|picoteando una gallina, taca taca.
+488|Bueno, y ahora simplemente me muevo
+490|hasta UEFI. Ustedes pueden botear en en
+493|UEFI o en Legacy, según tu computadora.
+495|Yo le voy a dar UEFI, le voy a dar enter
+498|y de esta manera nos presenta Lords. Ahí
+500|está. Vamos a usar
+502|para ver la de primera. Entra
+504|automáticamente.
+505|Mirá qué hermosura la que tenemos aquí.
+508|Mirá lo que es esto. Ya entró de una con
+510|una velocidad impresionante.
+513|Fíjate qué diseño, cómo se mueve todo
+515|acá. Es igual a Mac.
+517|Usá la plata que te ahorraste en vez de
+519|comprarte una Mac, presumís con esto.
+523|Y tiene un monitor de recursos acá.
+525|Fíjate, hago clic y mira lo que te dice.
+528|376
+530|MB de de tu memoria RAM te está comiendo
+532|esto. Nada. El CPU, fíjate.
+536|5% máximo, 6% máximo.
+541|Fíjate.
+542|Impresionante cómo no consume nada.
+544|Fíjate el CPU.
+546|1%, 0 ahí está.
+549|Es de no creer. Después instalado vamos
+550|a ver qué pasa, pero es de no creer
+552|esto. Es un sistema operativo brutal. Si
+554|vos vieras cómo se siente ahora que yo
+556|lo estuve operando, te querés morir
+557|porque tiene una velocidad
+561|Así como viene ya lo puedo usar yo,
+563|¿no?
+565|Aquí tengo las apps, pincho aquí y me
+568|aparecen todas las apps.
+569|Lo vamos a instalar, lo vamos a instalar
+571|que está buenísimo. Acá tenés instalar
+572|Lords, instalar Lords. Hacemos clic
+576|o podíamos hacer next acá, es lo mismo.
+579|Y aquí ya nos pide lo de siempre,
+581|¿verdad?
+582|El lenguaje.
+583|Pongo SP y ya me aparece Spanish,
+585|Español España.
+587|SP, por favor.
+589|SP.
+590|Ya marco Español España y le puedo dar y
+593|acá me dice dónde estoy.
+597|Uruguay, ahí está.
+601|Zona horaria.
+603|Le puedo decir también Montevideo.
+605|Venga. ¿Dónde está? Ustedes le ponen ahí
+607|la zona horaria de ustedes.
+609|Argentina, Buenos Aires le voy a poner
+611|porque es la misma hora que tenemos
+612|nosotros. Vamos a poner siguiente.
+613|Pumba.
+615|Acá el teclado me pregunta. Mi teclado
+617|está en español, mis amigos. Vamos a
+619|buscar acá a ver, sp
+623|sp y me aparece ni más ni menos que
+625|Spanish. Aquí está, lo tenemos, clic.
+628|Dejamos marcadito el Spanish y le
+629|ponemos siguiente. Pumba.
+633|Acá me encontró el disco duro
+634|automáticamente.
+637|Lo cliqueo y le pongo borrar el disco
+639|porque yo quiero hacerlo desde cero.
+641|Borrar disco.
+643|Desde cero.
+644|Entiendo que se borrará todo el disco.
+646|Hago clic aquí.
+648|Me dice si quiero tener eh memoria de
+651|intercambio, que es el swap.
+653|Saben que la memoria intercambio es
+654|cuando la memoria tuya, la RAM, se
+657|satura, es decir, ya se llenó de tanto
+659|trabajo, te crea un archivo de texto
+663|donde va guardando las cosas ahí para
+665|que no saturen y se te congele la
+666|máquina. Por lo tanto, tener swap cuando
+669|tenés poca memoria RAM
+671|es imprescindible. Así que voy a dejarlo
+673|así como está por defecto con 2 GB.
+676|Acá me dice para confirmar. ¿Viste que
+679|¿Viste que no me deja poner siguiente?
+680|Porque tengo que poner SDA acá para
+682|confirmar
+683|que sí quiero destruir el disco porque
+685|si no él te dice, no, vaya que esto lo
+687|hagan por error. Entonces ponemos
+689|SDA. ¿Ven? Escribo la S, la D y la A y
+694|de esta manera él me autoriza a que yo
+696|destruya mi disco duro, es decir, lo
+698|formateé
+699|para que no me equivoque, ¿no? Ponemos
+702|siguiente.
+705|Nombre completo. Nunca le voy a poner el
+707|nombre completo, mis amigos, ni me lo
+709|pregunten, ¿eh? Bueno, entonces ahora eh
+711|contraseña. Vamos a ponerle una
+713|contraseña simple a ver si nos deja. 1 2
+715|y 3, simplemente para prueba, ¿verdad?
+717|1 2 y 3. Listo, me dejó.
+720|Ya me asignó el nombre del equipo.
+722|Perfecto, me encantó.
+724|Ponemos siguiente.
+726|Ponemos instalar. De esta manera tan
+728|simple Lord OES se está instalando en
+732|nuestra máquina. Y lo más impresionante
+736|es que lo está haciendo de una manera
+738|muy rápida. Me me sorprende mucho la
+740|velocidad este sistema.
+742|Impresionante.
+745|Fíjate cómo está lo formateó el disco
+747|que ni se vio y ahora ya está copiando
+750|los archivos y lleva el 10%
+752|O sea, nunca había visto algo tan rápido
+754|hasta el día de hoy yo.
+756|Y vengo de Arch Linux. Vengo de un mi PC
+758|con Arch Linux con escritorio GNOME
+761|que en estado de reposo me come 2.8 de
+763|RAM. 2 GB con 8 de RAM me come sin hacer
+766|nada. Arch Linux con escritorio GNOME.
+771|Y ahora me encuentro con Lord. Mira la
+773|velocidad en en Nunca he visto un Linux
+776|tan rápido hasta el momento de
+778|instalarse. Vamos a ver si esto se
+780|conserva porque
+781|te digo la verdad, este sistema es
+783|maravilloso, impresionante. Hace pocos
+785|minutos que estoy con él y me sorprende
+788|la velocidad que tiene fuera de serie.
+790|Nunca lo había visto. Te digo la verdad,
+792|nunca había visto algo tan rápido como
+794|esto. Lo puedes probar en tu máquina, en
+797|una máquina virtual, lo que vos quieras
+798|para ver lo que es antes de instalar lo
+800|definitivo porque Manjaro viene es un
+802|beta.
+803|Pero ustedes saben que yo me suelo
+805|arriesgar. Como tengo una nube propia,
+807|privada que hicimos en el canal,
+809|no hablo de la nube de Telegram, hablo
+811|de la nube de verdad que creamos en el
+813|canal. Tenés muchos videos donde creamos
+815|una nube privada en una máquina vieja.
+817|Meto todo ahí mis cosas, entonces no
+819|tengo problemas y se me rompe algo lo
+821|tengo todo respaldado, ¿no?
+823|Entonces no tengo problema. Yo puedo
+825|elegir este sistema como principal para
+827|mí y dos por tres respaldo mis cosas y
+829|listo. Llega a pasar algo
+831|este Pero no creo que pase nada, ¿eh? No
+834|creo porque es Debian 13 por atrás.
+836|Ya quedó instalado. Miren en el tiempo
+839|que pudo instalar esto. Estamos en una
+842|i3 con 4 GB de RAM. Esta i3 que estoy
+844|instalando esto tiene 15 años de edad.
+847|Hace 15 años que crearon esta máquina.
+849|Y yo estoy instalando este sistema.
+851|Vamos a poner reiniciar acá, clic.
+853|Toda la instalación que hicimos hasta el
+854|momento, nunca usé internet.
+858|Se hizo offline todo, absolutamente todo
+861|offline.
+862|¿Ven? Ahí ya nos recibe y entra
+864|automáticamente. Atención a esto que
+867|dice, toda la instalación offline, en
+869|ningún momento le dije que se conectara
+871|a internet y estoy usando wifi, por lo
+873|tanto no estaba conectada la máquina
+875|a internet y la instalación se dio
+878|perfecta. Fíjate la apariencia que
+880|tiene.
+881|Yo le puse una contraseña 1 2 y 3.
+885|Fíjate, es algo super futurista, super
+887|bueno.
+889|Personalmente me gustan las cosas más
+890|limpias y no tan recargadas, pero eso es
+892|lo de menos, me cambio el fondo.
+894|Eso es algo personal. Acá de una me
+897|ofrece tres escritorios para elegir.
+900|Bueno, de estos tres escritorios,
+902|honestamente voy a elegir este que es
+903|más parecido a Mac, el del medio, le voy
+905|a dar clic.
+906|Y aquí tenemos el escritorio, ¿no?
+908|Bienvenido a Lords. Y acá me da la
+910|bienvenida, me cuenta todo.
+913|Bueno, por ahora voy a emitir a esto.
+915|Vamos a cerrar todo.
+917|Cerramos de acá, es igual que Mac,
+918|fíjate.
+921|Y este es el escritorio que me presenta.
+923|Impresionante para algunos, para mí un
+926|poquito recargado porque me gusta la
+927|limpieza en el escritorio, pero eso es
+929|lo de menos porque le das botón derecho
+930|aquí,
+931|cambiar fondo de pantalla, cambiar de
+933|aquí nomás, fíjate la apariencia.
+936|Fíjate.
+939|Bueno, no tengo mucho para elegir igual,
+941|¿no? Quisiera elegir otro menos cargado.
+943|Pero eso es altamente personal el fondo
+946|del escritorio, ¿no? A mí me gusta algo
+949|que no sea tan recargado.
+951|Pero me imagino que puedo bajar una foto
+953|y cambiárselo.
+956|Después tenemos el tema de los colores,
+958|lo puedes cambiar acá también, ves como
+959|cambias toda la interfaz de los colores.
+962|Impresionante. Para conservar lo que
+963|teníamos más o menos vamos por ahí.
+966|Y puedes cambiar absolutamente todo. Y
+967|acá tengo wifi, fíjate que qué bonito.
+969|Acá hago clic
+971|y me está buscando las redes, mira.
+974|Automáticamente las encontró. Yo me
+976|conecto a la mía o a la de mi vecino, y
+979|simplemente le doy conectar. De esta
+981|manera
+983|se conecta automáticamente a la red y
+985|bueno, lo primero que tenemos que hacer
+987|ante tanta belleza
+989|es actualizarlo porque estábamos offline
+991|todo el rato y ahora ya está instalado.
+993|Entonces acá tenemos la terminal, mira.
+996|Ahí me aparece la terminal. Entonces yo
+997|voy a poner acá
+999|sudo apt
+1002|update le voy a poner para actualizarlo.
+1004|Sudo apt upgrade
+1008|guion i
+1010|Vamos a ponerle este símbolo que está en
+1012|el número seis del teclado, ampersand
+1015|doble y eso significa and, o sea, haz
+1018|esto y eso también. Y acá vamos a
+1019|ponerle sudo
+1021|apt
+1022|auto remove
+1026|guion i para eliminar paquetes
+1028|innecesarios. Entonces con esta línea
+1030|ya tenemos básicamente un mantenimiento
+1033|completo. Actualizamos y borramos
+1035|paquetes innecesarios. Vamos a darle
+1036|enter.
+1037|Voy a poner mi clave que es uno, dos y
+1039|tres. Le doy enter.
+1041|De esta manera ya vamos a poner al día
+1043|este sistema para que se actualice al
+1044|día de hoy.
+1046|Hicimos offline la instalación, ¿viste?
+1049|Entonces por eso es que bueno, ahora
+1051|estamos actualizando todo.
+1054|Ahí está. Así que no hagas mucho corte
+1055|con el color que tengo medio verde
+1057|porque es la luz esta que tengo
+1059|que le cambio y nunca le doy eh a cuál
+1061|es el tono, ¿no? el tono real, ¿no?
+1064|Entonces no me muestra el tono real.
+1066|Bueno, tenemos por ejemplo podemos hacer
+1067|sudo apt install fast fetch. Este
+1072|programita que nos permite, vamos a
+1074|decirle que sí, programita que nos
+1075|permite ver la máquina a ver qué tiene.
+1077|Bueno, tiene Debian 13, fíjate. Viene
+1079|con Debian 13 Trixie.
+1082|Bueno, muy bien. Tiene el kernel de
+1084|Linux seis. Esto está bueno que tenga el
+1087|seis porque estamos en la versión siete,
+1088|pero el tema es que con máquinas viejas
+1090|con el seis te sobra porque las
+1092|versiones más nuevas del kernel son para
+1095|soportar equipos más nuevos, drivers
+1098|nuevos, encontrar fierros nuevos. Este
+1101|para fierros viejos ya da y sobra con el
+1103|seis.
+1104|Igual me imagino que si van a ir
+1105|actualizando. Acá tiene mi máquina, i3
+1108|6300 T,
+1111|cuatro núcleos, generación seis. Tiene
+1113|una Intel Graphic
+1115|130, la que viene no más.
+1118|Memoria está usando 657 MB
+1122|de 4 GB. El swap eh no lo está usando,
+1125|pero tiene 2 GB de swap.
+1127|Y bueno, listo.
+1128|Eso es todo lo que hay aquí.
+1131|Y bueno, después tenemos aquí el medidor
+1132|este, ¿no? El monitor. Este monitor nos
+1135|muestra en tiempo real
+1137|la memoria que está consumiendo, fíjate.
+1141|400 MB.
+1143|Toda la máquina está libre, toda la
+1145|memoria está libre para nosotros, para
+1147|poder instalar lo que queramos, hacer lo
+1148|que queramos con ella.
+1150|No consume recursos, fíjate el
+1152|procesador, está durmiendo.
+1154|Está durmiendo el procesador.
+1157|Yo calculo que este movimiento es cuando
+1159|yo muevo el ratón y está andando este
+1160|mismo programa, es el que hace que
+1162|trabaje. Una vez que yo cierro este
+1164|programa yo creo que el CPU queda en
+1166|cero, lo que pasa que claro, está
+1167|trabajando
+1169|para mostrarme las cosas.
+1171|Bueno, con lo que vimos ya está casi
+1173|todo dicho, ¿no? Lo que pasa que hay
+1175|cosas para ver todavía. Vamos a ver el
+1176|explorador de archivos cómo se presenta.
+1179|Se presenta muy lindo, ¿eh? Esto es una
+1180|de las cosas que me hace a mí decidirme
+1182|por una distribución, por más que se
+1184|puedan cambiar los exploradores de
+1186|archivo independientemente en cada
+1188|distribución, a mí me gusta tenerlo
+1189|pronto.
+1190|Y este está hermoso, fíjate la calidad
+1192|que tiene.
+1194|Después tenemos
+1196|para aplicaciones, aquí están todas las
+1198|aplicaciones que ya vienen.
+1202|Ahí tenés el Htop, si quieres verla, si
+1204|sos medio friki.
+1206|Ves que no está trabajando prácticamente
+1208|que nada, mirá la memoria de nuevo, un
+1210|poquito más marca 500 de RAM,
+1212|pero está
+1214|o sea,
+1215|impresionante la velocidad que tiene
+1217|esto.
+1218|Es impresionante.
+1220|Esto teóricamente anda hasta una
+1222|calculadora. Impresionante.
+1225|Acá tienes los ajustes
+1228|de todo, tienes para tocar el sonido, el
+1230|bluetooth.
+1232|Fíjate cómo tiene bluetooth.
+1234|La red, puedes tocar absolutamente todo.
+1237|La nube.
+1238|Puedes agregar almacenamiento en la nube
+1240|acá. Agregar cuenta
+1243|y aquí le tienes que poner la cuenta de
+1244|nube, ¿no?
+1247|Acá tienes para poner Dropbox, Google
+1249|Fotos, Drive,
+1251|Estas son las nubes que
+1253|que podemos agregarle.
+1256|Google Drive podemos agregar
+1258|y estaría bueno que le pudiera agregar
+1260|una nube personal.
+1262|Quizás se pueda, lo único que no da el
+1264|tiempo para eso ahora en el video.
+1266|Nosotros creamos una propia nube con una
+1267|computadora vieja en el canal, no una,
+1269|muchas nubes y quizás le podamos poner
+1272|nuestra nube personal aquí
+1273|para que podamos respaldar
+1275|automáticamente las cosas. Puede estar
+1277|bueno para otro video.
+1278|Pero bueno, eh tiene inteligencia
+1280|artificial, parece.
+1283|Leer en voz alta.
+1285|Atajo de teclado.
+1289|Voz en tiempo real.
+1297|Increíble, ¿no? Parece que tiene todo
+1299|esto ya instalado y no ocupa espacio, o
+1301|sea, es muy raro esto. ¿Por qué no ocupa
+1303|procesador todo esto instalado? No lo
+1305|sé. Pero bueno, no importa. Vamos a
+1307|seguir adelante.
+1309|Después tienes
+1311|acerca de Lords, ahí te muestra
+1314|todo lo que tiene,
+1316|que ya lo vimos, básicamente.
+1319|Calendario, cámara,
+1321|contactos, editor de texto, a ver qué
+1324|trae el editor de texto, normal.
+1327|Editor de texto, ahí lo tienes.
+1330|Herramientas de Office, no tenemos nada
+1331|por ahora. Mail.
+1334|Notas, acá tenemos algo bastante
+1335|interesante también, notas, sin
+1337|problema, ¿no? Ahí tenemos contraseñas,
+1339|puedes guardar tus contraseñas, fotos.
+1341|Todo más o menos tiene la misma
+1342|interfaz. Lo único que no lo usé porque
+1344|no tengo fotos en esta máquina, está
+1346|recién instalada. Después tiene
+1347|reproductor de audio,
+1351|papelera y la tienda aquí. Aquí entramos
+1354|a la tienda nosotros. Entonces yo puedo
+1356|querer instalar, por ejemplo, OBS.
+1359|O
+1360|BS, qué rápido funciona. Falta el
+1362|catálogo de buscar actualizaciones.
+1368|Está bajando el catálogo, fíjate.
+1372|Fíjate como lo hace todo solo, yo no
+1373|tuve que hacer nada más y
+1374|automáticamente me presentó el catálogo
+1376|de una manera súper rápida. Nunca he
+1379|visto un Linux más rápido que este,
+1382|repito.
+1384|Bueno, ehm después tengo OBS, vamos a
+1387|instalarlo.
+1388|Tácate. Le pongo instalar, continuar.
+1392|Ahí ya se está instalando
+1393|automáticamente el OBS, ¿ven? Pero es es
+1396|monstruoso, te digo la verdad lo que se
+1397|siente manejar este software porque
+1400|parece que antes de hacer clic ya se
+1402|ejecutan las cosas, es impresionante.
+1404|Mira que no exagero, no me pagan un
+1406|centésimo, no esto no es por plata, la
+1407|verdad al desnudo, mis amigos.
+1417|Ahí estamos instalando OBS para hacer
+1419|una prueba, a ver qué pasa, a ver cómo
+1421|anda.
+1424|Porque a mí siempre me gusta someter al
+1426|software a un trabajo real, por ejemplo
+1428|mi trabajo es grabar la pantalla y
+1430|después editar video, por ejemplo, ¿no?
+1432|Entonces lo voy a poner
+1434|eh abrir. Por ejemplo aquí vamos a
+1437|suponer que yo tengo este programa pero
+1438|quiero otro más también.
+1440|Quiero, por ejemplo, Kdenlive, que es un
+1443|editor de video que se las trae.
+1448|Ahí tengo Kdenlive que no termino de
+1449|escribir y ya aparece todo. Ahora voy a
+1451|poner clic obtener.
+1454|Bajo un poquito, le pongo instalar. Bajo
+1456|un poquito, le pongo continuar.
+1459|Y automáticamente me lo está instalando
+1461|del paquete deb. No está usando Flatpak,
+1464|está instalando del paquete deb,
+1465|aparentemente.
+1467|Y ahí lo tenemos, ahí está el proceso de
+1469|porque es bueno saber que vas a instalar
+1471|programas y tienes que saber más o menos
+1472|cómo
+1473|cómo moverte, ¿no?, en este sistema. Lo
+1475|voy a instalar en la máquina que tengo
+1476|para mirar tele en el cuarto.
+1479|Voy a instalar este.
+1482|Porque es una máquina pequeña que para
+1484|no tirarla la uso para eso y y y
+1487|sistema operativo que vuela.
+1490|Bueno, parece que se encuentra aquí eh
+1492|Kdenlive. Bueno, ya está Kdenlive. Ahora
+1495|yo quiero instalar más cosas, pues yo
+1496|quiero navegar por internet. Entonces
+1497|voy a poner aquí, por ejemplo,
+1505|y me aparece
+1507|que ya está instalado. Ya viene con
+1508|Tiene cortafuegos también.
+1511|Acá tienes cortafuegos.
+1513|Puedes activarlo. Más de uno tienes.
+1516|Ya Mozilla viene instalado ahí.
+1518|Podemos usar Mozilla.
+1520|Si quieres usar otro, puedes ¿Qué pasa
+1522|si yo pongo acá?
+1525|¿Qué pasaría?
+1527|¿Cómo que no está? Aquí está. Vamos a
+1529|poner obtener de gusto.
+1531|Me dice que no tiene repositorio,
+1532|entonces le pongo aquí agregar
+1534|repositorio y automáticamente me busca
+1536|el repositorio más cercano a donde está
+1539|mi computadora y lo encontró y ya
+1541|automáticamente puedo darle instalar.
+1543|Bastante maravilloso.
+1546|Vamos a continuar ahí.
+1549|Y me está instalando
+1550|no es que me guste ni que no me guste,
+1552|lo estoy instalando como prueba porque
+1553|yo sé que hay muchos usuarios de Windows
+1556|que le gusta
+1557|y, bueno, si lo quieren tener lo pueden
+1558|tener acá también. Es un tema de gusto.
+1560|Voy a usar el que más te guste. Yo te
+1562|presento aquí porque mi deber, mis
+1564|amigos, es informarles, solo eso.
+1567|Yo para mi vida personal uso muy
+1569|poquito.
+1571|Yo uso, por ejemplo,
+1574|y así como viene y no mucho más, o sea,
+1578|el resto es investigación para ustedes y
+1580|porque me encanta la informática, pero
+1581|no me complico mucho en mi propia vida
+1583|personal.
+1585|Solo me complico para hacer videos.
+1587|Entonces ahí ya tenemos todo, ¿no?
+1588|Tenemos Edge, tenemos todo.
+1590|Entonces,
+1592|aquí tengo algunas aplicaciones que si
+1594|yo le doy botón derecho
+1596|y pongo opciones,
+1600|a mí me gustaría quitarlas del dock. Ah,
+1602|puedo, sí, lo que pasa es que estoy yo
+1604|ahí para
+1605|Ahí va. Si yo le pongo quitar del dock,
+1606|aquí voy limpiando un poquito el dock de
+1609|cosas que yo no quiero tener, ¿no?
+1610|Porque a mí no me gusta
+1612|tener muchas cosas en el dock. Esto no
+1614|me gusta, porque yo le doy botón derecho
+1615|y reproduzco cosas, no preciso tenerlo
+1617|acá.
+1618|Grabadora tampoco, no la uso.
+1620|Entonces, lo puedes quitar del dock y
+1622|vas limpiando un poco. Recordatorio está
+1624|bueno, tienda sí está bueno.
+1627|Notas está bueno también. El monitor no,
+1629|porque no accedo al monitor a cada rato,
+1631|entonces vamos a quitarlo.
+1634|Mail tampoco lo uso de acá, uso mail de
+1636|la web.
+1638|Editor de texto, notas,
+1641|contacto yo tampoco uso contactos aquí.
+1645|Y ahí vas limpiando. La cámara no uso
+1647|tampoco, esa cámara de aquí vamos
+1649|quitando.
+1650|Calendario, hm tampoco lo uso tanto como
+1654|para tenerlo aquí a mano.
+1656|Acerca de tampoco, ya sabemos todo sobre
+1660|Eh, ajustes, puede ser. Calculadora, hm
+1663|tampoco quiero sacar muchas cuentas, si
+1665|no no llego a fin de mes.
+1667|Y y ahí más o menos tenemos algo un
+1669|poquito más eh lo que me faltaría a mí
+1671|cambiar este fondo porque me aburro ya
+1672|un poquito, pero es por la edad que
+1674|tengo, ustedes sepan comprender. Para
+1676|los chicos debe estar divino esto, a mí
+1677|me gusta más lo limpio, lo lo este de
+1680|otra manera más pura, así más,
+1683|¿no? Diferente. Entonces, imaginemos que
+1684|yo aquí en archivo quiero tener algo
+1686|más, voy a App acá
+1687|y quiero tener mi
+1689|ahí. Entonces, vengo aquí, botón derecho
+1691|y le pongo mantener en el dock.
+1694|Yo quiero también
+1697|Edge, que por ejemplo y le pongo
+1699|mantener en el dock.
+1700|Esto lo quiero mantener en el dock.
+1704|Y bueno, y aquí cada en que es el editor
+1706|de texto también lo quiero mantener en
+1708|el dock. Perfecto.
+1712|Tenemos 1,000 aplicaciones, ¿eh? 1,000
+1714|aplicaciones para poder usar.
+1718|Este, 1000 aplicaciones. Yo no puedo
+1720|mostrar todo en este video porque
+1721|demoraría 5000 horas.
+1724|1000 horas, ahí estaba el tema, ¿te
+1725|acordás? Bueno, dense Aquí nosotros
+1728|vamos a abrir Mozilla por primera vez
+1730|a ver cómo se comporta un video de
+1732|YouTube aquí mismo. Vamos a dar clic.
+1735|Espera que lo reproduce, que no lo
+1737|reproduce, que sí lo reproduce. Ahí
+1738|están ustedes a ver si qué pasa.
+1740|Vamos a poner ahora un video de
+1742|CompuCenter para que no me molesten con
+1744|los derechos.
+1746|Compu Center 33 es nuestro canal, mis
+1750|queridos amigos. Aquí es donde ustedes
+1752|pueden
+1754|disfrutar de mis videos. Acá tenemos una
+1756|nube, acá tenemos lo que le pasó a un
+1758|muchacho.
+1760|Vamos a dar play.
+1763|Ahí tenemos pequeñas eh
+1767|propagandas. Saltamos.
+1770|No, gracias. Y aquí vamos a ver cómo
+1772|reproduce. Excelente, obvio.
+1774|Obvio que funciona perfecto.
+1779|Tenemos todo perfecto, obvio. Esta
+1781|máquina lo que pasa que le sobra, ¿no?
+1784|Le sobra para pasar YouTube.
+1786|Está perfecto.
+1788|La fluidez que tiene es impresionante.
+1792|O sea, pasa YouTube de una manera
+1794|impresionante.
+1795|Todo bien, todo brutal. Edge, a ver qué
+1798|pasa con Edge. Vamos a cliquear en Edge.
+1802|Y ahí nos aparece el famoso Edge
+1804|diciéndonos que los datos nuestros, que
+1806|no sé qué, esas cosas del programa.
+1808|Esto aquí mejor no lo abro nada.
+1816|No quiero enviar nada.
+1818|Confirme.
+1821|Cierra aquí.
+1822|Y bueno, ahí tenemos Edge. Para los que
+1823|le gusta Edge, ahí lo tienen.
+1827|Me sigue preguntando cosas. Modo oscuro,
+1829|ya está. No quiero contestar más nada.
+1831|Chao, Edge. Me preguntó demasiado,
+1833|parece que estuve en un examen del
+1834|colegio. Bueno, entonces ahí tenéis el
+1837|sistema de una manera maravillosa. Yo
+1839|voy a capturar la pantalla aquí,
+1841|solamente para ver si trabaja, porque no
+1844|quiero verlo trabajar, quiero verlo
+1845|editar video, no me conformo con esta
+1848|hermosa apariencia.
+1850|ver más, quiero ponerlo a full.
+1855|Vamos a ver aquí.
+1856|Vamos a hacerlo 1080. Él está estudiando
+1858|ahora la computadora para ver si puede
+1860|grabar un video.
+1862|Así que vamos a grabar un video acá y
+1864|vamos a simular que lo editamos, no
+1865|vamos a perder tiempo, es solamente un
+1867|play así, algo chiquitito.
+1869|Pero yo quiero ver que trabaje también,
+1871|que no dé errores cuando estamos
+1872|trabajando.
+1874|Bueno, aplicamos configuración
+1876|y aquí simplemente voy a agregar una
+1878|escena.
+1881|Me voy a agregar un componente aquí, que
+1883|es la pantalla.
+1885|Vamos a agrandarlo.
+1887|Aquí se agranda.
+1889|Bueno, lo único que no me gusta, por
+1890|ejemplo ahora que este dock me está
+1892|ocupando la pantalla y no se me queda
+1893|pantalla completa.
+1896|No me está gustando demasiado, pero me
+1898|imagino que es configurable. A ver.
+1900|Vamos a cerrarlo.
+1902|Botón derecho, ajustes.
+1905|A ver si tenemos el dock por aquí.
+1908|Escritorio dock, aquí lo tenemos.
+1911|Usar flecha
+1914|El tamaño del dock lo podemos achicar un
+1916|poquito.
+1918|Quitar el dock, dice.
+1921|Ocultar, mostrar, ocultar dock.
+1926|Ahí va. Ahora al taparlo, si yo amplío
+1928|esto aquí,
+1930|se oculta el dock. Perfecto, lo hemos
+1932|conseguido.
+1934|Ya hemos ocultado el dock, así que ahora
+1935|podemos trabajar. Volvemos a donde
+1937|estábamos, mis amigos.
+1939|Ahora sí, ya no tenemos un dock molesto
+1940|que estaba muy lindo, pero era molesto.
+1942|Entonces ahora vamos a poner una fuente.
+1945|No me está funcionando el OBS.
+1949|No puedo trabajarlo.
+1954|No me está funcionando el OBS. Eh, ni
+1956|siquiera el menú me responde bien.
+1959|Hay algo muy feo que está pasando aquí
+1960|con OBS.
+1962|Lo quiero quitar porque no me funciona.
+1964|Nativamente no quiso.
+1967|Vamos a ver si tenemos otra opción de
+1968|OBS aquí. No, nada más.
+1971|Porque esto es crítico, ¿no? Que que
+1973|funcionen las aplicaciones
+1975|es crítico. Creo que funcionan. Quizá
+1978|algún problema tuve yo con OBS, no estoy
+1980|seguro.
+1982|Acá me dice que precisa determinados
+1984|paquetes.
+1988|Maximizamos.
+1990|Sí, este funciona bien. A ver. No, no me
+1992|está mostrando.
+1993|Lo está mostrando como recortado.
+1996|Abrir carpetas.
+1998|No, está un poco raro el
+2001|Sí, no me está mostrando muchas cosas.
+2003|Está un poco raro porque el escritorio
+2005|no no está mostrando eh las las cosas de
+2008|la
+2009|Faltan cosas que mostrarme, ¿entendés?
+2011|No está funcionando tan bien. Si yo voy
+2013|aquí a herramientas,
+2015|no me está funcionando el software,
+2017|lamentablemente.
+2019|Voy a hacer un intentón a ver si logro
+2022|usar este software usando Flatpak. Vamos
+2024|a ver aquí.
+2027|Entonces vamos a instalar Flatpak a ver
+2029|si por Flatpak podemos usar la
+2030|aplicación. Vamos a poner pegar.
+2036|1 2 y 3.
+2039|Así que ya están viendo ustedes las
+2041|complicaciones que estamos teniendo. Eh
+2043|Está en desarrollo lo que pasa y crear
+2045|un escritorio en C y que todas las
+2047|aplicaciones te respondan no debe ser
+2049|una tarea sencilla, ¿eh?
+2051|Esta gente tiene que ser genios.
+2054|Bueno, y ahora añadimos el repositorio
+2056|aquí. Vamos a copiarlo así como está
+2058|para ir más rápido. Abrimos el terminal.
+2061|Lo pego.
+2068|Ahora instalamos la tienda.
+2071|Vamos a entrar a la tienda de Flatpak, a
+2073|ver qué pasa.
+2075|A ver si lo podemos usar.
+2078|Hm hm.
+2080|No se encontró referencia remota para
+2084|Raro, ¿no?
+2087|Bastante raro. Si vos querés recuperar
+2089|una máquina vieja está todo bien, pero
+2090|para el día a día ya te está mostrando
+2093|que
+2094|es bastante peligroso. Vamos a ver si
+2097|lo reiniciamos para que reconozca
+2105|Todos los paquetes están actualizados,
+2107|todo muy lindo, pero no me está
+2109|funcionando. Eso por si lo ves por ahí
+2112|ya vayas viendo de qué te tenés que
+2117|Bueno, cómo es la cosa, ¿no?
+2120|Te la dejo ahí picando. Eh, estos
+2122|muchachos son unos genios, eh repito,
+2124|está esto está en beta, lo dice bien
+2126|claramente
+2127|en la página web que está en beta.
+2131|Indudablemente que los paquetes que
+2132|están aquí deben funcionar todos, ¿no?
+2133|Por ejemplo,
+2136|si yo voy a ver un reproductor aquí,
+2138|obviamente que funciona perfecto. Todo
+2140|lo que está acá funciona, el tema es
+2141|bajar cosas.
+2143|Por ahora,
+2144|como dice
+2146|Algunas cosas funcionan, otras no,
+2147|¿verdad?
+2149|Visor de PDF, todo lo que te trae.
+2153|Vamos a ver si puedes trabajar en lo
+2155|último y nos vamos. Vamos a ver si
+2156|tenemos Office.
+2157|Vamos a probar este de gusto, que es el
+2159|más clásico.
+2161|Vamos a probarlo, a ver qué hace.
+2165|Ahí está instalando el Libre Office, a
+2166|ver si funciona.
+2171|Mira, me dio una sugerencia la tienda,
+2175|como que tenía que colocar los gráficos.
+2181|Voy a la campanita
+2184|y me dice abrir la tienda.
+2187|Bueno, ya estaba abierta.
+2190|Bueno, no sé. Está instalando ahí, a ver
+2192|qué pasa.
+2196|Ahora que mencionó los gráficos, quizás
+2197|tenga un tema con los gráficos ahí, por
+2199|eso no anduvo
+2204|Bueno, parece que instaló.
+2205|Ah.
+2207|Vamos a ver.
+2208|Aplicaciones.
+2211|LibreOffice, aquí está.
+2213|Ah, se ejecuta muy rápido. Sí, volando,
+2215|impecable, ¿eh?
+2217|Sí, impecable. Sí, sí, sí.
+2220|Esto brutal, para oficina brutal, se
+2222|ejecuta de una manera brutal.
+2225|De rápido.
+2227|Y bueno, y ahí tenés eh me imagino que
+2232|otras cosas pueden funcionar lo más
+2234|bien, ¿no?
+2236|Es impresionante la velocidad que tiene,
+2238|pero indudablemente que le faltan cosas,
+2240|por eso es tan rápido también.
+2243|Pero no lo sé. No no pongo la mano en el
+2245|fuego por nadie, pero reconozco que son
+2246|unos genios y que están trabajando en
+2248|esto, así que eh eh en el año que viene,
+2250|imagínate lo que va a ser este sistema
+2253|cuando esté más completo, ¿no?
+2255|Pero ya mismo, si tenés una computadora
+2258|vieja para navegar en internet o para
+2259|trabajar, puedes instalarlo de una, que
+2262|te funciona perfecto.
+2264|Pero para trabajos más avanzado hay que
+2266|esperar un poquito más. Amigos, pues
+2268|hasta el siguiente video. Nos vemos.

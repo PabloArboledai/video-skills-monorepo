@@ -1,0 +1,793 @@
+0|no la conocés, te invito a ver de que se
+2|trata. A mí me voló la cabeza. Vamos a
+4|empezar. Fíjate lo que es este
+5|escritorio, fíjate qué maravilla.
+8|Solamente el fondo del escritorio, ¿a
+10|quién se le ocurre tener un fondo de
+12|escritorio tan maravilloso como este?
+15|Por si fuera poco, acá tenemos el menú,
+17|parece Mac. Fíjate la calidad, el diseño
+21|que tiene. Pero fíjate otra cosa, acá
+22|tengo las aplicaciones que vienen con
+24|él. Fíjate, viene con Telegram, Drive,
+26|WhatsApp, Spotify, Discord. Por decirte
+29|que hay cosas que no sé ni para qué son
+31|aquí. Impresionante. Fíjate, por
+33|ejemplo, en gráficos también vienen ahí.
+35|En internet te viene con Drive,
+37|qBittorrent para descarga. Fíjate qué
+39|locura.
+40|Juegos te trae algunos, te trae Steam
+42|para poder jugar a lo que vos quieras.
+43|Oficina viene cargado con todo lo que
+46|necesitás para la oficina. Sistema,
+48|bueno, ni te cuento. Recursos del
+51|sistema, restaurar sistema, si se te
+53|rompe lo restaurar y ya es. Y mira lo
+55|que tenés acá, centro de control.
+57|Fíjate, en centro de control yo puedo
+59|venir aquí, donde dice temas, y fíjate
+62|acá. Tiki. Mirá, mirá qué disparate. Acá
+64|yo puedo decirle
+66|si lo quiero oscuro. Pongo aquí y ya me
+68|quedó oscuro. Impresionante. Puedo
+69|decirle que lo quiero claro. Bueno, ya
+71|veníamos del claro, ¿no? Pero yo
+72|simplemente por mostrarte, ¿no? Porque
+74|para el video como que queda mejor
+76|claro, por más que me guste más oscuro a
+79|mí, personalmente. Entonces, ¿qué más
+80|tenemos por aquí? Fíjate, la opción
+82|clásica. Si yo pincho acá, quedaste en
+85|Windows 10. Mirá, Windows 7. Mirá,
+87|fíjate.
+88|Tenés el menú normal, como de toda la
+90|vida, y ahí navegás por todas tus
+92|aplicaciones sin más. Imaginate que un
+94|día te aburrís del escritorio y querés
+96|poner este otro, el new, el nuevo. Hacés
+99|clic. Mirá cómo se te convierte la
+100|máquina automáticamente, fíjate.
+103|Ahora tenés un menú pero mucho más
+104|elaborado. Esta barra de tareas está
+106|brutal. Fíjate, tenés también el menú de
+108|inicio, pero ahora ya es un poco
+110|diferente, ¿ves? Ves como se muestra
+112|todo de una manera brutal. Fíjate la
+113|animación de las ventanas. Fíjate, mirá
+115|cuando yo muevo el efecto de animación
+117|que tiene. No vayas a pensar que esto
+120|para máquinas muy grandes. Puedes
+122|ejecutar esto en cualquier computadora,
+124|porque ellos tienen tres modos de
+126|instalarse. Para computadoras antiguas
+128|también se puede. Es acá moderno, haces
+131|clic aquí, fíjate y mira el sistema
+132|moderno, que era el que yo tenía al
+134|principio. Fíjate ahora el K Unity. En K
+137|Unity pincho acá y me queda ni más ni
+138|menos que como si tuviera Ubuntu,
+140|prácticamente. Ves la barra ahí, barra
+141|arriba.
+143|Es como tener Ubuntu, ¿no? O algo así.
+145|Después tenemos Next G, otro escritorio
+147|más impresionante. Ves, ahí está, un
+149|escritorio parecido a Mac. Impresionante
+151|el diseño que tenés todo ahí. Por último
+153|tenemos Vanilla, que es la original de K
+156|de Plasma.
+157|Este sistema está basado en K de Plasma.
+159|Fíjate simplemente así original como
+161|está, como cosa que no vale. Mirá lo que
+163|son esos fondos.
+165|Mirá lo que es el diseño de este
+166|sistema. Ellos decidieron hacer un
+168|sistema totalmente moderno, totalmente
+170|espectacular,
+171|para que todo funcione como a ellos les
+174|hubiera gustado que fuera un sistema
+176|operativo. Está basado en Manjaro, está
+178|basado en Arch Linux. Tiene una
+179|velocidad monstruosa, puedes hacer
+181|millones de cosas con él. Mira, fíjate,
+183|el sistema aquí, utilidades.
+185|El más práctico para verlo en grande
+187|sería, vamos a ver, espera. Vamos a
+189|cambiar de nuevo el escritorio, venimos
+191|aquí a sistema, centro de control
+194|y en centro de control nos vamos a temas
+195|de Big Linux. Y aquí le vamos a poner
+198|uno como este, que es fácil de ver, por
+199|ejemplo.
+201|Acá te guarda la configuración, por si
+202|cambiaste algo o la pones a la
+203|configuración original. Yo voy a poner
+205|original y te muestra cómo viene de
+207|fábrica este escritorio. Si vos
+208|modificaste algo, le decís que lo
+210|restaure no más y te quedan tus propias
+213|modificaciones, mis queridos amigos.
+214|Entonces aquí uno, bueno, tiene este
+216|menú súper claro, brutal. Tiene
+219|aplicaciones ya de fábrica para
+220|convertir video, convertir audio,
+223|reducir ruido del micrófono. Yo, por
+225|ejemplo, pincho aquí
+227|y tengo una aplicación con inteligencia
+229|artificial, si quiero usarla, que ni más
+231|ni menos que me disminuye el ruido del
+233|micrófono. Hace magia esto.
+235|Esto es magia.com,
+237|o sea,
+238|la verdadera magia se puede hacer y la
+241|hicieron estos tipos. De no creer. En
+243|este caso yo no estoy usándolo. Cómo se
+247|mueven las ventanas. Mirá la animación
+249|que tiene, es brutal. Honestamente vale
+252|la pena conocerlo. Mirá los fondos de
+254|escritorio que tiene, son extremadamente
+257|impresionante. Entonces tenés para
+258|elegir el escritorio que vos quieras
+260|simplemente yendo a sistema. En sistema
+262|puedes ir a los monitores de sistema
+264|también para ver cómo está funcionando.
+266|Te dice todas las aplicaciones acá que
+267|están andando en este momento.
+269|Puedes ver el uso que tiene, puedes ver
+272|los procesos,
+273|cuál gasta más, cuál gasta menos. Puedes
+276|ver el procesador, el trabajo que está
+278|teniendo el procesador tanto global como
+281|cada núcleo. Si pinchas acá y ves en el
+283|caso mío los cuatro núcleos,
+285|muy poquito el uso de CPU que está
+287|teniendo. Fíjate, esto te muestra global
+289|todo el CPU que está usando. Aquí te
+291|muestra promedio de todos los
+293|procesadores.
+294|3 5 %. Fíjate si yo bajo me muestra la
+298|temperatura del procesador. Ahora se
+300|vienen los tiempos de calor, por menos
+302|acá en Uruguay,
+304|y esto te va a indicar si le tenés que
+305|poner pasta térmica o no a tu equipo, ya
+308|que eh puedes ver perfectamente la
+311|temperatura que vas teniendo.
+313|Ahora en verano es peligroso, hay que
+315|reparar en él. Después tenés, bueno, las
+317|otras cosas, te informa sobre lo que
+319|tiene la máquina, los núcleos, todo.
+321|La memoria, pinchas acá y te muestra
+324|la memoria que que está usando. Suele
+326|usar un poquito de memoria este, pero
+329|carga muchas cosas en memoria para que
+330|no tenga que leer más el disco duro y
+333|eso le da una velocidad tremenda,
+334|también es positivo. La GPU en este caso
+336|no me muestra porque no no la estoy
+338|usando. El disco duro, la actividad,
+340|actividad de la red. En este caso está
+341|todo quieto
+343|porque no estoy usando la red, ¿ven?
+345|Está en cero total el uso de de la red
+348|porque yo estoy grabando con otra
+349|máquina capturando esta, así que no no
+352|está siendo usada. Si yo la usara y
+354|viniera acá, diera clic aquí en y
+357|quisiera usarla,
+358|por ejemplo, y pusiera algo así aquí,
+361|algo que reproduzca en YouTube,
+363|estoy reproduciendo algo en este momento
+366|veo inmediatamente la actividad que
+368|tengo en el Wi-Fi, ¿ven? ¿Ven cómo
+369|empezó a trabajar la red?
+371|En muchos casos he visto que los
+373|sistemas Linux y Windows, aunque uno no
+376|haga nada, están trabajando igual y eso
+378|quiere decir que hay una telemetría,
+380|algún algo que está enviando cosas. Sin
+381|embargo, me sorprendió profundamente que
+383|esto no.
+384|Que yo detengo la la este lo que estoy
+388|navegando, cierro todo y veo cómo va a
+391|caer inmediatamente la transmisión de
+392|red, ya no está transmitiendo nada más.
+395|Observen, son datos antiguos, ¿verdad?
+397|Entonces, una vez que empieza a pasar,
+398|ves que no hay
+400|envío de datos, cero te dice acá. No
+402|está ni enviando ni recibiendo ningún
+404|dato de la red. Estos datos, repito, son
+406|viejos que están pasando ahí
+408|y una vez que pasen te vas a dar cuenta
+409|que queda todo quietito. Realmente
+411|impresionante, maravilloso la velocidad
+413|que tiene.
+414|Fíjate esto ahora, por ejemplo, en el
+416|escritorio que te guste estar, vas a
+418|sistema y le pones aquí
+420|aquí tienes actualización de software,
+422|añadir o quitar software, la tienda de
+425|le pones aquí, por ejemplo,
+427|ahí vas a la tienda, bien clarita, la
+430|tienda clásica,
+432|clarito, buscas lo que vos quieras, acá
+434|le pones el nombre de la aplicación que
+435|quieras.
+437|Impresionante, no tienes por qué usar la
+439|tienda que personalmente no me gustó
+441|mucho esta tienda, Big Store.
+443|No me gustó mucho la tienda que trae por
+445|defecto, lo está bien, está organizado,
+447|está buenísimo, pero yo, por ejemplo,
+450|voy a entrar a un navegador
+452|y bueno, y me aparece así, ves que el
+454|Vivaldi, esto esto
+456|ahí, ¿viste? Que no sabes muy bien
+458|de dónde proviene la aplicación, por
+461|ejemplo, ¿no? Eh, entonces yo me gusta
+463|mucho más la tienda normal. Pero la
+464|verdad, la tienda normal, la que tiene
+466|acá de Plasma, la que más me gusta, por
+467|ejemplo, en sistema, aquí, añadir o
+471|quitar software. Esta me gusta mucho
+472|más. Centro de control, fíjate, en
+474|centro de control nosotros podemos
+476|restaurar el sistema a un punto anterior
+478|y fíjate ahora, configuración de Big
+480|Linux. Fíjate, mira lo que tiene acá,
+482|Docker, mis amigos, ni más ni menos que
+484|Docker. Para todos los que siguen mi
+486|canal hemos hecho maravillas con Docker,
+489|todo tipo de nubes. Acá activas Docker,
+491|solo lo activas. Acá tienes
+493|tienes tienes Jellyfin, tienes LAMP,
+495|tienes
+497|y tienes algunas otras cosas que no sé
+499|ni para qué son.
+500|Tienes la IA, puedes activar IA local.
+504|Fíjate, solo con un clic acá, clac, y
+506|activas la IA. Tienes llama con CPU por
+509|si no tienes Nvidia o llama con CUDA
+511|con si tienes Nvidia, rendimiento,
+514|desactivar efectos visuales, aumentar al
+516|máximo el rendimiento de la CPU. Bueno,
+520|es brutal lo que puedes tocar acá, es
+523|brutal. Mira acá, gestión de hardware.
+525|Clic. Que tienes problemas con algún
+527|dispositivo de hardware que no te lo
+528|reconoce. Puedes cambiar el kernel,
+530|puedes componer controladores. Acá ya me
+533|detectó y me está aconsejando que
+535|instale los controladores de Intel.
+538|Le pongo instalar lo recomendado y tengo
+540|los drivers de Intel al toque, solo,
+542|pumba. Después si quiero vengo acá al
+545|núcleo. En el núcleo son ni más ni menos
+547|que el kernel de Linux, el motor, lo que
+550|lo mueve. Fíjate, está usando el kernel
+553|6.18.
+556|Yo aquí puedo elegir el último kernel,
+558|aquí está, y simplemente le puedo dar a
+561|instalar y le hago clic. De esta manera
+562|le doy a instalar y automáticamente
+564|comienza a instalarse ni más ni menos
+567|que el último kernel por si tengo miedo
+570|o no me reconoció algún dispositivo. Ahí
+572|está, fíjate, se está instalando el
+574|último kernel y ahora te voy a mostrar
+576|cómo ejecutarlo para entrar la próxima
+578|vez con ese que aguantamos un momentito
+580|que se instale. Entonces tienes un
+581|control total. Fíjate lo que tienes,
+583|audio, cámara web, pantallas táctiles,
+585|impresoras, impresoras 3D, escáner.
+588|Bueno, tendría que estar, no sé, por lo
+590|menos 1 hora revisando todo esto para
+593|poder terminar con un video 1 hora y
+594|media porque es brutal. Algo más
+596|completo como esto yo hasta ahora no he
+599|visto. Te lo digo de corazón, como
+601|siempre. No he visto algo tan completo
+603|como esto. Cerramos acá y el kernel ya
+606|está instalado, el el último kernel.
+607|Esto esto es por si vos sos friki, por
+609|si vos este querés algo especial. No
+611|tenés por que hacer nada de esto.
+613|Simplemente mirá lo que estamos haciendo
+615|solo con un clic sin terminal ninguna.
+617|Entonces ahí está el kernel instalado,
+619|¿ves?
+621|El 7.2 el 7.3 ya está instalado. A ver,
+623|7.3 acá me muestra, ¿ves? Me dice que
+626|está instalado, yo lo puedo eliminar
+627|cuando quiera.
+629|Pero, ¿y cómo hago yo para entrar en
+630|este kernel? Bueno, muy sencillo.
+632|Simplemente apagamos la computadora.
+634|Fija, vengo para acá, le pongo apagar,
+636|puedo poner reiniciar también. Fíjate
+638|cómo cambió la apariencia.
+640|Puedo ponerle reiniciar también,
+642|perfectamente.
+643|Vas a ver ahora, le pongo reiniciar. Y
+645|ahora vamos a ver en el reinicio, que es
+646|cuando nosotros le vamos a decir cómo
+648|entre el sistema. Fíjate ahora qué
+650|maravilloso esto. Me aparece un menú que
+652|es el menú de él, ¿verdad? Cómo arranca.
+654|Aguantá un poco. Esto es la tarjeta de
+656|cuando pierde la señal. Entonces acá
+657|tenés Big Linux y aquí tienes avance en
+660|opciones. Entonces vos
+662|acá en restore, antes que nada, tienes
+664|los snapshot. Acá vos se te ha roto
+666|algo, entras acá y volvés al pasado,
+669|cómo estaba ayer, lo que sea, te va
+670|guardando el historial
+672|y lo recuperás solo con un clic también.
+674|Solo con un clic. Se te rompió el
+675|sistema, entras acá, bueno, dejámelo
+677|como hace 2 horas. Pumba, entra como
+679|hace 2 horas de una, sin más. Entonces
+681|vamos a ir a avance de opciones ahora
+683|para entrar con el kernel 7.2 que
+685|instalamos. O 7.3.
+687|Entonces, aquí acá te dice, mirá.
+690|Puedes entrar con el kernel que tenemos
+691|antes, el 6.18 o el 7.3. Bueno, vos le
+694|das ahí, pumba,
+696|y ya automáticamente en teoría te va a
+698|quedar entrando sin ningún problema ya
+700|con este kernel. Mirá cómo arranca, ¿eh?
+702|Mirá cómo arranca. Ale, más
+705|impresionante no puede ser. Esto que ves
+707|ahí las letras son simplemente la carga
+709|que te está mostrando de todas las
+710|librerías que se están cargando a esa
+712|velocidad impresionante. Y ahora estamos
+713|de nuevo con el último kernel.
+716|La ventaja de tener el último kernel es,
+717|ya te digo, si tenés una computadora muy
+719|nueva con driver que de repente no
+721|conoce el kernel viejo, tenés que
+723|hacerlo, si no no. Esto es como una
+724|bienvenida, le puedes decir que no te lo
+726|muestre más si querés,
+728|pero está bueno para Yo lo dejé ahí por
+729|las dudas. Y venimos de nuevo a sistema.
+731|Si vamos de nuevo a control, a centro de
+734|control, vamos a gestión de hardware de
+737|nuevo, automáticamente, vas a ver que
+740|está corriendo, hasta cuando vayamos a
+742|núcleo,
+743|está corriendo ni más ni menos que
+745|con el kernel, ahí está, kernel en uso
+748|7.3. Ahí lo tenéis. Sin más. Podés
+751|cambiarlo, podés bootear con otro cuando
+753|arranque. Impresionante, la verdad.
+756|Vídeo, te puedes cambiar cosas en los
+758|vídeos también, en Nvidia, controles de
+760|juego, o sea, no está escrito lo que
+763|puedes hacer acá. Honestamente, esto es
+765|una obra de ingeniería brutal. Sonido y
+767|micrófono, bueno, hago clic aquí
+769|y ya eh eh lo que pasa que en esta
+771|máquina yo no tengo ningún micrófono
+772|conectado porque yo estoy grabando desde
+774|la mía capturando la imagen de esta otra
+777|máquina que es una PC, es un i3 con 4 GB
+779|de RAM,
+780|generación 6 que después tres la muestro
+782|ahí en el acá en el canal, ¿no?
+784|Es una computadora chica lo que estás
+785|viendo
+786|con 4 GB de RAM, ¿viste? Entonces, pero
+789|ahí puedes manejar el mic, lo que vos
+790|quieras, ¿no? De una manera brutal.
+793|En sistema, por ejemplo, acerca de
+796|centro de información, por ejemplo,
+797|pincho ahí y ahí me dice ni más ni menos
+799|que lo que tiene, ¿ves?
+801|Ahí está, un Intel Core i3 300T con 4 GB
+804|de RAM, ahí tenéis, Intel Graphic
+807|5300 integrado. Es un equipo Lenovo que
+810|tengo yo para las pruebas y listo.
+813|En esto estamos viendo como si nada. Por
+815|eso te digo y te instalé la versión
+817|mediana, no instalé la más chica ni
+818|nada. Bueno, así que si esto te interesa
+820|y querés saber cómo instalarlo, te
+822|quedás en el vídeo. Y si ya sabés,
+824|bueno,
+825|nos vemos en el siguiente, pero yo lo
+827|voy a reinstalar ahora a este
+829|desde cero para todos aquellos
+831|principiantes que le interese
+832|instalarlo, vamos a instalarlo juntos.
+834|Aquí vamos entonces, vamos a arrancar
+836|con lo que es un navegador cualquiera y
+838|aquí simplemente vamos a poner Big Big
+840|Linux y damos enter y en teoría nos va a
+843|aparecer la primera eh opción aquí, Big
+846|Linux, ahí lo tienen el icono, no tienen
+847|cómo olvidarse.
+849|Y aquí ya estamos ante la página
+851|oficial, ¿verdad? Bueno, en esta página,
+853|como les decía, ustedes le dan a
+854|descargar y ya tienes la ISO.
+856|Pero si vos querés una máquina muy
+858|chiquita y la querés recuperar, te venís
+860|a las descargas,
+861|acá donde dice descargar,
+863|y este bajas un poquito y vas a tener
+867|la versión para computadoras muy viejas,
+869|aquí la tienes. Si querés saber para qué
+871|es esto, yo te digo ahora.
+873|Entonces, bueno, ahí tienes para muy
+874|vieja, muy nueva, ¿no? Entonces yo para
+876|el experimento ahora como ya lo hice, lo
+878|descargué en esta nomás yo.
+880|Pero tú vas y querés de muy viejita, ya
+882|sabes lo que tenés que hacer y si tienes
+884|una muy nueva, también sabes lo que
+885|tienes que hacer. Acá está,
+886|prácticamente del futuro, la máquina muy
+888|nueva, te descargás este. Bueno, y una
+890|vez nos descargó el archivo, aquí está,
+893|¿verdad? Pueden descargarse también
+895|7-Zip, que es otro programita, aquí lo
+897|tienen, que es igual que WinRAR,
+898|totalmente libre, pero tiene una ventaja
+900|tremenda. Puede comprobar si los
+902|archivos subidos a Internet son
+903|corruptos o no. Impresionante. Ahí
+906|tienes la página web
+907|7zip.org, te descargás esto
+910|y después vas a ver lo que te voy a
+911|mostrar, mira. Resulta que yo me
+913|descargué la ISO, entonces vamos a ir a
+914|descargas
+916|y aquí en descargas yo me paro aquí y le
+918|pongo mostrar más opciones a este
+920|Windows 11
+922|y voy a 7-Zip y aquí le digo esta acá,
+924|acá el menú, ¿ves? ¿Ves aquí? c r c s h
+926|a. Bueno, aquí le voy a poner md5, hago
+929|clic aquí y espero un momentito. Vas a
+931|ver qué mágico que es esto para ver si
+933|la ISO es de los fabricantes reales y
+936|nadie hackeó nada. Vamos a ver ahora.
+937|Impresionante lo que vas a ver. Muy
+939|fácil. Esto me va a arrojar un código,
+942|ahí está el código, 3 d y termina en 4
+945|e. Entonces yo voy a la página web donde
+947|estaba, donde hice la descarga y aquí
+949|tengo el código, 3 d 4 e. Este es el
+952|código
+953|que me permite comprobar que la ISO que
+955|estoy descargando es la auténtica. Podés
+957|no hacerlo, casi siempre es auténtica,
+959|pero te muestro la forma de saberlo
+961|simplemente, pues eso es un poco friki y
+963|te perseguís con eso, está, lo podés
+965|hacer al toque. Listo. Una vez que
+967|tenemos esto aquí, lo único que nos
+968|queda, por supuesto, si sos muy
+970|principiante,
+971|es bajar Rufus, así que vamos aquí a
+973|Rufus. Este, entrás a la página de Rufus
+976|y vas a ir simplemente a la opción que
+978|dice la P, ves acá, la P, y de esta
+981|manera es portable, ¿verdad? Entonces tú
+983|vas y la ejecutas ahí. La la ejecutas
+985|simplemente, vamos a descargas, vas a
+987|encontrar Rufus, ahí está, contestas que
+989|sí,
+990|y vas a necesitar un pendrive por lo
+992|menos de 8 GB. Yo voy a meterlo aquí,
+994|coloco un pendrive de 8 GB como mínimo,
+996|ahí me lo detectó, ¿verdad? Y
+998|simplemente selecciono aquí la imagen,
+1000|voy a descargas, ¿verdad? Y selecciono
+1002|Big Linux, le pongo abrir. En este
+1003|momento yo le doy OK, sin problema
+1005|ninguno, y le pongo empezar. De esta
+1008|manera hay que esperar bastante,
+1009|empezar, contestar todos los carteles
+1010|que sí, y cuando está pronto te va a
+1012|decir preparado y le pones cerrar.
+1013|Listo. De esta manera ya tenemos nuestro
+1015|pendrive, ya lo tengo pronto para no
+1017|perder mucho tiempo. Eh, yo voy a sacar
+1019|este pendrive de aquí
+1021|con seguridad, siempre es bueno, por si
+1023|está copiando el pendrive por detrás.
+1025|Voy a colocar el pendrive en la otra PC
+1027|vieja que quiero recuperar con este
+1029|sistema y simplemente con esto ahora
+1031|vamos a cambiar de pantalla.
+1032|Bueno, ahora prendo la computadora y voy
+1034|a estar presionando F12, taca taca taca,
+1036|con F12 para poder bootear. Si vos no
+1038|sabes cómo bootear yo te dejo un
+1039|cartelito ahí de todas las posibilidades
+1041|que tenés para bootear, qué tecla será
+1043|la de tu máquina. Bueno, aguantamos un
+1045|segundito que tengo que vemos que no me
+1047|detectó el pendrive, le voy a cambiar de
+1049|de USB. Lo cambio de USB y le doy
+1051|control al suprimir aquí para que por
+1054|fin butee. Vamos F12, ahí lo tenemos.
+1056|Y ni más ni menos que voy a bootear. Si
+1058|es muy vieja la máquina buteas en
+1059|Legacy, si es más nueva en UEFI. Le das
+1062|enter. Listo, y ahí te aparece este
+1064|mundo de cosas que vos decís y ahora
+1065|dónde me metí. Bueno, vas a ver qué
+1067|fácil que es esto. Simplemente la
+1068|primera opción es driver propietario,
+1071|significa que te va a bajar los driver
+1073|que realmente funcionan bien en tu
+1074|máquina,
+1076|no solo los open source, sino los
+1077|propietarios. Entonces ahí si tienes
+1079|Nvidia o algún wireless, algún Wi-Fi
+1082|Broadcom, ahí tienes los drivers.
+1085|Después la segunda opción es open
+1086|source, ahí no tiene driver propietario,
+1089|es todo libre y bueno, pero a veces anda
+1091|más o menos la cosa, entonces yo te
+1093|recomiendo el primero.
+1094|En la tercera opción, pero por X org,
+1097|ahí tienes X org, la tercera opción, ¿te
+1099|acuerdas el X 11? Bueno, es otro modo,
+1101|es otro compositor de gráficos
+1104|que podéis usar también. Lo Wayland es
+1106|lo más rápido. Y en Xorg acá tenés para
+1108|Intel también, para Xorg. Puedes hacer
+1110|algo más avanzado también en estas
+1112|opciones, pero lo ideal es que tú
+1115|pinches en la primera, porque te va a
+1117|tener una velocidad de gráficos brutal.
+1119|Así que le das a la primera. Si quieres
+1121|Xorg, le das por Xorg, ¿verdad? Como tú
+1122|quieras. Es Wayland o o X11. Elegís el
+1126|que vos te guste.
+1127|En este caso vamos a elegir Wayland
+1130|y estamos esperando que que arranque.
+1132|Cuando está muteando demora un poquito
+1133|porque es desde USB, ¿verdad? Que es es
+1135|lenta la lectura del USB.
+1137|Y bueno, y aquí automáticamente ya me
+1138|detectó el lenguaje. Ya sabe que estoy
+1141|en español de Uruguay. Le puedo hacer
+1143|clic aquí, en español Uruguay. Le puedes
+1145|poner español España, el que vos te
+1146|guste. Le voy a poner español España
+1148|porque a veces tengo conflictos con con
+1150|los diccionarios y eso. Entonces le pone
+1151|español de España. Acá elige la
+1153|distribución de teclado, español o
+1154|inglés. Elegimos español y aquí elegimos
+1158|el el escritorio que me gustaría ver de
+1160|arranque. Lo podés cambiar después en
+1161|cualquier momento, pero de arranque cuál
+1163|te gusta. Bueno,
+1165|de arranque yo le voy a poner este.
+1167|Listo. Si quiero en blanco o negro. Yo
+1169|le voy a poner blanco por el video.
+1170|Siempre uso negro por la vista, pero le
+1172|voy a poner blanco ahora por el video.
+1174|Hago clic ahí y simplemente él ya se va
+1176|a arrancar en esa configuración para que
+1178|yo pueda usarlo incluso a modo live.
+1180|Puedo usarlo sin instalar nada,
+1182|perfectamente lo puedo disfrutar.
+1184|Y ahí lo tenés al Big. Y bueno, ahí le
+1186|puedes poner instalar el sistema. Lo
+1187|podemos usar así, ¿verdad? Aquí ya tenés
+1189|aplicaciones que vienen.
+1191|Puedes manejar los gráficos, internet,
+1194|juegos con Steam, multimedia.
+1197|Ya básicamente tenés todo desde live.
+1199|Tenés todas las herramientas para
+1201|oficina. Solo con el pendrive lo puedes
+1203|usar al toque, sin más. Impresionante la
+1206|cantidad de utilidades que ya vimos
+1208|nosotros, ¿no? Entonces clicamos otra
+1210|vez en el menú y se retrae el menú. Y
+1212|bueno, vamos a darle a instalar. Vamos
+1213|aquí, instalar, doble clic y aguantamos
+1214|un segundito que cargue desde el
+1215|pendrive la instalación. Ahí está
+1217|cargando. Está comprobando que la ISO
+1219|esté bien, de el USB, por eso puede
+1221|demorar un poquito. Bueno, y aquí
+1222|tenemos simplemente lo podemos
+1224|restaurar. Si se te rompió el sistema
+1225|por algo, acá tenemos opción de
+1226|restaurar y seguir los pasos y vas a
+1228|restaurar tu sistema.
+1230|Muy difícil que se te rompa, pero si un
+1231|día pasa eso, bueno, ahí tienes el
+1233|rescate. Aquí tienes una instalación
+1234|totalmente mínima si prefieres hacerlo.
+1237|Simplemente yo voy a hacer la
+1238|instalación normal porque me interesa
+1240|aprenderlo totalmente el sistema.
+1241|Entonces vamos a poner instalar. Aquí
+1242|automáticamente él ya tiene la
+1244|recomendación automáticamente de lo que
+1246|va Esto no es cliqueable.
+1248|Simplemente te recomienda las mejores
+1250|opciones para la partición, el tipo de
+1252|partición, todo eso.
+1254|Dice que no hagas una partición swap, no
+1258|le gusta. Así lo dejalo así como está.
+1260|Bueno, respetamos eso por velocidad,
+1262|etcétera, así que vamos a darle
+1264|siguiente y él ya está pensando y ahí
+1266|nos recibe más ni menos que con esta
+1269|instalación. Mira qué bonito, qué bonita
+1271|la instalación. Simplemente con esto yo
+1273|le doy siguiente y es para una máquina
+1275|desde cero, ¿no?
+1277|Le doy siguiente. Ahora le indico donde
+1278|estoy viviendo. A ver, ponemos aquí y va
+1280|a Montevideo. Le doy siguiente. Por
+1282|supuesto, es igual que siempre. Yo
+1284|siempre uso español eh Windows aquí
+1286|para tener siempre las teclas donde
+1288|tienen que estar, los símbolos, ¿verdad?
+1290|Ponemos siguiente y aquí es donde viene
+1292|la parte de que yo quiero borrar todo el
+1294|disco. Podés hacerlo una partición con
+1296|Windows y eso, pero yo quiero borrar
+1298|todo.
+1299|Esta quiero recuperar esta máquina desde
+1300|cero, borrar disco. Y me da todo,
+1303|absolutamente. Es una máquina que sepas
+1305|que vas a borrar todo, ¿verdad? Por
+1306|favor. Ya debería saberlo a eso, pero
+1308|bueno, vamos a poner siguiente
+1311|y ahora simplemente le puedo poner
+1313|usuario acá.
+1314|Cliqueo ahí, le pongo un usuario,
+1316|le voy a colocar una contraseña, 1 2 y
+1318|3, otra contraseña ahí, repito la
+1321|contraseña, 1 2 y 3. Para prueba tú le
+1323|pones la que más te guste. Le voy a
+1324|poner que inicie sesión automáticamente
+1326|o no, eso está en vos, y le pones
+1328|siguiente.
+1329|Ahora, sin más, ya está todo pronto.
+1332|Simplemente le pongo instalar, dejar que
+1334|él decida por nosotros y ahora nos toca
+1336|jugar a este que fue uno de los primeros
+1338|juegos que se hicieron en el mundo. Yo
+1340|soñaba con tener este juego cuando
+1341|apareció. Parece así nomás, ¿no? Pero es
+1344|brutal esto. Y bueno, mientras se
+1347|vos te divertís jugando a esto, que no
+1350|recuerdo el nombre, aunque te parezca
+1351|mentira, me falla la memoria. Y vos te
+1353|acordás, parece un tejo, pero no es el
+1355|tejo, tenía otro nombre antes esto. Ahí
+1358|se me fue. Hay que tener el ratón, el
+1360|cursor siempre en este cuadro, porque si
+1362|lo sacás de ahí no te funciona la
+1363|barrita.
+1364|Lo saco acá, ¿ves?
+1366|Y ahí no me funciona, ¿no? Quedé por
+1367|fuera, me me metieron goles hasta
+1369|mañana. ¿Qué sistema en el mundo te va a
+1372|dar un juego tan natural, tan con una
+1374|física tan natural mientras instalás el
+1377|sistema operativo? Solo lo puede hacer
+1379|Big Linux a esto. Mis respetos a esa
+1381|gente en Brasil que creó este sistema.
+1383|Son unos monstruos, unos ídolos, unos
+1385|genios totales los que crearon este
+1388|sistema. Realmente es monstruoso.
+1390|Repito, personalmente no he visto algo
+1392|tan arriba en Linux como este sistema.
+1395|No he visto. Para mí es el mejor Linux
+1398|que he probado hasta el momento en
+1400|cuanto a a todo lo fantástico que tiene,
+1402|¿verdad? No estoy hablando de seguridad
+1403|informática ni nada, eso es otro tema.
+1405|Cuando uno usa una versión modificada de
+1409|Linux
+1410|y se le agregó muchísimo software,
+1412|entonces vos no sabes de última de dónde
+1415|salió ese software.
+1416|Por lo tanto, una empresa seria, datos
+1418|totalmente secretos, vos tenés que usar
+1421|una un Ubuntu, un Fedora, un Manjaro, un
+1425|Arch Linux puro, sin modificaciones. De
+1428|esta manera
+1430|tenés un software totalmente seguro que
+1432|está ya este amparado por esa comunidad
+1435|gigante de Linux.
+1437|Eh, ni siquiera te recomiendo tampoco en
+1439|el caso de Arch Linux usar paquetes AUR,
+1442|tampoco te lo recomiendo. Usá desde
+1444|Flatpak o desde el propio
+1447|eh repositorio de extras de de Arch
+1449|Linux,
+1450|pero no usar AUR, por ejemplo, pero te
+1453|la digo bien fácil. Si sos un ciudadano
+1456|que necesitás manejar datos altamente
+1460|eh peligrosos, tus claves, tus bancos,
+1463|lo que sea, trabajo de oficina, usá una
+1466|distro
+1467|original, usá Ubuntu. Si tienes una
+1470|máquina chica, usas Lubuntu, con L,
+1473|Lubuntu.
+1475|Anda en máquinas pequeñas, podés
+1476|recuperar cualquier máquina y es una
+1478|versión original, sin nada agregado,
+1480|segura total. No sé si tú sabes que
+1483|cuando uno crea una distribución de
+1485|Linux usa, por ejemplo, un programa que
+1487|se llama Cubic,
+1488|que vos puedes elegir
+1490|de una distro, le sacás todo lo que no
+1492|te gusta y le agregás el software que a
+1493|vos te gusta. Entonces vos
+1496|como usuario vos no sabes lo que le
+1498|agregaron. Entonces eso apeligra tu
+1500|empresa, a peliga tu clave,
+1502|tus usuarios, lo que sea, ¿no? Entonces
+1505|vamos a dejar eso muy claro.
+1507|En una oficina en datos de tu banco usa
+1510|distribuciones puras, Ubuntu puro,
+1513|Lubuntu puro, Manjaro puro, Fedora puro,
+1517|sin modificaciones.
+1519|Esa te la dejo ahí por las dudas porque
+1521|no quiero yo no oculto nada, de corazón
+1524|te estoy diciendo las cosas. Son todas
+1526|hermosas las distribuciones de Linux y
+1528|podemos disfrutarlas a todas,
+1530|pero con los datos de la oficina o del
+1532|banco no se juega. Bueno, instalación
+1534|completa, mis amigos, podemos poner aquí
+1536|reiniciar el sistema, clic. Ahora solo
+1538|resta esperar de que arranque nuestro
+1540|maravilloso sistema. Ahora sí vamos a
+1541|sacar el yo saqué el el USB ahora para
+1544|que no vaya a arrancar del USB, lo saqué
+1545|rapidito. Ahí está. Bueno, lo ideal es
+1547|apagar la máquina y que retire el USB
+1549|para no romper nada, pero bueno, lo hice
+1550|rapidito acá para el video.
+1552|Y aquí tenemos ni más ni menos nuestro
+1554|Big Linux, mis queridos amigos. Vamos a
+1556|darle enter. Él entra solo igual, pero
+1557|bueno, para apurar un poquito. Ahí carga
+1559|esas librerías a la velocidad de la luz,
+1561|impresionante. Y ahí tenemos a nuestro
+1564|Big Linux, esta pantalla de bienvenida.
+1566|Aquí vamos a ocultar un poquito,
+1567|ocultamos un poquito.
+1568|Acá simplemente te informa lo que tiene,
+1570|puedes dar siguiente.
+1572|Te va informando todo ahí, te informa un
+1574|poco, vos si querés lo mirás, en este
+1575|caso lo cierro. Y bueno, y aquí lo
+1577|tenemos ni más ni menos, no precisa
+1578|mostrar mucho más, solo que si querés
+1579|cambiar el fondo,
+1581|imágenes de fondo aquí, podés elegir el
+1584|que vos quieras. Me gustó este, ponemos
+1585|aceptar y ya lo tienes ahí. Él ya
+1587|automáticamente se ajusta el colorido al
+1589|resto de las cosas. Por ejemplo, yo
+1591|hablo aquí,
+1592|abro el navegador de archivos y ya está
+1593|todo impecable.
+1595|¿Qué más te puedo decir, mi querido
+1596|amigo? Que nos vemos en el siguiente
+1598|video y es un placer enorme estar aquí.
+1600|Un fuerte abrazo desde Uruguay.

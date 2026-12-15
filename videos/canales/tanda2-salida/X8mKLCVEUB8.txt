@@ -1,0 +1,287 @@
+0|Me encontré una nube ilimitada donde
+2|podés guardar todas tus cosas, videos,
+4|fotos, nube ilimitada porque usa
+7|Telegram
+9|como almacenamiento.
+11|Entonces, esta nube promete ser igual
+14|que Google Drive, pero totalmente gratis
+16|y para siempre. Mirá la cantidad de
+17|videos que hay, mirá la cantidad de
+19|reproducciones que tienen y yo quiero
+21|ver si esto es humo o es verdad. Vamos a
+24|comprobarlo juntos. Yo voy a instalar
+26|esto ahora en mi máquina que tiene
+27|Windows, vamos a comprobar a ver si esto
+28|es verdad o es puro verso. Vamos a ver.
+31|Con esta prueba ya te vas a evitar tener
+33|que probarlo tú, así que vamos a ver si
+35|realmente funciona esto o es puro humo.
+37|Vamos a darle. Bueno, muchachos, todos
+39|ustedes saben lo que es Telegram,
+40|¿verdad? Bueno, ahora vamos a ver cómo
+41|es la nube gratis de Telegram para
+43|nosotros, igual que Google Drive. Vamos
+46|a ver qué tan es cierto todo esto o si
+48|nos quieren vender la moto. Vamos a
+50|comprobarlo. Lo que primero que voy a
+52|hacer es yo es poner Tele de Telegram,
+53|en vez de poner Telegrama voy a poner
+54|Teledrive, Teledrive, GitHub. Bueno, eh
+57|si escribimos bien Teledrive, GitHub, te
+59|aparece aquí, ni más ni menos que
+60|Teledrive en GitHub. Pues vamos a entrar
+63|nosotros a esta página y es un código
+65|totalmente libre, libre para la
+67|comunidad, total, sin problema ninguno.
+69|Aquí lo tienen ustedes, ahí están.
+72|Le podés invitar con un cafecito al
+74|creador sin ningún problema.
+76|Esta aplicación sirve para Android, para
+78|Windows, para Linux, para Mac, Kotlin,
+81|Compose,
+82|material, bueno, de todo, ¿no? De todo,
+85|honestamente, anda de todo, en Apache,
+88|lo podés usar hasta en Docker, bueno, eh
+90|la cosa es que lo podés usar. Esta es la
+92|apariencia que tiene, es igual que
+93|Google Drive.
+95|Lo podemos instalar para todos los
+96|sistemas operativos. Entonces, vamos a
+98|ver de qué se trata y cómo lo
+99|instalamos. Lo primero que yo voy a
+101|hacer es moverme acá. ¿Ve que dice
+102|release aquí? Aquí vamos a hacer clic.
+105|Entonces, aquí bajamos y vamos a tener
+107|este sistema para todos los sistemas
+109|operativos, valga la redundancia.
+111|Y aquí tenemos el APK para nuestro
+113|teléfono con Android, acá tenemos un app
+116|imagen por si la querés usar
+117|directamente sin instalar nada en Linux,
+120|tenemos el DMG para Mac,
+123|MSI para Windows
+125|y tenemos también dev para Linux.
+128|Entonces, nosotros, en este caso, le voy
+129|a dar este MSI
+131|porque estoy en Windows en este momento.
+133|Vamos a darle clic. Y ahí nos está
+134|descargando el instalador que nos
+136|promete tener una nube ilimitada,
+138|totalmente gratis y con nuestra cuenta
+141|de Telegram. Vamos a ver si es cierto.
+143|Yo con este video voy a ahorrarte el
+144|trabajo de probarlo. Vamos a ver, yo lo
+146|voy a probar delante de tus ojos para
+149|que veas si realmente sirve o es puro
+150|cuento. Vamos a aceptar.
+152|Ya lo ejecuté, ¿verdad?, para que se
+154|instale ahí.
+155|Y ahí ya me está diciendo que Windows
+158|tiene ciertas dudas en ejecutar este
+160|software. Pero nosotros, como estamos
+162|con una máquina de demo para probar, yo
+164|le voy a poner más información y le voy
+165|a poner ejecutar de todas formas.
+167|Personalmente, creo que Windows sabe
+169|mejor que nosotros cuando un programa
+171|puede ser malicioso, pero sigamos
+174|adelante, consideremos que tenemos una
+176|máquina donde no tenemos cosas
+177|importantes, por las dudas, una máquina
+179|de prueba para hacer esto. Vamos a darle
+182|ejecutar de todas formas. Y de esta
+183|manera, este, bueno, ya tenemos ahí al
+186|pie de la barra que nos está diciendo
+188|para que le pongamos next.
+190|Aceptamos los términos, le ponemos next,
+193|le ponemos next, le ponemos install. Y
+195|bueno, con esto está corriendo el
+196|software de instalación para que
+197|nosotros podamos tener nuestra propia
+199|nube ilimitada usando la cuenta de
+202|Telegram. Vamos a darle finish. En este
+204|momento,
+205|yo ya tengo aquí en el escritorio mi
+207|TeleDrive. Vamos a ejecutarlo.
+210|Ejecutamos por primera vez a ver qué
+211|acontece, dijo el portugués. Vamos a
+213|esperar un poquito. Y aquí me dice get
+215|starter. Simplemente tengo cinco pasos,
+218|me dice ahí. Vamos a darle get starter.
+220|Ahora me está pidiendo un API. No tengo
+221|ningún API. ¿Tú tienes algún API? No
+223|tengo ningún API.
+224|Cero API. No tengo ningún API.
+226|Ahí nomás ya murió nuestro famoso Bueno,
+230|le pongo preguntar, ya que no sabemos ni
+231|idea qué es esta API. Le podemos
+233|preguntar aquí de dónde la consigo.
+236|Que abra Telegram, me dice, y que copie
+238|el API de Telegram. Muy bien. Vamos a
+240|abrir entonces Telegram desde la web
+242|para poder
+244|conseguir esta API.
+245|Muy bien, vamos a buscar nuestro país,
+247|ahora ustedes van a introducir su
+248|teléfono, le van a dar next y van a ver
+250|si les llega el código a Telegram. Estoy
+252|esperando en este momento que me llegue
+253|el código a mi teléfono, me debería
+255|llegar un código. Dice que lo mandó a
+257|Telegram, yo por las dudas voy a abrir
+259|el Telegram, a ver qué hace. Y me llegó
+260|un código en Telegram, lo miro y me
+262|mandó un código bastante raro aquí, ¿no?
+264|Un código que yo debería escribir aquí,
+266|X XMPFIE.
+269|Creo que demoré mucho, así que no me lo
+270|va a aceptar, a ver.
+272|Me lo aceptó, ahora voy a ir al API
+273|aquí, me dijo que abra esto y que copie
+275|el API, ¿no?
+276|Y copie el API en en
+279|del tools, muy bien. API, aquí está,
+281|vamos a poner open, el open tools, tengo
+282|que poner create application, mi
+284|aplicación, ponemos work, prueba y le
+286|damos enter acá. Y no me deja, work me
+288|le pongo.
+290|Ahí enter, doy enter y me genera
+292|automáticamente el API, aquí está, lo
+294|copio, le doy
+296|entendimos, API y ahí pego y me copió el
+299|la clave secreta que la copio y la pego
+301|aquí. De esta manera le pongo continuar.
+302|Correctísimo. Aquí me pide el teléfono,
+304|coloco mi teléfono y le doy send code.
+306|Ahora me llega un código a mi teléfono.
+308|26, ponemos el código que nos llega a
+310|nuestro
+312|Telegram y ya le di enter. Pongo
+313|verificar, porque el enter no quiere
+314|decir que me dio corte. Lo hizo, ponemos
+316|continuar y de esta manera ya eh
+319|en teoría lo tenemos pronto, ¿no? Lo
+320|estoy haciendo por primera vez a esto.
+322|Acá tenemos archivos, bueno, listo. Con
+324|esto ya lo tenemos. No tengo archivos
+326|todavía, files, aquí ya podría un nombre
+328|de archivo, por ejemplo prueba.
+332|Le pongo create y ahí tengo una
+333|carpetita, y entro, voy a setting,
+335|avance, tenemos cómo cambiar español,
+337|eh. Pon, apariencia, lenguaje, aquí
+339|está, click en lenguaje. Mmm, no tenemos
+341|español, mis amigos, no tenemos español.
+344|Lo más parecido que tenemos portugués,
+346|bueno, le pongo portugués entonces. Cómo
+347|no nos quieren, eh, cómo no tenemos
+348|español. Buah, le ponemos portugués
+350|igual. Bueno, listo, aquí entonces
+353|configuraciones, galería, bueno,
+355|supuestamente yo podría subir todo esto,
+358|podría cerrarlo,
+360|¿verdad? Cierro todo
+362|y podría abrirlo aquí.
+364|Veremos. Y aquí se abre automáticamente
+366|mi prepe, ¿no? Nada ir aquí, nada por
+368|allá, pero era tampoco. Archivo, creamos
+370|una carpetita eh y no sabemos cómo
+371|subirla. Yo tengo un archivito aquí
+373|cualquiera, pongamos que tengo una foto,
+375|¿no? Una foto gratis. Bueno, tengo una
+377|fotito eh, una fotito. Entonces, si
+380|tengo una descarga, una foto, yo vengo
+382|aquí, veo una fotito, no la puedo pegar,
+383|la puedo arrastrar, suelto. ¿Ves? La
+385|solté y automáticamente la tengo ahí.
+387|Vale arrastrada acá. Bueno, tengo la
+389|fotito ahí. Muy bien, fotu viene.
+391|Pongamos que yo quiero poner otro
+393|archivito más grande. Vamos a hacer una
+395|prueba. Vamos a descargar, por ejemplo,
+397|la imagen de Ubuntu, algo medio
+399|grandecito, ¿verdad? Y vamos a a
+400|colarla, a meterla ahí, a ver qué pasa.
+403|A ver si qué tiempo demora subiendo, si
+406|sube. Vamos a poner a descargar. Son 6
+409|GB, así que vamos a ver qué pasa con
+410|estos 6 GB. Vamos a esperar a que
+412|descargue. Ahí está descargando Ubuntu.
+414|Vamos a subir esa imagen solo para ver
+416|cuánto demora subiendo. Yo creo que la
+418|de última. Vamos a arrastrar la imagen
+419|hacia acá. A ver qué pasa.
+421|Solté los archivos. Ahí los solté.
+423|Parece que está estaría subiendo, no sé.
+426|No lo sabemos. A ver, transferencia. Ahí
+428|muestra que está subiendo, ¿no? Va un
+429|2%, un poco lentón, pero va subiendo. Él
+432|dice como que va subiendo, ahí está todo
+434|bien. Lo que no me gusta es que tengo
+436|que arrastrar las cosas y no las puedo
+438|subir como me gustaría, ¿no? Pero está
+440|subiendo ahí. Si te olvidas de él, lo
+441|sube.
+442|Y bueno, lo sube. 2%. Ahí lo va subiendo
+445|y listo. No sé si te gusta, si no te
+447|gusta, la tenés ahí. Tampoco podés
+449|compartir nada. Si yo vengo aquí a la
+451|foto que subí anteriormente y le pongo
+453|aquí tres puntitos, tampoco puedo
+454|compartir mucho, ¿no? Pero bueno, es una
+456|pequeña nube ahí que tenés. Ahí me voy
+458|entonces a ver la transferencia aquí y
+460|veo que está transfiriendo. Bueno, está
+462|transfiriendo, así que no podemos decir
+464|que no. No lo sé, si nos quieren vender
+466|la moto o no nos quieren vender la moto.
+468|Hay gente que dice que mientras tengas
+469|esto activo, tú te convertís en la
+471|propia nube para los demás. Es como un
+473|peer to peer, digamos, que
+475|y bueno, no lo sé, no lo tengo muy
+476|claro.
+477|Pero ahí tenés una nube y tenés una
+479|opción para guardar. También podés
+480|usarla en celular, en tu Mac, en lo que
+482|sea.
+483|Bueno.
+484|Y ahora parece que no es está starter,
+486|no sé. El tema no es esta starter, el
+489|tema aquí fue que tenemos 2 GB como
+492|máximo para subir y como ese archivo
+494|tenía 6 GB no lo subió, eso es todo,
+496|pero si tiene 2 GB lo subes al toque.
+500|Pero igualmente no te pongas muy
+501|nervioso porque hay otra manera más,
+503|fíjate que en SourceForge, aquí en esta
+506|página punto net, vas a encontrar la
+508|misma aplicación que está un poco
+510|tocada, un poco modificada, eso sí para
+512|Windows y después que la instalas en tu
+514|escritorio te va a aparecer lo
+516|siguiente, la descargas de ahí, la
+517|instalas y es un poquito distinta,
+518|fíjate,
+520|un poco más fácil, por ejemplo, ya es
+522|mucho más parecido a Google Drive, ves
+524|que tiene este icono, pones nueva,
+526|puedes nueva carpeta, subir archivos,
+529|subir carpeta
+531|y bueno, yo le subí dos fotitos, una
+533|fotito por aquí y otra fotito por aquí,
+535|a ver si se puede compartir esto, no,
+537|compartir no, bueno, ahí tienes las
+539|fotitos que subí y bueno, a lo mejor te
+541|ha servido, de repente te pueda servir
+543|para una fotito, algún documento, no
+545|digo que no, es libre, ves que la es
+547|infinito el almacenamiento,
+549|pero ahí tienes vos.
+551|Y después tienes que cuando abres
+552|Telegram en el teléfono, vas a ver algo
+554|en el tu teléfono también,
+556|sorprendentemente
+557|vas a ver algo en tu propio aquí tengo
+559|la opción de ver las fotitos

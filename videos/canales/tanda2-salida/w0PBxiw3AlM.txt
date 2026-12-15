@@ -1,0 +1,364 @@
+0|¿Qué tal, mis queridos amigos? ¿Cómo
+1|están? Sean ustedes bienvenidos. Hoy
+3|vamos a instalar Windows 11
+6|saltando los requisitos,
+8|sin usar un pendrive
+10|y saltando la cuenta de Microsoft.
+13|Windows como antes, de siguiente y
+15|siguiente, Windows 11, máquina vieja,
+17|pumba. Ya está. Más fácil que la tabla
+20|del uno. Vamos a arrancar.
+22|Bueno, entonces nosotros vamos a estar
+23|eh con nuestro navegador de preferencia
+25|y vamos a colocar aquí ni más ni menos
+27|que Win
+30|Windows 11, ¿verdad? Si usted quiere
+32|entrar a Windows 10 lo puedes entrar
+33|perfectamente con el mismo método.
+35|Simplemente yo le doy al 11 porque
+37|estamos tenemos que estar actual. En mi
+39|máquina no cubre los requisitos, así que
+41|vamos a De paso ya vas a saber cómo
+43|hacer
+44|para instalarlo en cualquier PC,
+45|¿verdad?
+48|Windows 11 vamos a descargar lo.
+53|Vamos a ir aquí
+56|donde dice seleccionar descarga.
+60|Vamos a poner descargar ahora.
+62|Seleccionamos ahora el lenguaje, mis
+64|amigos.
+67|Español en mi caso, pongo confirmar y
+70|aquí simplemente le ponen descargar 64
+73|bits
+75|y ahí comienza la descarga.
+77|Anteriormente no me dejó hacer la
+78|descarga, lo intenté desde Mozilla
+81|y me aparecía un cartel de que no me
+83|dejaba
+86|descargar la ISO y lo probé con Edge y
+89|sí me dejó. Así que si te llega a pasar
+91|probá con Edge a ver si puedes descargar
+93|la ISO. Bueno, correctísimo, así que ya
+96|tenemos nuestra ISO descargada, mis
+98|amigos. Muy bien.
+100|Y ahí tenemos la famosa ISO nosotros,
+102|¿no? Entonces vamos a a ir a ver nuestro
+105|disco, tenemos espacio libre.
+107|Tenemos que contar por lo menos con 10
+109|GB libre en nuestro disco porque lo
+111|vamos a usar como si fuera un pendrive.
+113|Para esto es muy sencillo, señores,
+115|ustedes que están aquí en el canal,
+116|simplemente vamos a poner disco
+119|y ahí te va a aparecer y formatear
+120|particiones de disco duro y aquí
+122|simplemente vas a ver que en C, estas
+125|son particiones que crea Windows.
+127|Esto es la que nos interesa, es C, el
+129|espacio de almacenamiento. Vamos al
+131|botón derecho y vamos a poner reducir
+132|volumen.
+135|Entonces aquí, por ejemplo, nosotros
+137|tenemos que escribir el tamaño que
+138|queremos tener.
+140|Voy a poner calc.
+144|1024, amigos, por 10, obviamente que le
+147|agregás un cero y te va a dar
+150|10 con 240, esos son 10 GB. Entonces
+154|aquí vamos a escribir nosotros
+155|10
+157|con 240.
+159|De esta manera vamos a obtener ni más ni
+160|menos que 10 GB justos.
+163|Ahí lo tienen, tenemos 10 GB libre en el
+166|disco duro para poder convertirlo en una
+168|partición y poder
+170|meter ahí nuestro ISO, ¿no? Entonces
+172|vamos a dar botón derecho, a poner nuevo
+173|volumen simple, vamos a dar todo
+175|siguiente.
+178|Y si queremos, cuando nos pide el
+180|nombre, podemos poner Win.
+183|Pueden poner el nombre que ustedes
+184|quieran, simplemente para identificarlo,
+186|puedes poner Win.
+189|Y de ahí le das todo siguiente.
+194|Y simplemente con eso ya tenemos
+196|automáticamente una unidad de aquí para
+200|poder usarla. Entonces eh simplemente
+203|aquí ya nos aparece ahora en el
+204|explorador, ¿ven? Ahí en el explorador
+206|de archivos ya está D. Tenemos que hacer
+208|otro trabajito más rápido. Se llama Es
+211|una utilidad brutal. Se llama 7-Zip.
+215|Todos ustedes andan preocupados por usar
+217|WinRAR y que y que tengan o no tengan
+219|licencia. Pues 7-Zip es mucho más
+222|poderoso que WinRAR y todavía es
+224|totalmente open source y totalmente
+226|gratis, así que vamos nosotros
+229|a 7-Zip, a usarlo en vez de usar WinRAR.
+231|Aquí en la primera
+233|descarga simplemente le ponen download
+235|ahí
+236|y vamos [música] a descargarlo. Ahí
+237|empieza la descarga y ahí lo guardó. Ahí
+239|tenemos a 7-Zip, lo ejecuto
+241|automáticamente, contesto sí, le doy
+243|install
+245|y esto me instala 7-Zip, repito, que es
+247|como si fuera WinRAR, pero más potente.
+252|Bueno, aquí en descargas entonces
+253|tenemos la imagen ISO, entonces nosotros
+255|vamos a dar botón derecho,
+257|vamos a poner extraer archivos
+262|y aquí le podemos decir donde queremos
+264|que extraiga estos archivos.
+266|Bajamos para acá y le decimos Win D.
+270|Ponemos aceptar.
+272|Esto va a crear la carpeta, ¿verdad? Y
+274|no queremos eso.
+277|Desmarco esta opción,
+279|imprescindible para que todos los
+280|archivos queden puestos sin si no te va
+283|a dejar dentro de la carpeta. Desmarco
+285|esto, atención, y vamos a poner aceptar.
+288|De esta manera se está descomprimiendo
+290|nuestro archivo ISO en nuestra unidad D,
+293|tal cual si fuera nuestro pendrive.
+298|Ustedes me van a decir que podían haber
+300|montado esta ISO e instalarla desde
+302|aquí. Por supuesto que sí, como lo
+304|hicimos en el video pasado que te está
+305|apareciendo.
+307|Pero esto es para contestar algunas
+309|preguntas que hay gente que quiere
+310|instalarlo de esta manera, es una
+312|instalación limpia de esta manera
+314|y bueno, me preguntaban cómo se hacen
+315|las instalaciones sin pendrive y aquí
+317|está el video.
+321|Correcto, ha terminado, así que si yo
+322|voy a este equipo
+325|y me fijo en Win D, ya tengo todos mis
+327|archivos ahí sin ningún problema.
+329|Este esta partición la puedo dejar para
+331|siempre ahí, siempre viviendo ahí,
+333|entonces las veces que yo quiera
+334|reinstalar el equipo ya la tengo ahí.
+337|No tengo que hacerlo de nuevo ni nada,
+338|ahí ya la tendría pronta.
+340|Entonces nosotros eh tenemos que ahora
+342|esquivar los requisitos e instalar esto.
+345|¿Cómo vamos a hacer esto nosotros? Lo
+347|primero que vamos a hacer
+348|a la primer comentario
+351|y van a tener ustedes esto acá. Esto es
+353|lo importante.
+355|Esto es lo que van a tener ustedes que
+356|copiar.
+359|Esto último, si no tienes drivers
+361|complicados, no necesitas hacerlo.
+364|Yo te aconsejo tomar tu teléfono y
+366|sacarle una fotito al comando.
+369|Bueno, listo. Con eso ya copiado,
+372|sacaste una foto a la al teléfono, con
+374|eso ya listo,
+375|simplemente nosotros no podemos
+377|reiniciar la computadora.
+382|Cuando aparezca ahí cargando, voy a
+383|apretar el botón Power para apagar la
+385|forzadamente.
+387|Mantengo presionado el Power hasta que
+389|se apague.
+391|La máquina se apaga forzado, la prendo
+393|de vuelta.
+396|Tratar de
+397|originar un error, ¿verdad?
+400|Estoy tratando de originar un error
+402|suponiendo que tú tengas un error en el
+403|Windows. Cuando yo veo que está cargando
+406|de nuevo, a ver.
+412|Presiono de nuevo el botón de Power para
+414|apagarla forzadamente.
+417|Ahí está.
+419|A ver si Windows encuentra un error y
+421|pueda entrar en recuperación. Vamos a
+423|ver.
+424|Vamos a hacerlo tres veces por las
+425|dudas. Cuando esté cargando aquí que
+427|aparece el
+429|[bufido] el que da vueltitas ahí,
+430|¿verdad? Esa imagen GIF. Ahora esperemos
+432|un momento.
+433|Ahí dice espere, ¿ve?
+435|O sea, estamos originando un error que
+437|te podía haber pasado, se te puede haber
+438|dañado el Windows y tú ya tienes ahí
+441|como [bufido]
+442|reparación, ¿ve? Entonces aparece esto,
+444|supongamos que se te rompió el Windows,
+446|pero tú ya tenías
+448|guardado [bufido] en una en una
+449|partición tu Windows por si algún día se
+452|te rompía.
+453|Entonces ahí lo tienes. Ver opciones de
+455|recuperación avanzada.
+457|Entonces le cliqueas aquí.
+461|Solucionar problemas.
+465|Opciones avanzadas.
+467|Y aquí le pones símbolo del sistema.
+471|Clic en tu usuario
+473|y si me pide contraseña porque tienes
+474|que tener contraseña de Windows, yo
+476|estaba en blanco, así que le doy
+477|continuar. Tú le pones tu contraseña de
+479|Windows si tienes
+480|y ahí estás ni más ni menos que en CMD.
+483|Entonces ahora yo recuerdo que en D
+486|tenía eso, entonces a poner
+489|D dos puntos.
+493|Y ahí entro a D dos puntos, ¿verdad?
+495|Entro a D, pongo dir y simplemente ahí
+498|ustedes van a ver el comando setup, ahí
+500|está.
+501|Ahí se encuentra, ¿ve? Ahí está el
+503|setup. Entonces nosotros vamos a
+504|escribir ahora
+506|setup.
+508|Puedes obviar el exe, puedes poner setup
+510|solo, barrita, mayúscula, product
+514|de producto, ¿verdad? Barrita product
+517|bien escritito ahí.
+521|Server, así tal cual, espacio, barra
+525|compact compact de compatibilidad
+529|compact espacio
+531|ignore
+533|warning.
+535|Ignore warning, listo.
+538|Con eso, ves que está bien escrito ahí,
+540|product server
+542|compact ignore warning y ahí le damos
+546|enter, mis queridos
+546|[se aclara la garganta] amigos.
+549|Ahí automáticamente arranca la
+551|instalación
+553|de nuestro fantástico Windows 11.
+556|Damos siguiente,
+558|elegimos el lenguaje si fuera diferente,
+561|simplemente aceptamos los términos, no
+563|te preocupes porque diga server,
+565|siguiente
+567|y de esta manera vas a ver cómo ignora
+570|nuestros requisitos y va a poder
+572|instalar perfectamente cuando quieras
+576|este Windows. Bastante interesante.
+578|Ponemos aceptar
+580|porque la ventaja que podés tener ese
+581|Windows en esa partición siempre ahí
+583|metido y algún día que se te rompe algo
+586|ya lo puedes instalar.
+588|Bueno, aquí tenemos las particiones de
+590|Windows, ¿verdad? Este de 10 GB donde
+593|dice Win no lo toques,
+595|pero tenés otras particiones que las
+597|puedes borrar perfectamente. Puedes
+599|borrar todo si querés particionar desde
+600|cero, eliminamos
+602|partición uno, eliminamos partición,
+605|partición uno aquí también la
+606|eliminamos.
+608|Lo que no puedes borrar es esta que dice
+610|Win.
+612|Partición uno aquí,
+614|eliminamos.
+615|Esto es desde cero. Y tenemos en blanco
+618|eso ahí, ¿no?
+619|Entonces nosotros en esta partición en
+621|blanco simplemente dejamos que Windows
+623|cree las particiones automáticamente y
+625|le ponemos siguiente.
+627|Él va a crear las particiones
+628|automáticamente
+630|en el espacio que tiene, ¿verdad? Y
+633|tenemos Windows 11 Pro instalándose en
+635|este momento. Le damos nuevo siguiente y
+638|vemos cómo se instala nuestro famoso
+640|Windows hermoso. Por más que diga
+641|Windows Server,
+643|es el servidor de de instalación, en
+645|realidad, de Windows.
+647|No es que sea una versión de Windows
+649|Server, es la versión de Windows Pro. Ni
+652|más ni menos, mis queridos amigos.
+655|Bueno, esto va a estar dentro de un
+657|rato, creo. Vamos a esperar un momento a
+659|ver si sale todo bien.
+662|Bueno, la máquina se está reiniciando
+663|automáticamente.
+665|Observen esto, la máquina
+667|automáticamente se está reiniciando.
+668|Estas líneas son cuando mi tarjeta
+671|de capturadora
+673|no detecta señal y ahí está entrando
+675|nuestro famoso Windows
+677|por primera vez.
+678|Y bueno, la instalación ni más ni menos
+680|que está siguiendo con con total
+682|normalidad.
+685|Bueno, ahí está apareciendo nuestro
+687|flamante Windows.
+690|Ahí está.
+693|Le podemos dar enter.
+698|Le podemos dar enter.
+707|Bueno, y aquí le podemos
+710|Nos tenemos que conectar.
+712|Creo que el equipo va a seguir
+714|reiniciándose, mis queridos amigos. Ahí
+716|lo tenemos.
+718|No queda otra que esperar.
+727|Nombre del dispositivo, le puedes poner
+728|el que quieras. Yo le voy a poner omitir
+730|por ahora.
+734|Acá le voy a poner uso profesional y
+736|educativo, así él me permite entrar sin
+739|mi usuario, ¿verdad?
+742|Siguiente.
+745|De esta manera me aparece esto y yo le
+747|tengo que poner
+749|opciones de inicio de sesión,
+752|unirse a un dominio
+755|y de esta manera pongo
+757|mis iniciales y listo, sin mayores
+760|inventos. Contraseña no le voy a poner
+762|en este momento.
+764|Sin mayores inventos extraños tenemos
+766|nuestro flamante Windows aquí ya. Vamos
+769|a ponerle que no.
+772|Vamos a ponerle todo que no.
+789|Para de mantenerla un poquito más
+791|liviana, ¿verdad? Sin servicios extraños
+793|de segundo plano, todo eso
+795|que recopila información.
+799|Correcto, lo ideal es que tú dejes que
+800|se actualice automáticamente, verdad,
+802|pero yo le voy a poner que más tarde
+803|solamente por el video, así lo
+805|terminamos de una vez. Actualizar más
+807|tarde le voy a poner.
+809|Solamente para verle la cara a este
+811|Windows y vean ustedes que sí, que
+813|efectivamente podemos instalarlo
+814|perfectamente sin usar un pendrive
+818|y sin usar una cuenta Microsoft
+821|y sin tener los requisitos de que nos
+824|exige Microsoft.
+827|Todo eso sin más,
+829|sin problemas.
+832|Ahí tenemos nuestro flamante Windows
+834|entonces. Espero, amigos, que lo sepan
+837|disfrutar como yo porque está muy
+839|rápido, muy fantástico,
+841|así que nos vemos en el siguiente video,
+842|amigos.

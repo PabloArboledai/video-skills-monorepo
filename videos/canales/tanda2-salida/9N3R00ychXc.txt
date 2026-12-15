@@ -1,0 +1,1140 @@
+0|Bueno, muchachos, estamos aquí para
+1|instalar Deepin. Es una distribución que
+5|es como si fuera un Windows chino.
+8|Es un Windows igual que Windows 11
+10|prácticamente, pero en versión china, en
+13|versión Linux,
+14|y es brutal. Te digo la verdad, lo
+16|estuve probando esta semana y lo que me
+19|quedé prácticamente que enamorado de la
+21|distribución. Vamos a aprender
+23|rápidamente a instalarla. Tenemos otro
+24|video donde enseñamos cómo configurar,
+26|qué hacer después de instalarlo, pero me
+28|pidieron que lo instale rápidamente para
+30|mostrarles cómo se instala. Tomamos un
+31|pendrive y vamos a enchufarlo en nuestra
+34|PC que tenemos Windows, en este caso
+36|Windows 11, pero con Windows 10 es
+39|exactamente lo mismo, así que nosotros
+41|simplemente vamos a navegar, vamos a ir
+43|a nuestro navegador de preferencia.
+45|Deepin se llama.
+47|Deepin OS vas a poner ahí, Deepin OS y
+51|te vas aquí donde dice deepin os.org,
+55|ahí está el icono, no tenés cómo errar,
+57|y de esta manera entramos a la página
+58|oficial de esta distribución que es
+60|maravillosa. Es una distribución que
+62|tiene más de 20 años, no es una
+64|distribución nueva, simplemente que ha
+66|ido evolucionando tan fuerte que hoy
+68|parece Windows 11, está brutal. Hace 20
+71|años no se veía así, obviamente, pero es
+73|la misma gente, me refiero a que le
+75|tenés que tener confianza, que no te va
+77|a pasar nada, no hay ningún testigo de
+79|que esto en de alguna manera fuera
+82|inseguro. No hay pruebas en en eso. Dale
+85|con fe. Aquí abajo le pongo descargar
+87|aquí, ¿ves? Aquí lo tenemos y podemos
+89|bajar la versión ya. Aquí ponemos la
+91|recomendada,
+92|podemos bajar Yo te recomendaría esta
+94|aquí, Source Forge aquí, click,
+97|y aquí termina en ISO, le cliqueas ahí
+100|para bajarla.
+101|Es una imagen que tiene 7.2 GB porque
+104|viene con todo, viene con tenés todo el
+107|kit de herramientas fundamental para
+109|arrancar a trabajar de una sin instalar
+111|nada.
+112|Hasta cosas de más tenemos, que
+114|justamente en el video que te está
+115|apareciendo enseño cómo limpiarlo, cómo
+117|acondicionarlo para que te quede a full
+120|con lo que nosotros precisamos, pero por
+122|defecto ya te viene impresionante. De
+124|todas maneras, yo voy a esperar que se
+126|descargue un poquito esto y ya te cuento
+128|como sigue la historia. Vamos a hacer
+130|una pequeña pausa. Una vez terminada la
+132|descarga podemos cerrar tranquilo esto y
+134|simplemente ver que en descargas lo
+136|tenemos aquí, ahí está nuestro Deepin.
+139|Ahora lo que tenemos que hacer, el paso
+140|seguido que ustedes ya deben saber,
+142|muchos ya saben todo esto, pero yo lo
+143|tengo que decir igual por los nuevos que
+145|recién arrancan, vamos a poner Rufus.
+148|Escribimos Rufus y simplemente nos vamos
+150|a la primera opción aquí donde dice
+152|Rufus, bajamos un poquito
+154|y va a llegar un momento donde nos
+155|encontramos con esta que tiene la P acá.
+157|Dice portable, significa que no tenemos
+158|que instalarlo ni nada, lo ejecutás y
+160|está, hacemos clic, esperamos super
+162|rápido que se descargue y ya lo podemos
+164|ejecutar de acá nomás. Acá respondemos
+166|que sí al cartelito y simplemente ahora
+168|le ponemos en seleccionar
+170|la ISO que tenemos en descarga, que es
+172|ni más ni menos que Deepin. El pendrive
+175|ya lo coloqué y te lo detecta
+177|automáticamente. Yo puse uno de 8 GB y
+179|me da justito,
+181|me sobra muy poquito, pero da. Solo con
+183|esto, sin tocar absolutamente nada más,
+185|yo le doy empezar. Acá le pongo OK
+188|y le pones que sí. Nada, todo que sí de
+190|nuevo y solo con esto OK de nuevo y
+193|pregunta más que la suegra, este es así,
+195|tienes que igual que la suegra, todo que
+197|sí tienes que decir. Una vez que está
+199|esto pronto simplemente hay que esperar
+201|que termine, esto está copiando en tu
+202|pendrive ni más ni menos que el sistema
+204|operativo de hoy, que está muy pero muy
+207|interesante, fantástico lo que es
+209|Deepin.
+210|Yo te digo que no sé si no me paso a
+212|Deepin, te digo, porque tiene todo de
+215|una manera tan práctica de usar, es más
+218|fácil que usar Windows prácticamente, te
+220|diría yo, ¿eh?
+221|Y ahora tenemos que aguardar un poquito
+223|que esto termine, cuando termine te va a
+225|decir acá completado y le pones Yo igual
+228|te voy a mostrar, hacemos una pequeña
+229|pausa hasta que esto termine. Este
+231|procedimiento que estamos viendo
+232|nosotros aquí sirve para instalar
+234|cualquier versión de Windows,
+236|cualquier versión de Linux, es lo mismo,
+238|te bajas la ISO,
+240|lo escribís con Rufus en un USB y ahí
+242|arrancás la máquina, instalás lo que vos
+245|te guste. Esto te sirve para todos, ya
+247|es experiencia, porque hay mucha gente
+248|que está empezando y me preguntan y
+250|bueno,
+251|no lo han hecho nunca. Está perfecto que
+253|pregunten, para eso estamos aquí
+254|nosotros.
+255|Hay un momento donde te dice preparado,
+257|quiere decir que ya lo puedes retirar.
+259|Ponemos cerrar acá.
+260|Al decir preparado está pronto el pen
+262|driver, le ponemos cerrar.
+265|Y ahora le vamos a
+266|hacer algo muy importante que muchas
+268|veces lo pasas por alto y después se te
+270|rompe el pen driver,
+272|en el que te rompe el archivo que tenés
+273|dentro. Clic aquí, vamos a buscar el pen
+276|driver y vamos a poner botón derecho,
+277|expulsar. Vamos a esperar Ahí el cartel
+280|te dice que lo puedes expulsar porque
+282|hay veces que por más que termine está
+284|haciendo una copia por detrás y te copia
+286|mal el pen driver y no te anda. Después
+288|el sistema y que me da error esto y que
+291|me da error lo otro, me preguntan, y es
+292|porque sacaron el pen driver antes de lo
+295|debido. Pero me dice que por ahí está
+297|pronto.
+298|Así que ahora vamos a sacar el pen
+300|driver de la PC.
+302|Ya lo saqué.
+303|Aquí tengo mi maravilloso pen driver, el
+305|cual voy a colocar en la PC vieja que
+307|quiero recuperar. Vieja o nueva, la PC
+310|que vos tengas, ¿no? Yo lo voy a
+311|enchufar ahora.
+313|Listo y ahora lo que tenemos que hacer
+315|ni más ni menos que es prender la PC.
+317|Ahí ya estoy viendo yo mi PC, prendiendo
+319|la PC y con F12 voy a estar apretando
+322|tiki tiki tiki, apretando F12 tiki tiki
+324|tiki, apretando F12 hasta que aparezca
+327|un menú. F12 tiki tiki tiki y ahí me va
+329|a aparecer el menú de buteo que se
+331|llama, que es el menú de arranque, ¿ven?
+333|Y ahora simplemente damos enter aquí y
+336|él va a arrancar automáticamente.
+338|Este es es conocido como live. Es el, el
+342|live es, es en vivo, es, es un pen
+345|driver que puedes arrancar, usarlo
+347|sin necesidad de instalarlo incluso.
+350|Pero nosotros lo queremos instalar, pero
+351|digo,
+352|este es el famoso live, por si alguna
+354|vez lo escuchás hablar, cuando le llaman
+356|de entras live, entras en vivo, arrancás
+359|el pen driver y ya tenés un sistema
+361|operativo pronto para usar sin
+363|instalarlo, solamente usándolo desde el
+365|pen driver, también te da
+367|una buena privacidad, que puedes en
+369|cualquier momento vas a la casa de tu
+370|novia, enchufas el pendrive, arrancas
+373|con F12 y haces todos tus trabajos que
+375|quieras
+376|y después ya se termina de bañar, sacas
+378|el pendrive y te lo escondes en el
+380|bolsillo y ya está.
+382|Lo lo hemos conseguido. Listo. Bueno,
+384|vamos a esperar que arranque.
+386|Demora un poquito en arrancar porque la
+388|lectura de un USB siempre es lenta.
+391|¿Y por qué te lo digo? Porque también
+393|hice esto, mira.
+394|Agarré un disco duro en otra oportunidad
+397|y le puse una adaptadora aquí de
+399|pendrive, ¿ves? Me quedó como un
+400|pendrive a este disco.
+402|Es como una adaptador para disco
+403|externo, se compra en Mercado Libre, de
+406|SATA
+407|a USB se llama.
+409|Lo compras en Mercado Libre y ya tengo
+411|mi pendrive gigante aquí
+414|y no tengo más problemas de pendrive ni
+416|de lentitud. Yo
+418|descargo Ventoy, que es un programa que
+420|te permite
+421|convertir esto en una unidad de
+423|almacenamiento donde yo puedo guardar
+424|todas las ISO de todos los sistemas
+425|operativos que quiera probar y me quedan
+428|todas metidas ahí adentro y yo buteo o
+430|arranco de la que más me guste en
+431|cualquier momento. Esto me permite eh
+434|probar cualquier sistema operativo súper
+436|rápido gracias a que ahora tengo este
+438|disco porque esto sí que lee mucho más
+440|rápido que un pendrive por más que sea
+442|USB,
+444|igual es muchísimo más rápido una
+446|lectura de un disco
+448|este que que el pendrive. Así que por
+451|eso lo hago. En este momento estoy
+452|arrancando desde el pendrive solamente
+453|para mostrarte
+455|este los pasos que te van a tocar hacer.
+458|Pero también te puedo mostrar lo rápido
+460|que si yo cambio de disco ahora y
+462|arranco con el otro
+463|mucho 1000 veces más rápido la
+466|instalación del sistema y todo. Quizás
+468|lo vaya a hacer ahora porque así el
+470|vídeo se me queda de una, no tengo que
+472|cortar tantas partes, pero vos tienes
+473|que esperar ahora que te muestre este
+476|Delphin, que te muestre el escritorio
+478|que va a arrancar solo. Yo lo voy a
+480|apagar ahora para mostrarte cómo es el
+481|otro método que tengo. Lo apago forzado
+483|apagando 6 segundos apretado el botón de
+486|Power, se apaga forzada y yo ahora voy
+489|to enchufar ese disco duro que te
+491|mostré, que tengo con Ventoy,
+493|para que veas simplemente la velocidad y
+495|ya de paso hago el vídeo un poco más
+498|rápido, porque si no demora cantidad
+500|mientras lo instalo. Así yo prendí de
+502|nuevo la PC y ahora estoy presionando
+504|F12 para arrancar por esta vez desde el
+507|disco duro que te acabo de contar. Vas a
+508|ver la maravilla que es.
+511|Ahí está, viste el disco duro me aparece
+512|también como si fuera un USB, pero le
+515|pongo UEFI. Si tu máquina es muy vieja,
+517|arrancas como Legacy, si es más o menos
+519|nueva o no te arranca con UEFI, le pones
+521|Legacy. Yo sé que la esta arranca así lo
+523|más bien, así que le doy con este, pero
+525|cualquiera de los dos te valen. Dale
+528|al menos eh no he probado con Legacy en
+530|esta justo esta versión, pero supongo
+532|que puede entrar. Ahora yo aquí tengo el
+534|mundo de sistemas operativos que he
+536|venido probando para hacer vídeos
+538|y uno de ellos es ni más ni menos que el
+540|que estamos hablando, que se llama
+543|para todos aquellos que se olvidaron, se
+545|llama Deepin, ahí está, Deepin. Ahí le
+548|doy enter, toco Ventoy, enter de nuevo y
+551|vas a ver la velocidad ahora.
+554|En este punto te muestra eso, yo le doy
+556|enter y como el otro que estaba
+557|mostrando cuando arrancaba y ahora vas a
+560|ver como eh es mucho más rápido para mí,
+562|ven que ahí se muestra cómo carga
+563|rápido,
+565|mucho más rápido para hacer el vídeo y
+566|para instalar cualquier sistema
+567|operativo.
+569|Te recomiendo muchísimo hacerte un
+570|adaptador de SATA a USB y tomar un disco
+573|antiguo que tengas ahí, un disco viejo
+575|mecánico, que te va a andar 1000 veces
+577|más rápido que un pendrive. Entonces
+579|vale mucho la pena, además de la
+581|cantidad de ISO y cosas que puedes
+582|guardar, porque no perdés tampoco la
+584|capacidad de almacenamiento, por más que
+586|guardes ISO también puedes crear una
+587|carpeta que diga mis cosas y guardar tus
+589|cosas ahí. No es que el disco quedó
+591|totalmente capturado para guardar ISOs,
+594|también puedes guardar lo que vos
+595|quieras, tiene dos funciones. Genial
+597|realmente, te lo recomiendo mucho.
+599|Guardamos un momentito que entre nuestro
+600|Deepin, el modo live que se llama, modo
+603|libre o no sé.
+605|Vamos ahí ya aparece el logo y hay que
+607|esperar un momentito porque ya te digo,
+609|igual es pesadita la ISO y bueno, por
+612|rápido que sea el disco, igual hace un
+614|cuello de botella el tema de que creo
+616|que tengo USB 2 ahí. No, no es es USB 3,
+620|sí.
+622|Pero eso te bancás un poquito la espera
+624|porque se debe al USB, después desde tu
+627|disco duro va a andar volando.
+628|Si tienes un disco sólido ni que hablar.
+631|Ahí lo tenemos, así nos aparece.
+633|Nosotros lo único que tenemos que hacer
+634|ahora es deslizarnos un poquito con la
+636|ruedita del ratón hasta encontrar idioma
+638|español, ahí está español.
+640|Aceptamos los términos ahí y le pones
+642|siguiente.
+643|Ahora ya está todo bien, simplemente
+645|aquí donde dice zona horaria cliqueamos
+648|acá, yo le voy a poner Montevideo, me
+650|aparece Montevideo ahí, hago clic, vos
+652|le pones tu donde estés, Buenos Aires,
+655|de donde estés mirando esto.
+657|Le damos enter y ya me quedó a mí en mi
+660|caso Montevideo ahí, el resto está todo
+661|bien, le doy siguiente.
+664|Aguardamos un momentito ahora. Pero es
+666|un sistema, te digo la verdad, me
+668|impresionó totalmente, para mí es brutal
+670|este sistema operativo y te lo
+672|recomiendo muchísimo. Es uno de los
+674|sistemas que puede ser que me quede con
+676|él para trabajar el día a día, ¿eh?
+679|Mirá que uno siempre está cambiando y
+680|viendo la productividad. Yo lo que veo y
+682|necesito del sistema operativo es que se
+685|me sea fácil el trabajar día a día, que
+687|no me complique, que yo no vaya a editar
+689|un video y que me falte un códec, que no
+691|tenga los drivers de la tarjeta de video
+693|y y y los renders sean todo lento así,
+696|no. Quiero algo práctico y fácil de
+698|usar, que haga todo bien, ¿no? Por eso
+700|este es uno
+702|de los que
+704|puede hacer eso, ¿no?
+705|Es excelente. Ahí ya entró, ahí ya lo
+707|tenés. Lo puedes usar así con toda la
+710|cantidad de funciones que tiene sin
+711|problema ninguno. Esta es la bienvenida,
+713|la puedes cerrar tranquilo que no va a
+714|entender nada igual que yo porque es en
+715|chino.
+716|Pero bueno, lo primero que vamos a hacer
+717|es instalarlo. Vamos a darle a instalar
+719|acá, doble clic aquí, lo tenés ahí.
+721|Vamos a instalar primero que nada para
+723|después afinar un poquito lo que tenemos
+725|que hacer de primera.
+727|Y listo, acá de nuevo me consulta, en la
+729|instalación me consultó porque el live
+731|era para usarlo, por eso me pregunto, y
+734|ahora me está preguntando lo mismo, en
+735|qué idioma quiero, pero esta vez es que
+736|instalarlo, no usarlo.
+738|Acá simplemente le digo disco completo,
+741|hago clic. Puedo instalarlo junto a
+743|Windows y toda la historia, pero
+744|queremos recuperar una máquina que
+746|estaba para tirar, que estaba en el
+748|ropero, entonces vamos a hacerlo todo de
+749|cero y a todo disco completo, así que
+752|cliqueo acá arriba. Voy a borrar todo la
+754|máquina porque no necesito nada de esa
+755|máquina, solamente quiero usarla y que
+757|me quede bien y bien rápida. Acá me dice
+761|por defecto,
+762|está perfecto.
+765|Él ya automáticamente, ¿ves ves lo que
+767|hace? Te particiona el disco en dos.
+770|Esto lo deja para el sistema, el
+771|chiquito este, y este verde te lo deja
+774|para vos, para tus archivos personales.
+776|Como es una versión inmutable, que no se
+778|puede romper prácticamente parte del
+780|disco duro donde está en azul, no se va
+782|a poder borrar ni siquiera por nosotros,
+784|así que imagínate que un virus menos la
+785|va a poder dañar. Está hermético eso.
+788|Está brutal. Yo no toqué nada acá,
+790|simplemente le doy siguiente.
+792|Y acá me dice lo que va a hacer
+793|simplemente, yo le doy dale, iniciar
+796|instalación, y de esta manera él arranca
+798|a instalarse sin ningún problema.
+801|Y nada más tenés que hacer. El sistema
+803|instala y hace todo automáticamente
+805|solo. Y mirá vos que la velocidad que
+807|está teniendo, ¿eh?
+809|Si bien es cierto que estoy estoy siendo
+811|mucho más rápido por lo que te conté, el
+813|disco duro,
+814|hacerlo desde el disco duro como si
+815|fuera un USB
+817|es muchísimo más rápido y es lo que
+819|estás viendo ahora, va muy rápido la
+820|instalación. Estoy segurísimo que con el
+823|USB va a demorar más, obvio. Así que vos
+825|no te preocupes, no pienses que tu
+827|máquina es lenta, es que desde el USB es
+830|lento en cualquier máquina. Guardamos un
+831|momentito que esto evolucione, yo hago
+833|un pequeño corte y ya seguimos con más.
+836|[bufido]
+837|Este sistema tiene una IA integrada que
+839|la puedes usar o no, la puedes instalar.
+842|Yo como prueba la vamos a desinstalar,
+844|pero no deja de ser impresionante lo que
+846|puede llegar a ser. Dice que puede
+847|trabajar contigo, puede trabajar por vos
+849|y hacer tareas de todos los días como
+852|contestar correos, hacer operaciones
+856|entre archivos, hacer etcétera. Eh, pero
+859|como no sé los costos ni nada,
+861|por ahí esto no lo no lo vamos a tocar
+863|en este video, simplemente es
+865|informativo de que es una distribución
+868|repotente, ¿no? Además de que podemos
+870|usar nuestra propia IA, la la de toda la
+873|vida, ChatGPT, lo que queramos, ¿no?
+874|Porque nosotros podemos abrir y
+876|configurar lo que queramos, es libre
+878|esto.
+879|Sí, antes que pregunten les puedo decir
+881|que estoy trabajando con un i3 de sexta
+884|generación, significa que es una máquina
+886|que ya tiene 11 años y tiene 4 GB de
+889|RAM, nada más. Esa es la máquina que
+891|estamos configurando este sistema para
+893|que veas que básicamente funciona en
+895|cualquier computadora que sea normalita,
+898|así tirando a vieja normalita, digamos,
+901|te va a funcionar perfecto.
+903|Es impresionante la calidad gráfica que
+906|tiene y la apariencia que tiene sin
+908|perder velocidad, ¿no? No se nota pesado
+911|el sistema a pesar de toda esa maravilla
+914|de los gráficos que tiene. No sé si lo
+916|dije antes, pero no es un sistema nuevo,
+918|tiene como 20 años ya de evolución.
+921|Obvio que hace 20 años atrás no se veía
+923|como ahora, pero ha ido evolucionando
+925|año tras año y hoy ya está en este
+927|nivel, ¿no?
+929|Pero te quiero decir con eso que tiene
+930|antología y la gente confía muchísimo,
+934|más que nada la gente asiática confía
+936|muchísimo en este sistema que viene
+938|siendo el window de ellos, de Asia, de
+941|China. Este es el window de ellos,
+943|digamos. Lo usa todo el mundo en China.
+947|Es brutal.
+949|Lo que te quiero decir con esto es que
+950|es confiable, que no es lo mismo que una
+952|distro que creó un chico que estaba
+955|aburrido hace 20 o 3 días, sino que no,
+957|esto tiene bruto equipo detrás
+959|impresionante, empresas
+962|detrás de esto. Es groso, como decimos
+966|nosotros acá en América del Sur, groso,
+967|como diciendo es grande. Es un sistema
+970|grande, un sistema potente
+972|con gente muy cra detrás de todo esto.
+975|Por eso es que es para tomarlo en
+977|cuenta, la verdad.
+978|En Occidente, como que no le damos
+980|mucho, siempre tenemos como un recelo a
+981|cosas chinas, ¿no? Y y todo el mundo
+984|anda en auto chino. Y andás en un
+986|monopatín chino y ahí tenés un teléfono
+988|chino y todo lo que tenés es chino. ¿Por
+991|qué esto va a ser malo? Yo pienso que
+993|no, que esto es brutal, porque China es
+994|así. Te hace lo más barato, lo más
+996|berreta y lo más lo lo mejor del mundo
+999|también te lo hace.
+1000|Listo, así que estamos pronto con esto,
+1002|le podemos poner reiniciar ahora sin
+1004|ningún problema.
+1006|Hacemos clic aquí y nuestro sistema ya
+1008|está pronto, ya está instalado, no
+1010|tenemos nada más que hacer. Ahora voy a
+1012|desenchufar el pendrive para que
+1014|arranque desde el disco duro
+1017|y no quiera arrancar desde el pendrive,
+1018|para que arranque realmente como tiene
+1020|que ser. Ahí está arrancando,
+1022|automáticamente arranca. Ahí te muestra
+1024|un pequeño menú por si después te querés
+1027|restaurar desde otro tiempo, por
+1029|ejemplo, se te rompió el sistema
+1031|y ahí elegís cada como estaba ayer,
+1033|limpito, nuevito de nuevo y sin
+1035|problemas. Son técnicas de respaldo,
+1037|recuperación del sistema
+1039|que tiene que me vuela la cabeza, ¿no?
+1042|Esto ojalá Windows aprenda de este
+1044|sistema y lo haga así para las próximas
+1046|versiones. Aquí ya me pide la el tema de
+1048|respaldo que te voy a mostrar después.
+1049|Acá ya me pide el nombre, yo le voy a
+1051|poner
+1052|mis iniciales.
+1054|Aquí le voy a poner contraseña, como
+1056|prueba le voy a poner
+1058|1 2 y 3, ustedes le ponen una que te
+1060|guste, 1 2 y 3,
+1061|que inicie rápido, le voy a poner que no
+1063|me la pida cuando arranque y le voy a
+1065|dar siguiente porque es para demo, para
+1066|que ustedes
+1067|De nuevo aquí el idioma y acá está todo
+1069|bien excepto la zona horaria, clicamos
+1071|aquí. Yo escribo Montevideo, puedo
+1073|escribir puedo escribir Buenos Aires,
+1075|Brasil, según lo que estén viendo.
+1077|Yo escribo Montevideo, le doy enter y ya
+1079|me queda la zona horaria aquí de
+1080|Montevideo. Tú escribes la capital de tu
+1083|país
+1084|y el nombre de la capital de tu país y
+1085|bueno o o donde quieras o
+1087|o otro departamento de tu país y ahí te
+1089|va a aparecer ahí la zona horaria para
+1091|que tenga la misma hora que tiene tu
+1093|reloj o tu celular. Y ahí simplemente
+1095|está configurando el equipo rápidamente,
+1097|esto es maravilloso total, a mí
+1099|realmente me tiene
+1101|bastante enamorado este sistema, te lo
+1103|digo de verdad, porque más allá de la
+1105|apariencia que es brutal, tiene la
+1107|facilidad de uso que con botón derecho
+1109|haces todo. No tenés que entrar a la
+1111|terminal ni de paseo, es como un
+1113|Windows, como un super Windows 11, ¿no?
+1116|Digamos que es como Windows 12. Yo lo
+1119|veo como Windows 12 porque las técnicas
+1120|de respaldo que tienen vos te configuras
+1123|toda la máquina, toda, con los programas
+1125|que usás, con todo lo que querés y hacés
+1128|un respaldo, un clonado, ¿eh? Y después
+1131|te comprás otra computadora y te llevás
+1133|ese clonado para la otra y tenés todo
+1136|tal cual estabas trabajando en la
+1137|máquina vieja. No te falta nada y está
+1141|todo textual sin que pierdas un segundo
+1143|de tiempo.
+1144|Es impresionante el tema de la clonada
+1146|que tiene esa función de clonar todo,
+1149|pero te lo hace él, no tenés que usar
+1151|herramientas
+1152|de ningún tipo. Él lo hace a eso y te
+1155|pregunta dónde lo querés guardar, vos lo
+1156|guardás en un disco externo o en un
+1158|disco o en un pendrive grande a esa
+1160|clonada y listo. Después cuando vas a
+1162|instalarlo te pide, dice, ¿querés
+1164|instalarlo original o querés instalarlo
+1167|de tu clonada? Tú le decís, sí,
+1169|instalarlo de mi clon. Y tu clon va a
+1171|ser extensión U IMG.
+1174|En vez de ISO va a ser U IMG. Tú le
+1176|decís, instalarlo de esta.
+1178|Y ahí en ese momento él te instaló
+1180|absolutamente todo el sistema como vos
+1183|lo tenías.
+1184|Cada icono en su lugar, cada programa
+1187|que instalaste ahí está.
+1189|Todos tus documentos, tus trabajos, tus
+1191|fotos, lo que sea que estés haciendo va
+1193|a estar igual en ese punto. Ah, por eso
+1196|te digo que eh eso es es extremadamente
+1200|maravilloso.
+1201|Los que fuimos técnicos durante muchos
+1203|años sabemos lo lo lo complejo de
+1206|guardar las cosas, los clientes,
+1207|teníamos que guardar las cosas, instalar
+1209|el equipo, después volver las cosas a su
+1211|lugar, todas esas cosas que gracias a
+1214|Dios nos dio mucho trabajo en muchos
+1215|años,
+1216|ahora no es necesario hacerlo. Con este
+1218|este sistema te soluciona todo eso solo
+1221|con un clic. Es impresionante, la verdad
+1223|que te lo te lo digo de corazón. Esto me
+1226|parece que va a ser mi sistema
+1228|para usar el día a día.
+1230|No le importa la máquina que estés
+1231|usando. Tenés la última máquina, esto se
+1233|mueve y te agarra los drivers de Nvidia,
+1235|te agarra todo.
+1236|Y si tenés la máquina más vieja de
+1238|todas, sacando que no sea de 32 bit.
+1240|Vieja no porque el soporte para 32 bit
+1243|ya como que terminó. Lo se reinicia
+1246|ahora.
+1247|Se está reiniciando, se reinició
+1248|automáticamente, ya me pidió aquí mi
+1250|contraseña, yo le puse 1 2 y 3, entro de
+1254|nuevo y ahí flamante. Ahí está instalado
+1257|totalmente para nosotros y se terminó.
+1260|La bienvenida sí está en chino, pero
+1261|importa, es lo único que que está en
+1263|chino, el resto está todo bien. Lo
+1265|primero que vamos a hacer aquí es lo
+1266|siguiente, lo más importante de todo es
+1267|cambiar el repositorio es de donde él se
+1269|va a actualizar.
+1271|Vamos a ir aquí nosotros que este es el
+1272|menú inicio, vamos a ir a este engranaje
+1274|grande que está aquí, pero simplemente
+1276|te lo muestro.
+1277|Entrás ahí y ahí te aparece el panel de
+1280|control. En el panel de control vamos a
+1282|ir a actualizaciones aquí. Y aquí
+1285|él automáticamente está buscando
+1288|actualizaciones automáticamente. Pero yo
+1290|puedo ir a ajustes de actualizaciones
+1293|y ahora me dio un error pues yo no estoy
+1294|conectado a prueba Wi-Fi.
+1295|Así que me voy a conectar. Enchufo ahí,
+1297|ahí tengo que decir
+1299|Wi-Fi, justo estoy ahí pero no importa.
+1302|Ahí te aparece el Wi-Fi al toque,
+1305|te conectas al Wi-Fi y de esa manera sí
+1307|que podés
+1309|ver el tema de las actualizaciones.
+1312|Buscar de nuevo le pongo porque ahora sí
+1313|estoy conectado
+1315|y bueno, ahí comprueba las
+1316|actualizaciones. Vamos a actualizarlo.
+1318|Lo primero que tenés que hacer siempre
+1319|en cualquier versión del sistema
+1321|operativo
+1322|es actualizarlo inmediatamente que lo
+1323|instalás. Y este se autoconfigura. En
+1326|teoría también
+1328|ya [bufido] configura automáticamente
+1329|los repositorios ya que yo no tengo
+1331|opción de cambiarlos aquí. Si voy acá a
+1333|ajustes en ningún momento yo le puedo
+1336|cambiar los repositorios. Acá tampoco,
+1339|¿ves que no?
+1340|En expandir acá tengo otras cosas acá,
+1342|pero
+1343|no le puedo cambiar, lo hace solo.
+1345|Claro, lo que dice? Intercambio de
+1347|espejo inteligente. Él automáticamente
+1350|selecciona los servidores más cercanos
+1354|que están más cerca de mi país, solo. Yo
+1356|no tengo que decirle nada ni calcular
+1358|nada como el Mint, el Linux Mint. Te
+1360|dice, selecciona el espejo más cercano y
+1363|vos elegís ahí, todo lo hace solo. No
+1365|tienes nada que hacer, solo esperar.
+1368|Porque cuando yo lo instalé otra vez me
+1370|apuré, no actualicé y instalé Firefox y
+1372|me quedó en chino.
+1374|Ah, después de esta actualización, como
+1375|va a elegir, vamos a poner descargar
+1377|acá. Como él lo elige a los
+1379|repositorios, ahora me va a quedar todo
+1380|en español. Refluido la máquina.
+1383|Impresionante. Le pongo instalar ahora
+1385|el y le pongo que después que instale
+1387|reinicie, ¿no?
+1388|Entonces reinicia ahora y vas a ver que
+1390|comienza a verse, ahí está la gráfica de
+1393|actualizaciones parecido a lo que es
+1395|Windows, ¿no? Cuando a veces se reinicia
+1397|y arrancan las actualizaciones. Ahí
+1399|también está haciendo eso. Va a ser
+1402|súper rápido, no te preocupes, ni corto
+1404|el video porque va a ser súper rápido.
+1406|Se demoró como 5 minutos más o menos,
+1408|¿eh? No fue tan poquito como pensaba.
+1411|Así que tuve que hacer un pequeño corte
+1412|para no demorar mucho.
+1414|Dice muy importante acá que no vayas a
+1416|apagar la máquina ni nada porque en este
+1418|punto sí podría romperse
+1421|el sistema operativo.
+1423|Listo, parece que ya fue exitosa la
+1425|actualización. Se reinicia solo, no hay
+1427|que tocar absolutamente nada.
+1429|Estas líneas que ves de colores ahí es
+1430|solo mi capturadora que cuando pierde la
+1433|señal de monitor prende esos colores.
+1435|Por eso ves eso, pero vos no vas a ver
+1437|esos colores, no te preocupes. Ahí está
+1439|y ya automáticamente ahí en ese menú yo
+1441|podía haber tocado en el teclado y podía
+1444|haber marcado que arranque con una
+1446|versión anterior al sistema, que era
+1448|antes de actualizarse. Eso demuestra
+1451|cómo recuperar el sistema es un clic o
+1454|con la flechita y enter. Y listo, podés
+1457|recuperar el sistema si se te rompió.
+1460|No se rompe nunca, es inmutable
+1461|prácticamente. Se llama los sistemas
+1463|estos que tiene una seguridad extrema. Y
+1466|ahí lo tenemos. Entramos de nuevo
+1468|Y aquí se encuentra nuestro flamante
+1470|Deepin.
+1472|Y bueno, básicamente hemos actualizado,
+1473|hemos hecho absolutamente todo bien.
+1476|Simplemente decirte que aquí tienes, por
+1478|ejemplo, la tienda.
+1480|Esta es la tienda que viene por defecto.
+1482|Uno fácilmente puede ir aquí, por
+1485|ejemplo, Manage
+1487|y aquí puedes instalar todo lo que no
+1489|quiera tener. Por ejemplo, aquí la
+1490|bienvenida, la desinstalo, le hago clic.
+1493|Por ejemplo, no quiero usar el correo
+1496|porque yo uso el correo web, le pongo
+1498|desinstalar.
+1499|Este programa de dibujo de repente no lo
+1501|quiero usar, lo borro. Este juego
+1502|tampoco. Para aliviar un poco el sistema
+1505|puedes ir borrando todo lo que no
+1507|quieras usar. Acá tengo el navegador de
+1509|ellos que viene por defecto que nosotros
+1511|podemos usar otro. Por ahora no lo voy a
+1513|borrar, pero para después instalar otro.
+1516|Aquí tenemos notas de voz y si yo no lo
+1517|quiero usar, la borro. Acá tenemos la IA
+1520|de ellos.
+1521|Esta es aquí. Justo estoy yo aquí para
+1523|un momentito.
+1525|Esta es la IA que usan ellos y como yo
+1526|no la conozco también la voy a borrar.
+1529|Después si le metemos mano y la
+1531|descubrimos quizás esté buena, pero como
+1533|no la conozco por ahora
+1534|no la voy a usar que no me esté ocupando
+1536|espacio. Y de esta manera puedes borrar
+1538|todo lo que no preciso. No es tanto lo
+1541|que tiene igual la máquina.
+1543|Ese ruidito es que me va avisando ella
+1545|cuando desinstala las cosas. Después
+1546|tenemos para actualizar aquí. Ahí me
+1549|dice esto aquí que tengo que actualizar
+1550|este, pero
+1552|yo lo borré ya. Así que a ver, acá está.
+1555|Ahí va. Ahora sí lo terminé de borrar,
+1557|¿eh? Porque vos le decís borrar y él
+1559|empieza a borrar de uno. Y ahora cuando
+1560|vaya a actualizar ya no está más la IA
+1563|esa para que
+1564|Solamente tengo ese browse para
+1566|actualizar.
+1567|Si quisiera eh y aquí, por ejemplo, en
+1570|aplicaciones yo puedo buscar la
+1572|aplicación que quiera, ¿no? Tengo las
+1574|más comunes, obviamente.
+1576|VirtualBox, puedo usar máquinas
+1578|virtuales con VirtualBox, lo que yo
+1580|quiera elegir y también puedo,
+1582|obviamente, buscar la que yo quiera. Ahí
+1584|arriba tengo buscar. Puedo poner este
+1587|Brave, por ejemplo, le Le enter y ya me
+1590|va a encontrar
+1591|Brave, ahí está. Puedo instalarlo, puedo
+1594|decirle
+1595|o puedo entrar aquí en el icono para ver
+1598|de dónde lo va a instalar.
+1600|Entonces yo aquí veo que ellos tienen
+1601|una tienda.
+1603|Cuando digo ellos es porque son
+1604|asiáticos, son los chinos.
+1606|Esta tienda, Linapps, es parecida a
+1609|Flatpak. Encapsula las aplicaciones para
+1612|que cada aplicación tenga todas las
+1613|librerías que tiene que tener sin
+1615|pelearse con las otras aplicaciones y
+1616|quedan dependientes en el sistema. Eso
+1619|hace que quede un poquito más lento
+1620|también. Tiene muchas ventajas y muchas
+1622|contras.
+1623|Puedes instalar de la desde ellos o los
+1625|deb. Si instalas tipo deb
+1628|ese del sistema, realmente paquete
+1632|Debian.
+1633|Y bueno,
+1634|puedes hacerlo y es mucho más rápido si
+1636|tienes una máquina antigua. El paquete
+1638|deb siempre va a ser más rápido.
+1641|Anteriormente yo instalé una aplicación
+1644|tipo deb y me quedó en chino. Vamos a
+1646|probar a ver si esta queda en chino,
+1647|vamos a darle a instalar, porque eso
+1648|pasó, creo que fue porque yo no la había
+1651|actualizado a esta distribución de
+1653|Linux, no la había actualizado y instalé
+1655|Mozilla y me quedó en chino.
+1656|Vamos a ver si ahora instalando un deb
+1659|después de haber actualizado
+1662|lo que es esta distribución, vamos a ver
+1663|si queda en chino o queda en español.
+1666|Ya te digo, no usé la tienda china,
+1668|instalé un paquete deb.
+1669|Y entonces tenemos que aprender a
+1670|instalar la otra tienda, la tienda
+1672|oficial de Linux, la Flatpak, que es muy
+1675|fácil también. Nosotros podemos navegar,
+1677|a ver si me instala Brave, porque este
+1679|es el navegador que viene, este globito,
+1682|que viene ya por defecto en lo que es
+1685|este Linux.
+1687|Ahí está, este es el navegador que viene
+1688|por defecto, ¿no? Y no me como que no me
+1691|no sé, no lo conozco, no me gusta tanto,
+1693|entonces me gusta usar lo que conozco.
+1695|Quizás esté bueno también, pero no lo
+1697|conozco.
+1698|Vamos a usar Brave, se le puedo poner
+1699|abrir y si yo me pierdo
+1702|simplemente lo busco aquí en el menú,
+1704|ahí me aparece Brave y puedo darle botón
+1706|derecho y puedo anclar a muelle es el
+1708|dock, este que tenemos aquí.
+1711|Luego yo lo coloco donde más me guste
+1713|y ya puedo navegar, no tenga ese menú,
+1715|ya me quedo ahí, Brave, para navegar.
+1718|Mozilla, Brave, Chrome, Edge, puedes
+1720|entrar a cualquiera de ellos, pero lo
+1723|más interesante es instalar la tienda de
+1724|Flatpak nuestra, porque ves que está en
+1726|español, impecable, ya no pasó nada.
+1728|Cuando me quedó en chino era porque no
+1730|había actualizado el sistema y instalé
+1733|de golpe Firewall. Vamos a poner acá más
+1736|o menos ahí rápido y yo lo único que voy
+1739|a hacer antes de irme es instalar la
+1740|tienda para que puedas acceder a todos
+1742|los programas eh este que necesites,
+1745|¿no? Entonces vamos a poner Flat
+1747|Flatpack, aquí está. Ahí se encuentra
+1749|Flatpack, cliqueamos ahí.
+1752|Aquí
+1754|Es super super fácil y rápido esto. Vas
+1756|a Debian, haces clic
+1758|y aquí en Debian simplemente vas a ir
+1760|aquí a marcar esto, lo copias ahí y aquí
+1763|te abres la terminal. Esto rojo que dice
+1765|terminal ahí, abres esto y pones botón
+1767|derecho, pegar.
+1769|Das enter.
+1770|Te pide la contraseña de administrador,
+1772|1 2 3 la mía, le doy enter
+1775|y de esta manera está instalando
+1776|Flatpak, que es la tienda. En vez de
+1778|poner sí, le puedes dar enter y es mucho
+1780|más rápido y no tienes que andar
+1781|buscando la S por ahí en el teclado. Ya
+1784|de una aceptas todo con enter y y mucho
+1787|más rápido. Se está instalando, como te
+1788|digo, Flatpack, que es una tienda donde
+1790|tienes absolutamente todos los programas
+1793|que podés llegar a necesitar. No cierro
+1795|la terminal y bajo un poquito donde
+1797|estaba y ahora me copio esto que son los
+1800|repositorios. Esto es la dirección web
+1803|donde están todos los programas. Así que
+1805|de nuevo abro la terminal, no importa si
+1808|la cerraste sin querer, la abres de
+1809|nuevo igual y le pones pegar.
+1812|Ahora te pide la contraseña, 1 2 y 3 le
+1814|pongo yo, le doy enter
+1816|y esto está instalando los repositorios
+1818|de Flatpak, que es donde están realmente
+1820|las aplicaciones, y aquí por fin es el
+1823|bazar. Acá es el escaparate, es la
+1826|tienda en sí, donde vos vas a tomar los
+1828|productos, que es como una tienda en sí.
+1830|Aquí clic.
+1832|Vamos a copiarlo y ya vas a ver esta
+1834|tienda que te abro, botón derecho,
+1835|pegar, le das a enter.
+1838|Contestas con enter, en vez de contestar
+1840|que sí, todo enter, y ya es lo mismo que
+1843|contestar la Y o contestar a S
+1845|y mucho más rápido y práctico de
+1847|trabajar. Aguardamos un momento que está
+1849|instalando ni más ni menos que Bazar, la
+1852|tienda de aplicaciones totalmente gratis
+1854|para nosotros, donde vamos a encontrar
+1856|un mundo, realmente un mundo de Yo creo
+1859|que son como 40.000 aplicaciones, una
+1861|cosa así. Terminó ahí. Esta va a ser la
+1863|única visita que necesitas hacer a la
+1865|terminal, el resto se actualiza todo
+1866|solo. Esta fue la única visita a la
+1869|terminal que tuvimos que hacer, nada
+1871|más. Después lo manejas como Windows y
+1873|nunca más tienes que hacer más nada.
+1874|Ahora, para que esta tienda quede
+1876|funcionando, esta tienda de acá es la
+1878|que viene, es la China.
+1880|Pero si clicamos acá, vamos a encontrar
+1882|después la otra tienda. El tema es que
+1884|para que se refleje estos cambios hay
+1886|que reiniciar el equipo para que la
+1888|tienda aparezca por primera vez. Al
+1890|reiniciarse
+1891|toma la configuración
+1895|y de esta manera superrápida ya tenemos
+1897|en este 4 GB de RAM, está ahí 3
+1899|funcionando a la perfección con este
+1900|sistema que tiene una apariencia que
+1902|quizás sea hasta mejor que Windows.
+1904|Mira, acá ve Aquí está la tienda Bazar,
+1906|¿ves? Yo le doy botón derecho, le pongo
+1908|añadir al al arranque no, añadir a
+1911|Anclar a muelle le pongo
+1913|y ahí ya me queda ni más ni menos que la
+1915|tiendita
+1916|para que yo pueda acceder a ella cuando
+1918|quiera. Y si no quiero acceder a esta,
+1920|le pongo Desanclar y me quedo con la
+1922|tiendita esta. Como es un navegador web
+1925|que no quiero usar, quiero usar Brave,
+1927|no sé qué pasó con Brave que lo tenía
+1929|por acá. ¿Dónde está Brave? Se me perdió
+1931|Brave. Se me perdió el navegador Brave.
+1933|Vamos a venir aquí
+1935|a la tienda nueva.
+1937|Esta demora un poquito en cargar solo la
+1938|primera vez porque está cargando el
+1939|catálogo con todas las aplicaciones que
+1941|son más de 40.000.
+1944|Listo, ahí tienes el catálogo.
+1945|Simplemente puedes buscar, por ejemplo,
+1947|Brave o el programa que te guste.
+1949|Millones de programas Ahí te aparece.
+1951|Clicamos aquí.
+1953|Simplemente instalar y ahí está
+1955|instalando Brave. Supongamos que yo
+1957|quisiera Hay gente que le gusta Edge,
+1960|aunque te parezca mentira.
+1961|Y aquí tenemos Microsoft Edge. Hay gente
+1963|que le encanta, que dice que anda muy
+1964|rápido, está buenísimo.
+1966|No tenemos nada contra Edge, ahí está,
+1968|le ponemos instalar también.
+1970|Instalar de todos modos. Me dijo
+1973|aplicación de alto riesgo, me dijo, y no
+1975|me dio tiempo. Vos puedes hacer una
+1977|captura de pantalla ahí que de alto
+1979|riesgo, así que mejor no instalamos
+1981|nada.
+1982|Cancelar. Pero algunas aplicaciones te
+1983|piden reconocimiento facial, etcétera,
+1985|¿no? Tampoco es para tener miedo,
+1987|simplemente yo le voy a cancelar ahora
+1988|porque ya me dio miedo, pero vos puedes
+1990|no tenerlo
+1991|según el trabajo que hagas en la
+1993|máquina. Si es operaciones bancarias.
+1996|Pero así como hice esto, puedes instalar
+1998|la que vos quieras.
+1999|Lo que te voy a decir yo
+2001|de juegos, querés instalás
+2004|para los juegos tenés Steam y listo.
+2008|Ponés Steam, acá se escribe.
+2010|Y aquí tienes Steam, donde obviamente
+2013|instalás esto y quedás jugando a todos
+2015|los títulos, a todos los juegos que
+2016|quieras. Cero problemas, tiene drivers,
+2018|tiene todo este sistema, viene pronto
+2020|uso.
+2021|Aquí si sos medio chicato como yo y no
+2023|querés usar lentes, tenés esto aquí y
+2025|ves todas las aplicaciones de una manera
+2027|superclara y precisa.
+2030|Lo que te decía, la magia más grande que
+2033|tiene este programa es esto acá, backup
+2035|and restore.
+2036|Esto es totalmente maravilloso, yo ya lo
+2039|mostré en un video anterior cómo
+2040|respaldar esto. Simplemente venís acá,
+2043|le das siguiente
+2044|y te restaura todo el sistema, te guarda
+2047|toda la configuración que venimos
+2049|haciendo hasta el momento.
+2050|Le pones iniciar respaldo y él comienza
+2053|a respaldar.
+2055|Está otra cosa
+2056|No sé qué está andando.
+2058|Está haciendo algo la máquina.
+2060|Vamos aquí.
+2061|Eh, después que vos tengas el sistema
+2063|totalmente pronto, podés incluso poner
+2065|clonar el sistema. Le pones siguiente
+2069|y podés clonar absolutamente todo el el
+2072|el el Linux,
+2073|tus archivos personales, tus programas,
+2075|cada cosa que vos tienes ahí.
+2077|Puedes clonar absolutamente todo y
+2079|después en la otra instalas instalas
+2081|desde ahí. Le decís que en qué carpeta
+2083|la querés, puedes elegir un disco
+2085|externo. Yo ahora como prueba pongo la
+2087|carpeta documentos, pongo abrir y él ahí
+2089|está examinando el espacio libre a ver
+2090|si tiene espacio para hacer esta de
+2092|clonado
+2094|y vas y lo que hace es crear una imagen
+2096|UIMG
+2098|y después cuando vas a instalar el
+2099|sistema él te pide instalar desde UIMG
+2103|UIMG y lo instalas de ahí y te deja un
+2106|clon perfecto de la máquina en otra
+2108|compu si cambias de computadora,
+2110|etcétera, ¿no?
+2111|¿Ves? Suficiente espacio disponible me
+2113|dice, está todo bien, así que le puedo
+2115|poner iniciar respaldo y ahí arranca a
+2118|hacer el clonado completo de la máquina,
+2121|¿no? Entonces ahora no lo voy a hacer
+2122|porque claro demoro muchísimo. Si ya
+2124|arrancó ya pero va a demorar mucho esto
+2126|lo que pasa.
+2128|Igual como prueba lo que te quiero
+2129|mostrar es cómo restaurar el sistema
+2132|si un día se te rompe, vos guardaste
+2134|esta imagen a un disco externo y ya
+2136|está. De ahí mismo tenés todo.
+2139|Parece ser que terminó mis amigos, vamos
+2141|a poner aceptar aquí y de esta manera ya
+2144|tenemos nosotros esa imagen. Podemos
+2147|movernos en el explorador, maravilloso
+2150|explorador. Podemos ir a documentos, ahí
+2153|está la imagen que es como una imagen
+2155|ISO para que nosotros podamos guardarla
+2158|en un disco externo y tener el clon de
+2161|nuestra máquina sin ningún problema.
+2163|Vamos a hacer la simulación ahora de que
+2165|yo se me rompe la máquina y tengo esta
+2168|imagen. Voy a enchufar el pendrive de
+2171|instalación del sistema operativo
+2174|llamado Deepin. Lo enchufé ahora al
+2176|disco duro, yo tengo un Deepin ahí, voy
+2178|a arrancar ahora la máquina para simular
+2180|cómo hago para recuperar esta imagen que
+2182|yo tenía antes
+2183|[bufido] para que me quede la máquina
+2185|tal cual. Eso es lo que vamos a estar
+2186|haciendo. Vengo ahí, muy fácil, muy
+2188|rápido. Simplemente le voy a dar a
+2191|apagar aquí,
+2192|[bufido] voy a poner reiniciar
+2195|y voy a estar presionando F12 para
+2197|arrancar la máquina. Ahora voy a empezar
+2199|a apretar ahora cuando se reinicie F12
+2201|para arrancar desde el pendrive que
+2203|tengo con la copia de Ventoy, simulando
+2206|que el sistema se me rompió. Estoy
+2208|dándole taca taca al F12 [bufido]
+2211|y aquí tenemos que elegir el pendrive de
+2213|arranque.
+2214|Ya te digo, si es una máquina vieja, le
+2215|das Legacy y yo le doy UEFI porque es un
+2217|poquito más nueva.
+2219|[bufido] De esta manera te va a arrancar
+2220|automáticamente,
+2222|¿no? Yo porque tengo Ventoy, pero a vos
+2224|te va a aparecer esto aquí.
+2226|Esto te va a aparecer automáticamente
+2228|arranca,
+2229|esto mismo. Le damos enter y vas en vez
+2232|de instalarlo desde cero, desde la ISO,
+2235|vas a ver el momento que le tienes que
+2236|decir
+2237|dónde está eh la imagen U IMG, que es la
+2242|tuya, donde tenés todas tus cosas.
+2245|Ahí [bufido] está arrancando. Ahora me
+2246|pide el lenguaje, simplemente elegimos
+2248|español,
+2250|aceptamos los términos, damos siguiente.
+2253|Acá me pide la zona horaria, yo le pongo
+2256|Montevideo,
+2257|doy enter, le pongo siguiente.
+2260|[bufido]
+2261|Ahí está configurando el equipo, no es
+2262|que lo esté instalando.
+2264|Bien, nos recibe la bienvenida,
+2265|simplemente cerramos esto y está el
+2268|Live, es arrancando desde cero. Yo vengo
+2270|a instalar aquí, le doy doble clic
+2273|y recuerden que no vamos a instalar
+2274|desde cero, sino que vamos a llamar ni
+2276|más ni menos que
+2278|esa imagen que teníamos guardada
+2280|supuestamente en un disco externo. De
+2282|nuevo me pide, porque ahora ya me pide
+2284|para la instalación español, acepto los
+2287|términos, siguiente.
+2289|Y aquí me dice, ves, en este momento
+2292|aquí está la magia. Acá me dice desde
+2294|ISO, que es desde el pendrive que yo le
+2297|metí a la máquina y aquí me dice desde U
+2300|IMG. Esta es la magia donde Windows
+2304|debería aprender de este sistema
+2306|operativo.
+2307|Yo aquí indic marco aquí
+2310|y automáticamente le voy a decir dónde
+2312|tengo la imagen para que me clone
+2315|exactamente
+2316|como yo tenía la máquina anteriormente.
+2319|En este momento, como no tengo ningún
+2321|disco duro externo o un pendrive
+2324|enchufado a la máquina, no va a salir
+2326|bien.
+2327|Pero lo que te quiero decir que ahí está
+2328|la clave. Acá. Esto es la instalación
+2331|desde el pendrive, esta es la
+2333|instalación desde mi respaldo que tengo
+2335|que tener en un disco externo, va a
+2337|tomar esa imagen y me va a dejar la
+2340|imagen tal cual todo el sistema
+2341|operativo con todos mis programas, con
+2343|todas mis cosas, con mis cuentas, con
+2345|todo lo que tenía antes cuando hice la
+2348|clonación.
+2349|Esto es la maravilla impresionante que
+2351|tiene este sistema.
+2353|Amigos, espero que le sirva esto tanto
+2355|como a mí. Nos estamos viendo en el
+2357|siguiente video. Chao, chao.

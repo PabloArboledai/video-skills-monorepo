@@ -1,0 +1,304 @@
+0|¿Qué tal, muchachos? ¿Cómo están? Sean
+1|ustedes bienvenidos. Hoy vamos a
+2|actualizar de Windows 10 a Windows 11 en
+5|una máquina que no cumple con los
+7|requisitos, de una máquina antigua,
+9|sexta generación. Es un i3, su
+12|procesador es un Intel i3 6300T y tiene
+16|4 GB de RAM sin perder absolutamente
+19|nada de nuestros programas ni nuestros
+21|archivos personales. El sistema va a
+23|quedar intacto con todos los programas
+24|que teníamos antes instalados y con
+26|todos los archivos personales, trabajo,
+28|foto, planilla, etcétera, ¿no? Tiene que
+31|quedar tal cual estaba antes, pero con
+34|Windows 11. Recordemos que es una
+35|máquina que no cumple los requisitos.
+38|Vamos a empezar.
+40|Tiene 4 GB de RAM, acá lo ves, es un i3.
+44|Si querés saber el procesador para
+45|buscarlo, es un procesador
+47|6300T
+49|de Intel, un i3. Vas a ver que es
+51|generación 6. Aquí está justo, mirá.
+54|Aquí está. i3
+56|6300T generación 6 con 4 GB de RAM. Eso
+60|es todo lo que tenemos y no cumplimos
+61|los requisitos, así que vamos a
+63|instalarlo igual nosotros porque
+65|necesitamos la máquina para trabajar en
+66|la empresa.
+67|Así que, ¿qué vamos a hacer? En el
+69|primer comentario te dejo el link y le
+71|vas a hacer clic ahí.
+72|Una vez que le hagas clic ahí, aquí ni
+74|más ni menos vas a tener el código que
+76|tenemos que usar nosotros. Ahí está.
+78|Pronto, para que no te equivoques, le
+80|vas a poner copiar.
+82|Listo. Ahora lo único que tenemos que
+84|hacer nosotros es descargarnos de la
+86|página oficial de Microsoft lo que viene
+88|siendo Windows 9.
+91|Siempre de la página oficial porque
+92|hacemos seguros de que es una
+94|instalación real y limpia y no tiene
+96|nada agregado, así que yo voy a poner
+97|Windows
+101|11 y por defecto te aparece la página
+103|oficial de Microsoft, la página, y vamos
+106|a clicar ahí, descargar Windows 11
+109|y aquí bajamos un poquito hasta que
+111|encontramos que dice
+113|crear medio de instalación Windows 11,
+115|descargar la ISO. Acá te dice archivos
+118|ISO, es lo que precisamos.
+120|Seleccionamos descarga, le decimos
+121|Windows 11 aquí,
+123|y ponemos descargar ahora.
+126|No sé qué error me dio ahí, ¿eh?
+129|Bueno, este se ve que no quiso bajar,
+131|¿no? Brave, mis amigos. Vamos a ver si
+134|con Brave nos descarga la ISO. Pues lo
+136|voy a hacer con Brave porque parece que
+138|no me deja descargar la ISO por alguna
+140|causa
+141|de una.
+143|Te puede pasar también, por eso es bueno
+145|ver el vídeo.
+148|11
+150|Vamos de nuevo.
+154|Aquí vamos a bajar hasta que nos diga
+156|ISO. Ahí está la ISO, ¿ven? Ahí.
+159|Ahí dice ISO, aquí mismo en la descarga.
+163|Le vamos a poner aquí Windows 11
+167|y descargar ahora.
+170|¿Ven que me permitió perfectamente
+172|usando Brave
+175|y no me dejaba con Edge descargar la
+177|ISO, ¿ven? Ahora vamos a poner
+178|confirmar. Dato bastante perturbador,
+181|dijera Luisito, ¿no?
+183|Aquí le ponemos descargar de nuevo, 64
+185|bit, y ahí sí que ya lo estamos
+187|descargando.
+189|Ahí estamos descargando, ¿eh?
+191|Bueno, muchachos, así que la descargó la
+193|ISO, la tenemos ahí. Simplemente podemos
+195|ir a la carpetita y en descargar nos
+197|aparece, ¿ven?
+198|Ahí está.
+199|8 giguitas. Ahora lo único que voy a
+202|hacer yo es darle botón derecho al
+203|archivo y ponerle montar
+206|y poner abrir.
+207|Esto lo que hace es que crea una unidad
+210|virtual aquí en este equipo, por
+211|ejemplo, ¿ven?
+215|Vamos a
+216|a este equipo, ¿verdad?
+218|Y ahí ya me creó la unidad con en este
+220|caso dice D. Puede decir otra letra. En
+222|este caso dice D.
+224|Entonces puede decir E, D, eso depende,
+227|¿no?
+227|Entonces nosotros vamos a entrar a la
+229|carpeta esa ahí
+231|y aquí tenemos en mi caso disco virtual
+233|este está como D.
+236|Entonces yo voy a cliquear aquí,
+237|¿verdad? Ahí donde dice D dos puntos
+239|o puede ser E o la unidad que te toque,
+241|la letra que te toque, eso no tiene nada
+243|que ver. Y aquí pone
+244|CMD, simplemente es para ver que
+246|entraste a tu CD-ROM virtual o al disco
+249|virtual ese que acabamos de descargar.
+251|Una ISO es un disco virtual.
+253|Damos enter
+254|y nos nos aparece esta ventana donde
+257|nosotros tenemos que trabajar. Solo una
+259|cosa tenemos que hacer. Vos no te
+260|preocupes.
+262|Solo una cosa súper simple.
+264|Vamos a ir ni más ni menos que a
+267|a pegar el link que yo te voy a dejar el
+269|primer comentario. Le das botón derecho
+272|y ahí te va a pegar lo que hace es muy
+273|simple. Setup, ese setup que ves ahí no
+276|es ni más ni menos que el setup que ves
+278|aquí. Es un exe
+280|que es la instalación de Windows.
+282|Entonces, eso
+284|detona la instalación de Windows y le
+286|vamos a decir que el producto es un
+287|server,
+290|que sea compatible
+292|y que ignore el warning. Es
+295|la señal de alerta que el dispositivo no
+298|es compatible. Entonces, que ignore todo
+299|eso y que instale igual. Y acá hacemos
+302|otro comandito que dice migrate drivers
+305|por si tenés un driver especial de una
+306|impresora, algo raro que no haya para
+308|Windows 11 el driver, esto te lo migra y
+311|te lo lleva también para que los puedas
+312|seguir usando el driver anterior.
+315|Si no tenés ningún driver raro, no le
+317|pongas de la barrita para acá esto
+319|puedes se lo puedes borrar
+321|por el hecho de que te va a poner driver
+323|nuevos igual este Windows, pero si tenés
+325|un driver, repito, de impresora, algún
+327|escáner raro, algo antiguo, lo jas así.
+329|No va a ser ningún problema igual si lo
+330|dejás. Y aquí mismo le damos enter.
+335|Respondemos que sí
+337|y el resto del proceso se da
+339|prácticamente en automático. Ahí
+341|comienza, le damos siguiente.
+349|Le damos aceptar.
+353|Y aquí me me consulta si quiero mantener
+355|los archivos y configuraciones y
+356|aplicaciones, conservar solo archivos
+359|personales o no hacer nada. Si le pongo
+361|no hacer nada, me va a reinstalar desde
+363|cero y yo me que- a sin nada.
+365|Si yo le pongo conservar archivos
+367|personales me va a guardar los
+368|documentos, las fotos, los videos y todo
+370|lo que yo haya descargado o tenga mío,
+372|propio.
+373|Y si le pongo que mantenga todos los
+375|archivos, configuraciones y aplicaciones
+377|quiere decir que me va a mantener hasta
+379|los programas que yo tenía, pero yo voy
+382|a hacer la prueba aquí. Voy a instalar
+384|ahora un programa rápidamente a ver si
+386|me lo conserva andando. Vamos a hacer
+388|esa prueba. La quiero probar, perdónenme
+390|ustedes, pero la quiero probar
+392|porque es muy importante para mí.
+394|Vamos a ver entonces. Vamos a elegir
+396|cualquier programita.
+398|En este caso se va a llamar
+401|Notepad
+403|Plus Plus. Es un archivo simplemente un
+405|programa este para Windows, es
+409|simplemente para probar que me lo deja
+411|instalado, ¿no?
+415|Bueno, vamos a guardarlo.
+417|Ahora lo instalo rapidito, ustedes no se
+418|preocupen.
+420|Solo para ver si porque podés tener un
+421|programa de pago, puedes haber pagado un
+423|programa y tenerlo en la empresa
+425|o en tu casa y de repente te lo quita y
+428|esto con esto vamos a darnos cuenta si
+430|lo saca al programa o no.
+432|Entonces
+435|simplemente con esto ya vamos a saberlo.
+437|Aquí eh ya tengo el programa por detrás,
+439|acá está, ¿no? Este es el programa,
+441|Notepad. Simplemente es un bloc de
+443|notas, o sea, puede ser para programar
+445|también, es un
+447|es de texto, ¿verdad? Entonces este
+449|Notepad que nosotros tenemos ahí
+452|vamos a ver.
+453|Note.
+455|Vamos a crear un acceso directo que no
+456|sé si me lo creó.
+459|Anclar a barra de tareas le voy a poner
+461|y lo voy a tener ahí quietito y bueno,
+462|ahora si le digo que me mantenga todo,
+464|mantener archivos, configuraciones,
+466|aplicaciones, que mantenga todo tal
+467|cual, quietito. No me toque nada, solo
+470|me lo lleve a Windows 11. Vamos a ver,
+473|vamos a darle siguiente.
+475|Y ahora sí que resta esperar un ratito
+477|porque esto va a demorar por lo menos
+478|entre 10 y 15 minutos, así que hacemos
+481|una pequeña pausa
+482|y ya seguimos con más.
+484|Listo para instalar, recién me dices en
+486|toma su buen tiempo esto, y le ponemos
+489|instalar.
+491|Y aquí sí, por fin, se arranca la
+492|instalación verdadera de lo que viene
+494|siendo más que nada la actualización a
+497|Windows 11.
+500|Así que bueno, tenemos que esperar otro
+502|momentito bastante interesante de 10 a
+504|15 minutos, en algunos casos un poco
+505|más.
+507|Y bueno, ya hago una pequeña pausa y
+508|seguimos con cuando termine.
+510|Bueno, parece que mientras estábamos
+513|tomando el matecito se nos reinició la
+515|máquina, pero es normal, se te va a
+516|reiniciar y ahí arranca así como está
+518|ahora.
+519|Es tanto lo que demora que te vas a
+521|hacer una cosa o otra y cuando venís ya
+524|se ha reiniciado sola, ¿verdad?
+526|Y ahí te dice que el dispositivo se va a
+528|reiniciar un par de veces y bueno, vos
+530|no tenés que tocar nada más, la dejás
+531|quieta que piense.
+533|Bueno, parece ser que terminó con éxito
+536|y ahora viene la prueba de fuego, a ver
+537|qué pasaría,
+539|cómo nos entregó esta máquina que tenía
+541|Windows 10 y se movía más o menos bien.
+545|Aquí tenemos menú inicio, lo abre
+547|bastante rápido, acá tenemos nuestro,
+551|observen este acá, NotePad, el programa
+554|que yo instalé para testear si me
+555|respetaba los programas instalados
+557|porque en muchas oficinas
+559|tienen software a medida
+561|y lo compraron, entonces no quieren que
+563|se le desinstale. Entonces vamos a
+564|probar a ver si sigue instalado este
+566|programa. Click.
+568|¿Te acordás que yo instalé este programa
+570|para testear si seguía? Perfecto. Me
+572|conserva todos los programas que yo
+575|tenía antes, esta fue una prueba,
+577|pero conserva el software, no perdés los
+579|programas, no perdés nada. Todo lo que
+581|vos tenías, documentos, fotos, por
+582|supuesto que te lo va a respetar
+583|también.
+584|Yo aquí tenía, por ejemplo, un documento
+586|de prueba, aquí le doy doble click y
+587|tengo un documento que lo tenía antes en
+590|Windows
+591|10, así que te conserva absolutamente
+593|todas tus cosas.
+595|Efectivamente funciona.
+598|Así que bueno, y en cuanto a la
+599|velocidad
+600|va a quedar un poco más lenta porque
+602|tiene 4 GB de RAM, pero no es nada que
+604|no se pueda trabajar y más en una
+606|oficina
+607|este que uno, yo qué sé, ya el trabajo
+610|de oficina como es, ¿no?
+612|Abre el navegador de archivos también.
+617|Ahí está, se toma su tiempito la primera
+618|vez que abre,
+620|pero trabaja bien.
+622|Esto quizás cuando se actualice un poco
+624|más la máquina pueda alentarse un
+625|poquito, pero por lo menos está
+627|operativa y estamos libres de que no
+629|vamos a tener virus de ningún tipo, la
+631|máquina está segura y va a recibir
+632|actualizaciones.
+633|Así que, amigo, espero te sirva este
+635|tutorial y nos estamos viendo en el
+637|siguiente video.

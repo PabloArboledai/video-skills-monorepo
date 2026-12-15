@@ -1,0 +1,443 @@
+0|¿Qué tal, muchachos? ¿Cómo van? Sean
+1|todos bienvenidos. Detrás de mí tenemos
+2|una distro para hoy que está siendo
+5|bastante nombrada en los últimos videos
+7|que he visto. Se llama CudaFish. Es una
+10|distro muy parecida a Mac, que incluso
+13|quiere emular algunos programas para Mac
+16|que puedan ejecutarse en esta distro.
+18|Vamos a despellejar un poquito de qué se
+21|trata esto, si sirve o no sirve y bajo
+24|qué circunstancias deberías instalarlo o
+27|no en una máquina y en qué máquina sería
+30|conveniente instalarlo. Bueno, lo
+32|primero que tenemos es una interfaz
+34|súper limpia y súper rápida.
+37|Es rápida y limpia como si fuera
+40|prácticamente que más limpia que el Mac.
+43|Bueno, no te viene con Mozilla, te viene
+45|con navegador Chrome,
+48|Chromium.
+49|Aquí tenemos Chromium que arranca aquí,
+51|este es el buscador que tiene. Es una
+53|distro basada en Debian. El escritorio
+55|está escrito en C más más
+57|y y bueno, eso le da una velocidad
+60|brutal
+61|y y le da una levedad también, es muy
+63|liviana.
+64|Vas a ver, por ejemplo, aquí el monitor
+66|de sistema de qué se trata, por ejemplo,
+68|CPU.
+69|No estaría trabajando prácticamente 0,5
+72|0, muy poquito uso. Después tienes la
+75|memoria RAM también, el uso que tiene es
+77|1 GB con 1 en este caso.
+80|Es lo que está comiendo. Muchas veces
+82|las distros de Linux eh toman de acuerdo
+84|a lo que tenés en total. No es tan fijo
+87|eso de la memoria. Muchas veces si tenés
+90|1 GB de RAM ella va a tomar 600 de
+93|repente, ¿no? No siempre toma,
+96|a veces toma más un poco, a veces toma
+97|menos. Depende de tu máquina en
+100|realidad. Él elige un porcentaje ahí
+102|adecuado y trabaja. Bueno, en este caso
+105|mío que tengo 4 GB de RAM tomo 1 GB
+109|para él, ¿verdad?
+111|Y bueno, entonces es un sistema que se
+112|siente muy rápido, muy ágil y está, por
+115|ejemplo, muy bien tocado. Eh vemos ahí
+117|la apariencia que
+119|Está muy bien, este fíjate.
+124|Los controles que tiene, modo oscuro,
+127|funciona perfecto, modo claro,
+129|Bluetooth, tiene todo, no molestar,
+131|micrófono, cámara.
+133|Tiene absolutamente todo fácil, rápido
+135|de usar, muy simple para los que vienen
+137|de Mac
+138|y lo puedes usar perfectamente sin
+141|problemas.
+142|Es una distro que viene desprovista de
+144|programas. Por ejemplo, vos entras acá y
+147|no vas a encontrar prácticamente esto no
+148|está, este le puse yo esta tienda y
+151|Firefox tampoco está, yo se lo puse.
+154|Esto lo colocas con Flatpak. Flatpak
+156|tiene
+157|la ventaja, es una hermosa tienda,
+159|observe.
+160|Esta es la tienda
+161|que tenemos en Flatpak, muy hermosa,
+164|pero ¿qué pasa? Y tenéis cuantía de
+166|software,
+167|pero el problema que tiene es que las
+169|aplicaciones están encapsuladas con sus
+171|librerías y sus cosas independientes, o
+173|sea, cuando la ejecutas ella tiene que
+175|ejecutar librerías y cosas que quedan un
+177|poquito más pesadas. Entonces, si es una
+179|máquina de muy bajo recursos
+181|este Flatpak te la enlentece un poquito,
+184|pero se puede también, no es que no se
+185|puede.
+186|Pero está indicado para máquinas de bajo
+188|recursos que querés recuperar, por
+190|supuesto. Sí, lo puedes usar.
+193|Después tenés acá en configuraciones
+195|tenés todo lo normal, apariencia, dock,
+198|etcétera. El dock es esto, esta barra
+200|que está aquí, la puedes hacer que se
+201|oculte, izquierda, derecha, la pones ahí
+205|si te gusta más a la izquierda,
+208|etcétera, ¿no?
+210|Este tienes lo de siempre, ¿verdad? La
+213|prácticamente esto es lo mismo de
+214|siempre.
+215|En pantalla puedes agrandar también el
+218|tamaño,
+219|podemos agrandar aquí,
+222|ver un poco más grande.
+225|Quedó demasiado grande, pero no importa,
+227|ahora ya está, dijo uno.
+228|Va a ser papelera, tienes la papelera
+230|ahí, fíjate los carteles, todo. Está muy
+233|bien tocado, muy bien logrado, una
+234|apariencia muy linda, pero vamos a ir un
+235|poquito más allá de la apariencia.
+238|¿Qué pasaría, por ejemplo, cuando
+240|nosotros instalamos esto por primera
+241|vez?
+242|Eh, simplemente tenemos una terminal
+244|cualquiera, está basado en Debian. Yo
+246|puedo Si yo uso la terminal, aunque no
+248|sepas nada, puedes usar estos comandos.
+250|APT eh
+252|update, por ejemplo. Esto actualiza los
+254|repositorios, ¿eh? Actualiza los
+256|repositorios y te dice si hay que
+257|actualizar
+258|y ahí te dice que está todo actualizado.
+261|Entonces yo vengo aquí y pues supongamos
+262|que quisiera instalar Mozilla, entonces
+264|vengo
+266|sudo APT
+269|install,
+272|por ejemplo, VLC, supongamos. Le doy
+274|enter
+276|y sí que lo instaló. Puedo instalar VLC,
+278|reproductor de vídeo.
+280|Bien.
+282|Lo puedo instalar directo.
+285|Eh, vendría siendo una aplicación
+289|deb
+290|usando los repositorios de Debian.
+292|Sin problema ninguno, podés, pero me
+294|pasó algo extraño con Mozilla. Puse sudo
+297|APT
+299|install
+303|Firefox, por ejemplo,
+306|y no no me lo dejó. Vamos a ver qué
+309|pasaría si yo quisiera capturar la
+310|pantalla con OBS.
+313|OBS
+319|Studio, por ejemplo, a ver qué pasaría.
+321|Sí, me lo deja, me lo deja hacer.
+324|No sé, un poco raro el repositorio de
+326|Mozilla que no me vaya a decir que lo
+328|tengo instalado acá porque es por
+329|Flatpak.
+330|Igual debería intentar instalar o
+332|decirme algo, así que Mozilla no quiso
+334|instalar, no sabemos por qué,
+336|pero OBS sí. O sea, acaba de instalar
+338|OBS. Imagínate que yo quiero editar
+340|vídeo y voy a poner otro editor de vídeo
+343|muy famoso en Linux,
+346|Kdenlive,
+348|por ejemplo, lo puedo necesitar también.
+350|También se instala sin problema ninguno.
+356|Sí, se instala bien.
+358|Este vas a tener que echar un poquito de
+360|mano en la terminal porque
+362|el como te digo em
+365|no viene con nada. La tienda esa de
+367|basarse la puse yo. O sea, vos vas a
+368|tener la terminal aquí le vas a poder
+370|poner también la la tienda esa, ¿verdad?
+373|Ya te muestro.
+375|Pero simplemente estoy probando a ver si
+377|te lo permite. Y también quiero probar
+379|si
+380|si esto funciona, ¿no? De verdad. Vamos
+382|a ver aquí mientras esto instala.
+385|Yo me muevo con el ratoncito y vamos a
+387|ver VLC
+388|OBS a ver si si puede trabajar.
+393|A ver si todo trabaja bien.
+396|Porque ya te digo que es un escritorio
+398|escrito en C ++.
+401|Parece que sí,
+403|que funciona perfecto con OBS sí, ¿eh?
+405|Sí.
+406|Parece que OBS funciona porque ya he
+408|probado esto en algunos otras distros y
+410|tenés problemas con OBS y eso.
+413|Está funcionando bien. Vamos a ocultar y
+415|vamos a iniciar grabación, a ver qué
+417|hace.
+418|Y sí, está grabando.
+420|No tengo micrófono en este momento, pero
+422|sí está grabando. Vamos a poner detener.
+424|Y siempre yo pruebo si tengo también
+428|¿Ves ves que se integra el menú acá
+429|arriba igual que Mac?
+432|Bastante maravilloso.
+437|Muchas grabaciones. Aquí tengo la
+439|grabación, a ver si se ejecuta.
+442|Sí, se ejecuta correctamente. Tenemos
+444|códec, tenemos todo, cero problema.
+446|En cuanto a eso excelente, es de pronto
+449|uso también, no hay que instalar nada
+450|raro.
+452|Viene con todo ahí.
+453|Buenísimo, así que sí, la parte
+455|multimedia funciona todo bien, música,
+457|todo, tiene los códec.
+459|Y bueno,
+461|este
+463|digamos que se puede usar, está rápida.
+466|Eh, acá tenemos un editor de vídeo, a
+468|ver qué pasó, si abre.
+469|Solo para saber no más, no vamos a hacer
+471|nada.
+473|A ver si abre todo bien.
+476|Sí, parece que sí. Vamos a probarlo acá.
+483|Acá tenemos el vídeo.
+490|Ahora hasta acá, a ver si yo le pudiera
+492|sacar
+498|procesar, a ver si puede hacer render.
+500|Ahí está MP4
+504|Procesar archivo. Sí, está funcionando.
+506|Sí, funciona perfecto. Todos los códec,
+508|todo anda bien. No tenés problema
+511|ninguno en cuanto a audio y video. Cero
+513|problema, que no es poco, eh.
+516|No es poco porque me ha pasado con otras
+518|distros que ya instalé Fedora, por
+520|ejemplo, y haces esto y ya te faltan los
+523|códec y bueno, está. Ya sabés cómo es
+525|este ecosistema, ¿no? Esto sí que
+527|funciona bien, está bastante bien, todo
+529|bien. Captura de pantalla.
+532|Muy lindo también, lo hace bien. Todo
+534|bien.
+535|Bueno, ¿qué más te puedo decir?
+539|Le el ratón, la ruedita está invertida.
+541|Cuando subís en realidad baja y cuando
+543|baja en realidad sube.
+544|Pero bueno, es eso no más, te
+545|acostumbrás enseguida. Supongo que Mac
+548|debe ser así.
+550|Bueno, ¿qué más podemos tener por aquí?
+552|Muy poquita aplicación, vamos a tener lo
+554|que nosotros le instalemos. Pero como te
+556|digo, en Basar, acá nosotros ya tenemos
+558|una tienda prácticamente infinita donde
+561|tenemos todas las aplicaciones habidas y
+562|por haber.
+564|Así que si te interesa Basar
+566|este puedes instalarlo. ¿Cómo lo
+568|instalás a Basar? Esa tienda
+570|maravillosa. Bueno, te vas a ir Primero
+572|que nada vas a usar este navegador que
+575|es el que viene con ella y vas a poner
+576|aquí ni más ni menos que
+578|Flatpak
+581|y te vas a venir a la primera entrada,
+584|vas a poner GetApp
+585|y aquí vas a pinchar ni más ni menos
+587|donde dice Debian, ¿ves?
+590|Porque está basado en Debian, entonces
+591|los comandos de Debian te sirven
+593|perfectamente para esta distribución.
+596|Y aquí simplemente vas a copiar
+598|la instalación de Flatpak, vas a abrir
+600|la terminal
+602|y la pegas, la pegas ahí, le das enter y
+605|lo haces así. Perfecto, queda Flatpak.
+607|Después
+608|vas a añadir esto de la misma manera, lo
+610|pegás también es el repositorio para que
+612|de ahí pueda traer las aplicaciones,
+614|¿verdad? Sin esto no va a encontrar
+616|aplicaciones Flatpak, por más que esté
+617|instalado en tu máquina.
+619|Después, por último, instalás Bazar, que
+621|es la tienda fácil para que el usuario
+623|pueda entrar fácil a instalar cualquier
+625|cosa, instalás Bazar y, por último,
+627|reinicias la computadora.
+629|Eso es lo que tenés que hacer para tener
+630|ni más ni menos que esta tienda
+633|que tiene absolutamente todo
+636|este
+638|lo que podés necesitar, ¿verdad?
+640|Bueno, hasta acá todo muy lindo, es todo
+643|usable, lo podés usar perfecto, anda muy
+645|rápido en cualquier máquina, tengo 4 GB
+647|de RAM, tengo un i3,
+649|muy bien todo, no tengo ninguna
+651|objeción.
+652|Está todo perfecto, no me falló en en
+654|vídeo, en captura de audio, en nada,
+656|está todo perfecto.
+658|Solamente una cosita tengo que agregarte
+660|por si venís de Mac.
+662|Las aplicaciones de Mac no funcionan
+665|como te dicen. Quizá alguna funcione,
+667|pero todas las que yo he probado no han
+668|funcionado.
+670|Vamos a probar, por ejemplo,
+673|eh puede ser a ver algo para Mac.
+675|Acá tenés Mac,
+677|solo para que veas cómo funciona.
+682|Ahí nos descargamos un programita para
+683|Mac.
+684|Yo lo puedo descomprimir, a ver.
+691|Tiene comprimir, pero no descomprimir,
+693|eh.
+695|Bueno, lo descomprimí automáticamente,
+696|al dar doble clic lo descomprimió solo.
+704|Lo está extrayendo y ahí me extrajo el
+706|programa, ¿ves?
+708|Todo solo, con doble clic fue extrayendo
+710|todo hasta que me encuentro con la app.
+711|Esta app supuestamente es de Mac
+714|y tiene que ser instalada. Vamos a ver,
+716|doble clic.
+717|Ahí me consulta si la quiero abrir, le
+719|digo open
+720|y ahí ya me dio un fallo, ¿ves? Este
+722|fallo
+724|eh en librerías y cosas no me permite
+728|ejecutar aplicaciones de Mac. Ya lo
+729|probé con Office, lo probé con otras
+731|aplicaciones de Mac y me ha dado fallo.
+734|En realidad, ninguna me funcionó de
+735|todas las que yo probé, no digo que
+736|algunas no anden, pero
+738|eso que te venden como que las
+740|aplicaciones de Mac funcionan aquí
+742|lo intenta hacer, pero aún no lo ha
+744|conseguido con éxito este desarrollador.
+746|Es un desarrollador chino
+748|el que creó esta distro y es único, es
+751|él que hace más de 5 años o más o menos
+754|5 años que está eh se ha creado esta
+756|distro y la está manteniendo y la está
+759|recuperando, mejorando, actualizando
+762|y bueno, si tienes una máquina vieja que
+764|querés recuperar está buenísimo porque
+768|puedes reproducir vídeos de YouTube,
+770|disfrutarla con multimedia, ver TV,
+773|Pluto TV, lo que vos quieras.
+777|Puedes ver Pluto TV, puedes ver Plex,
+780|puedes ver lo que vos quieras aquí
+782|sin ningún problema y este en una
+784|máquina chica, ¿verdad?
+785|Que ocupa pocos recursos
+788|y y está todo bien. La verdad que sí.
+791|Tiene sus ventajas y sus contras, ya te
+793|digo.
+795|Eh la contra es que te la venden como
+797|que los programas de Mac funcionan y en
+799|realidad hm dan errores por todos lados,
+802|¿no?
+803|Pero además no tiene problema, ahí está
+805|reproduciendo, ¿ves? Eh lo que es Pluto.
+808|Problema ninguno, ves TV, ves todo lo
+810|que vos quieras. Perfecto. Obviamente
+813|YouTube también se puede ver este ni que
+816|hablar. Entonces bueno, es una distro
+819|que te recomiendo si vos querés
+821|recuperar una máquina que tiene muy
+822|poquitos recursos, le metes esto y te va
+825|a funcionar rápido y ágil gracias al
+828|escritorio que está escrito en C++, un
+830|lenguaje de programación superrápido.
+833|Este hay muchos hater que dicen que
+836|tienen problema de memoria, pero la
+838|mayoría del ecosistema de programación
+840|en el mundo está construido o en C o en
+843|C++.
+844|Porque muchas librerías que se usan hoy
+846|en día también están construidas en C o
+848|en C++, así que bueno, la administración
+850|de memoria en C en realidad es perfecta,
+853|pero admite error humano. Entonces si
+854|vos te equivocas
+856|en la administración de memoria, tenés
+858|un problema con el programa, con la
+860|memoria, pero es error humano. Si vos
+862|haces las cosas bien, si pedís 200 mega
+865|de RAM al sistema cuando estás
+867|programando y devolvés los 200 mega, no
+870|tenés ningún problema. Pero si vos te
+871|olvidas de devolver, te va consumiendo
+873|la memoria, te hace mil problemas,
+874|fallos en pantalla, etcétera, ¿no? Es un
+876|tema de que te requiere ser programador
+878|más avanzado,
+879|C más más. Simplemente eso. Este
+882|programador parece ser que tiene mucha
+883|experiencia programando con la IA,
+886|viene haciendo las cosas bien y no falla
+889|este los gráficos.
+891|Bueno, eh para oficina, por supuesto que
+892|puedes usarla. Después que tienes la
+894|tienda Bazar, simplemente buscas ahí
+896|LibreOffice o algo de eso que te guste.
+899|Puedes poner Office y ahí ya te aparece
+902|desde colabora, que está muy bueno,
+904|OnlyOffice.
+906|Estos son gratis y funcionan totalmente
+907|perfecto.
+910|Y este este no te lo recomiendo tanto,
+912|este. Hm, al principio me gustaba, pero
+914|después hm no me gustó mucho.
+917|OnlyOffice está buenísimo, lo puedes
+918|usar al toque.
+920|Lo instalas ahí y listo y ya tenés todo
+922|el equipo
+924|eh para trabajar en la oficina, ¿verdad?
+926|Lo que es eh planilla Excel, Word,
+928|PowerPoint, PDF,
+931|cero problema. Y ahí de esta manera vas
+933|instalando todo lo que necesites.
+935|Así que bueno. Eh, para instalar la
+937|aplicación, bueno, muy fácil también.
+940|Si vos querés instalar esto, ni siquiera
+942|lo vamos a dar en este video porque
+944|si ya te interesó esto es porque sabes
+946|instalarlo. Simplemente vas a QtFish,
+949|que es la página, te bajas aquí la ISO
+951|que tiene 1.6 GB
+954|y la quemas con Rufus. Y si estás en
+955|Linux la puedes
+957|quemar con Balena Etcher
+959|y ya la tenés, ya arrancas, cero
+961|problema.
+962|Totalmente normal y todo bien. Así que
+965|¿si te la recomiendo? Sí, sí, la puedes
+968|usar sin problema ninguno.
+970|¿Si tiene alguna contra? ¿Si este
+971|muchacho la va a seguir manteniendo o
+973|no? No lo sabemos, pero está andando re
+974|rápido, re prolija, excelente apariencia
+978|y sí, la puedes usar
+980|perfecto para recuperar cualquier
+981|maquinita vieja.
+983|Así que bueno, nos vemos en el siguiente
+986|vídeo, amigos.
