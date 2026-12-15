@@ -1,0 +1,471 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien el día de hoy vamos
+3|a estar hablando sobre los usuarios en
+5|gelif te voy a estar enseñando a Cómo
+8|crear usuarios Cómo gestionar estos
+10|usuarios Y por supuesto eliminar a estos
+13|usuarios todo esto para que tengas un
+16|control total sobre los usuarios en tu
+18|plataforma así que pues
+21|[Música]
+25|empecemos para poder crear a tus
+27|usuarios para tu plataforma lo que vamos
+30|a hacer es que nos vamos a venir al menú
+32|en esta parte de acá arriba y nos vamos
+34|a ir a la parte de panel de control en
+37|panel de control podemos ver que tenemos
+39|la opción de usuarios le damos clic en
+42|usuarios simplemente para crear un nuevo
+45|usuario le vamos a dar en el botón más y
+47|en esta parte vamos a poner el nombre de
+50|usuario en este caso pues yo simplemente
+52|le voy a poner José guaj Sánchez y en
+55|contraseña pues Nosotros le vamos a
+56|poner la contraseña que le vamos a dar a
+60|este usuario en este caso yo le voy a
+62|poner del uno al seis y aquí nos
+64|pregunta A qué bibliotecas va a tener
+66|acceso este usuario en este caso yo
+68|solamente tengo dos bibliotecas tú aquí
+71|vas a configurar A qué biblioteca va a
+73|tener acceso este tu usuario si quieres
+76|que tengas solamente acceso a la
+78|biblioteca de series pues pones eso y le
+80|das en guardar pero si quieres que tenga
+82|acceso a todas tus bibliotecas
+84|simplemente le vas a dar en el botón de
+86|habilitar acceso a todas las bibliotecas
+89|en este caso yo quiero esto para este
+90|usuario le doy clic ahí y le doy en
+92|guardar con eso ya tenemos a nuestro
+95|usuario creado si nos vamos nuevamente
+98|aquí a usuarios podemos ver que aquí
+102|[Música]
+105|está para poder gestionar a nuestro
+108|usuario simplemente vamos a venir aquí a
+110|la sección de usuarios y le vamos a dar
+112|clic al usuario que nosotros queremos
+115|gestionar en este caso Vamos a darle
+117|clic a José Sánchez aquí se nos muestra
+120|muchas opciones y de este lado más
+122|opciones yo te voy a estar mostrando las
+125|opciones que considero pues más
+127|importantes a la hora de gestionar un
+129|usuario sé que todas estas opciones son
+131|importantes Pero bueno tú Aquí ya puedes
+134|ir leyendo muy detenidamente cada una de
+136|estas opciones y ya puedes ir
+137|configurando a tu gusto en primer lugar
+140|nosotros podemos Modificar el nombre de
+143|usuario tal vez nos equivocamos y pues
+145|bueno en esta parte de aquí nosotros
+147|podemos Modificar el nombre de usuario
+150|ahora algo muy importante es que si
+153|nosotros vamos a agregar más
+155|administradores a nuestro servidor
+157|nosotros aquí podemos habilitar esta
+160|opción si nosotros habilitamos esta
+162|opción le estaremos dando acceso a este
+165|usuario para que se le habiliten todas
+167|estas opciones de administración si este
+170|usuario no tiene habilitada esta opción
+172|Simplemente no va a poder ver nada de
+174|estas cosas que te permiten administrar
+176|el servidor Por ejemplo yo aquí est tu
+179|usuario el de José Sánchez no tiene ese
+182|permiso habilitado por lo tanto si yo
+185|vengo aquí e inicio sesión podemos ver
+188|que si le doy clic al menú de aquí
+190|arriba podemos ver que no me aparece esa
+193|opción para yo poder administrar el
+196|servidor en cambio Si yo quiero que este
+198|usuario me ayude a administrar mi
+201|servidor simplemente habilito esta
+203|opción y le doy en guardar que está por
+206|acá abajo le doy guardar y con esto este
+209|usuario ahora es un usuario
+211|administrador si yo me vengo aquí y le
+214|doy un f5 podemos ver que si le doy al
+217|menú nuevamente ahora sí me aparecen las
+220|opciones de administrador que es esta de
+222|aquí panel de control como podemos ver
+225|ahora este usuario tiene acceso a esto
+229|de aquí y pues bueno hay que tener
+231|cuidado con esta opción porque este
+233|usuario al volverse administrador nos
+235|puede pues prácticamente sacar de
+238|nuestro propio servidor entonces hay que
+240|tener un poco de Cuidado con estas
+242|opciones en este caso yo no quiero que
+244|este usuario sea un usuario
+245|administrador Así que simplemente la
+247|deshabilito le doy en guardar acá abajo
+251|y ya está si yo actualizo nuevamente
+253|aquí podemos ver que si yo le doy
+255|nuevamente aquí al menú pues Simplemente
+257|ya no me aparece esa opción de panel de
+260|control con eso podemos hacer que un
+262|usuario se vuelva administrador o que
+265|sea un usuario normal ahora nos vamos a
+268|deslizar hasta la parte de por acá abajo
+270|quiero mostrarte esta parte de aquí
+273|Nosotros le podemos dar eh permiso a un
+276|usuario para que pueda eliminar ya sea
+278|pues una película una serie un capítulo
+281|o cosas así por ejemplo en este caso
+283|este usuario solamente tiene acceso para
+286|ver esta Pues esta película si le da
+289|clic aquí en Las opciones solamente
+291|tiene estas opciones Pero si yo le digo
+293|okay Yo quiero que ese usuario pueda
+295|eliminar eh ciertas películas ciertas
+298|series pues bueno si Yo le doy aquí que
+300|me pueda eliminar las películas le doy
+302|en guardar accedo al usuario si yo le
+305|doy f5 Y le doy clic aquí podemos ver
+309|que ahora sí le aparece la opción de
+311|eliminar medios en este caso esta opción
+313|no se me hace muy buena ya que pues
+315|regularmente cuando ofreces un servicio
+317|de este tipo el usuario solamente va a
+320|ver lo que él quiera no lo que ya tengas
+322|en tu servidor Ahora si me deslizo un
+324|poco más hacia abajo y podemos ver que
+327|hay una opción que se llama otros en
+329|este opciones Pues tenemos la opción de
+331|permitirle al usuario que pueda
+333|descargar los medios O sea que puede
+335|descargar una película que puede
+336|descargar la series Por ejemplo si yo me
+339|meto acá al usuario que tenemos acá y le
+341|doy clic a los tres botones podemos ver
+343|que nos aparece una opción que dice
+345|Descargar Si yo le doy clic podemos ver
+347|que bueno aquí marcoa un error pero le
+349|doy en conservar podemos ver que me
+351|permite descargar esa película en mi
+354|dispositivo la voy a cancelar Eso quiere
+356|decir que el usuario puede descargar
+358|estas películas películas es buena
+360|opción por ejemplo si tienes tú tu
+362|usuario o varios usuarios y quieres que
+365|ellos se descarguen la película en su
+366|dispositivo Entonces no hay ningún
+368|problema en caso de que tú no quieras
+370|eso pues simplemente lo deshabilitas por
+373|ejemplo le das en guardar y yo por
+375|ejemplo aquí ahora si le doy f5 Y si le
+378|doy a los tres puntitos podemos ver que
+380|el usuario ya no puede descargar esta
+382|serie solamente puede reproducirla pero
+385|no puede descargarla en su dispositivo
+388|es una buena opción para que eh vaya si
+391|estás vendiendo el servicio Simplemente
+393|no se descarguen tu película o tus
+395|series y la puedan ver después de que
+397|finalice su mensualidad por ejemplo no
+400|Entonces está muy bien desactivarla
+402|Ahora la siguiente opción es esta de
+404|aquí que dice Desactivar a este usuario
+407|esta opción se me hace muy buena por
+409|ejemplo si cierto usuario tú le estás
+412|vendiendo el servicio por mensualidad y
+414|cierto mes simplemente no te pagó si tú
+417|estás seguro que el próximo mes te va a
+419|volver a pagar Simplemente no eliminas
+421|al usuario simplemente desactivas a este
+424|usuario Entonces si tú le das clic aquí
+426|en Desactivar y guardas esta
+428|configuración el usuario por acá por
+430|ejemplo Aquí ya está accediendo el
+432|usuario no y se le olvidó pagarte un
+434|ejemplo si le da
+436|f5 simplemente lo saca porque tú lo
+439|acabas de Desactivar Esta desactivación
+442|es automática una vez que tú lo
+444|desactivas pues a él se le Cierra la
+446|sesión y pues Bueno ahí se tendría que
+448|comunicar contigo digo no porque ya no
+450|lo va a permitir acceder si yo trato de
+452|acceder con este usuario pues
+454|simplemente no me deja Y pues bueno acá
+457|está no que te contactes con el
+458|administrador del servidor esta opción
+461|es muy buena en caso de que tú quieras
+464|desactivarlo y no quieras eliminar
+465|completamente a este usuario con toda su
+468|configuración que ya tienes por acá Aquí
+471|hay una opción muy muy interesante que
+473|es esto de los intentos fallidos una vez
+476|que por ejemplo no sé si has visto este
+479|estas opciones o no sé si nunca te ha
+481|pasado que tratas de Iniciar sesión ya
+482|sea en Google Facebook o estas
+485|plataformas y que llegas a cierto límite
+487|a tres intentos por ejemplo y se te
+489|bloquea la cuenta porque excediste el
+492|número de intentos en este caso aquí
+494|está en menos un esto quiere decir que
+496|pues esta función está deshabilitada si
+499|tú quieres que se bloquea al usuario una
+501|vez que haya intentado una determinada
+503|cantidad de intentos Pues tú aquí le
+505|pones Cuántas cantidades de de intentos
+507|tiene este usuario si tú le pones un
+510|cero le estás diciendo que cualquier
+512|usuario eh de los que tengas registrado
+514|va a tener tres intentos De hecho aquí
+516|dice tiene tres intentos y tú colocas un
+519|valor de Cero y para los administradores
+522|pues se le va a dar un valor de cinco
+524|intentos Si tú lo dejas en menos un
+526|simplemente esta opción está
+527|deshabilitada aquí Tú puedes jugar con
+529|estos valores Le puedes decir Bueno yo
+531|quiero que mis usuarios tengan cinco
+533|intentos entonces aquí le pones Pues
+535|cinco intentos o si quieres le dejas el
+537|valor predefinido que es de de Cero y
+540|con esto cualquier usuario si le hacen
+542|guardar este usuario actualmente pues va
+544|a tener eh solamente tres intentos De
+547|hecho aquí se coloca tres intentos al
+549|momento que nosotros ponemos cero este
+551|usuario tendrá tres intentos de Iniciar
+554|sesión muy bien una vez de eso pues se
+556|le bloquea la cuenta esa es una buena
+558|opción para mantener el control y que
+560|nadie se robe pues las credenciales de
+562|otros usuarios algo muy muy muy padre
+566|que se me hace esta configuración es
+568|esto de aquí el límite de sesiones
+571|simultáneas quiere decir que este
+572|usuario solamente puede estar Iniciando
+574|sesión en un solo dispositivo al mismo
+578|tiempo si yo me meto aquí a firefox otro
+581|navegador y por ejemplo aquí José
+583|Sánchez Inicia sesión en ese dispositivo
+588|Ahí está inicio sesión y yo aquí en
+590|firefox trato de Iniciar sesión
+592|nuevamente Pues ahí está podemos ver que
+595|ambos han podido Iniciar sesión no
+597|aunque sean navegadores muy
+599|porque está en cero si está en cero
+602|quiere decir que esta característica
+603|pues está desactivada tú Aquí le puedes
+606|poner un número máximo para que
+608|solamente tenga una sesión iniciada si
+611|yo aquí le pongo Pues bueno solamente
+613|quiero que tenga una sesión iniciada le
+616|doy en guardar Y si yo vengo por ejemplo
+618|Aquí vamos a cerrar la sesión y Aquí
+622|vamos a poner nuevamente la contraseña Y
+624|le doy en acceder podemos ver que ya no
+627|me deja acceder porque yo aquí aquí le
+629|estoy colocando que solamente quiero que
+632|este usuario tenga solamente una sesión
+636|iniciada ya sea pues en cualquier
+638|navegador en cualquier dispositivo muy
+640|bien y en ese caso pues ya está la
+642|sesión iniciada aquí en Google Chrome
+644|por lo tanto ya no me deja Iniciar
+646|sesión en firefox Entonces por ejemplo
+648|si yo aquí Cierro la sesión y trato de
+650|iniciar acá en firefox ya me debería
+653|estar dejando acceder y ahí está y ahora
+656|si yo trato de iniciar acá en
+658|Chrome
+659|pues podemos ver que no me deja acceder
+661|y Pues bueno aquí me dice no que me
+663|comunique con el administrador eso está
+665|muy padre porque por ejemplo si tú estás
+667|administrando a varios usuarios y tienes
+670|varias este membresías les puedes decir
+672|Oye si quieres acceder a la plataforma
+675|desde otros dispositivos al mismo tiempo
+677|Pues bueno tiene un costo extra por
+679|ejemplo no entonces aquí ya depende de
+682|ti en este caso pues yo le estoy
+684|diciendo a este usuario que solamente
+686|pueda tener una sesión iniciada a la vez
+689|aparte de todas estas configuraciones
+691|que tenemos aquí pues aquí eh Bueno esto
+694|ya te lo dejo para que tú lo leas muy
+696|detenidamente aquí tienes más
+698|configuraciones para el usuario Por
+700|ejemplo puedes editar cosas de su perfil
+702|como la foto también Puedes configurar
+705|lo que es la pantalla todo eso aquí el
+707|idioma eh las fechas por aquí el tema
+711|que va a tener el código css por ejemplo
+714|que tú quieras que esta persona lo vea
+715|diferente a como lo ven otras personas
+718|el protector de pantalla todo esto muy
+720|bien entonces tú Aquí puedes ir leyendo
+722|detenidamente más opciones para este
+725|usuario muy bien como aquí está por
+727|ejemplo en la pantalla de inicio qué es
+730|lo que quieres que vea por ejemplo
+731|solamente películas y series o el orden
+734|que tú le quieras dar por ejemplo que
+735|vea primero series y luego las películas
+737|entonces tú Aquí ya le puedes ir dando
+739|una configuración pues más detallada de
+742|lo que quieres que el usuario vaya
+743|viendo tenemos todas estas opciones para
+746|poder configurar a los usuarios a ahora
+749|tenemos esa opción que es de acceso en
+752|acceso simplemente le vamos a decir pues
+755|igual que el principio no que
+756|bibliotecas tiene acceso este usuario
+759|también podemos ver a qué dispositivo se
+762|puede conectar este usuarios y cuáles no
+764|Ahora aquí en control parental tú Aquí
+767|le puedes decir qué cosas le quieres
+769|bloquear también o también si le quieres
+771|bloquear algún tipo de clasificación por
+773|ejemplo no sé qué clasificación sea esta
+776|serie podemos ver que esta serie su
+777|clasificación es m xb 155 Por ejemplo yo
+780|aquí le voy a decir a este usuario que
+782|la máxima clasificación permitida para
+785|él va a ser hasta la B mxb Ahí está Le
+788|voy a dar en guardar prácticamente esta
+790|serie no se le debería de mostrar Ahí
+793|está podemos ver que no se le muestra
+795|porque este usuario solamente tiene
+797|permitido ver hasta esta clasificación
+799|si yo le digo que tenga permitido ver
+801|hasta la clasificación mxc le doy en
+805|guardar esta serie le tiene que volver a
+808|a aparecer Ahí está entonces aquí
+811|podemos jugar con estos parámetros para
+813|decirle hasta qué clasificación tiene
+815|permitido ver este usuario ahora Aquí
+818|hay una opción muy muy padre que es esta
+820|de aquí que se llama programación de
+822|acceso esta programación de acceso lo
+825|que va a permitir bloquear a un usuario
+827|temporalmente pero yo aquí le voyo decir
+829|que no sé supongamos que todos los
+831|domingos nosotros vamos a hacer
+833|mantenimiento al servidor por lo tanto
+835|podemos bloquear a ese usuario en estas
+839|horas por ejemplo yo aquí le voy a decir
+840|hoy es miércoles yo le voy a decir que
+843|este usuario el día miércoles no puede
+845|acceder desde la 12 de la mañana hasta
+849|las 12 pm en este horario de aquí hasta
+853|acá no va a poder acceder a la
+855|plataforma si yo le doy en agregar aquí
+858|se agregó y simplemente si yo regreso
+861|acá y le doy un f5 se va a quedar Ah le
+864|tengo que dar guardar Perdón le doy en
+866|guardar le doy f5 y podemos ver que
+868|queda cargando Pero si yo le Cierro la
+871|sesión y trato de acceder vemos que no
+874|accede y pues bueno aquí es el mensaje
+876|que se comunique con el administrador
+878|porque yo aquí le estoy diciendo que
+880|pues de las 12 de la mañana no tenga
+883|acceso hasta las 12 de la tarde y
+885|ahorita son las 10:7 am por lo tanto no
+889|va a poder acceder Pero si yo elimino
+891|esta opción y le doy en guardar y vuelvo
+894|a Iniciar sesión podemos ver que ya lo
+896|deja entonces esta opción nos va a
+898|permitir bl bloquear al usuario un
+900|determinado tiempo es importante saber
+902|que tenemos esta opción aquí Y por
+904|último tenemos una de las mejores
+907|opciones que es cambiar la contraseña en
+910|este caso para qué puede servir esta
+912|opción esta opción pues por ejemplo
+914|imagina que tu usuario no sé le cambió
+916|la contraseña y se le olvidó cuál era su
+918|contraseña simplemente se le olvidó y lo
+919|que hace es que va a venir se va a
+921|comunicar contigo y pues tú Aquí le
+923|puedes colocar una contraseña temporal
+926|para que él pueda acceder y cambiar su
+928|contraseña en este caso este usuario yo
+931|le había colocado la contraseña del uno
+932|al seis por lo tanto yo aquí le pongo la
+936|contraseña actual la nueva contraseña y
+938|aquí está pero si tú no tienes la
+941|contraseña actual simplemente le vas a
+943|resetear la contraseña estás seguro que
+945|quieres restablecer la contraseña Okay
+947|le damos en hecho y aquí nosotros
+950|podemos ponerle una nueva contraseña
+953|pues obviamente si si este usuario
+955|perdió la contraseña pues obviamente que
+957|no recordamos cu es la contraseña
+959|anterior Entonces tenemos esa opción de
+962|resetear la contraseña en este caso yo
+964|aquí le voy a poner que la contraseña
+966|Ahora va a ser del uno al nueve y le doy
+968|en guardar entonces acá Este usuario su
+971|contraseña ya no es del uno al se le da
+973|f5 Se le cerró la sesión porque su
+976|contraseña se restableció del uno al nue
+979|y ahí está ya pudo acceder aquí tenemos
+983|esta opción muy muy buena que nos
+985|permite cambiar una contraseña pero nos
+988|pide la contraseña actual y la nueva
+990|contraseña y confirmar la contraseña o
+992|resetear la contraseña esta opción es
+995|muy muy buena por si el usuario ha
+997|olvidado perdió su
+1001|[Música]
+1003|contraseña por último solamente queda
+1006|que si simplemente este usuario ya no va
+1009|a estar accediendo a nuestra plataforma
+1011|como dije tenemos la opción de
+1014|deshabilitarlo desactivarlo y que más
+1016|adelante lo podamos activar pero pero si
+1019|Simplemente ya no queremos este usuario
+1021|en este servidor lo podemos eliminar
+1023|podemos ver que este usuario tiene la
+1025|sesión iniciada si ya simplemente lo
+1027|vamos a eliminar le damos clic a estos
+1030|tres puntitos podemos ver todas estas
+1032|opciones Y tenemos la opción de eliminar
+1034|le damos en eliminar y nos dice que si
+1037|estamos seguro de que queremos eliminar
+1039|a este usuario le decimos que sí lo
+1041|eliminamos y ya está con esto ya no
+1043|existe este usuario en nuestro servidor
+1046|si el usuario está aquí viendo una
+1048|película y actualiza la página Qué pasa
+1050|que se le Cierra la sesión y ya no va a
+1053|poder acceder ya no va a poder acceder
+1056|porque simplemente no existe ni el
+1058|usuario ni la contraseña como puedes ver
+1060|tienes demasiadas opciones para
+1062|administrar a tus usuarios y llevar un
+1065|control total de ellos En tu servidor
+1068|como dije solamente toqué las opciones
+1070|muy generales y te mostré alguna de las
+1073|opciones que tienes para poder
+1074|administrar más a detalles a tus
+1077|usuarios aquí ya depende de cada A quién
+1079|qué configuración le quiere ir dando tú
+1081|debes ir leyendo Qué opciones sobre la
+1083|pantalla y todo eso le quieres dar a
+1086|cada uno de tus usuarios claro esta
+1088|configuración es individual para cada
+1091|uno de estos usuarios así que todo lo
+1093|que hicimos Ahorita Solamente se
+1095|reflejaba para el usuario José gu bajo
+1098|Sánchez aquí tú ya puedes personalizar
+1100|qué configuración le quieres dar a cada
+1103|uno de tus usuarios y pues bueno si
+1105|crees que me hizo falta algo o tienes
+1108|alguna duda puedes dejar tu comentario y
+1111|con gusto trataré de responderte sin más
+1113|que decir mi nombre es José Sánchez o
+1115|human y nos vemos en el próximo
+1121|[Música]
+1125|[Aplausos]
+1128|video

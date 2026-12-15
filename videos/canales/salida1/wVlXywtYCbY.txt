@@ -1,0 +1,100 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|te hablé sobre los componentes
+5|principales de yel ifin El backend y el
+7|frontem una vez que ya tenemos claro
+10|cómo funciona yelin vamos a instalarlo
+12|No te preocupes que ya verás que es
+14|totalmente sencillo Qué te parece si
+21|empezamos primero vamos a conectarnos a
+24|nuestro servidor por ssh esto ya lo
+27|sabemos hacer ahora algo muy importante
+31|siempre que vayamos a instalar algún
+32|programa en nuestro servidor siempre hay
+35|que actualizar el sistema para evitar
+37|que durante la instalación tengamos
+39|algún problema recomiendo actualizar el
+41|servidor al menos una vez al mes pero no
+44|te preocupes que más adelante en el
+46|curso te voy a estar enseñando a cómo
+49|automatizar estas tareas aunque no
+52|estaría de más que lo hiciéramos
+53|manualmente una vez dicho esto
+56|ejecutemos El Comando sudo apt update
+60|espacio colocamos dos erson otro espacio
+63|y sudo apt upgrade men y damos
+68|[Música]
+81|enter como puedes ver en mi servidor si
+84|faltaban algunas actualizaciones y la
+86|razón por la que siempre digo que
+88|actualicemos el sistema es por la
+91|seguridad entre más actualizado es el
+93|sistema más seguro será ya que estas
+96|actualizaciones regularmente cubren o
+99|solucionan algunos problemas de nuestro
+101|sistema entonces tenerlo actualizado es
+104|la mejor opción para que nuestro sistema
+106|se mantenga seguro por el momento solo
+109|hay que esperar a que termine de
+110|actualizarse todo el sistema
+114|[Música]
+148|una vez que nuestro sistema está
+150|actualizado vamos a dirigirnos a la
+152|página oficial de yel ifin estos enlaces
+154|te los dejaré en la descripción del
+156|video nos vamos a dirigir a la opción
+159|que dice descargas aquí se nos muestran
+161|algunas opciones nosotros vamos a elegir
+164|donde dice server tenemos que elegir
+166|nuestro sistema operativo en este caso
+169|nuestro sistema Linux es ubuntu Entonces
+172|vamos a elegir la primera opción que
+175|dice devian y ubuntu daremos clic en el
+178|botón instrucción opciones de
+180|instalación ahora este Comando lo vamos
+183|a seleccionar y lo vamos a
+191|copiar nos vamos a regresar a nuestra
+194|terminal en este caso nosotros ya hemos
+197|actualizado el sistema Pero si aún no
+200|has actualizado tu sistema recuerda
+202|ejecutar El Comando sudo apt update
+206|espacio colocamos dos ampers otro y sudo
+210|apt upgrade men y una vez que ya tengas
+214|todo tu sistema actualizado vamos a
+216|escribir El Comando sudo damos un
+219|espacio y vamos a pegar El Comando que
+221|nos hemos copiado ese Comando en
+224|automático nos va a descargar e instalar
+227|yelin así que solo damos
+231|[Música]
+237|enter y aquí simplemente damos enter
+241|para que continúe con la instalación y
+243|simplemente esperamos a que termine todo
+245|el
+250|[Música]
+267|proceso una vez que terminado el proceso
+270|de instalación podemos verificar si el
+272|servicio de yelin se encuentra en
+275|ejecución vamos a ejecutar El Comando
+277|sudo espacio System ctl espacio status
+282|espacio yel ifin y damos enter aquí
+285|podemos observar que ya tenemos el
+287|servicio de yel ifin en ejecución
+290|recordemos que al instalar yel ifin de
+292|esta manera Estamos instalando dos
+295|componentes claves el servidor de yelin
+297|y la interfaz web de yif
+300|lo que estamos viendo aquí es el
+302|servidor en ejecución para salirnos solo
+305|presionamos la tecla Q en la próxima
+307|clase vamos a acceder e instalar el
+309|cliente web de yelin para concluir con
+312|la instalación y pasar con las
+314|configuraciones importantes de yel ifin
+317|si esta clase te ha gustado No olvides
+319|de dejar tu like y si no estás suscrito
+321|Pues qué esperas suscríbete que estaré
+323|subiendo más contenido Mi nombre es José
+325|Sánchez o human y nos vemos en la
+328|próxima clase i
+333|[Música]

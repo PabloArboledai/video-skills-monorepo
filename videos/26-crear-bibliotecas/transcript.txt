@@ -1,0 +1,218 @@
+0|Hola, ¿qué tal, humano? Espero que te
+1|encuentres muy bien. En la clase
+3|anterior vimos qué son las bibliotecas,
+5|que básicamente es una carpeta en
+8|nuestro servidor que almacena nuestra
+10|multimedia. Y Jellyfin puede acceder a
+12|esta carpeta para mostrarte ese
+15|contenido. Hoy veremos cómo combinar
+17|Nextcloud con Jellyfin para sacarle el
+20|máximo provecho a estas dos
+22|herramientas. Pero espera, si ese
+24|contenido te gusta, no olvides dejar un
+26|buen like, suscribirte y activar la
+28|campanita para no perderte las próximas
+31|clases. Ahora sí, ¿qué te parece si
+33|empezamos?
+38|Hasta este punto, nuestro servidor tiene
+41|un almacenamiento externo que no
+43|contiene nada, está vacío. Entonces, si
+46|nosotros queremos crear una biblioteca
+49|en Jellyfin, no tendría sentido porque
+52|no tenemos nada de contenido para que
+54|Jellyfin lo analice y lo pueda mostrar.
+57|Aquí es donde Nextcloud toma valor, ya
+60|que con Nextcloud nosotros vamos a poder
+63|subir nuestro contenido multimedia al
+66|servidor, ya sea desde nuestro celular,
+69|computadora, laptop o cualquier
+71|dispositivo que se encuentre en nuestra
+73|red local, todo a través de la interfaz
+76|web de Jellyfin. Si no contáramos con
+79|Nextcloud, tendríamos que estar
+81|agregando nuestro contenido multimedia
+83|al disco a través de nuestra computadora
+86|u otro medio, como una USB. Una vez
+90|dicho esto, pues, empecemos. Vamos a
+92|Nextcloud. Vemos que aquí tengo mi disco
+95|externo, que es la carpeta que se llama
+98|disco uno. Ahora, ¿qué debemos de tener
+101|en cuenta antes de empezar a crear y
+103|organizar nuestras carpetas? Pues, los
+106|permisos. Debemos de estar seguros de
+108|que Jellyfin tiene permisos de lectura a
+111|esta carpeta de disco uno. Para esto,
+114|vamos a nuestra terminal o CMD y nos
+117|conectamos por SSH a nuestro servidor.
+121|Ahora, vamos a ejecutar el comando ls
+125|espacio menos l espacio diagonal mnt.
+129|Recordemos que en el directorio mnt es
+133|donde tenemos montado nuestro disco
+135|externo. En clases anteriores te había
+138|explicado sobre los permisos. El
+140|directorio de disco uno podemos ver que
+143|el usuario propietario tiene todos los
+146|permisos. También podemos ver que los
+148|que pertenecen a este grupo solo tienen
+151|permisos de lectura y ejecución. Para
+154|otros usuarios también tienen permisos
+156|de lectura y ejecución. En este caso,
+159|Jellyfin entra en otros usuarios.
+162|Entonces, Jellyfin tiene permisos de
+165|lectura y ejecución. Para que Jellyfin
+168|funcione correctamente, solo necesita
+171|permisos de lectura hacia el directorio
+173|que analizará. Entonces, los permisos
+176|que tiene en este momento son los
+178|adecuados para que Jellyfin funcione de
+180|manera correcta. Te recomiendo que
+182|verifiques que los permisos se vean así.
+185|En caso de que, por ejemplo, tus
+187|permisos hacia grupos y otros usuarios
+190|se vean más o menos así,
+196|en este caso, Jellyfin no podrá tener
+199|acceso a este directorio. Por lo tanto,
+202|no te estará mostrando nada de tu
+204|contenido multimedia. Si lo tienes de
+206|esta manera o ves que en el grupo de
+208|otros usuarios no está el permiso de
+211|lectura, no te preocupes. Solo ejecuta
+214|el comando sudo espacio chmod espacio
+218|755
+220|espacio y el nombre de tu carpeta. En mi
+223|caso es disco uno. Con esto le estamos
+226|indicando que el usuario propietario
+229|tendrá los tres permisos, lectura,
+231|escritura y ejecución. Y para los que
+234|pertenecen al mismo grupo y otros
+237|usuarios, solo tendrán permisos de
+239|lectura y ejecución. Con esto aseguramos
+242|que Jellyfin pueda analizar y mostrar tu
+245|contenido multimedia. Una vez que ya
+247|tenemos los permisos adecuados, vamos a
+250|regresar a Nextcloud, a nuestro disco
+253|externo. Ahora, aquí tú eres libre de
+255|organizar tu contenido. Yo recomiendo
+258|crear una carpeta específica para
+261|Jellyfin. Entonces, primero voy a
+263|eliminar todo este contenido que tengo
+265|aquí. Ahora, voy a crear una carpeta
+268|especial para Jellyfin y simplemente le
+270|pondré Jellyfin. Dentro de esta carpeta
+273|iré creando las carpetas que quiero que
+275|Jellyfin me analice. Por ejemplo, crearé
+278|una carpeta llamada películas. Dentro de
+280|esta carpeta películas iré subiendo
+283|todas mis películas. Por ejemplo, solo
+285|crearé un archivo con el nombre de una
+288|película y lo subiré a esta carpeta.
+298|Ahora, en este momento, esta película ya
+301|está en mi servidor. Una vez que ya
+303|tengo mi carpeta con contenido, en este
+306|caso, una película, vamos a Jellyfin
+309|para crear una biblioteca de películas.
+312|Para ello, tenemos que acceder a
+314|Jellyfin y esto ya lo sabemos hacer.
+317|Simplemente vamos a nuestro navegador,
+319|colocamos la dirección IP y al final dos
+322|puntos con el puerto 8096.
+325|Damos enter e iniciamos sesión con el
+328|usuario administrador. Ahora nos iremos
+331|al menú del lado superior izquierdo.
+333|Seleccionamos donde dice panel de
+335|control. Nos vamos al lado izquierdo
+338|donde dice bibliotecas.
+344|Para crear una biblioteca, simplemente
+346|le vamos a dar clic al botón más.
+356|Inicialmente nos pregunta qué nombre le
+358|pondremos a esta biblioteca. Este nombre
+361|es el que nos mostrará Jellyfin. Aquí
+364|puede ser en general películas o el
+367|nombre que le quieras poner, ya depende
+369|de cada quien. Yo dejaré en general
+371|películas. Ahora, vamos a configurar la
+374|ruta en donde se encuentra nuestro
+376|directorio de películas. Le vamos a dar
+379|clic en el botón más y aquí simplemente
+382|vamos a colocar este directorio donde se
+384|encuentra nuestro contenido multimedia.
+387|Recordemos que la carpeta de películas
+389|que hemos creado se encuentra en nuestro
+392|disco externo. Por lo tanto,
+394|seleccionamos nuestra raíz del sistema y
+397|el disco externo está montado en el
+399|directorio mnt. Podemos observar que nos
+403|reconoce el directorio donde está
+405|montado nuestro disco externo. En este
+408|caso, la carpeta se encuentra en nuestro
+411|disco uno. Entonces, simplemente la
+413|seleccionamos. Podemos ver que nos
+416|muestra nuestro directorio de Jellyfin
+418|que creamos hace un momento. Si lo
+420|seleccionamos, podemos ver que aparece
+423|nuestro directorio de películas, que
+425|sería este que está por aquí en
+427|Nextcloud, que contiene simplemente una
+430|película. Bueno, en este caso, un
+432|archivo que he creado, que no es una
+434|película, pero lo tomaremos como
+436|ejemplo. Entonces, simplemente la
+438|seleccionamos y ya está. Ya le hemos
+441|indicado a Jellyfin que analice esta
+443|carpeta llamada películas. Le damos en
+446|okay y aquí tenemos más opciones que
+449|personalizan la biblioteca, como qué
+452|tipo de metadatos queremos que se
+453|descarguen. Aquí te recomiendo que te
+456|tomes un tiempo y configures todas estas
+459|opciones, ya que estas opciones
+461|personalizan los metadatos que se van a
+463|descargar para que tu biblioteca de
+465|películas se vea, pues, un poco más
+468|agradable.
+479|Por último, simplemente le vamos a dar
+481|en okay y Jellyfin en automático empieza
+484|a escanear la nueva biblioteca en busca
+487|de contenido multimedia.
+492|Una vez que termina de escanear la
+494|biblioteca, vamos a regresar al inicio
+497|dando clic al icono. Y podemos observar
+500|que en mis medios aparece la biblioteca
+502|que hemos creado, que en este caso se
+505|llama películas. Y abajo aparece la
+507|película que hemos subido. Si accedo a
+510|mi biblioteca de películas, podemos ver
+513|que aquí está mi película, que es la que
+515|subimos a través de Nextcloud. Quiero
+518|que veas el trabajo que hace Jellyfin.
+520|Como tal, el archivo que subí no es una
+523|película, es un archivo vacío. Pero como
+525|el archivo tiene el nombre de una
+527|película real escrito correctamente,
+530|Jellyfin analiza este archivo y dice,
+534|"Okay, esta película, sus metadatos son
+537|estos." Y coloca los metadatos
+539|correspondientes. ¿Cuáles son estos
+541|metadatos? Pues, son las imágenes, la
+543|descripción, el año en que se publicó y
+546|todo eso. Realmente es impresionante el
+549|trabajo que realiza Jellyfin cuando
+551|colocamos los títulos correctos de una
+553|película o de una serie.
+556|Ahora, ya sabes crear tus bibliotecas y
+559|cuentas con Nextcloud, una manera fácil
+562|de subir y organizar tus carpetas de
+564|contenido multimedia para que Jellyfin
+566|las pueda analizar y mostrarte ese
+569|contenido de una forma más agradable y
+571|organizada. En la próxima clase te
+573|enseñaré a cómo agregar y organizar tus
+576|películas de manera correcta para
+578|sacarle mayor provecho a Jellyfin. Si
+581|esta clase te ha gustado, no olvides de
+583|dejar un buen like. Y si no estás
+585|suscrito, pues, ¿qué esperas?
+586|Suscríbete, que estaré subiendo más
+588|contenido. Mi nombre es José Sánchez o
+591|Human y nos vemos en la próxima clase.
+607|¡Ah!

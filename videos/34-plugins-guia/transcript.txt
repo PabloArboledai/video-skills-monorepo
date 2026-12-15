@@ -1,0 +1,351 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien el día de hoy vamos
+3|a sumergirnos en el fascinante mundo de
+5|los plugins en jelin veremos que son los
+8|tipos de plugins que existen y veremos
+10|también Dónde encontrarlos y por
+12|supuesto Cómo instalarlos si te gustaría
+14|personalizar tu experiencia con yelin
+17|este video es para
+20|ti Qué son exactamente los plugins en
+23|yelin son pequeñas extensiones de
+25|Software que puedes agregar a tu
+28|servidor y elifin para ampliar sus
+30|capacidades y personalizar tu
+32|experiencia de transmisión de medios
+33|desde integración con servicios de
+35|transmisión hasta mejoras de calidad los
+38|plugins pueden hacer que tu experiencia
+39|con yelin sea aún más
+44|increíble Existen varios tipos de plugin
+46|disponibles para yel ifin algunos te
+48|permiten acceder a servicios de
+50|transmisión populares como Netflix o
+53|YouTube directamente desde tu servidor y
+56|elifin otros agregan características
+58|como visualizaciones de letras de
+60|canciones recomendaciones personalizadas
+62|juegos o incluso colocar una intro en
+65|tus películas o series la varidad Es
+68|realmente asombrosa y siempre hay algo
+70|para todos los
+73|gustos Dónde puedo descargar estos
+76|plugins Pues bien existen muchas maneras
+78|de encontrar plugins para poderlos
+80|instalar en yelin una manera sería
+83|descargando plugins de terceros qué son
+85|estos plugins de terceros estos plugins
+87|de terceros son personas que se han de
+89|dedicado a desarrollar algún plugin para
+92|alguna funcionalidad específica para
+94|yelin y como Resulta ser muy bueno lo
+97|suben para que muchas personas lo puedan
+99|utilizar estos plugins los podemos
+102|Buscar ya sea desde una búsqueda en
+104|Google y nos Aparecen por ahí algunos
+106|foros donde pues mandan links para que
+108|nosotros podamos Descargar estos plugins
+110|o también directamente desde jook como
+113|podemos ver Yo estoy aquí en jih Y si yo
+115|aquí le pongo por ejemplo
+118|plugin
+121|y el
+123|ifin podemos ver que hay una variedad de
+126|plugins de varias personas que han
+128|subido sus plugins que han ido
+129|desarrollando cada plugin tiene una
+132|funcionalidad específica entonces Yo te
+134|recomiendo que vengas Los cheques y
+137|también cheques si es pues Por así
+139|decirlo si es confiable o no muy bien
+142|porque hay que tener cuidado con los
+144|códigos que nosotros vayamos a descargar
+146|eh regularmente aquí siempre aparece si
+149|están siendo actualizados o no Esa es
+151|una manera de encontrar plugins de otras
+154|personas que los desarrollan y los
+156|compartan para que nosotros podamos
+158|utilizarlos y disfrutar de este plugin
+161|otra de las maneras para obtener plugins
+163|es ir directamente a nuestra plataforma
+166|de yelin si nosotros nos vamos a nuestro
+168|servidor con yelin podemos ver que aquí
+171|está Solamente tengo una película y si
+173|yo me voy a panel de control y me
+176|deslizo hasta la parte de abajo en esta
+179|parte de aquí aquí que dice complementos
+181|Y le doy en catálogo podemos ver que nos
+183|aparece una serie de plugins que están
+186|categorizados como general TV en vivo
+189|metadatos y así sucesivamente entonces
+192|podemos ver que aquí hay una variedad de
+194|plugins que nos pueden servir
+196|dependiendo lo que queramos que tenga
+198|nuestra plataforma ahora podemos ver que
+201|son muy poquitos plugin Dónde puedo
+203|encontrar más plugins que sean oficiales
+205|de yel ifin Pues bueno siempre tenemos
+207|la página oficial de yel ifin en la
+210|página oficial de yel ifin ese link te
+212|lo voy a estar dejando en la descripción
+214|así que no te preocupes podemos ver que
+216|hay una sección que se llama plugins en
+219|esta sección por aquí aquí te habla un
+222|poco de los plugins los catálagos los
+225|repositorios y todo eso si nos
+226|deslizamos hacia la parte de abajo
+228|podemos ver que hay una lista de todos
+230|los plugin que existen aquí está la
+233|descripción y aquí podemos ver el link
+236|hacia jook para que nosotros podamos
+238|instalarlo entonces aquí tú te puedes
+241|venir y puedes ver una variedad de
+243|plugins que de hecho también algunos
+245|están en nuestros complementos que
+247|tenemos aquí en la plataforma entonces
+249|alguno de los que ya están aquí en esta
+250|lista también los puedes encontrar acá
+252|directamente que ya están en tu catálogo
+255|de esta manera podemos encontrar varios
+257|plugins y podemos instalarlos De hecho
+260|si te deslizas aún más hacia abajo
+262|podemos ver más repositorios hacia otros
+265|plugins que son pues oficiales de yellin
+268|Yo te recomiendo que vengas a esta
+269|página que te voy a estar dejando en la
+270|descripción y le des una leída que hay
+273|demasiados
+276|plugin Cómo podemos instalar estos
+279|plugins Existen dos maneras una manera
+282|que es la más sencilla es venir
+284|directamente aquí a panel de control te
+287|vas a complementos y aquí en catálogo
+290|Vas a escoger el plugin que tú quieras
+293|por ejemplo Ah no sé vamos a escoger
+295|este de subtítulos lo seleccionamos aquí
+298|nos aparece un información nos aparecen
+301|todas las versiones que ha tenido este
+303|plugin como podemos ver Y vien desde el
+306|repositorio estable de yelin Entonces es
+309|más que confiable pero si quieres más
+311|información sobre el desarrollador aquí
+313|puedes encontrar toda esa información y
+315|el historial de las versiones aquí
+317|puedes ver que se ha implementado y
+319|cosas así una vez que ya sabemos que
+321|plugin y ya lo hemos seleccionado
+323|simplemente le vamos a dar en instal
+325|Okay aquí nos dice que el complemento se
+327|ha instalado correctamente y lo que
+329|tenemos tenemos que hacer es reiniciar
+331|nuestro servidor de yelin Entonces yo
+333|aquí le doy un hecho y hay dos maneras
+336|de reiniciar nuestro servidor de yel
+338|ifin una es venir a panel de control y
+340|presionar el botón de reiniciar Esto sí
+343|que a veces funciona pero a mí a veces
+346|no me funciona cuando le doy en
+347|reiniciar a veces simplemente no
+350|reinicia se queda como que apagado el
+352|servidor lo que yo te recomiendo es ir
+354|directamente a tu consola al cmd o a tu
+357|consola de Linux y conectarte a través
+359|de ssh a tu servidor Entonces yo me voy
+362|a conectar
+363|ssh pongo mi usuario @ y la dirección IP
+368|que estoy utilizando doy enter coloco mi
+371|contraseña y damos enter para poder
+374|reiniciar nuestro servidor de yelin
+377|simplemente vamos a colocar sudo voy a
+379|hacer un poco más grande el texto a ver
+380|si se puede voy a colocar sudo System
+384|ttl y aquí le voy a poner restart de
+387|esta manera y el
+390|con esto nosotros vamos a poder
+392|reiniciar el servicio de yelin y nuestro
+395|complemento se habrá instalado
+397|correctamente Entonces yo aquí le doy
+398|enter me pide la contraseña damos enter
+402|y listo con eso se reinicia nuestro
+404|servicio de yelin aquí simplemente
+406|presionamos
+408|f5 esperamos y ahí está ya se reinició
+412|nuestro servicio de yelin ahora si yo me
+415|voy aquí a la parte de complementos aquí
+418|ya podemos ver que est instalado y
+420|activado nuestro complemento de
+423|subtítulos Si queremos configurarlo aún
+425|más le doy aquí click y por ejemplo aquí
+428|me dice que quiere el nombre de usuario
+430|y la contraseña en este caso para
+433|utilizar este plugin se requiere que
+436|tengamos una cuenta de esta página que
+439|se llama Open subtítulos eh Bueno aquí
+441|Tú puedes crearte la la cuenta y una vez
+444|que ya rellenas toda esta información
+446|simplemente le das en guardar y listo Se
+447|ha guardado Entonces si yo me vengo aquí
+449|a bibliotecas Perdón aquí a inicio y
+452|aquí le doy aquí a los tres puntitos Y
+455|le doy editar subtítulos podemos ver que
+457|me aparece esta sección y trata de
+460|buscar los subtítulos dónde los Busca
+462|Pues los Busca en la página que se llama
+464|Open subtítulos muy bien aquí está Mira
+467|de hecho aquí ya los está buscando
+469|Gracias al plugin que nosotros hemos
+471|instalado entonces aquí nosotros podemos
+473|Descargar el subtítulo que le
+475|corresponda hay que tener cuidado porque
+477|a veces no son los subtítulos Ah por
+479|ejemplo puede ser que sea este
+481|simplemente le damos en Descargar y ya
+483|se implementan los subtítulos Esta es
+485|una de las maneras de poder Instalar los
+486|plugins que ya se encuentran en la
+488|tienda de plugins que ya tenemos aquí en
+491|yelin en esta parte de aquí en el
+493|catálogo es muy fácil simplemente le
+495|damos clic lo instalamos y reiniciamos
+498|el servidor ahora existe otra manera de
+500|poder instalar nuestros plugins
+502|supongamos que nosotros el plugin que
+504|queremos instalar no se encuentra en ese
+507|catálago pero sí se encuentra en en esta
+509|parte de aquí en esta lista que tenemos
+511|aquí por ejemplo voy a buscar un plugin
+513|que se llama skim manager este que
+516|tenemos aquí supongamos que queremos
+518|instalar este plugin que se llama skin
+520|manager que lo que nos permite es poder
+523|cambiar la apariencia de yell ifin de
+526|una manera muy sencilla sin tener que
+528|estar importando los estilos css que ya
+531|lo mostré en otro video Y si no has
+532|visto ese video te lo voy a estar
+534|dejando en la esquinita de este video y
+536|en la descripción de este video para que
+538|vayas a verlo este plugin nos permite de
+540|una manera sencilla administrar todos
+542|esos temas sin tener que estarlos
+544|importando qué pasa Que este plugin como
+547|tal no se encuentra aquí en este
+548|catálago de plugins si podemos ver ahí
+551|no se encuentra Cómo le hago para
+553|instalarlo otra manera de poder Instalar
+555|los plugins es a través de los
+557|repositorios que de hecho lo podemos
+559|encontrar en la parte de la derecha
+561|donde dice catálago a la derecha dice
+564|repositorios le damos clic y podemos ver
+566|que aparece el repositorio estable de
+569|yelin por eso es que aquí nos aparecen
+571|plugins que son de yelin muy bien pero
+574|en este caso este plugin no aparece
+576|entonces lo que voy a hacer Es que aquí
+578|yo le voy a dar clic al repositorio y
+581|aquí está ahora aquí siempre va a haber
+583|una instrucción de cómo poder instalar
+586|este plugin en ese caso simplemente
+588|tenemos que copiar este link que tenemos
+591|aquí lo copiamos copiar vínculo nos
+593|vamos a plugins de aquí de nuestro yelin
+596|y nos vamos a ir a la sección de repos
+599|repositorios aquí en repositorios le
+600|vamos a dar clic en más y aquí le vamos
+603|a poner un nombre al repositorio por
+604|ejemplo le vamos a poner
+606|skins skins
+608|manager y aquí nosotros vamos a pegar la
+611|URL que hemos copiado desde el
+613|repositorio muy bien entonces lo pegamos
+616|y listo una vez que ya pegamos el
+618|repositorio y le colocamos su nombre
+620|simplemente le vamos a dar en guardar
+623|aquí le decimos Okay y Listo ya tenemos
+626|aquí importado nuestro repositorio de
+629|este nuevo plugin ahora lo que vamos a
+631|hacer es que nos vamos a ir a la sección
+632|de catálago y Aquí vamos a buscar el
+635|plugin que nosotros hemos importado a
+637|través del repositorio si nos deslizamos
+640|un poco hacia abajo podemos ver que aquí
+641|ya se encuentra skin manager entonces
+644|aquí le vamos a dar click y aquí aparece
+646|pues más informaciones y todo esto todas
+648|sus versiones información del
+650|desarrollador entonces simplemente le
+652|vamos a dar en instalar y le damos en
+654|Okay nuevamente nos dice que tenemos que
+657|reiniciar el servidor Entonces vamos a
+661|nuestra consola y colocamos lo mismo y
+664|listo ahora acá esperamos a que reinicie
+668|entramos a nuestro servidor y listo nos
+671|vamos otra vez a la sección de acá panel
+674|de control y complementos muy bien
+677|podemos ver que por aquí por aquí por
+680|aquí aquí está ya se encuentra instalado
+682|nuestro complemento simplemente le damos
+685|click y podemos ver que se ha colocado
+687|Pues el plugin por perfecto de hecho te
+689|puedes dar cuenta que se borró el tema
+691|que tenía que se llamaba yel flix
+693|entonces aquí ya podemos ver en este
+695|caso como tengo por el de por default
+697|este complemento me colocó el de por
+699|default podemos ver que aparece có se ve
+702|en el Home Cómo se ve aquí abajo y todo
+704|esto no entonces aquí fácilmente con es
+707|plugin yo puedo cambiar la apariencia de
+710|hecho me aparece el de yell flix que es
+712|el que ya tenía si yo le doy clic al
+714|segundo Por ejemplo miren así cambia la
+717|apariencia se ve de esta manera si yo le
+719|doy al tercero se ve de esta manera es
+722|el que ya teníamos el de jifli por aquí
+725|hay otros más miren todos estos y te da
+728|más opciones de configuración en esta
+729|parte de aquí es una manera muy fácil y
+733|pues más accesible de configurar
+735|nuestros temas ya no es necesario que
+737|estés importando y estés este
+739|presionando más botones aquí simplemente
+742|con un plugin puedes administrar la
+744|apariencia si te fijas Y tenemos
+747|demasiadas apariencias si te fijas aquí
+749|por ejemplo el último se ve de esta
+751|manera que no me gustó tanto pero por
+755|ejemplo tenemos
+757|este tenemos este
+762|otro vamos a escoger uno por ejemplo Voy
+764|a escoger el de el lifin skim este de
+768|aquí y le voy a dar en se skim muy bien
+771|Ahí está y podemos ver que fácilmente se
+774|cambia la apariencia si yo me voy con
+777|otro por ejemplo este se ve de esta
+779|manera y le doy igual set skim Ahí está
+783|cambia la apariencia voy a regresar al
+785|de yif flix es este de aquí y le voy a
+789|dar en set skin Ahí está có ves como
+793|puedes ver estos plugins nos ayudan de
+795|una manera sencilla a cambiar tanto la
+798|apariencia y disfrutar una mejor
+800|experiencia con yifi en este caso pues
+803|este plugin es de más utilidad ya que
+805|nos permite cambiar de una manera muy
+807|muy sencilla la apariencia de yel ifin y
+810|bueno así como este plugin existen otros
+813|muchos que nos van a facilitar la
+815|configuración de yel ifin y tener una
+817|mejor experiencia con esta plataforma y
+820|pues nada espero que hayas encontrado
+822|útil esta Introducción a los plugins en
+825|yifi si te ha gustado el video No
+826|olvides de dejar tu like que eso me
+828|anima a subir más contenido y si no
+830|estás suscrito suscríbete que estaré
+832|subiendo mucho más contenido Mi nombre
+834|es José Sánchez o human y nos vemos en
+837|el próximo video
+839|[Música]
+853|y

@@ -1,0 +1,243 @@
+0|Hola, ¿qué tal humano? Espero que te
+1|encuentres muy bien. En la clase
+2|anterior vimos cómo utilizar Nextclow
+5|para crear nuestras carpetas que
+7|contendrán nuestro contenido multimedia.
+9|También vimos cómo crear una biblioteca
+11|enfin y analizar el contenido de las
+14|carpetas que creamos con Nextclow. En
+16|esta clase vamos a ver cómo organizar
+19|nuestras películas para que todo se vea
+21|perfecto, desde películas individuales
+23|hasta sagas. Tal vez te preguntes por
+25|qué es importante organizar las
+27|películas correctamente. Si las
+29|películas están desordenadas, Yelifin
+31|podría no reconocerlas bien y mostrar
+34|metadatos incorrectos como carátulas o
+37|descripciones. En esta clase
+38|aprenderemos a organizar nuestras
+40|películas de manera correcta. ¿Qué te
+42|parece si
+45|[Música]
+47|empezamos? Inicialmente me dirijo a
+50|Nextclow. Como vimos en la clase
+51|anterior, Nextclow nos permite
+53|interactuar con nuestro almacenamiento
+55|externo y así poder subir nuestro
+57|contenido multimedia. Entonces, aquí
+59|estaremos creando nuestra estructura de
+62|carpetas. Yo ya tengo creada mi carpeta
+64|donde iré colocando todo lo que será mi
+66|multimedia para Yelifin. Esto lo vimos
+69|en la clase anterior. También ya
+71|habíamos creado una carpeta de
+72|películas. Dentro de esta carpeta de
+75|películas vamos a ir organizando todas
+77|nuestras películas. Para empezar, cada
+80|película debe de estar en su propia
+82|subcarpeta con el nombre de la película
+84|y el año de lanzamiento. Así, Yelin
+87|puede identificar fácilmente cada
+89|película. Por ejemplo, supongamos que
+92|tenemos la película interestelar y la
+94|queremos subir a nuestro servidor.
+96|Primero debemos de saber de qué año es
+99|la película. Puedo ir a Google y buscar
+101|información de esta película. Y podemos
+104|observar que es del año 2014. Entonces,
+108|aquí en Nextclow voy a crear una carpeta
+110|llamada
+114|interestelar. Ahora podemos dar un
+116|espacio y entre paréntesis colocar el
+119|año o también podría ser de esta otra
+122|manera. Ambas son aceptables, pero a mí
+125|me gusta más el primer
+128|formato. Ahora, si el nombre de la
+131|película es un título muy largo,
+133|podríamos colocarlo separado por guiones
+136|bajos. Por ejemplo, en la clase anterior
+138|creé este archivo de esta película. Lo
+141|correcto es que la coloquemos en su
+143|propia carpeta. Entonces, voy a crear la
+146|carpeta y la podría nombrar así, de esta
+152|manera. Recomiendo colocar los títulos
+155|en su idioma original, así podremos
+158|obtener mejores resultados, pero también
+160|los podemos poner en español. De hecho,
+163|voy a colocar todo en español para que
+165|veas que funciona
+177|correctamente. Una vez que ya tenemos
+179|nuestra carpeta, vamos a colocar la
+181|película dentro de esta carpeta. En mi
+184|caso no cuento con estas películas, pero
+187|para el ejemplo solo crearé un archivo
+189|vacío. Entonces, supongamos que aquí
+191|arrastro mis películas. El nombre que le
+194|colocaré será el nombre de la carpeta y
+197|al final su extensión MP4. Ahora, si
+200|queremos algo más preciso, pero no es
+202|obligatorio, podríamos colocar también
+205|al final del nombre de la película El
+208|año, colocando un espacio y, entre
+211|paréntesis el año de la película. De
+214|esta manera yo te recomiendo que
+216|utilices la segunda opción, así será más
+219|preciso al obtener metadatos.
+233|Veamos el resultado de esto en Yelifin.
+236|Vamos a
+237|Yelifin y nos vamos a nuestra
+239|biblioteca. En la clase anterior creamos
+242|la biblioteca de películas. Entonces
+245|debería de aparecernos por aquí. Vamos a
+247|recargar esta biblioteca desde el panel
+249|de control y damos escanear.
+254|De esta manera podemos visualizar los
+256|cambios que realicemos en nuestra
+258|carpeta de películas.
+260|Ahora nos regresamos al inicio y aquí
+263|podemos ver el
+276|resultado. En caso de que contemos con
+278|distintas versiones de una película, por
+281|ejemplo, una versión extendida o
+283|diferentes resoluciones de una película,
+285|la manera correcta de nombrar estas
+287|películas es utilizando la siguiente
+290|estructura. Esa es la estructura que
+291|deben de tener las películas en caso de
+294|contar con distintas versiones. La
+296|sección de etiqueta no está
+298|predeterminada por Yelifin y podemos
+300|inventarnos las etiquetas que nosotros
+302|queramos. Por ejemplo, puede ser la
+304|etiqueta extendida o una resolución de
+307|pantalla como 1080 o 720. Por ejemplo,
+311|supongamos que de esta película
+313|interestelar tengo dos versiones, una de
+316|1080 píxeles y otra de 720 píxeles.
+320|Entonces, esta que ya tengo aquí,
+321|supongamos que es la de 1080 píxeles.
+324|Siguiendo la estructura, le cambiaré el
+326|nombre. Después del año, colocaré un
+329|espacio, un guion, otro espacio y mi
+332|etiqueta. que sería 1080p de esta
+337|manera. Ahora crearé otro archivo con el
+341|mismo nombre, pero al final con la
+342|etiqueta
+344|720p. De esta
+348|manera. Así, en caso de contar con
+350|diferentes versiones de la misma
+352|película, podemos identificar cada una
+355|de estas películas con esta etiqueta.
+357|Veamos el resultado. Enfin, voy a
+360|escanear nuevamente las bibliotecas.
+366|Regresamos a películas. Selecciono esta
+368|película y aquí podemos observar que se
+371|nos muestra una nueva opción que dice
+373|versión. En este caso nos muestra las
+376|dos versiones que tenemos, la de 1080 y
+379|720 píxeles. Podríamos tener otras
+383|versiones. Por ejemplo, si tuviéramos
+385|una versión extendida, sería algo así.
+387|En nextlow subo mi versión extendida y
+391|le coloco la etiqueta extendida de esta
+399|manera. Regresamos a Yellfin y
+401|escaneamos nuevamente las bibliotecas.
+407|Y veamos el resultado. Ahora tenemos
+410|tres versiones de la misma película,
+412|como podemos observar aquí, una de 1080,
+415|otra de 720 píxeles y una versión
+423|extendida. En ocasiones podemos llegar a
+426|contar con varias películas de una saga.
+428|Por ejemplo, la película Volver al
+430|Futuro. Esta película tiene tres
+433|películas. Para organizarlas debemos de
+435|hacer lo mismo. Creamos una carpeta para
+438|cada una de estas películas agregando el
+441|número de la secuela y el año. La
+443|estructura sería algo
+446|así. Entonces, aquí crearemos estas
+449|carpetas siguiendo esta estructura.
+452|Quedaría algo así.
+465|De esta manera, teniendo en cuenta que a
+468|la primera película no se le pone un
+470|número de secuela, ya que Yalifinará que
+472|al no tener un número de secuela, pues
+475|simplemente corresponde a la primera
+477|película. Ahora vamos a agregar las
+479|películas correspondientes a cada una de
+481|estas carpetas, siguiendo la estructura
+484|mencionada anteriormente.
+494|[Música]
+503|[Música]
+513|Ahora que ya tenemos nuestras películas.
+516|Veamos el resultado en Yelfiefin.
+518|Escaneamos las bibliotecas nuevamente y
+521|regresamos a películas. Podemos observar
+524|el resultado. Aparecen nuestras
+526|películas y si accedemos a cada una de
+528|ellas podemos ver los metadatos
+530|adecuados de cada una de estas
+532|películas.
+544|Si le queremos dar un toque extra a
+546|nuestra biblioteca de películas, podemos
+548|agregar un tráiler para que sea más
+550|personalizable. en ocasiones y el ifa
+553|esta tarea, nos trae un video de
+556|YouTube, como podemos ver en este
+557|ejemplo de Volver al Futuro 1. Nos
+560|muestra un tráiler, pero en la de Volver
+562|al Futuro 2 no hay ningún tráiler. Si
+564|queremos nosotros podemos agregar
+566|nuestros propios tráilers de películas.
+569|Para esto, en la carpeta de la película
+571|subiremos el video del tráiler. Ese
+574|video debe de tener el nombre como tal
+576|tráiler y su extensión MP4.
+607|Ahora si nos vamos a elif. y escaneamos
+610|nuevamente las
+613|bibliotecas. Nos regresamos a películas.
+616|podemos observar que ya nos muestra una
+618|opción de tráiler. Si le damos clic,
+620|podemos ver que se reproduce el tráiler
+623|que hemos subido
+633|anteriormente. Ahora, en caso de que
+635|contemos con más de un tráiler de la
+637|misma película, lo recomendable es que
+639|contemos con una subcarpeta llamada
+642|tráiler en la carpeta de la película.
+647|Y dentro de esta carpeta vamos a
+649|arrastrar el primer tráiler. Ahora
+651|dentro ponemos el segundo
+657|tráiler. Este segundo tráiler también
+660|llevará el nombre tráiler, pero
+662|colocaremos un guion bajo y el número
+665|dos o alguna etiqueta que la haga
+667|diferente del primer tráiler. y
+669|regresamos a Yifin y recargamos las
+672|bibliotecas y luego regresamos a
+675|películas. Al reproducir el tráiler nos
+677|aparece el primero y después al dar en
+680|siguiente el segundo
+687|tráiler. Para terminar con esta clase,
+689|si contamos con material adicional de
+691|las películas como escenas eliminadas o
+694|entrevistas, todo este material lo vas a
+697|colocar en una carpeta dentro de la
+699|película llamada Extras. De esta manera.
+721|Así los extras aparecen junto a la
+724|película en elfin. En esta clase
+727|aprendimos a cómo organizar nuestras
+729|películas en carpetas, nombrar
+731|correctamente los archivos de las
+732|películas y agregar contenido extra como
+735|tráilers. En la próxima clase te estaré
+737|enseñando a cómo organizar tus sagas
+739|utilizando algunas funciones que
+741|proporciona Yelifin. Si esta clase te ha
+744|gustado, no olvides de dejar un buen
+745|like y si no estás suscrito, pues, ¿qué
+747|esperas? Suscríbete y activa la
+749|campanita para no perderte la próxima
+751|clase. Mi nombre es José Sánchez o Human
+754|y nos vemos en la próxima clase.

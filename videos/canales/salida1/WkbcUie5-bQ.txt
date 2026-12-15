@@ -1,0 +1,206 @@
+0|Hey humano, ¿quieres acceder a tu
+2|servidor y desde cualquier parte del
+4|mundo sin abrir puertos, sin complicarte
+6|con IPs públicas y otras configuraciones
+9|del router? Hoy te enseño cómo lograrlo
+12|con Tail Skill, un VPN tan fácil que
+15|parece magia. ¿Qué te parece si
+17|empezamos?
+20|[Música]
+22|Es una herramienta que te permite crear
+25|tu propia red privada virtual. Lo que
+27|regularmente conocemos como VPN. Nos
+31|permite crear esta red privada de una
+34|forma ultrasencilla. Está basada en Weir
+37|Reward, un protocolo rápido y seguro. Y
+40|lo mejor, no necesitas configurar nada
+43|en tu router. Veamos alguna de sus
+45|ventajas. Al utilizar Tail Skill
+48|obtienes acceso remoto seguro a tus
+50|dispositivos, que en este caso vendría
+53|siendo nuestro servidor. No necesitas
+55|una IP fija ni abrir puertos en tu
+58|router. Con solo configurar una IP fija
+61|de tu servidor de forma local es más que
+64|suficiente. Funciona en Windows, Linux,
+67|Macos, Android, iOS, hasta en una
+70|tostadora inteligente. Brutal, ¿no
+72|crees? Tiene una versión gratis bastante
+75|generosa, la cual considero que es
+77|suficiente para uso personal. Bien, no
+80|todo es bonito, hay algunas desventajas
+82|que probablemente no te agraden tanto.
+85|Necesitas iniciar sesión con una cuenta
+87|de Google,
+89|Ghuba. No te recomiendo que utilices un
+92|correo que sea de tu dominio propio. Por
+94|ejemplo, si yo quisiera usar un correo
+97|con el dominio de mi página web,
+99|algoritmo
+101|x86.com, Ty Skill pensará que no lo
+104|estoy usando para uso personal, sino
+106|para un uso empresarial. Así que
+109|recomiendo que te crees una cuenta con
+111|las opciones mencionadas anteriormente.
+114|En la versión gratuita solo puedes
+115|compartir tu red con tres usuarios. Esto
+118|te incluye a ti y otras dos personas.
+121|Considero que para uso personal es más
+124|que suficiente. Otra de las desventajas
+127|es que dependemos de los servidores de
+129|Tile Skill para autenticarnos. Si esas
+132|desventajas no te causan ningún
+134|problema, pues hay que preparar nuestro
+141|servidor. Asegúrate de que tu servidor
+144|tiene una IP fija local, así el router
+147|no cambiará la IP del servidor y podrás
+150|acceder a Yifin sin ningún problema.
+152|También verifica que Yelifin esté
+154|corriendo en tu servidor local. En mi
+156|caso estoy usando Buntu to Server con
+158|yin instalado en el puerto 8096 que es
+162|el puerto por defecto. Si aún no tienes
+164|Yelifinado ni una IP estática local en
+168|tu servidor, te dejaré el link al curso
+170|de Yelifin en la esquinita de este video
+173|y también en la descripción del video
+175|algunas entradas a mi blog que te pueden
+177|ser de utilidad. Una vez que ya tenemos
+179|nuestro servidor local listo, vamos al
+182|siguiente
+183|[Música]
+186|paso. Primero nos vamos a nuestro
+189|navegador y entramos a la página oficial
+191|de
+193|TS. Presionaremos en el botón que se
+196|encuentra en la parte superior derecha
+198|que dice comienza gratis.
+201|Aquí podemos observar todas las opciones
+203|que tenemos para crearnos una cuenta. En
+206|mi caso estaré utilizando la de Google,
+208|pero aquí ya depende de cada quien. Al
+210|iniciar con nuestra cuenta, nos pregunta
+213|para qué la usaremos. En nuestro caso
+215|sería uso personal. Lo seleccionamos y
+218|damos en next. Ahora nos pregunta dónde
+221|lo instalaremos. Vamos a presionar donde
+223|dice Linux, ya que Yelifin se encuentra
+226|en una distribución Linux. nos vamos a
+228|conectar a nuestro servidor local. En mi
+230|caso, me conecto por SSH. Entonces, abro
+234|mi terminal o CMD y colocamos SSH
+239|espacio, el nombre del usuario, en mi
+241|caso es human, un @ y la dirección IP
+245|que en mi caso es 192.168.0.200.
+253|Ahora vamos a copiar el comando que nos
+255|proporcionan aquí abajo y lo pegamos en
+259|nuestra
+261|terminal. Damos enter, colocamos la
+264|contraseña y damos
+267|enter. Solo esperamos a que termine la
+270|instalación y listo. Ahora nos
+273|regresamos al navegador y presionamos
+276|donde dice omitir la introducción.
+280|Ahora tenemos que agregar nuestro
+281|servidor a nuestra cuenta. Vamos a
+284|regresarnos a nuestra terminal y vamos a
+286|ejecutar este comando que se nos muestra
+289|aquí para agregar nuestro servidor a
+291|nuestra cuenta. Entonces, lo escribimos
+294|y lo ejecutamos.
+296|Nos vamos a copiar esta URL que nos ha
+299|arrojado la terminal y la pegaremos en
+302|nuestro
+305|navegador. Iniciamos sesión nuevamente.
+308|Aquí vamos a presionar donde dice
+310|conectar. Y listo. Con esto hemos
+314|agregado nuestro servidor a nuestra
+316|cuenta. De hecho, podemos observar que
+318|en la terminal me muestra un mensaje de
+321|éxito. Esto quiere decir que el servidor
+324|se ha agregado a nuestra cuenta de
+326|manera correcta. La página se recarga
+329|automáticamente y ya nos sale nuestro
+331|servidor conectado. Ahora verás que aquí
+334|sale una dirección IP. Esta es una IP
+337|privada que se le ha asignado a nuestros
+339|dispositivos. Con ella vamos a poder
+341|acceder a
+344|[Música]
+347|Yifin. Ahora para acceder a nuestro
+350|servidor tenemos que instalar Tile Skill
+353|en cada dispositivo e iniciar sesión con
+355|la misma cuenta que en mi caso sería con
+358|mi cuenta de Google. Para este ejemplo
+360|lo haré desde mi celular. Voy a la Play
+362|Store y me descargo Tile Skill.
+373|Iniciamos la aplicación y presionamos
+376|donde dice conectar. Aquí presionamos
+379|donde
+380|dice, ahora voy a iniciar sesión con mi
+383|cuenta de Google. Una vez que iniciamos
+385|sesión, vamos a presionar donde dice
+387|conectar para poder agregar este nuevo
+390|dispositivo a nuestra cuenta. Y listo.
+393|Ahora tanto nuestro servidor como
+395|nuestro celular se encuentran vinculados
+397|a nuestra cuenta de ta skill. Hay que
+400|asegurarnos de que el botón de arriba
+402|esté activado. Esto nos asegura que
+404|estamos conectados a nuestra VPN. Ahora
+407|nos vamos a copiar la dirección IP de
+409|nuestro servidor. Abrimos nuestro
+411|navegador preferido y escribimos la
+414|dirección
+417|IP colocando al final el puerto de
+420|Yelifin que es
+422|8096. Y listo, ya estás dentro de tu
+424|yeliffin, como si estuvieras en tu casa
+427|sin abrir puertos, sin exponer tu red,
+429|sin dramas. Ahora presionamos donde dice
+432|agregar servidor. Aquí vamos a colocar
+434|la IP de tu servidor local. En este caso
+437|la dirección IP fija, que en mi caso
+439|sería
+443|192.168.0.200. Colocamos dos puntos y el
+446|puerto por defecto 8096 y damos donde
+450|dice conectar. Iniciamos sesión y ya
+453|está. Como dicen los hackers, estamos
+455|dentro. Simplemente queda disfrutar de
+457|nuestras series y películas.
+466|[Música]
+471|Bien, aquí viene un pequeño giro. La
+474|versión gratuita solo te permite
+476|compartir tu red con tres usuarios,
+478|incluyéndote. O sea, que solo podrías
+480|agregar a tu red a otras dos personas.
+483|Esto quiere decir que si quieres agregar
+486|a más amigos para que usen tu servidor
+488|de y, no podrían a menos que usen tu
+492|cuenta de Google para iniciar sesión tal
+494|como lo hicimos anteriormente con el
+496|móvil. Pero esto no te lo recomiendo, ya
+499|que estarías dando acceso a toda tu
+501|cuenta y también a tu cuenta de Google.
+504|La otra opción sería que compres alguna
+506|licencia que te permite agregar más
+509|usuarios. Claro, existen otras
+511|alternativas. Como dije, esta opción la
+513|considero muy buena para uso personal o
+516|para agregar a un par de familiares.
+519|Considero que esta opción es excelente,
+522|así que ya lo sabes. Si quieres acceso
+524|remoto a tu y sin complicarte la vida,
+527|Taile Skill es tu mejor aliado. ¿Ya lo
+529|has probado? ¿Prefieres otra solución o
+532|quieres que te muestre otras opciones
+534|para acceder a Yellfin de forma remota?
+537|Déjamelo en los comentarios. Pero
+539|espera, no olvides de dejar un buen like
+540|y de compartir este video con tus
+543|amigos. ¿Aún estás suscrito? Pues, ¿qué
+545|esperas? Suscríbete y activa la
+547|campanita para no perderte los próximos
+549|videos. Mi nombre es José Sánchez o
+551|Human y nos vemos en el próximo video.
+560|[Música]

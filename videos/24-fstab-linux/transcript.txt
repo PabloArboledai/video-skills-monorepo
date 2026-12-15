@@ -1,0 +1,232 @@
+0|Hola, ¿qué tal, humano? Espero que te
+1|encuentres muy bien. Si usas Linux, en
+3|algún momento has montado un disco, una
+6|memoria USB o incluso una partición
+9|extra. Pero, ¿sabías que hay una forma
+12|de hacer que estos montajes sean
+14|automáticos y permanentes? Hoy vamos a
+17|hablar de fstab, un archivo que le dice
+20|a Linux qué montar y cómo hacerlo cada
+23|vez que enciendes tu PC. Pero tranquilo,
+26|lo vamos a ver paso a paso, con ejemplos
+28|claros y sin enredarnos con tecnicismos
+31|innecesarios. ¿Qué te parece si
+33|empezamos?
+38|El archivo fstab o file system table es
+43|básicamente una lista donde Linux guarda
+46|información sobre qué dispositivo debe
+48|de montar y con qué configuraciones. Es
+51|como una lista de instrucciones que le
+53|dice a Linux, "Mira, cuando despiertes
+56|monta este disco aquí, esta partición
+59|por allá y no te olvides de montar mi
+61|USB." Sin él, tu sistema estaría como un
+65|niño perdido en una juguetería, sin
+67|saber dónde están las cosas. En pocas
+69|palabras, sería un caos total. Este
+72|archivo está ubicado en el directorio
+74|/etc/fstab
+78|y cada vez que encendemos la
+79|computadora, el sistema lee este archivo
+83|y monta automáticamente lo que hay ahí.
+86|Esta es una carpeta especial. Si lo
+88|abres con un editor como nano o vim,
+91|verás una lista que parece como un
+94|pequeño código secreto. Pero venga, no
+96|te preocupes que yo te lo explico a
+98|detalle.
+104|Para entender bien fstab, vamos a
+107|desglosarlo en sus seis columnas
+109|principales. Para abrirlo en nuestro
+111|servidor Linux o en nuestra distribución
+114|que estemos utilizando, solo ejecutamos
+116|el comando sudo espacio nano espacio
+120|/etc/fstab
+123|y damos enter. El fstab tiene seis
+127|columnas. Entendamos cada una de ellas.
+135|En esta columna va el nombre del
+137|dispositivo que queremos montar. Puede
+139|ser algo como /dev/sda1.
+144|O también lo puedes ver como /dev/sdb1.
+149|Es como decirle al sistema, "Oye, este
+151|es mi disco número uno, no te
+153|equivoques."
+159|En esta columna vamos a colocar dónde
+162|queremos que aparezca nuestro disco. Por
+164|ejemplo, le podemos decir que aparezca
+166|en /home o en /media. O como
+170|regularmente lo hago yo, es crear un
+172|directorio nuevo en el directorio /mnt y
+176|montarlo en ese directorio.
+183|Aquí le decimos cómo está hecho el
+186|disco, si tiene el sistema de archivo
+189|ext4 o NTFS
+191|como en Windows.
+198|Estas son las reglas del juego. Aquí
+200|vamos a definir cómo se montará el
+202|sistema de archivos. Vamos a utilizar
+205|defaults para lo básico, ro si solo
+208|quieres mirar pero no tocar y por último
+211|rw si vas a escribir en tu disco.
+219|Esta es una opción para el comando dum.
+223|Aquí regularmente se pone un cero. Sirve
+226|para copias de seguridad, pero hoy en
+228|día casi nadie lo usa. Imagina que es un
+231|botón que nunca pulsas.
+238|En esta columna es donde se especifica
+241|el orden en que se verifican los
+243|sistemas de archivos con fsck.
+246|Todo esto durante el arranque. El cero
+248|significa que no se verifica, es como
+251|decir, "Aquí no mires." El uno es para
+254|la raíz del sistema, ese siempre se
+257|revisa primero y el dos para otros
+259|sistemas de archivos. Estos siempre se
+261|revisan después de la raíz. Regularmente
+264|nosotros deberíamos de usar siempre el
+267|cero o el dos, ya que el uno siempre
+270|será para la raíz de nuestro sistema.
+272|¿Ves? No es tan complicado. Es como una
+275|hoja de ruta para que tu servidor con
+277|Linux no se pierda al arrancar.
+285|Imagina que conectas un disco duro con
+287|todas tus películas y series al servidor
+290|o a tu distribución que estés
+291|utilizando. Sin fstab, cada vez que
+295|inicies tu servidor, tienes que decirle
+297|a Linux, "Oye, monta este disco otra
+300|vez." Y bueno, tirar algunos comandos
+302|para realizar esta acción de montar tu
+305|disco. Algo repetitivo y cansado. Pero
+308|con fstab, lo configuras una vez y
+311|listo, se monta solito y siempre tendrás
+314|acceso al contenido de tu disco duro.
+317|Vamos a hacer un montaje real. Aquí
+319|tengo instalado Debian y tengo conectado
+322|un disco adicional. Podemos ver que este
+325|no se monta automáticamente. Para
+328|hacerlo, tengo que darle click y se
+330|monta. Ahora, si estuviéramos en un
+332|servidor, sería algo así. Si doy lsblk,
+337|podemos ver que nuestro disco no está
+339|montado y para montarlo necesito tirar
+342|algunos comandos.
+349|Para que este disco se monte
+350|automáticamente sin que yo intervenga,
+353|ya sea dando click o tirando comandos,
+356|primero vamos a crear una carpeta en
+358|donde queremos que se monte, utilizando
+361|el comando sudo espacio mkdir espacio y
+365|aquí colocamos el directorio donde lo
+368|queremos crear. En este caso yo lo voy a
+370|crear en /mnt/disco1.
+375|Disco1 es el directorio que yo voy a
+377|estar creando. Después editamos el
+380|archivo fstab, colocando el comando sudo
+384|espacio nano espacio /etc/fstab.
+389|Vamos a agregar una línea hasta el final
+392|con el nombre del dispositivo, la
+394|ubicación de montaje, el tipo de
+397|sistema, las opciones, si queremos copia
+400|de seguridad y el orden en que se
+402|verifica. Esta línea le dice a Linux,
+405|"Mira, quiero que el disco sdb1 lo
+407|pongas en la carpeta disco1, que se
+410|encuentra dentro del directorio mnt.
+413|Tiene un sistema de archivos ext4, usa
+417|las opciones básicas, no hagas copias de
+420|seguridad y revísalo de vez en cuando."
+422|Ahora el disco se montará
+424|automáticamente siempre que enciendas tu
+426|computadora, sin necesidad que tengas
+428|que intervenir o hacer algo más. Fácil,
+431|¿no crees?
+444|Quiero que veamos un poco más a detalle
+447|la columna número cuatro, la de las
+449|opciones, porque aquí está lo más
+451|importante. Esto nos permite
+453|personalizar el comportamiento de cada
+456|disco o partición. Primero lo básico,
+459|defaults. Esto es la configuración
+461|estándar, lectura y escritura, ejecución
+464|de programas, etcétera. Es como el modo
+466|automático, es lo que ponemos cuando no
+469|nos queremos complicar la vida.
+472|Esto monta el disco en solo lectura. Es
+475|como mirar un libro de alguna
+476|biblioteca, pero no podemos rayarlo o
+479|escribir alguna nota sobre este libro.
+482|Es perfecto si solo queremos revisar el
+484|contenido del disco.
+486|Esto monta el disco en lectura y
+489|escritura. Aquí ya podemos modificar el
+491|contenido del disco. Lo sé, lo sé, esto
+494|ya te lo había explicado antes, pero
+497|ahora viene algo que te ahorrará mucho
+499|tiempo y que en un momento de mi vida me
+502|llegó a pasar dándome algunos dolores de
+505|cabeza. ¿Qué pasa si tienes un disco
+507|externo en el fstab y simplemente un día
+511|lo desconectas y enciendes tu servidor?
+524|Error, pantallazo y no arranca. Esto
+527|pasa porque el sistema se pone a buscar
+529|ese disco y simplemente dice, "Oye,
+532|falta mi disco, así que yo no sigo y no
+535|arranco más." Pero tranquilo, que hay
+537|solución. Tenemos estas dos opciones,
+540|slave.
+541|Esto hace que el sistema no intente
+543|montar el dispositivo automáticamente
+546|durante el arranque. Es como decirle al
+548|sistema, "No montes este disco al
+551|arrancar, yo lo haré manualmente cuando
+553|yo quiera." Es ideal para discos que no
+556|siempre están enchufados.
+559|Esto hace que el sistema ignore la
+561|ausencia del dispositivo y continúe con
+564|el proceso de arranque sin problemas.
+566|Ese es el héroe del día. Es como decirle
+568|al sistema, "Si no encuentras este
+570|disco, no te cuelgues, sigue arrancando
+573|con tranquilidad." Por ejemplo, en mi
+575|servidor tengo estos discos. Actualmente
+578|solo están con defaults, pero ¿qué pasa
+580|si en algún momento uno de estos discos
+583|deja de funcionar o simplemente lo
+585|desconecto? Pues al encender mi PC,
+588|simplemente Linux marca error y no va a
+591|querer arrancar, dejándome sin mis
+593|servicios. Pero si modifico fstab y le
+597|digo a cada disco que si no lo encuentra
+599|simplemente continúe con el inicio del
+602|sistema, pues ahí está. Linux ahora me
+605|dice no pasa nada si no está tu disco,
+608|seguimos ejecutando el sistema. Y listo,
+611|problema resuelto. Usar no fail o no
+615|auto para discos externos o cosas que
+617|puedan fallar es como ponerle un
+620|salvavidas a tu servidor. Recuerda que
+622|puedes combinar las opciones utilizando
+624|la coma. Es tu servidor y tú mandas.
+627|Antes de terminar te quiero decir un par
+629|de cosas importantes a tener en cuenta.
+632|Siempre prueba los cambios con mount
+634|menos a antes de reiniciar el sistema.
+637|Si FS tab tiene errores el sistema
+640|podría no arrancar, así que hay que
+643|tratar de escribir todo correctamente.
+645|Si no estás seguro de qué opción
+647|utilizar usa no fail para evitar
+650|problemas en el arranque. Ahora ya sabes
+653|qué es FS tab, cómo funciona y por qué
+656|es importante saber configurarlo
+658|correctamente. Si este vídeo te ha
+660|gustado no olvides de dejar tu like y de
+662|compartir con tus amigos para que ellos
+664|tampoco tengan este problema en sus
+666|servidores. ¿Aún no estás suscrito? Pues
+669|¿qué esperas? Suscríbete y déjame un
+671|comentario qué te gustaría que explicara
+673|en el próximo vídeo. Mi nombre es José
+675|Sánchez o Human y nos vemos en el
+678|próximo vídeo.

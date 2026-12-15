@@ -1,0 +1,79 @@
+0|Hola, ¿qué tal humano? Espero que te
+1|encuentres muy bien. En la clase
+3|anterior vimos cómo agregar y organizar
+5|nuestras películas. En esta clase te
+7|enseñaré una manera sencilla para
+9|agrupar nuestras sagas y trilogías. Pero
+12|espera, si estas clases te gustan, no
+14|olvides de dejar un buen like y
+16|suscribirte para no perderte las
+17|próximas clases. Ahora sí, ¿qué te
+20|parece si empezamos?
+23|[Música]
+27|Una manera sencilla de agrupar nuestras
+29|sagas y trilogías es usando la función
+32|de colecciones que nos proporciona
+34|Yelifin. Para esto nos vamos a nuestra
+36|biblioteca de películas. En la parte
+39|superior seleccionamos la opción que
+41|dice
+45|colecciones. Vamos a dar clic en el
+48|botón más. Ahora vamos a darle un nombre
+51|a esta colección. por ejemplo, volver al
+55|futuro. Lo impresionante de esto es que
+58|si nuestro servidor tiene acceso a
+60|internet, el IFIN puede buscar los
+62|metadatos desde internet solo
+64|habilitando esta casilla. En este caso
+67|la habilitamos y damos en
+70|okay. Y ya tenemos nuestra colección
+73|creada. Si damos un F5 para actualizar
+77|la página podemos observar los metadatos
+79|que nos descarga
+82|Yifin. Ahora nos regresamos a la
+84|biblioteca de
+87|películas. Vamos a dar clic en los tres
+90|puntitos de la primera película. Ahora
+93|vamos a dar clic donde dice agregar a
+96|colección. Aquí vamos a seleccionar
+99|nuestra colección y solo le damos en
+101|okay. Vamos a hacer lo mismo con las
+104|demás películas que pertenezcan a esta
+117|colección. Una vez hecho esto, si nos
+119|vamos a colecciones, podemos ver nuestra
+122|colección. Damos click y ahora podemos
+125|observar que ya aparecen las películas y
+127|podemos reproducir esta colección. En
+130|este caso, yo no tengo las películas,
+133|por eso es que no se reproducen, pero
+135|podemos observar que en la primera
+137|película le pone una palomita indicando
+140|que ya la he visto. En el caso de que
+142|tuviera estas películas, al dar clic en
+145|reproducir me va a reproducir la segunda
+147|película, llevando un orden sucesivo.
+150|Pues ese es el objetivo de las
+152|colecciones. De esta manera nos podemos
+154|ver la primera película y enseguida la
+157|segunda y así sucesivamente. llevando un
+160|orden sucesivo, tal y como lo hacen
+163|todas las plataformas de streaming, que
+165|te reproduces en alguna serie el primer
+167|capítulo y enseguida te reproduce el
+169|segundo y así sucesivamente. Todo esto
+172|es gracias al nombre que le hemos
+174|colocado a cada una de estas películas
+177|utilizando el formato adecuado que lo
+179|vimos en la clase anterior. Si aún no
+181|has visto la clase anterior, te la
+183|dejaré en la esquinita de este video en
+185|una etiqueta. Ahora ya podemos tener más
+188|organizadas nuestras películas con las
+190|colecciones. En la próxima clase te
+192|estaré enseñando a cómo agregar y
+194|organizar tus series. Si esta clase te
+196|ha gustado, no olvides de dejar un buen
+198|like y de compartir con tus amigos. Mi
+200|nombre es José Sánchez o Human y nos
+203|vemos en la próxima clase.
+208|[Música]

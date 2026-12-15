@@ -1,0 +1,246 @@
+0|Hola qué tal Muy buenas a todos y
+1|bienvenidos a un nuevo video más espero
+3|que te encuentres muy bien el día de hoy
+5|te quiero enseñar a Cómo utilizar yelly
+7|fin desde tu celular esto no lo vamos a
+10|estar haciendo como lo hacemos
+12|habitualmente que es entrar a tu
+14|teléfono ir al navegador Y colocar en la
+17|barra del navegador la dirección IP y
+19|que podamos ver pues esta interfaz que
+21|estamos viendo actualmente que realmente
+24|es un poco más compleja porque tenemos
+26|que estar accediendo desde el navegador
+28|y bueno eso hace como que se vaya un
+30|poco la esencia de que tengamos nuestra
+32|propia plataforma de streaming como
+35|sabemos Netflix Disney Plus Star Plus y
+38|todas estas plataformas de streaming
+41|tienen su propia aplicación y eso hace
+44|que utilizar la plataforma sea un poco
+47|más sencillo y bueno el día de hoy te
+49|quiero enseñar a Cómo utilizar yel ifin
+51|desde tu celular en este caso desde
+54|Android así que pues empecemos lo
+56|primero que tenemos que hacer es irnos a
+58|nuestra tienda de aplicaciones en este
+61|caso nuestra tienda de aplicaciones es
+62|Play Store entonces voy a acceder a mi
+64|tienda de aplicaciones que es Play
+68|Store Una vez estando aquí pues
+71|simplemente y es así de fácil tenemos
+73|que ir a la barra de búsqueda y en la
+75|barra de búsqueda simplemente vamos a
+77|colocar yelly
+80|fin de esta manera y le damos en buscar
+84|como podemos ver yel ifin es la
+86|principal aplicación que nos aparece y
+88|como podemos ver Es una aplicación
+90|oficial de yelin No deberíamos de tener
+93|ningún tipo de problemas al instalarla
+95|ahora qué quiero señalar con esta
+97|aplicación me voy a meter aquí y lo que
+99|voy a hacer es que me voy a ir
+100|directamente al perfil del desarrollador
+104|que en este caso es yelin le doy aquí y
+107|listo podemos ver que yel ifin maneja
+109|dos aplicaciones una que se llama
+111|totalmente así a secas yel ifin y otra
+114|que se llama y elifin para Android de
+117|televisiones Cuál es la diferencia
+119|realmente hay mucha diferencia no pasa
+121|nada si tú instalas una y otra pero para
+124|tener una mejor experiencia hay que
+125|instalar la correcta en este caso por
+128|ejemplo si yo me meto a la aplicación
+130|que es para televisiones me dice que la
+132|puedo instalar Por qué Porque como tal
+135|pues es para un sistema Android y es
+137|compatible con el Android que tengo en
+140|mi celular de hecho si yo le doy en
+142|instalar se comienza a instalar Cuál es
+145|el detalle el detalle es que bueno lo
+147|voy a cancelar el detalle es que esta
+150|aplicación de y elifin está optimizada
+153|para televisiones Entonces sí que la vas
+155|a poder utilizar pero tu experiencia no
+158|va a ser la misma por qué porque esta
+159|aplicación como tal está orientada para
+162|televisiones que tienen el sistema
+164|operativo Android Entonces yo no te
+167|recomiendo que esta la instales en tu
+169|celular sí que puedes instalarla sí que
+172|la vas a poder abrir pero no vas a tener
+174|la mejor experiencia entonces Yo te
+176|recomiendo que instales la adecuada en
+179|este este caso es la que dice
+180|simplemente yel ifin muy bien en caso de
+183|que estés en tu celular si la vas a
+185|instalar para tu televisión que tiene
+187|Android pues entonces sí es recomendable
+190|que instales esta entonces solamente
+193|quería explicar esto sobre las dos
+194|aplicaciones que hay para que no nos
+197|confundamos o en caso de que tú quieras
+199|instalarla en tu televisión pues podemos
+201|ver que hay una versión para tu
+203|televisión Entonces como dije
+206|simplemente veníamos aquí a la barra de
+208|búsqueda colocamos yelin y nos aparece
+211|la primera aplicación que es yellin muy
+213|bien la seleccionamos y la instalamos
+216|esta aplicación es la oficial de y
+219|elifin así que como dije No deberíamos
+221|de tener ningún problema y como vemos
+223|pues se ha instalado muy muy rápidamente
+225|Bueno ahí ya está medio terminando vamos
+227|a esperar a que termine y Listo ya
+229|terminó le voy a dar en abrir y lo
+232|primero que vamos a ver es esto de aquí
+235|principalmente nos dice que coloquemos
+237|la dirección de nuestro servidor en este
+240|caso podemos colocar yo voy a eliminar
+243|todo esto lo voy a borrar así Ahí está
+247|ahora vamos a colocar la dirección IP
+249|que tenga nuestro servidor la que
+251|nosotros la hayamos configurado en este
+254|caso mi servidor tiene la
+261|192.168.1. 8 y recordemos que y elifin
+264|funciona en un puerto que es el
+267|8096 Entonces vamos a colocar los dos
+269|puntos vamos a poner 80 96 tal cual como
+273|lo hacemos cuando entramos al navegador
+275|y le colocamos en la barra de búsqueda
+277|la dirección IP para que se conecte al
+280|servidor es totalmente lo mismo vamos a
+282|colocar la dirección IP aquí los dos
+285|puntos y el puerto que es
+287|8096 entonces aquí le damos en conectar
+290|y como podemos ver se ha conectado
+293|correctamente lo que me agrada de esta
+295|aplicación es que Eh bueno esto ya lo
+297|había enseñado en los videos anteriores
+299|y si no has visto los videos anteriores
+301|relacionados con yellin los voy a estar
+304|dejando en la descripción de este video
+306|para que vayas a verlo entonces lo que
+308|quería decir es que lo que me gusta de
+309|la aplicación es que detecta el estilo
+313|que nosotros tenemos instalado en
+315|nuestro servidor como podemos ver Y como
+319|lo vimos en los videos anteriores a mí
+321|me gustó mucho el de yif flix que es
+323|pues la apariencia más o menos o similar
+326|de Netflix Entonces como podemos ver
+328|tanto como en mi na ador y también aquí
+331|en la aplicación se puede ver el tema
+333|que nosotros tengamos instalado Muy bien
+336|Entonces eso hace que la experiencia sea
+339|aún mejor ahora lo que vamos a hacer es
+341|que vamos a colocar nuestro usuario en
+344|este caso mi usuario es human y nuestra
+348|contraseña entonces Aquí voy a posar un
+350|poco el video no quiero que me vean la
+353|contraseña y va a decir otra cosa pero
+355|bueno no es apropiada esa palabra una
+357|vez que ya colocamos nuestra contraseña
+360|le podemos colocar Aquí esta opción que
+362|dice Recuérdame para que mantenga
+364|recordadas nuestras credenciales muy
+366|bien una vez que ya rellenamos colocamos
+368|el nombre de usuario la contraseña y
+370|colocamos Si queremos Eh Esto de aquí de
+373|recordar la contraseña y el usuario le
+375|damos en Iniciar
+377|sesión esperamos a que se conecte creo
+380|que sí si coloqué bien la contraseña y
+382|podemos ver que ya estamos dentro
+385|podemos ver que tengo la misma película
+387|que siempre he tenido y esto es lo mejor
+389|aún Que obviamente todo lo que tengamos
+392|configurado en nuestro servidor lo vamos
+395|a poder ver también aquí en la
+397|aplicación como vimos en el video
+399|anterior hemos colocado una intro a
+402|nuestras películas y si no has visto
+404|cómo hacer eso de cómo colocar una intro
+406|en tus películas o series te lo voy a
+408|estar dejando por aquí en la esquinita
+410|ese video para que vayas a verlo o en la
+413|descripción de este video para que veas
+415|cómo colocar esa intro en tus películas
+417|vamos a ver si realmente también se
+420|colocó aquí en esta película entonces lo
+422|que voy a hacer es que le voy a dar en
+423|play y vamos a ver si se
+426|coloca Y sí como podemos ver ahí está se
+430|ve la la intro Y en este momento debe
+433|iniciar la película y de hecho me
+435|encanta cómo se ve la intro Porque se ve
+437|de buena
+438|calidad Sí ahí está inició la película y
+442|podemos ver que tenemos una manera pues
+444|muy similar a Netflix de manejar lo que
+447|es la película O sea me refiero a
+449|retroceder dar Play y todo eso y podemos
+452|ver pues ahí la línea roja no entonces
+455|pues ahí está podemos ver que tenemos
+457|todo aquí y lo mejor aún también Es que
+460|desde aquí con nuestro usuario es el
+462|administrador desde aquí también podemos
+465|administrar nuestro servidor de yelin si
+469|yo me voy al menú de acá arriba que
+471|vemos en la esquina superior izquierda
+473|en este de aquí podemos ver que nos
+475|Aparecen las mismas opciones que
+478|aparecen en la página web si yo le doy
+481|aquí en panel de control podemos ver que
+484|me aparece toda la descripción de mi
+486|servidor que mi servidor pues se llama
+488|chronos es la versión que tengo la
+491|10.8.1 y el sistema operativo es Linux
+495|de una arquitectura de 64 bits Entonces
+499|desde aquí también yo puedo ir este
+501|escaneando las bibliotecas aquí me dice
+504|los dispositivos que están activos en
+505|este caso pues es mi celular y me dice
+508|la versión que estoy utilizando de la
+511|aplicación en este caso pues es Android
+513|y la aplicación es yifi muy bien y aquí
+516|aparece el usuario Entonces desde aquí
+519|yo también puedo administrar todo esto
+521|puedo administrar los usuarios las
+523|bibliotecas puedo administrar todo
+526|también los plugins y todo eso Entonces
+528|es una manera más cómoda y en caso de
+532|que no tengamos prendida nuestra
+534|computadora es una manera más cómoda de
+536|mantener administrado nuestro servidor y
+538|el ifi Ahora imagínate si puedes subir
+541|tu contenido que tienes en tu celular a
+543|tu servidor a través por ejemplo de
+546|nextcloud como yo lo hago desde aquí
+548|nosotros podemos configurar esas
+551|bibliotecas aquí por aquí podemos
+554|configurar esas bibliotecas para agregar
+558|más contenido a nuestro servidor y
+560|elifin muy bien pero eso ya lo he
+563|explicado en otros videos anteriores esa
+566|es una manera de cómo utilizar yelin en
+569|nuestro celular en este caso para
+571|Android Y si tienes una televisión con
+573|Android Pues es lo mismo simplemente
+576|descargas la aplicación adecuada que
+579|vendría siendo la de yel ifin para
+582|Android TV y pues nada Creo que es un
+585|video un poco corto pero necesario para
+588|que supieras que existe una manera muy
+590|sencilla de utilizar y elifin desde tu
+593|celular Espero que es video te haya
+595|gustado si te gustó dale like y si no
+597|estás suscrito suscríbete Que voy a
+599|estar subiendo mucho más contenido Mi
+601|nombre es José Sánchez o human y nos
+604|vemos en el próximo
+607|[Música]
+617|video

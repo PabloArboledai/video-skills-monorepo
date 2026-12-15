@@ -1,0 +1,654 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien Hoy vamos a
+2|configurar nuestra plataforma para pasar
+5|de esto a
+7|[Música]
+13|esto vamos a cambiar la pariencia el
+16|título de la pestaña los logos vamos a
+19|agregar una intro a nuestras películas y
+21|series Y por último colocaremos un
+23|mensaje de derechos reservados quieres
+25|que tu servidor se vea así de Pro pues
+28|empecemos
+30|[Música]
+33|primero vamos a Iniciar sesión en
+35|nuestro yelin en este caso nos vamos a
+38|nuestro navegador y colocamos la
+40|dirección IP que tenga nuestro servidor
+43|mi dirección IP es la
+48|192.168.1. dos puntos y el puerto en
+51|este caso el que viene por defecto es el
+54|8096 vamos a acceder con el usuario que
+57|sea el usuario administrador y colocamos
+60|la contraseña damos en iniciar para
+62|cambiar la apariencia existen demasiadas
+65|formas en este caso yo te voy a enseñar
+67|dos formas la primera es que pues vengas
+70|a Google y coloques aquí temas para Yeli
+73|y bueno te van a aparecer demasiados
+75|temas de hecho aquí hay un video donde
+78|te enseño a cómo importar estos temas
+80|css si no has visto ese video te lo voy
+83|a estar dejando en la esquinita de este
+85|video o en la descripción de este video
+87|para que vayas a verlo y veas más fondo
+90|Cómo es esto de los temas aquí nosotros
+92|podemos Buscar temas aquí hay temas
+95|oficiales hay foros hay de todo hay
+97|repositorios y tú Aquí te tienes que
+100|tomar un tiempo para buscar tu tema
+102|preferido hay un tema que se llama yel
+104|ifli ese es el repositorio oficial de
+107|yel flix es un tema que hace que tu
+109|plataforma se parezca a Netflix por eso
+112|es que a mí me ha gustado porque le da
+114|una apariencia muy muy similar yo te voy
+116|a estar dejando este link en la
+117|descripción de este video para importar
+120|este tema en caso de que tú así lo
+122|quieras vamos a buscar lo que es el
+123|import de css aquí tiene varios Yo te
+127|recomiendo que escojas el primero el
+129|primero se va a estar actualizando
+131|automáticamente lo que voy a hacer Es
+133|que voy a copiar toda esta línea control
+135|c o clic derecho copiar o en este botón
+138|que tenemos aquí una vez copiada esta
+140|línea nos regresamos a nuestra
+142|plataforma y nos vamos a ir al menú que
+145|está en la parte superior izquierda le
+147|damos clic y nos vamos a donde dice
+150|administración y le damos aquí en esta
+152|parte nos vamos donde dice general nos
+154|vamos a deslizar hasta la parte de abajo
+156|y aquí hay una parte donde dice css en
+159|este recuadro de Aquí vamos a pegar lo
+162|que hemos copiado y listo con esto ya
+164|estamos importando nuestro tema en este
+167|caso le damos en guardar y acá ya nos
+169|dice que se ha guardado como podemos ver
+171|no ha cambiado la apariencia pero si
+173|presionamos f5 aparece nuestro tema
+177|importado muy bien si yo me voy al
+178|inicio todo cambia si yo cierro sesión
+181|podemos ver que también cambia el inicio
+184|y podemos ver que es muy similar a lo
+186|que es Netflix es es la primera forma
+189|para poder cambiar la apariencia fin
+191|ahora te voy a mostrar una forma que es
+193|aún mucho más completa y esta forma es
+196|utilizando un plugin que te permite
+198|administrar diferentes pues diferentes
+201|temas este plugin está en la página
+204|oficial de yelin donde hablan sobre los
+207|plugins Ese es el repositorio de este
+210|plugin el skin manager también te lo voy
+212|a estar dejando en la descripción de
+214|este video para poder instalar este
+217|plugin vamos a deslizar a la parte de
+219|abajo en esta parte de Aquí vamos a
+222|copiar este link que tenemos por aquí
+224|podemos dar click derecho a link y le
+227|vamos a dar en copiar link Ahora nos
+229|regresamos a nuestra plataforma y nos
+232|vamos igual al menú que está arriba y
+234|nos vamos a administración en esta parte
+237|de aquí del panel y nos vamos a deslizar
+239|del lado izquierdo hasta la parte de
+241|abajo hasta donde dice plugins nos vamos
+244|a ir a la sección que dice repositorios
+246|le damos clic y lo que vamos a hacer es
+248|que vamos a agregar el repositorio de
+251|este plugin le vamos a dar donde dice
+253|más y Aquí vamos a ponerle un nombre a
+256|este repositorio yo le voy a poner por
+257|ejemplo temas y Aquí vamos a pegar el
+260|link que hemos copiado damos control V
+262|ahora le voy a dar en guardar y aquí le
+264|damos en okay Ahora nos vamos a ir a la
+267|sección de catálogo en esta sección lo
+269|que vamos vamos a hacer es que vamos a
+270|buscar el plugin que nosotros
+272|necesitamos en este caso este plugin se
+275|llama skin manager Entonces vamos a
+278|buscarlo ya que ya hemos agregado el
+280|repositorio aquí nos debe de aparecer y
+282|podemos ver que por aquí está Le damos
+285|clic y ahora lo que vamos a hacer es que
+287|vamos a presionar en el botón de
+289|instalar le damos Okay y esperamos a que
+292|se instale una vez que ya se instaló
+294|nuestro plugin lo que vamos a hacer es
+296|que vamos a reiniciar nuestro servidor
+299|entonces ent le damos aquí y lo que
+301|vamos a hacer es que nos vamos a
+302|conectar a nuestro servidor por
+305|ssh para reiniciarlo si bien tú lo
+308|puedes hacer desde aquí y aquí hay un
+310|botón que dice reiniciar Pero a mí no me
+313|gusta utilizarlo por el hecho de que mi
+315|servidor no reinicia simplemente se
+317|queda como apagado y bueno no sé si
+319|solamente a mí me pasa pero si a ti no
+321|te pasa simplemente Dale aquí en
+323|reiniciar y con eso ya aparecerá tu
+326|plugin instalado a mí esta opción me
+329|provoca problemas lo que voy a hacer es
+331|que me voy a conectar a mi servidor por
+334|ssh entonces abro mi terminal o el cmd y
+338|me voy a conectar a mi servidor una vez
+340|conectado vamos a colocar el siguiente
+343|Comando sudo System ctl espacio restart
+348|espacio yelin con esto estamos
+351|reiniciando el servidor de yel ifin
+353|Entonces le damos enter nos pedirá
+356|nuestra contraseña la colocamos y damos
+358|enter y con eso se habrá reiniciado
+361|nuestro servidor damos
+362|f5 ya reinició y le damos en conectar
+365|Nos vamos aquí otra vez al menú en panel
+369|y nos vamos a la parte de abajo donde
+371|dice plugins y por aquí podemos ver que
+374|ya aparece nuestro plugin le damos clic
+377|lo que me gusta de este plugin es que te
+379|permite administrar muchos temas tú Aquí
+382|puedes colocar el que tú quieras en este
+385|caso se supone que ya está es si le doy
+387|f5 Sí ahí está si simplemente que
+390|todavía no se aplicaban bien los cambios
+392|lo que me gusta más de este plugin es
+394|que aquí puedes seleccionar otros temas
+396|y antes de colocarlos o sea antes de
+399|implementarlos puedes ver cómo es el
+401|tema por ejemplo este de aquí y aquí en
+404|la parte de abajo podemos ver cómo se va
+406|a ver aquí nosotros podemos seleccionar
+407|el tema que nosotros queramos es la
+409|manera más fácil de administrar tus
+412|skins o tus temas en este caso podemos
+415|ver que hay demasiados Bueno aquí no
+417|aparece el de este Bueno aquí está otro
+420|a mí me gusta mucho el de jell flix Y le
+422|doy en guardar Ahí está con eso se
+424|aplica muy bien si tú quieres otro le
+426|das por ejemplo a este y le das aquí en
+428|sec y listo como podemos ver cambia toda
+430|la apariencia iconos letra todo muy bien
+433|entonces yo me regreso al de yel ifli y
+435|listo con esto ya tenemos dos opciones
+437|para cambiar la apariencia de
+444|yifi para poder cambiar ese nombre de
+447|esa pestaña tenemos que conectarnos a a
+449|nuestro servidor a través de ssh en este
+453|caso Yo ya estoy conectado y lo que voy
+455|a hacer es que me voy a loguear como
+457|superusuario colocamos sudo su damos
+460|enter una vez que estamos logueados como
+463|usuarios r vamos a acceder a la carpeta
+466|de y elifin de configuración del cliente
+469|para poder acceder a esta carpeta vamos
+471|a colocar el comando CD espacio diagonal
+476|usr diagonal ch y tabul y se
+479|autocompleta y después vamos a colocar
+482|yelin una diagonal y aquí web damos
+486|enter y listo ahora lo que vamos a hacer
+488|es que vamos a editar un archivo que se
+490|llama Main Y elifin en este caso
+493|simplemente vamos a colocar Nano Main
+496|punto y vamos a presionar la tecla
+498|tabulador con esto se autocompleta ya
+501|que es el único archivo que existe
+503|entonces aquí le damos enter como
+506|podemos ver aparece todo en una sola
+508|línea la línea que nosotros necesitamos
+511|es una que dice document title en este
+513|caso Este document title es el que
+515|almacena este nombre de aquí arriba cómo
+518|le hacemos para buscar entre toda esta
+520|línea porque es una línea demasiado
+522|larga pues simplemente vamos a presionar
+525|control W y con esto se nos Abre una
+527|pestaña para poder buscar una palabra la
+531|palabra que necesitamos es la de
+534|document
+535|document title damos enter como podemos
+539|podos ver nos resalta la palabra que
+541|estamos buscando simplemente lo que
+543|vamos a hacer es que nos vamos a
+544|deslizar con las teclas de las flechitas
+547|y vamos a llegar hasta donde están las
+549|comillas dobles vamos a borrar lo que
+551|está entre las comillas doble sin borrar
+554|las comillas dobles muy bien entonces
+556|una vez que ya borramos ese nombre
+558|simplemente vamos a colocar el nombre
+561|que nosotros le queramos dar a nuestra
+563|plataforma una vez que ya está ahí
+565|escrito el nombre que nosotros le vamos
+567|a dar a nuestra plataforma simplemente
+570|vamos a guardar cambios con control o y
+572|le damos que sí con un enter y listo con
+575|eso ya se habrán guardado esos cambios y
+577|para salir de este editor simplemente
+579|vamos a presionar control x vamos a
+582|venir a nuestro navegador y vamos a
+583|presionar un f5 puedes ver que no ha
+586|cambiado el nombre sigue apareciendo
+588|yelin lo que puedes hacer es que puedes
+591|abrir una pestaña en incógnito y vamos a
+594|tratar de acceder nuevamente podemos ver
+597|que ahí ya cambió pero te preguntarás
+599|por por aquí no cambia Pues bueno no
+601|cambia porque Eh bueno queda almacenada
+604|la información en nuestro navegador lo
+607|que tenemos que hacer es que nos vamos a
+609|venir dependiendo cuál sea tu navegador
+611|nos vamos a venir aquí a la parte del
+614|menú que tiene tu navegador regularmente
+615|lo tiene de este lado y te vas a ir a
+618|configuraciones vas a buscar un apartado
+621|que diga datos de navegación y aquí le
+624|pongo Data y aquí aparece eh Hay que
+626|tener cuidado aquí porque solamente hay
+628|que borrar los dat datos de navegación
+630|no hay que borrar ni las cookies ni hay
+632|que borrar este el historial ni nada
+635|simplemente los datos de navegación si
+638|tú borras todo o sea todo este Las
+640|Cookies y todo eso se te van a cerrar
+643|las sesiones que tengas o sea donde
+645|tengas iniciada sesión se te va a cerrar
+647|la sesión y vas a tener que volver a
+649|iniciar nuevamente y con esto de borrar
+651|solamente los datos es que simplemente
+653|se van a pues se van a borrar los datos
+655|que se hayan descargado automáticamente
+657|como imágenes y todo eso bueno yo lo que
+659|voy a hacer Es que voy a y aquí
+661|regularmente ya sea Chrome firefox xj
+664|siempre te va a decir qué es lo que
+666|quieres eliminar en este caso como ves
+668|aquí dice que si quieres eliminar las
+670|cookies o simplemente la caché de la web
+674|en este caso yo no quiero eliminar las
+675|cookies quiero eliminar la caché muy
+678|bien entonces aquí yo le voy a dar en
+680|limpiar y ya está con eso ya abr
+683|eliminado los datos de la navegación si
+686|yo regreso aquí A y elifin Y le doy un
+688|f5 podemos ver que ahora sí ya
+696|cambió para este paso lo que vamos a
+699|necesitar es un logo o una imagen que
+702|represente nuestra plataforma la imagen
+705|que representa a y elifin es esta de
+708|Aquí vamos a empezar por esta parte de
+711|Aquí vamos a cambiar esta imagen por una
+714|que nosotros queramos y para poder
+716|cambiar esta imagen necesitas tres
+718|imágenes
+719|con estos formatos que tenemos aquí se
+722|deben de llamar De esta manera y deben
+724|de tener cada una estos tamaños muy bien
+727|la primera que se llama banner gu Dark
+730|debe de ser de 1203 de ancho y 378 de
+735|alto la siguiente Pues de las mismas
+737|dimensiones pero se debe Llamar banner
+740|gu like todas deben de ser punto pn y la
+744|última que se llama ion-ion transparent
+746|debe ser una imagen cuadrada muy bien
+749|que en este caso es de 536 *
+753|536 en este caso esta imagen la última
+757|La cuadrada es solamente el icono de tu
+760|página en este caso podría ser solamente
+763|este triángulo de yifi muy bien y las
+765|que miden 1203 por 378 deben de ser pues
+770|similar a esta de aquí y Bueno yo ya
+773|tengo aquí estas imágenes podemos ver
+775|que ya tengo aquí la que se llama banner
+777|gu Dark y por ahí se ve que tiene el
+781|nombre de mi plataforma que se llama
+783|human y por acá tengo la siguiente que
+786|es del mismo tamaño y por aquí tengo la
+788|de icon transparent ahora lo que
+790|necesitamos es subir estas tres imágenes
+793|a nuestro servidor de yelin para esto lo
+797|puedes hacer de diferentes formas puedes
+799|pasar esas imágenes a una memoria USB y
+802|tener que hacer todo el proceso de
+804|montar la memoria USB y moverlas lo que
+807|yo voy a estar utilizando para pasar
+809|estas imágenes a mi servidor es next
+812|Clow next Clow me permite una manera muy
+815|sencilla subir pues imágenes documentos
+818|videos a mi servidor Si tú no tienes
+821|next Clow instalado te voy a estar
+823|dejando el link de mi video donde te
+825|enseño a Cómo instalar next Clow para
+828|que puedas administrar de una manera
+831|mucho más sencilla ya sea tus películas
+833|o series que vayas a subir a tu servidor
+836|entonces voy a acceder a next Clow Yo ya
+839|me encuentro en next Clow me meto a mi
+841|disco externo y yo tengo una carpeta que
+843|se llama yif en esta carpeta Aquí voy a
+846|subir estas imágenes entonces Aquí voy a
+849|subir de una a
+852|una está y la última que es esta Ahí
+858|está lo que voy a hacer ahora una vez
+860|que ya tengo arriba mis tres imágenes me
+863|voy a ir a mi servidor pues
+865|prácticamente estas imágenes ya están en
+868|mi servidor si yo pongo un ls a esta
+872|carpeta podemos ver que ya están aquí
+874|las imágenes mu una vez que ya tenemos
+876|aquí las imágenes nos vamos a posicionar
+878|en esta dirección donde estamos aquí nos
+881|vamos a mover a otro directorio que se
+884|llama asc en este caso yo aquí le voy a
+886|poner CD asex Ahí está damos enter damos
+891|un ls y aquí tenemos un directorio que
+895|se llama img nos vamos a mover a él como
+897|CD y mg damos enter ls podemos ver que
+902|aquí están las imágenes que tenemos que
+904|reemplazar entonces lo que voy a hacer
+906|es que yo simplemente las voy a eliminar
+909|colocamos el comando RM espacio y voy a
+912|poner aquí banner gu Dark Una vez que se
+916|pone ese nombre colocamos otro espacio y
+918|aquí ponemos banner y Like Ahí está
+922|presionamos espacio y ponemos la última
+925|imagen que es esta de aquí icon y ahí
+928|está damos enter y con eso se habrán
+931|eliminado estas tres imágenes damos un
+933|ls y podemos ver que ya no aparecen
+936|ahora lo que vamos a hacer es que vamos
+938|a mover vamos a mover estas tres
+940|imágenes que hemos subido hacia esta
+943|carpeta para mover estas tres imágenes
+945|obviamente debemos de saber dónde se
+947|encuentran esas imágenes vamos a
+949|utilizar el comando muv espacio y
+953|colocamos el directorio donde se
+954|encuentran estas imágenes en este caso
+956|se encuentran en mnt
+959|diagonal disco dos
+961|diagonal yelin y aquí pues podemos ver
+965|que en la carpeta yel ifin solamente
+967|están las tres imágenes que necesito
+969|Entonces para no escribir tres veces
+971|todo el directorio apuntando a cada una
+973|de las imágenes como son las únicas que
+976|están Y las tres terminan con punto png
+979|simplemente voy a poner un asterisco y
+981|voy a colocar un punto png con esto le
+984|estoy diciendo que me mueva de este
+987|directorio cualqu cualquier elemento que
+989|tenga Cualquier nombre pero que termine
+992|con punto png en este caso Son los
+995|únicos archivos que terminan con punto
+997|png A dónde lo vamos a mover pues lo
+1000|vamos a mover en la carpeta img aquí le
+1003|vamos a dar un espacio y para indicar
+1005|que es esta carpeta en la que estamos
+1008|voy a colocar simplemente un punto con
+1010|este punto le estamos diciendo que nos
+1012|mueva estas imágenes al directorio en el
+1015|que me encuentro actualmente y Bueno ese
+1018|es el directorio en el que me encuentro
+1020|actualmente entonces simplemente le doy
+1022|enter y ya está si yo doy un ls podemos
+1026|ver que ya aparece nuevamente las
+1028|imágenes si yo actualizo aquí aquí se
+1031|debieron de haber desaparecido y ya está
+1033|por qué se desaparecieron porque las
+1036|movimos de este directorio al directorio
+1039|img si regresamos a yelin vamos a
+1043|presionar f5 y podemos ver que no se ha
+1046|cambiado la imagen pero por qué no se ha
+1048|cambiado la imagen como dije
+1050|anteriormente es porque el navegador
+1052|guarda estas imágenes Entonces vamos a
+1055|hacer lo mismo de hace un rato vamos a
+1057|eliminar esa información esa Data muy
+1061|bien entonces aquí deigual limpiar no
+1065|quiero que me elimine Las Cookies para
+1066|que no me cierre sesión en ningún lado
+1068|pero sí quiero que me elimine los datos
+1071|de navegación muy bien entonces le doy
+1074|en limpiar y listo regresamos aquí y doy
+1076|f5 y ya está podemos ver que cambió aquí
+1080|el el icono aunque no se ve muy bien eh
+1083|si yo doy un f5 podemos ver que también
+1085|aparece el Screen ahí cargando igual es
+1088|mi imagen Mira es Ahí está ahora vamos a
+1091|cambiar el icono que tenemos en la
+1093|pestaña de nuestro navegador para
+1096|cambiar este icono necesitamos una
+1098|imagen que tenga el tamaño de 256 por
+1103|256 y esta imagen se debe de llamar
+1107|favicon.png
+1108|también necesitamos otra imagen pero
+1111|esta imagen va a salir a partir de esta
+1113|primera y esta imagen debe de tener el
+1116|formato punto ico yo aquí ya tengo mi
+1119|imagen que se llama favicon y que tiene
+1122|estas propiedades de
+1124|256 por aquí debe estar
+1127|256 *
+1129|256 Cómo obtenemos la imagen punico Pues
+1133|bueno nos vamos a venir aquí a Google y
+1135|vamos a escribir convertir de png a ico
+1139|y como puedes ver Hay demasiadas páginas
+1142|que te permiten hacer esto en este caso
+1144|Yo le voy a dar a la primera y Aquí
+1146|vamos a subir la imagen que ya tenemos
+1148|que es esta de aquí la que se llama
+1150|favicon estas prácticamente ya no las
+1152|necesitamos lo que voy a hacer Es que
+1154|voy a arrastrar este esta imagen de
+1156|favicon de 256 x 256 hacia la página
+1161|podemos ver que ya se cargó aquí y me
+1163|dice que lo va a convertir a un punto
+1165|ico le doy en convertir y listo ahí ya
+1168|se finalizó io la conversión Y le doy en
+1170|descargar de igual manera necesitamos
+1172|pasar estas dos imágenes a nuestro
+1175|servidor Y como te digo yo estoy
+1177|utilizando next Cloud Por qué Porque es
+1180|una manera muy sencilla de pasar los
+1182|datos a tu servidor Así que voy a subir
+1185|estas dos de una a una ya tenemos los
+1186|dos favicon ahora voy a regresar aquí a
+1189|mi servidor y voy a acceder ahora a mi
+1191|terminal en esta parte de aquí lo que
+1193|voy a hacer es que me voy a regresar a
+1196|lo que es la carpeta web muy bien para
+1198|arnos en este caso como estamos dos
+1200|niveles más arriba o sea dos carpetas
+1202|más adentro lo que voy a hacer es que
+1204|nos vamos a regresar para regresarnos a
+1207|web vamos a colocar CD punto pun
+1210|diagonal pun pun enter y Listo ya
+1213|estamos en web y aquí lo que voy a hacer
+1215|Es que voy a eliminar cualquier imagen
+1219|que se llame
+1221|favicon y que termine con cualquier
+1225|extensión en este caso solamente en esta
+1227|carpeta va a ha dos que se llaman
+1229|favicon la punto png y la punto ico
+1233|entonces con este Comando yo le estoy
+1235|diciendo elimíname cualquier archivo que
+1237|se llame favicon y que termine con
+1240|cualquier formato y listo con esto ya se
+1242|habrán eliminado estas dos imágenes
+1244|ahora lo que vamos a hacer es que vamos
+1246|a mover las imágenes que subimos estas
+1248|dos hacia esta carpeta para hacerlo de
+1251|igual manera usamos El Comando
+1254|mv espacio la dirección que es mnt disco
+1258|dos y el ifin y aquí simplemente vamos a
+1261|colocar
+1263|favicon punto asterisco ya que son las
+1267|únicas que se llaman favicon y no nos
+1269|importa el formato porque solamente
+1272|tengo esas dos y le voy a indicar que
+1274|quiero que lo mueva a esta carpeta con
+1276|un punto doy enter ahora regresamos a
+1280|yelin y damos f5 y muy bien podemos ver
+1284|que no cambia vamos a ver si eliminamos
+1287|otra vez
+1289|aquí los datos y damos f5 y muy bien
+1294|podemos ver que no cambia para nada ese
+1297|icono si a ti ya te funcionó que ya se
+1299|cambió el icono pues excelente ya no
+1302|tienes que hacer nada más Pero si en tu
+1304|caso estás como yo que no cambia Cómo
+1306|hacer para que cambie esa imagen el
+1308|detalle es que por ejemplo vamos a
+1310|presionar f12 y Aquí vamos a dar control
+1313|F aquí en esta búsqueda de Aquí vamos a
+1316|poner punto i
+1319|podemos ver que nos aparece esta imagen
+1322|de aquí si yo doy copiar y lo pego aquí
+1325|en mi barra de
+1326|navegación esta parte de ahí que quede
+1328|de esta manera le doy enter podemos ver
+1330|que nuestro punto ico realmente no se
+1333|llama favicon tiene otro nombre lo que
+1336|vamos a hacer aquí nos regresamos a
+1337|nuestra terminal y Aquí vamos a
+1341|ponerle CP que es para copiar y le vamos
+1345|a poner
+1346|favicon punto ico espacio y Aquí vamos a
+1351|pegar ese nombre que hemos copiado desde
+1354|acá todo esto con el punto ico muy bien
+1357|damos clic derecho y en este caso en
+1359|Windows se pega automáticamente con un
+1361|clic con un clic derecho y ya está lo
+1364|que estamos haciendo con este Comando Es
+1365|que le estoy diciendo que voy a copiar
+1368|este este fichero este punto ico con
+1371|este nombre muy bien entonces yo aquí le
+1374|voy a dar
+1375|enter y listo si yo doy un ls
+1379|eh lo que hay aquí punto ico podemos ver
+1383|que aparecen nuestros Dos punto ico con
+1386|esto se habrá reemplazado el que aparece
+1389|aquí entonces aquí le doy un f5 y
+1391|podemos ver que no cambia pero
+1393|eliminamos los datos de
+1399|navegación y listo con esto ya está ya
+1403|hemos reemplazado ese punto I Entonces
+1406|ya está el ico que representa
+1409|pues para esta pestaña es este de aquí
+1411|en mi caso así se llama si a ti te ha
+1413|funcionado lo primero pues Simplemente
+1415|ya no tienes que hacer nada de
+1421|esto ahora lo que vamos a hacer es que
+1424|vamos a agregar una intro a nuestras
+1426|películas si yo le doy Play a mi
+1428|película que tengo aquí podemos ver que
+1430|pues inicia pero aparece Pues nada
+1434|simplemente inicia la película en este
+1436|caso Yo ya tengo esta intro aquí en mi
+1440|next Cloud la tengo aquí en
+1441|introducciones tú la tienes que crear y
+1444|la tienes que subir igual a tu servidor
+1447|en mi caso yo utilizo nextcloud y una
+1450|vez que ya la tengas aquí subida lo que
+1452|vas a hacer es que vamos a instalar un
+1455|nuevo plugin este plugin nos permite
+1458|colocar estas intros a nuestras
+1460|películas y series y aquí está el
+1463|repositorio de este plugin te lo voy a
+1466|estar dejando en la descripción de este
+1467|video y si quieres saber un poco más
+1470|sobre este plugin tengo un video donde
+1472|hablo sobre este plugin muy bien
+1474|entonces simplemente voy a copiar este
+1477|link que tenemos aquí lo copiamos me voy
+1479|a mi elifin me voy aquí administración y
+1483|a plugin aquí en plugins Voy a agregar
+1485|un nuevo repositorio le doy en más y
+1488|aquí le ponemos un nombre yo le voy a
+1490|poner intro y aquí pegamos el link que
+1493|hemos copiado y le damos en guardar le
+1495|damos en Ok y ahora nos mov vamos a
+1498|catálogo aquí en catálogo vamos a buscar
+1501|este plugin en mi caso yo me deslizo
+1503|hasta la parte de hasta abajo y por aquí
+1506|está se llama local intros le doy click
+1510|y ahora le vamos a dar clic al botón que
+1512|dice instalar le damos en Okay ahora
+1515|simplemente Y esto es siempre que
+1517|instalas un plugin tenemos que reiniciar
+1520|el servidor yo lo hago desde la terminal
+1522|y aquí le doy System zl espacio restart
+1528|espacio y elif
+1532|enter Listo Ya está nos regresamos aquí
+1536|a la parte izquierda y nos vamos otra
+1538|vez a plugins en plugins podemos ver que
+1541|ya aparece aquí local intros damos clic
+1544|y Aquí vamos a colocar la dirección en
+1547|donde se encuentra nuestra intro en este
+1550|caso mi intro Aquí está se encuentra en
+1553|toda esta dirección que es mi disco
+1556|externo y aquí Simplemente nos vamos a
+1559|deslizar hasta la parte de abajo y le
+1561|vamos a dar en agregar muy bien damos
+1563|clic y podemos ver que aparece esto de
+1565|aquí dice por default intro 00 y este
+1569|menos le damos en
+1570|guardar y ahí está una vez que nos
+1573|aparezca esto de aquí quiere decir que
+1575|nuestro video ya se ha agregado por defa
+1578|muy bien por acá vamos al inicio vamos a
+1581|ver si ya se aplicó le doy Play a la
+1583|película y ahí está podemos ver que ya
+1586|se colocó mi intro y una vez que
+1588|finalice vamos a esperar a que finalice
+1590|dura unos cuantos segundos le voy a
+1594|adelantar una vez que finaliza inicia la
+1598|película con esto ya tenemos colocado lo
+1601|que es nuestra intro Para nuestras
+1603|películas y
+1609|seres ahora como último paso y para que
+1612|nuestra plataforma esté totalmente
+1614|configurada y totalmente personalizada
+1617|vamos a a colocar en esta parte de aquí
+1619|abajo un mensaje que diga todos los
+1622|derechos reservados para tal No sé para
+1625|tal empresa no para hacer esto
+1626|simplemente iniciamos sesión y aquí en
+1630|menú Nos vamos aquí a panel y en panel
+1633|nos vamos a general en la parte de
+1636|General nos vamos a deslizar hasta la
+1637|parte de abajo hasta hasta abajo por
+1640|aquí podemos ver eh esto que hice login
+1643|y aquí es donde Nosotros le vamos a
+1645|poner el mensaje que nosotros queramos
+1648|podemos poner simplemente H la humano H
+1651|la mundo o lo que nosotros queramos en
+1653|este caso yo voy a colocar este mensaje
+1656|que dice copyright 2024 human Technology
+1660|todos los derechos reservados muy bien
+1663|entonces Le damos en guardar y listo con
+1666|eso se guardaron los cambios aquí
+1667|aparece vamos a cerrar
+1671|sesión y ya está podemos ver que ya
+1674|aparece nuestro mensaje y pues bueno con
+1676|esto ya tenemos un una plataforma
+1679|totalmente personalizada a nuestro gusto
+1682|de esta manera ya ni siquiera parece que
+1684|es yelin simplemente parece que es una
+1687|plataforma más de streaming en este caso
+1690|nuestra propia plataforma mi plataforma
+1692|se llama human Cómo la has puesto tú me
+1694|lo puedes contar en los comentarios
+1697|Espero que este video te haya gustado Y
+1698|si te gustó puedes dale like y si no
+1700|estás suscrito suscríbete que estaré
+1702|subiendo mucho más contenido Mi nombre
+1704|es José Sánchez o human y nos vemos en
+1707|el próximo video
+1718|video

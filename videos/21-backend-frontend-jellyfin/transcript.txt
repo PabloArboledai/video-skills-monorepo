@@ -1,0 +1,104 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien antes de proceder a
+3|instalar yel ifin quiero que
+5|desentrañamos el corazón de yelin y
+8|entendamos cómo funciona desde el
+9|momento en que lo instalamos en esta
+11|clase veremos las partes más importantes
+13|que componen a leifi de esta manera
+16|vamos a tener una visión más amplia de
+18|lo que es y elifin Y cómo trabaja por
+21|detrás preparado pues
+27|empecemos cuando instalamos en nuestro
+31|servidor Estamos instalando un paquete
+33|que Integra dos componentes principales
+36|esencialmente estás instalando el
+38|cerebro y la cara de yel ifin al mismo
+41|tiempo piensa en ello como instalar un
+43|programa completo que viene con todo lo
+45|que necesita para funcionar No tienes
+48|que instalar cada parte por separado al
+50|inicio ahora vamos a separar estos
+53|componentes para entenderlo mejor
+60|primero tenemos el servidor de elifin
+63|que técnicamente llamamos backend Este
+65|es el núcleo el motor que se encarga de
+68|procesar y organizar todo nuestro
+70|contenido multimedia ese servidor se
+72|encarga de algunas cosas
+79|como gestionar la base de datos donde se
+82|almacenan los metadatos de tus películas
+85|series música etcétera
+88|[Música]
+92|procesar archivos tras codificar videos
+96|extraer información de los archivos
+98|multimedia y crear las
+101|[Música]
+104|miniaturas servir el contenido el
+107|servidor también se encarga de enviar el
+110|contenido multimedia a tus dispositivos
+112|cuando lo solicitas este backen trabaja
+115|en segundo plano sin una interfaz
+117|gráfica directa es como el motor de de
+120|un coche hace todo el trabajo pesado
+122|pero no lo vemos
+125|[Música]
+128|directamente por otro lado tenemos la
+131|interfaz web de yelin que es el frontend
+134|Esta es la cara de yelin la que ves y
+136|con la que interactúas en tu navegador
+139|Este frontend es el que te
+142|[Música]
+145|permite explorar tu biblioteca desde
+148|aquí Tú puedes ver tus películas series
+151|y música todo organizado por
+155|[Música]
+159|categorías Reproducir contenido te
+162|permite iniciar la reproducción de tus
+164|archivos en tu navegador o en otros
+171|dispositivos configurar yelin Esta es la
+175|parte más importante pues desde aquí nos
+177|permite ajustar las opciones del el
+180|servidor gestionar usuarios y
+181|personalizar la interfaz
+185|[Música]
+187|gráfica El frontend se comunica con el
+190|backend a través de la red utilizando lo
+193|que llamamos apis estas apis son como un
+196|lenguaje común que permite que la
+198|interfaz web y el servidor se entiendan
+201|entre sí así Cuando haces click en
+204|reproducir en el frontend estás enviando
+207|una orden al backend de yel ifin para
+209|para que te envíe el video al instalar
+212|yelin obtienes tanto el backend que es
+214|el servidor de yelin como el frontem que
+218|viene siendo la interfaz web de yelin
+220|ambas trabajan en conjunto para crear tu
+223|centro multimedia
+228|personalizado el backen se encarga de la
+231|lógica y el procesamiento Mientras que
+234|el frem te permite interactuar con él de
+237|forma intuitiva estos deben instalarse
+239|juntos para poder funcionar pero al
+242|tener un servidor podemos usar también
+244|otros clientes para poder interactuar
+246|con este servidor o backen tales
+249|clientes como kodi pero Eso lo veremos
+252|más adelante en el curso espera aún no
+254|sabes qué es cod No te preocupes te dejo
+256|un video donde hablo sobre codi y este
+259|otro video de cómo instalarlo en
+261|raspberry piie ahora ya sabes cómo yel
+264|ifin se organiza desde su instalación
+266|recuerda el servidor de yelin es el back
+270|el motor y la interfaz web de yelin es
+272|el frem el panel de control si este
+275|video te ha gustado No olvides dejar un
+277|buen like y si no estás suscrito Pues
+279|qué esperas suscríbete y comparte este
+282|video que estaré subiendo más contenido
+284|Mi nombre es José Sánchez o human y nos
+287|vemos en la próxima
+289|[Música]
+298|clase than
