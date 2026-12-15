@@ -1,3 +1,8 @@
+---
+name: jellyfin-hardware-selection
+description: "Cuando hay que elegir o evaluar hardware para un servidor Jellyfin, o diagnosticar por qué transcodifica lento. Fuente: `jellyfin-docs/general/administration/hardware-selection.md` (upstream 9a73aca, "
+---
+
 # jellyfin-hardware-selection
 
 ## Cuándo usarla

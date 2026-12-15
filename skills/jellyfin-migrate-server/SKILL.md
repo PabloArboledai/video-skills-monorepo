@@ -1,3 +1,8 @@
+---
+name: jellyfin-migrate-server
+description: "Cuando hay que mover Jellyfin de un sitio a otro: Linux → Docker, Emby → Jellyfin, Plex/Emby/Jellyfin → Jellyfin nuevo. Regla base de la doc oficial: las bases internas de Jellyfin NO se copian ni se "
+---
+
 # jellyfin-migrate-server
 
 ## Cuándo usarla

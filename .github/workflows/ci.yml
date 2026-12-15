@@ -1,0 +1,19 @@
+name: CI
+# CI del monorepo: mismo chequeo que ci-local.sh, en cada push y PR.
+# GitOps: nada llega a Lenovo/producción sin CI verde (docs/GITOPS.md).
+on:
+  push:
+    branches: [main, "frente/**", "hotfix/**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: CI local (py_compile, bash -n, SKILL.md, catalogo, secretos)
+        run: bash ci-local.sh

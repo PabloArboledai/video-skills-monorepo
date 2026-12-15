@@ -1,3 +1,8 @@
+---
+name: jellyfin-backup-restore
+description: "Cuando haya que respaldar o restaurar un Jellyfin antes de actualizar, probar una versión inestable o recuperarse de corrupción. Jellyfin NO tiene downgrade: una vez que arranca con versión nueva, las"
+---
+
 # jellyfin-backup-restore
 
 ## Cuándo usarla
