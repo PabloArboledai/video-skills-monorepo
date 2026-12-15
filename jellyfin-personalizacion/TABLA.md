@@ -1,6 +1,6 @@
 # Tabla exclusiva de personalización Jellyfin — CiverPlay
 
-Generada desde `catalogo.json` (v1, 2026-12-11). **261 entradas.** Servidor objetivo: CiverPlay, Jellyfin 12.4.0 (Lenovo).
+Generada desde `catalogo.json` (v1, 2026-12-11). **301 entradas.** Servidor objetivo: CiverPlay, Jellyfin 12.4.0 (Lenovo).
 
 Semáforo: 🟢 probado OK · 🔵 compatible JF12 marcado, sin probar · 🟠 pendiente de probar · 🟡 parcial · 🔴 roto/incompatible (falla real).
 
@@ -184,7 +184,7 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 |---|---|---|---|---|
 | 🟠 sin probar | [language-overlay (snippet)](https://github.com/awesome-jellyfin/awesome-jellyfin) (`language-overlay-snippet`) | awesome-jellyfin | NO VERIFICADA | awesome-jellyfin README Snippets 2026-12-11 (URL relativa, añadido a mano) |
 
-## Herramientas y apps compañeras (89)
+## Herramientas y apps compañeras (129)
 
 | Estado | Nombre | Autor | Licencia | Fuente |
 |---|---|---|---|---|
@@ -192,16 +192,30 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 | 🟠 sin probar | [Anchorr](https://github.com/openVESSL/Anchorr) (`anchorr`) | openVESSL | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) (`apps2samsung`) | Apps2Samsung | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [AudioBookRequest](https://github.com/markbeep/AudioBookRequest) (`audiobookrequest`) | markbeep | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Audiobookshelf](https://github.com/advplyr/audiobookshelf) (`audiobookshelf`) | advplyr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) (`audiomuse-ai`) | NeptuneHub | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Authelia](https://github.com/authelia/authelia) (`authelia`) | authelia | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Authentik](https://github.com/goauthentik/authentik) (`authentik`) | goauthentik | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [autopulse](https://github.com/dan-online/autopulse) (`autopulse`) | dan-online | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Bazarr](https://github.com/morpheus65535/bazarr) (`bazarr`) | morpheus65535 | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [bazarr-jellyfin](https://github.com/enoch85/bazarr-jellyfin) (`bazarr-jellyfin`) | enoch85 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Calibre-Web](https://github.com/janeczku/calibre-web) (`calibre-web`) | janeczku | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [calibre2jellyfin](https://github.com/shawn61cp/calibre2jellyfin) (`calibre2jellyfin`) | shawn61cp | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [CasaOS](https://github.com/IceWhaleTech/CasaOS) (`casaos`) | IceWhaleTech | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [CineSync](https://github.com/sureshfizzy/CineSync) (`cinesync`) | sureshfizzy | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Cliparr](https://github.com/TechSquidTV/Cliparr) (`cliparr`) | TechSquidTV | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [content-recommender](https://github.com/jeffersoncgo/content-recommender) (`content-recommender`) | jeffersoncgo | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [CoverMaker](https://github.com/jeffersoncgo/CoverMaker) (`covermaker`) | jeffersoncgo | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Cross-Seed](https://github.com/cross-seed/cross-seed) (`cross-seed`) | cross-seed | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [declarative-jellyfin](https://github.com/Sveske-Juice/declarative-jellyfin) (`declarative-jellyfin`) | Sveske-Juice | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [embyToLocalPlayer](https://github.com/kjtsune/embyToLocalPlayer) (`embytolocalplayer`) | kjtsune | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [FileFlows](https://github.com/revenz/FileFlows) (`fileflows`) | revenz | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) (`flaresolverr`) | FlareSolverr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Glance](https://github.com/glanceapp/glance) (`glance`) | glanceapp | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Homarr](https://github.com/homarr-labs/homarr) (`homarr`) | homarr-labs | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Homepage](https://github.com/gethomepage/homepage) (`homepage`) | gethomepage | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Immich](https://github.com/immich-app/immich) (`immich`) | immich-app | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Jackett](https://github.com/Jackett/Jackett) (`jackett`) | Jackett | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [jelly-clipper](https://github.com/arnolicious/jelly-clipper) (`jelly-clipper`) | arnolicious | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [jelly-watch-wise](https://github.com/Joker-KP/jelly-watch-wise) (`jelly-watch-wise`) | Joker-KP | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [JellyCC](https://github.com/parkejunior/jellycc-cli) (`jellycc`) | parkejunior | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
@@ -232,6 +246,7 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 | 🟠 sin probar | [JellyPlex-Watched](https://github.com/luigi311/JellyPlex-Watched) (`jellyplex-watched`) | luigi311 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [JellyRoller](https://github.com/LSchallot/JellyRoller) (`jellyroller`) | LSchallot | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [JellySearch](https://gitlab.com/DomiStyle/jellysearch) (`jellysearch`) | — | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Jellyseerr](https://github.com/Fallenbagel/jellyseerr) (`jellyseerr`) | Fallenbagel | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [Jellystat](https://github.com/CyferShepard/Jellystat) (`jellystat`) | CyferShepard | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Jellyswarrm](https://github.com/LLukas22/Jellyswarrm) (`jellyswarrm`) | LLukas22 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [jellysweep](https://github.com/jon4hz/jellysweep) (`jellysweep`) | jon4hz | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
@@ -239,37 +254,62 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 | 🟠 sin probar | [JellyTunes](https://github.com/orainlabs/jellytunes) (`jellytunes`) | orainlabs | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [jf-avatars](https://github.com/kalibrado/jf-avatars) (`jf-avatars`) | kalibrado | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [jfa-go](https://github.com/hrfee/jfa-go) (`jfa-go`) | hrfee | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Kavita](https://github.com/Kareadita/Kavita) (`kavita`) | Kareadita | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [KefinTweaks](https://github.com/ranaldsgift/KefinTweaks) (`kefintweaks`) | ranaldsgift | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Kometa](https://github.com/Kometa-Team/Kometa) (`kometa`) | Kometa-Team | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Komga](https://github.com/gotson/komga) (`komga`) | gotson | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🔵 JF12, sin probar | [LAPSE](https://github.com/Schwponaco-org/lapse-jellyfin-plugin) (`lapse`) | Schwponaco-org | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Lidarr](https://github.com/Lidarr/Lidarr) (`lidarr`) | Lidarr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [List-Sync](https://github.com/Woahai321/list-sync) (`list-sync`) | Woahai321 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Maintainerr](https://github.com/Maintainerr/Maintainerr) (`maintainerr`) | Maintainerr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [Messer](https://github.com/jakobbjelver/messer-swipe) (`messer`) | jakobbjelver | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [MeTube](https://github.com/alexta69/metube) (`metube`) | alexta69 | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [mnamer](https://github.com/jkwill87/mnamer) (`mnamer`) | jkwill87 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Multi-User Media Cleaner](https://github.com/terrelsa13/MUMC) (`multi-user-media-cleaner`) | terrelsa13 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [MusicBrainz-UserScripts](https://github.com/Druidblack/MusicBrainz-UserScripts) (`musicbrainz-userscripts`) | Druidblack | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Navidrome](https://github.com/navidrome/navidrome) (`navidrome`) | navidrome | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Notifiarr](https://github.com/Notifiarr/notifiarr) (`notifiarr`) | Notifiarr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [OpenMediaVault](https://github.com/openmediavault/openmediavault) (`openmediavault`) | openmediavault | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [OpenSubtitlesDownload](https://github.com/emericg/OpenSubtitlesDownload) (`opensubtitlesdownload`) | emericg | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [PhotoPrism](https://github.com/photoprism/photoprism) (`photoprism`) | photoprism | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Pinchflat](https://github.com/kieraneglin/pinchflat) (`pinchflat`) | kieraneglin | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [pixelfin](https://github.com/nothing2obvi/pixelfin) (`pixelfin`) | nothing2obvi | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [PlayBridge](https://github.com/Damocles-fr/PlayBridge) (`playbridge`) | Damocles-fr | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Playlifin](https://gitlab.com/Krafting/playlifin-gtk) (`playlifin`) | — | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Plekt](https://github.com/Lasikiewicz/plekt) (`plekt`) | Lasikiewicz | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [plex2jellyfin](https://github.com/Nomadcxx/plex2jellyfin) (`plex2jellyfin`) | Nomadcxx | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Posterizarr](https://github.com/fscorrupt/posterizarr) (`posterizarr`) | fscorrupt | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Prowlarr](https://github.com/Prowlarr/Prowlarr) (`prowlarr`) | Prowlarr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [qbit_manage](https://github.com/StuffAnThings/qbit_manage) (`qbit-manage`) | StuffAnThings | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [qBittorrent](https://github.com/qbittorrent/qBittorrent) (`qbittorrent`) | qbittorrent | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [quality-gate-encoder](https://github.com/GeiserX/quality-gate-encoder) (`quality-gate-encoder`) | GeiserX | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Questorr](https://github.com/Jellyforge-Dev/Questorr) (`questorr`) | Jellyforge-Dev | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Radarr](https://github.com/Radarr/Radarr) (`radarr`) | Radarr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Recyclarr](https://github.com/recyclarr/recyclarr) (`recyclarr`) | recyclarr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [reiverr](https://github.com/aleksilassila/reiverr) (`reiverr`) | aleksilassila | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [SABnzbd](https://github.com/sabnzbd/sabnzbd) (`sabnzbd`) | sabnzbd | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [scenepeek-android](https://github.com/Divinelink/scenepeek-android) (`scenepeek-android`) | Divinelink | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Scrutiny](https://github.com/AnalogJ/scrutiny) (`scrutiny`) | AnalogJ | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [Scyphomote](https://github.com/eiffelbeef/scyphomote) (`scyphomote`) | eiffelbeef | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [seerr](https://github.com/seerr-team/seerr) (`seerr`) | seerr-team | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Sonarr](https://github.com/Sonarr/Sonarr) (`sonarr`) | Sonarr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [Squishy](https://github.com/cleverdevil/squishy) (`squishy`) | cleverdevil | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [streamystats](https://github.com/fredrikburmester/streamystats) (`streamystats`) | fredrikburmester | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [subgen](https://github.com/McCloudS/subgen) (`subgen`) | McCloudS | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [SuggestArr](https://github.com/giuseppe99barchetta/SuggestArr) (`suggestarr`) | giuseppe99barchetta | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Syncthing](https://github.com/syncthing/syncthing) (`syncthing`) | syncthing | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Tautulli](https://github.com/Tautulli/Tautulli) (`tautulli`) | Tautulli | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Tdarr](https://github.com/HaveAGitGat/Tdarr) (`tdarr`) | HaveAGitGat | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [Themerr](https://github.com/Themerr/Themerr) (`themerr`) | Themerr | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [TitleCardMaker](https://github.com/TitleCardMaker/TitleCardMaker) (`titlecardmaker`) | TitleCardMaker | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Tracearr](https://github.com/connorgallopo/Tracearr) (`tracearr`) | connorgallopo | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [trailarr](https://github.com/nandyalu/trailarr) (`trailarr`) | nandyalu | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [trailerfin](https://github.com/Pukabyte/trailerfin) (`trailerfin`) | Pukabyte | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [TubeArchivist](https://github.com/tubearchivist/tubearchivist) (`tubearchivist`) | tubearchivist | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [tunarr](https://github.com/chrisbenincasa/tunarr) (`tunarr`) | chrisbenincasa | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Universal Plugin Repo](https://github.com/0belous/Jellyfin-Universal-Plugin-Repo) (`universal-plugin-repo`) | 0belous | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [Unpackerr](https://github.com/Unpackerr/unpackerr) (`unpackerr`) | Unpackerr | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
+| 🟠 sin probar | [Uptime Kuma](https://github.com/louislam/uptime-kuma) (`uptime-kuma`) | louislam | NO VERIFICADA | investigación ecosistema 2026-12-15 fuera de awesome-jellyfin |
 | 🟠 sin probar | [vlsub-jellyfin](https://github.com/joanbono/vlsub-jellyfin) (`vlsub-jellyfin`) | joanbono | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [watchstate](https://github.com/arabcoders/watchstate) (`watchstate`) | arabcoders | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [whatseerr](https://github.com/SuFxGIT/whatseerr) (`whatseerr`) | SuFxGIT | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
