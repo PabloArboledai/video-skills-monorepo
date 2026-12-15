@@ -9,7 +9,7 @@
   "catálogo previo verificado 2026-12-09 (jellyfin-plugins-skins/)",
   "videos 36/37 Human Technology (transcripción completa 2026-12-11)"
  ],
- "total": 251,
+ "total": 261,
  "entradas": [
   {
    "id": "jellyfin-discord",
@@ -2537,6 +2537,31 @@
    "fuente_dato": "awesome-jellyfin README 2026-12-11"
   },
   {
+   "id": "custom-logo-customlogoplugin",
+   "nombre": "Custom Logo (CustomLogoPlugin)",
+   "tipo": "plugin-apariencia",
+   "categoria": "Branding / logo",
+   "descripcion": "Reemplaza splash, logo header/admin y favicon por logo propio; capa 2 del rebrand CiverPlay.",
+   "url_fuente": "https://github.com/WimWamWom/jellyfin-plugin-custom-logo",
+   "repo_github": "https://github.com/WimWamWom/jellyfin-plugin-custom-logo",
+   "autor": "WimWamWom",
+   "licencia": "GPL-3.0 (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "marcado JF12 en awesome-jellyfin; manifest verificado 200 13.532 B; instalado Active 2.0.0.4 en CiverPlay (2026-12-11)"
+   },
+   "instalacion": "Repositorios → manifest del autor → Catálogo → Custom Logo → Instalar → reiniciar → subir logo/splash/favicon.",
+   "css_import": null,
+   "manifest_url": "https://raw.githubusercontent.com/WimWamWom/jellyfin-plugin-custom-logo/main/manifest.json",
+   "comandos": [],
+   "reversion": "Quitar imágenes en su configuración o desinstalar.",
+   "riesgo": "bajo: solo imágenes de marca",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
+  },
+  {
    "id": "hovertrailer",
    "nombre": "HoverTrailer",
    "tipo": "plugin-apariencia",
@@ -2620,21 +2645,21 @@
    "url_fuente": "https://github.com/n00bcodr/Jellyfin-Enhanced",
    "repo_github": "https://github.com/n00bcodr/Jellyfin-Enhanced",
    "autor": "n00bcodr",
-   "licencia": null,
+   "licencia": "GPL-3.0 (verificado en clon 2026-12-09)",
    "ultima_actualizacion": null,
    "compat_jellyfin": {
     "jf12": true,
-    "nota": "marcado ✅ JF12 en awesome-jellyfin"
+    "nota": "builds 12.x; manifest verificado 200 272.200 B vía fleet-1 2026-12-09; instalado Active 12.19.0.0 en CiverPlay (2026-12-11)"
    },
    "instalacion": "Panel → Plugins → Repositorios: añadir manifest del autor oficial → Catálogo → Instalar → reiniciar si lo pide. Verificar targetAbi 12.x antes.",
    "css_import": null,
-   "manifest_url": null,
+   "manifest_url": "https://raw.githubusercontent.com/n00bcodr/jellyfin-plugins/main/manifest.json",
    "comandos": [],
    "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
-   "riesgo": null,
-   "estado_prueba": "sin-probar",
+   "riesgo": "medio: JS/CSS inyectado en la web; update puede dejar UI rara hasta Ctrl+F5",
+   "estado_prueba": "instalado-activo-civerplay",
    "captura": null,
-   "fuente_dato": "awesome-jellyfin README 2026-12-11"
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
   },
   {
    "id": "jellyfin-featured-plugin",
@@ -2945,21 +2970,21 @@
    "url_fuente": "https://github.com/danieladov/jellyfin-plugin-skin-manager",
    "repo_github": "https://github.com/danieladov/jellyfin-plugin-skin-manager",
    "autor": "danieladov",
-   "licencia": null,
+   "licencia": "MIT (verificado en clon 2026-12-09)",
    "ultima_actualizacion": null,
    "compat_jellyfin": {
-    "jf12": null,
-    "nota": "NO VERIFICADO"
+    "jf12": true,
+    "nota": "instalado Active 3.0.0.0 en CiverPlay (verificado 2026-12-11); skin.json de guías 2026 dan 404"
    },
    "instalacion": "Panel → Plugins → Repositorios: añadir manifest del autor oficial → Catálogo → Instalar → reiniciar si lo pide. Verificar targetAbi 12.x antes.",
    "css_import": null,
-   "manifest_url": null,
+   "manifest_url": "https://raw.githubusercontent.com/danieladov/JellyfinPluginManifest/master/manifest.json",
    "comandos": [],
    "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
-   "riesgo": null,
-   "estado_prueba": "sin-probar",
+   "riesgo": "medio: código tercero que escribe CSS en la web",
+   "estado_prueba": "instalado-activo-civerplay",
    "captura": null,
-   "fuente_dato": "awesome-jellyfin README 2026-12-11"
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
   },
   {
    "id": "jellyfin-seasonals",
@@ -3035,6 +3060,31 @@
    "estado_prueba": "sin-probar",
    "captura": null,
    "fuente_dato": "awesome-jellyfin README 2026-12-11"
+  },
+  {
+   "id": "media-preview-spkesde",
+   "nombre": "Media Preview (spkesDE)",
+   "tipo": "plugin-apariencia",
+   "categoria": "Hover preview Netflix",
+   "descripcion": "Hover preview en tarjetas: fragmento de la película (Direct Play inicio %/duración), Trickplay o trailer; teclado/TV, touch, por usuario.",
+   "url_fuente": "https://github.com/spkesDE/jellyfin-media-preview-plugin",
+   "repo_github": "https://github.com/spkesDE/jellyfin-media-preview-plugin",
+   "autor": "spkesDE",
+   "licencia": "MIT",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "12.7.1.0 targetAbi 12.4.0.0; instalado Active y fragmento verificado reproduciendo 2026-12-11; ítems resolver no transcodifican preview"
+   },
+   "instalacion": "Repositorios → manifest del autor → Catálogo → Media Preview → Instalar → reiniciar → configurar fragmento.",
+   "css_import": null,
+   "manifest_url": "https://jellyfin.spkes.dev/manifest.json",
+   "comandos": [],
+   "reversion": "Borrar carpeta del plugin en plugins/ y reiniciar.",
+   "riesgo": "medio: transcode por navegador; limitar 480p/1500kbps",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "instalación y evidencia en vivo 2026-12-11 (jellyfin-temas-mejorados/)"
   },
   {
    "id": "seerrfin",
@@ -3187,6 +3237,31 @@
    "fuente_dato": "awesome-jellyfin README 2026-12-11"
   },
   {
+   "id": "fanart-oficial",
+   "nombre": "Fanart (oficial)",
+   "tipo": "plugin-general",
+   "categoria": "Plugins oficiales Jellyfin",
+   "descripcion": "Carátulas, fondos y arte desde fanart.tv.",
+   "url_fuente": "https://github.com/jellyfin/jellyfin-plugin-fanart",
+   "repo_github": "https://github.com/jellyfin/jellyfin-plugin-fanart",
+   "autor": "jellyfin",
+   "licencia": "MIT (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "catálogo oficial repo.jellyfin.org; instalado Active en CiverPlay (verificado 2026-12-11)"
+   },
+   "instalacion": "Panel → Plugins → Catálogo → Instalar → reiniciar si lo pide → configurar.",
+   "css_import": null,
+   "manifest_url": "https://repo.jellyfin.org/files/plugin/manifest.json",
+   "comandos": [],
+   "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
+   "riesgo": "bajo: re-escaneo de metadatos puede tardar",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
+  },
+  {
    "id": "gelato",
    "nombre": "Gelato",
    "tipo": "plugin-general",
@@ -3270,21 +3345,21 @@
    "url_fuente": "https://github.com/intro-skipper/intro-skipper",
    "repo_github": "https://github.com/intro-skipper/intro-skipper",
    "autor": "intro-skipper",
-   "licencia": null,
+   "licencia": "GPL-3.0 (verificado en clon 2026-12-09)",
    "ultima_actualizacion": null,
    "compat_jellyfin": {
     "jf12": true,
-    "nota": "marcado ✅ JF12 en awesome-jellyfin"
+    "nota": "release pide Jellyfin 12.4+; manifest verificado 200 15.403 B vía fleet-1 2026-12-09; prerelease https://intro-skipper.org/manifest-prerelease.json; instalado Active 12.0.8.0 en CiverPlay (verificado 2026-12-11)"
    },
    "instalacion": "Panel → Plugins → Repositorios: añadir manifest del autor oficial → Catálogo → Instalar → reiniciar si lo pide. Verificar targetAbi 12.x antes.",
    "css_import": null,
-   "manifest_url": null,
+   "manifest_url": "https://intro-skipper.org/manifest.json",
    "comandos": [],
    "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
-   "riesgo": null,
-   "estado_prueba": "sin-probar",
+   "riesgo": "medio: primer análisis Chromaprint es CPU real sobre toda la biblioteca",
+   "estado_prueba": "instalado-activo-civerplay",
    "captura": null,
-   "fuente_dato": "awesome-jellyfin README 2026-12-11"
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
   },
   {
    "id": "jellyfin-ignore",
@@ -4915,6 +4990,56 @@
    "fuente_dato": "awesome-jellyfin README 2026-12-11"
   },
   {
+   "id": "open-subtitles-oficial",
+   "nombre": "Open Subtitles (oficial)",
+   "tipo": "plugin-general",
+   "categoria": "Plugins oficiales Jellyfin",
+   "descripcion": "Descarga subtítulos de opensubtitles.com por biblioteca.",
+   "url_fuente": "https://github.com/jellyfin/jellyfin-plugin-opensubtitles",
+   "repo_github": "https://github.com/jellyfin/jellyfin-plugin-opensubtitles",
+   "autor": "jellyfin",
+   "licencia": "GPL-3.0 (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "catálogo oficial repo.jellyfin.org; instalado Active en CiverPlay (verificado 2026-12-11)"
+   },
+   "instalacion": "Panel → Plugins → Catálogo → Instalar → reiniciar si lo pide → configurar.",
+   "css_import": null,
+   "manifest_url": "https://repo.jellyfin.org/files/plugin/manifest.json",
+   "comandos": [],
+   "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
+   "riesgo": "bajo: requiere cuenta opensubtitles.com",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
+  },
+  {
+   "id": "playback-reporting-oficial",
+   "nombre": "Playback Reporting (oficial)",
+   "tipo": "plugin-general",
+   "categoria": "Plugins oficiales Jellyfin",
+   "descripcion": "Estadísticas de reproducción por usuario en el panel.",
+   "url_fuente": "https://github.com/jellyfin/jellyfin-plugin-playbackreporting",
+   "repo_github": "https://github.com/jellyfin/jellyfin-plugin-playbackreporting",
+   "autor": "jellyfin",
+   "licencia": "GPL-3.0 (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "catálogo oficial repo.jellyfin.org; instalado Active en CiverPlay (verificado 2026-12-11)"
+   },
+   "instalacion": "Panel → Plugins → Catálogo → Instalar → reiniciar si lo pide → configurar.",
+   "css_import": null,
+   "manifest_url": "https://repo.jellyfin.org/files/plugin/manifest.json",
+   "comandos": [],
+   "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
+   "riesgo": "bajo: solo lee historial, BD propia",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
+  },
+  {
    "id": "playlist-generator",
    "nombre": "playlist-generator",
    "tipo": "plugin-general",
@@ -5115,6 +5240,31 @@
    "fuente_dato": "awesome-jellyfin README 2026-12-11"
   },
   {
+   "id": "subtitle-extract-oficial",
+   "nombre": "Subtitle Extract (oficial)",
+   "tipo": "plugin-general",
+   "categoria": "Plugins oficiales Jellyfin",
+   "descripcion": "Extrae subtítulos embebidos por adelantado.",
+   "url_fuente": "https://github.com/jellyfin/jellyfin-plugin-subtitleextract",
+   "repo_github": "https://github.com/jellyfin/jellyfin-plugin-subtitleextract",
+   "autor": "jellyfin",
+   "licencia": "GPL-3.0 (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "catálogo oficial repo.jellyfin.org; instalado Active en CiverPlay (verificado 2026-12-11)"
+   },
+   "instalacion": "Panel → Plugins → Catálogo → Instalar → reiniciar si lo pide → configurar.",
+   "css_import": null,
+   "manifest_url": "https://repo.jellyfin.org/files/plugin/manifest.json",
+   "comandos": [],
+   "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
+   "riesgo": "bajo-medio: CPU en primer escaneo",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
+  },
+  {
    "id": "telefin",
    "nombre": "Telefin",
    "tipo": "plugin-general",
@@ -5209,10 +5359,85 @@
    "manifest_url": null,
    "comandos": [],
    "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
-   "riesgo": null,
+   "riesgo": "medio-alto: guía ago 2026 desaconseja usarlo como sustituto de Intro Skipper; no instalar a ciegas",
    "estado_prueba": "sin-probar",
    "captura": null,
-   "fuente_dato": "awesome-jellyfin README 2026-12-11"
+   "fuente_dato": "catálogo previo verificado 2026-12-09 (no recomendado)"
+  },
+  {
+   "id": "thetvdb-oficial",
+   "nombre": "TheTVDB (oficial)",
+   "tipo": "plugin-general",
+   "categoria": "Plugins oficiales Jellyfin",
+   "descripcion": "TheTVDB como fuente de metadatos para series.",
+   "url_fuente": "https://github.com/jellyfin/jellyfin-plugin-tvdb",
+   "repo_github": "https://github.com/jellyfin/jellyfin-plugin-tvdb",
+   "autor": "jellyfin",
+   "licencia": "GPL-3.0 (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "catálogo oficial repo.jellyfin.org; instalado Active en CiverPlay (verificado 2026-12-11)"
+   },
+   "instalacion": "Panel → Plugins → Catálogo → Instalar → reiniciar si lo pide → configurar.",
+   "css_import": null,
+   "manifest_url": "https://repo.jellyfin.org/files/plugin/manifest.json",
+   "comandos": [],
+   "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
+   "riesgo": "bajo: solo metadatos",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
+  },
+  {
+   "id": "tmdb-box-sets-oficial",
+   "nombre": "TMDb Box Sets (oficial)",
+   "tipo": "plugin-general",
+   "categoria": "Plugins oficiales Jellyfin",
+   "descripcion": "Crea colecciones/sagas automáticamente desde TMDb.",
+   "url_fuente": "https://github.com/jellyfin/jellyfin-plugin-tmdbboxsets",
+   "repo_github": "https://github.com/jellyfin/jellyfin-plugin-tmdbboxsets",
+   "autor": "jellyfin",
+   "licencia": "MIT (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "catálogo oficial repo.jellyfin.org; instalado Active en CiverPlay (verificado 2026-12-11)"
+   },
+   "instalacion": "Panel → Plugins → Catálogo → Instalar → reiniciar si lo pide → configurar.",
+   "css_import": null,
+   "manifest_url": "https://repo.jellyfin.org/files/plugin/manifest.json",
+   "comandos": [],
+   "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
+   "riesgo": "bajo-medio: crea colecciones visibles en home",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
+  },
+  {
+   "id": "trakt-oficial",
+   "nombre": "Trakt (oficial)",
+   "tipo": "plugin-general",
+   "categoria": "Plugins oficiales Jellyfin",
+   "descripcion": "Sincroniza lo visto y la colección con trakt.tv.",
+   "url_fuente": "https://github.com/jellyfin/jellyfin-plugin-trakt",
+   "repo_github": "https://github.com/jellyfin/jellyfin-plugin-trakt",
+   "autor": "jellyfin",
+   "licencia": "MIT (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "catálogo oficial repo.jellyfin.org; instalado Active en CiverPlay (verificado 2026-12-11)"
+   },
+   "instalacion": "Panel → Plugins → Catálogo → Instalar → reiniciar si lo pide → configurar.",
+   "css_import": null,
+   "manifest_url": "https://repo.jellyfin.org/files/plugin/manifest.json",
+   "comandos": [],
+   "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
+   "riesgo": "bajo: solo escribe historial en trakt.tv",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
   },
   {
    "id": "vfq-auto-selector",
@@ -5238,6 +5463,31 @@
    "estado_prueba": "sin-probar",
    "captura": null,
    "fuente_dato": "awesome-jellyfin README 2026-12-11"
+  },
+  {
+   "id": "webhook-oficial",
+   "nombre": "Webhook (oficial)",
+   "tipo": "plugin-general",
+   "categoria": "Plugins oficiales Jellyfin",
+   "descripcion": "Notificaciones webhook de media/reproducción.",
+   "url_fuente": "https://github.com/jellyfin/jellyfin-plugin-webhook",
+   "repo_github": "https://github.com/jellyfin/jellyfin-plugin-webhook",
+   "autor": "jellyfin",
+   "licencia": "GPL-3.0 (verificado en clon 2026-12-09)",
+   "ultima_actualizacion": null,
+   "compat_jellyfin": {
+    "jf12": true,
+    "nota": "catálogo oficial repo.jellyfin.org; instalado Active en CiverPlay (verificado 2026-12-11)"
+   },
+   "instalacion": "Panel → Plugins → Catálogo → Instalar → reiniciar si lo pide → configurar.",
+   "css_import": null,
+   "manifest_url": "https://repo.jellyfin.org/files/plugin/manifest.json",
+   "comandos": [],
+   "reversion": "Panel → Plugins → Mis plugins → Desinstalar → reiniciar si lo pide.",
+   "riesgo": "bajo: solo HTTP saliente a URL configurada; no apuntar a endpoint no controlado",
+   "estado_prueba": "instalado-activo-civerplay",
+   "captura": null,
+   "fuente_dato": "catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11"
   },
   {
    "id": "whisper-subs",
@@ -5579,7 +5829,7 @@
     "jf12": null,
     "nota": "NO VERIFICADA"
    },
-   "instalacion": "@import de su README junto al tema elegido → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "@import de su README junto al tema elegido → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Outline.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5654,7 +5904,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/AumGupta/abyss-jellyfin@main/abyss.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5679,7 +5929,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/tromoSM/better-jellyfin-ui@main/theme.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5704,7 +5954,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://jellyfin.catppuccin.com/theme.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5729,7 +5979,7 @@
     "jf12": null,
     "nota": "basado en JellyFlix: sospechar mismo problema 10.11+; verificar README/commits"
    },
-   "instalacion": "@import de su README → CSS personalizado → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "@import de su README → CSS personalizado → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/DevilsDesigns/Jellyfin-DarkFlix-Theme/Darkflix-v5.1.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5779,7 +6029,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://evergardentheme.github.io/jellyfin/evergarden-winter.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5804,7 +6054,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/tedhinklater/finimalism@main/Finimalism11.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5829,7 +6079,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/prism2001/finity@main/complete/finity-complete.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5854,7 +6104,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/LitCastVlog/Flow@main/CSS/ScyFlow-Compatibility-Legacy.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5879,7 +6129,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/safiyu/ijelly@latest/ijelly.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5904,7 +6154,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://buesche87.github.io/infinitv/infinitv-dev-v12.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5929,7 +6179,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/JamsRepos/Jamfin@latest/theme/complete.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5954,7 +6204,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/n00bcodr/jellyfish@main/theme.css');",
    "manifest_url": null,
    "comandos": [],
@@ -5979,7 +6229,7 @@
     "jf12": false,
     "nota": "ROTO en 10.11+ (How-To Geek 2026-03-01); no instalar en 12.4.0 esperando que funcione"
    },
-   "instalacion": "No instalar en 12.4.0. Solo como referencia histórica. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "No instalar en 12.4.0. Solo como referencia histórica.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/prayag17/JellyFlix@latest/default.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6004,7 +6254,7 @@
     "jf12": null,
     "nota": "NO VERIFICADA"
    },
-   "instalacion": "@import de su README → CSS personalizado → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "@import de su README → CSS personalizado → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/main.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6029,7 +6279,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/kingchenc/JellyThemes@master/Themes/Solaris/Solaris.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6079,7 +6329,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/nemesbak/jellyfin-nebula@main/nebula.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6104,7 +6354,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/ya0903/NetFin@main/netfin.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6129,7 +6379,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/ahza-code/Netflin@latest/Theme/Netflin.min.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6154,7 +6404,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/KartoffelChipss/NeutralFin@latest/theme/neutralfin-minified.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6179,7 +6429,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/loof2736/scyfin@latest/CSS/scyfin-theme.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6254,7 +6504,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/stpnwf/ZestyTheme@latest/theme.css');",
    "manifest_url": null,
    "comandos": [],
@@ -6279,7 +6529,7 @@
     "jf12": null,
     "nota": "NO VERIFICADO"
    },
-   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5. | @import verificado 200 desde README del clon local 2026-12-11",
+   "instalacion": "Panel → General → CSS personalizado: pegar la línea @import del autor → Guardar → F5.",
    "css_import": "@import url('https://cdn.jsdelivr.net/gh/MakD/zombie-release@latest/zombie_revived.css');",
    "manifest_url": null,
    "comandos": [],
