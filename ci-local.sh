@@ -63,5 +63,8 @@ else
   ok "sin URLs con userinfo"
 fi
 
+echo "== 6. MCP E2E (initialize + tools/list + tools/call) =="
+python3 tools/mcp-probar.py || mal "mcp-probar"
+
 echo "== resultado: $([ "$FALLOS" -eq 0 ] && echo VERDE || echo "ROJO ($FALLOS fallos)") =="
 exit "$FALLOS"
