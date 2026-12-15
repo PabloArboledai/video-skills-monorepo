@@ -1,6 +1,6 @@
 # Tabla exclusiva de personalización Jellyfin — CiverPlay
 
-Generada desde `catalogo.json` (v1, 2026-12-11). **251 entradas.** Servidor objetivo: CiverPlay, Jellyfin 12.4.0 (Lenovo).
+Generada desde `catalogo.json` (v1, 2026-12-11). **261 entradas.** Servidor objetivo: CiverPlay, Jellyfin 12.4.0 (Lenovo).
 
 Semáforo: 🟢 probado OK · 🔵 compatible JF12 marcado, sin probar · 🟠 pendiente de probar · 🟡 parcial · 🔴 roto/incompatible (falla real).
 
@@ -44,7 +44,7 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 | 🟠 sin probar | [Jellyfin-Icons](https://github.com/prayag17/Jellyfin-Icons) (`jellyfin-icons`) | prayag17 | sin LICENSE en raíz | catálogo previo verificado 2026-12-09 |
 | 🟠 sin probar | [Jellyflix (CSS Netflix, post Reddit)](https://www.reddit.com/r/jellyfin/comments/jp6b1f/jellyflix_best_netflix_themed_css_overrides_for/) (`jellyflix-css-netflix-post-reddit`) | comunidad r/jellyfin (post jp6b1f) | NO VERIFICADA | video 37 L3av2VT_VhY descripción + transcripción 2026-12-11 |
 
-## Plugins de apariencia (28)
+## Plugins de apariencia (30)
 
 | Estado | Nombre | Autor | Licencia | Fuente |
 |---|---|---|---|---|
@@ -52,10 +52,11 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 | 🟠 sin probar | [Animated Covers](https://github.com/pa-philos/jellyfin-plugin-animated-covers) (`animated-covers`) | pa-philos | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🔵 JF12, sin probar | [Bonfire](https://github.com/AHouseOfBards/Bonfire-JellyProfiles) (`bonfire`) | AHouseOfBards | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🔵 JF12, sin probar | [Custom Cover Art](https://github.com/Bardesss/customcoverart) (`custom-cover-art`) | Bardesss | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [Custom Logo (CustomLogoPlugin)](https://github.com/WimWamWom/jellyfin-plugin-custom-logo) (`custom-logo-customlogoplugin`) | WimWamWom | GPL-3.0 | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🟠 sin probar | [HoverTrailer](https://github.com/Fovty/HoverTrailer) (`hovertrailer`) | Fovty | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🔵 JF12, sin probar | [InPlayerEpisodePreview](https://github.com/Namo2/InPlayerEpisodePreview) (`inplayerepisodepreview`) | Namo2 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [jellyfin-editors-choice-plugin](https://github.com/lachlandcp/jellyfin-editors-choice-plugin) (`jellyfin-editors-choice-plugin`) | lachlandcp | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
-| 🔵 JF12, sin probar | [Jellyfin-Enhanced](https://github.com/n00bcodr/Jellyfin-Enhanced) (`jellyfin-enhanced`) | n00bcodr | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [Jellyfin-Enhanced](https://github.com/n00bcodr/Jellyfin-Enhanced) (`jellyfin-enhanced`) | n00bcodr | GPL-3.0 | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🔵 JF12, sin probar | [jellyfin-featured-plugin](https://github.com/spkesDE/jellyfin-featured-plugin) (`jellyfin-featured-plugin`) | spkesDE | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [jellyfin-icon-metadata](https://github.com/Druidblack/jellyfin-icon-metadata) (`jellyfin-icon-metadata`) | Druidblack | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🔵 JF12, sin probar | [Jellyfin-JavaScript-Injector](https://github.com/n00bcodr/Jellyfin-JavaScript-Injector) (`jellyfin-javascript-injector`) | n00bcodr | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
@@ -68,25 +69,27 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 | 🟠 sin probar | [jellyfin-plugin-media-bar](https://github.com/IAmParadox27/jellyfin-plugin-media-bar) (`jellyfin-plugin-media-bar`) | IAmParadox27 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [jellyfin-plugin-pages](https://github.com/IAmParadox27/jellyfin-plugin-pages) (`jellyfin-plugin-pages`) | IAmParadox27 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [jellyfin-plugin-ratings](https://github.com/K3ntas/jellyfin-plugin-ratings) (`jellyfin-plugin-ratings`) | K3ntas | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
-| 🟠 sin probar | [jellyfin-plugin-skin-manager](https://github.com/danieladov/jellyfin-plugin-skin-manager) (`jellyfin-plugin-skin-manager`) | danieladov | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [jellyfin-plugin-skin-manager](https://github.com/danieladov/jellyfin-plugin-skin-manager) (`jellyfin-plugin-skin-manager`) | danieladov | MIT | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🟠 sin probar | [Jellyfin-Seasonals](https://github.com/CodeDevMLH/Jellyfin-Seasonals) (`jellyfin-seasonals`) | CodeDevMLH | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Jellyfin.Plugin.ActorPlus](https://github.com/Druidblack/Jellyfin.Plugin.ActorPlus) (`jellyfin-plugin-actorplus`) | Druidblack | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [JellyFrame](https://github.com/Jellyfin-PG/JellyFrame) (`jellyframe`) | Jellyfin-PG | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [Media Preview (spkesDE)](https://github.com/spkesDE/jellyfin-media-preview-plugin) (`media-preview-spkesde`) | spkesDE | MIT | instalación y evidencia en vivo 2026-12-11 (jellyfin-temas-mejorados/) |
 | 🟠 sin probar | [SeerrFin](https://github.com/varunaditya-plus/SeerrFin) (`seerrfin`) | varunaditya-plus | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Skin Manager](https://github.com/danieladov/jellyfin-plugin-skin-manager) (`skin-manager`) | danieladov | MIT | catálogo previo verificado 2026-12-09 + video 35 descripción |
 | 🟠 sin probar | [StarTrack](https://github.com/ZL154/jellyfin-plugin-startrack) (`startrack`) | ZL154 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Static Assets](https://github.com/cleverdevil/jelly-static-assets) (`static-assets`) | cleverdevil | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 
-## Plugins generales (86)
+## Plugins generales (94)
 
 | Estado | Nombre | Autor | Licencia | Fuente |
 |---|---|---|---|---|
 | 🟠 sin probar | [AniLiberty STRM Plugin](https://github.com/queukat/AniLibriaStrmPlugin) (`aniliberty-strm-plugin`) | queukat | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🔵 JF12, sin probar | [AudioMuse-AI-Plugin](https://github.com/NeptuneHub/audiomuse-ai-plugin) (`audiomuse-ai-plugin`) | NeptuneHub | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [Fanart (oficial)](https://github.com/jellyfin/jellyfin-plugin-fanart) (`fanart-oficial`) | jellyfin | MIT | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🟠 sin probar | [Gelato](https://github.com/lostb1t/Gelato) (`gelato`) | lostb1t | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [GhostLibrary](https://github.com/upchui/Jellyfin-GhostLibrary) (`ghostlibrary`) | upchui | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🔵 JF12, sin probar | [Ignore Empty Items](https://github.com/Rijul-A/ignore-empty-items-jellyfin) (`ignore-empty-items`) | Rijul-A | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
-| 🔵 JF12, sin probar | [intro-skipper](https://github.com/intro-skipper/intro-skipper) (`intro-skipper`) | intro-skipper | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [intro-skipper](https://github.com/intro-skipper/intro-skipper) (`intro-skipper`) | intro-skipper | GPL-3.0 | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🔵 JF12, sin probar | [Jellyfin Ignore](https://github.com/fdett/jellyfin-ignore/) (`jellyfin-ignore`) | fdett | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Jellyfin Oscars](https://github.com/FizzyMUC/jellyfin-oscars-plugin) (`jellyfin-oscars`) | FizzyMUC | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Jellyfin Plugin Stash](https://github.com/DirtyRacer1337/Jellyfin.Plugin.Stash) (`jellyfin-plugin-stash`) | DirtyRacer1337 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
@@ -152,6 +155,8 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 | 🟠 sin probar | [Moonbase](https://github.com/Moonfin-Client/Plugin) (`moonbase`) | Moonfin-Client | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [MyAnimeSync](https://github.com/iankiller77/MyAnimeSync) (`myanimesync`) | iankiller77 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [NotifySync](https://github.com/peterdu1109/NotifySync) (`notifysync`) | peterdu1109 | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [Open Subtitles (oficial)](https://github.com/jellyfin/jellyfin-plugin-opensubtitles) (`open-subtitles-oficial`) | jellyfin | GPL-3.0 | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
+| 🔵 JF12, sin probar | [Playback Reporting (oficial)](https://github.com/jellyfin/jellyfin-plugin-playbackreporting) (`playback-reporting-oficial`) | jellyfin | GPL-3.0 | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🟠 sin probar | [playlist-generator](https://github.com/Eeeeelias/playlist-generator) (`playlist-generator`) | Eeeeelias | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [Plexyfin](https://github.com/cleverdevil/plexyfin) (`plexyfin`) | cleverdevil | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🔵 JF12, sin probar | [quality-gate](https://github.com/GeiserX/quality-gate) (`quality-gate`) | GeiserX | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
@@ -160,11 +165,16 @@ Detalle accionable por entrada (instalación, línea `@import`, manifest oficial
 | 🔵 JF12, sin probar | [Shokofin](https://github.com/ShokoAnime/Shokofin) (`shokofin`) | ShokoAnime | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [smart-covers](https://github.com/GeiserX/smart-covers) (`smart-covers`) | GeiserX | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🔵 JF12, sin probar | [Stream Generator](https://github.com/SKProCH/JellyfinStreamGenerator) (`stream-generator`) | SKProCH | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [Subtitle Extract (oficial)](https://github.com/jellyfin/jellyfin-plugin-subtitleextract) (`subtitle-extract-oficial`) | jellyfin | GPL-3.0 | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🟠 sin probar | [Telefin](https://github.com/LoloZarro/Telefin) (`telefin`) | LoloZarro | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [TeleJelly](https://github.com/hexxone/TeleJelly) (`telejelly`) | hexxone | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [TheDwarfsHammer](https://github.com/Kamoba/jellyfin-plugin-thedwarfshammer) (`thedwarfshammer`) | Kamoba | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
-| 🟠 sin probar | [TheIntroDB](https://github.com/TheIntroDB/jellyfin-plugin) (`theintrodb`) | TheIntroDB | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🟠 sin probar | [TheIntroDB](https://github.com/TheIntroDB/jellyfin-plugin) (`theintrodb`) | TheIntroDB | NO VERIFICADA | catálogo previo verificado 2026-12-09 (no recomendado) |
+| 🔵 JF12, sin probar | [TheTVDB (oficial)](https://github.com/jellyfin/jellyfin-plugin-tvdb) (`thetvdb-oficial`) | jellyfin | GPL-3.0 | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
+| 🔵 JF12, sin probar | [TMDb Box Sets (oficial)](https://github.com/jellyfin/jellyfin-plugin-tmdbboxsets) (`tmdb-box-sets-oficial`) | jellyfin | MIT | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
+| 🔵 JF12, sin probar | [Trakt (oficial)](https://github.com/jellyfin/jellyfin-plugin-trakt) (`trakt-oficial`) | jellyfin | MIT | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🔵 JF12, sin probar | [VFQ Auto Selector](https://github.com/samuelloranger/jellyfin-vfq) (`vfq-auto-selector`) | samuelloranger | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
+| 🔵 JF12, sin probar | [Webhook (oficial)](https://github.com/jellyfin/jellyfin-plugin-webhook) (`webhook-oficial`) | jellyfin | GPL-3.0 | catálogo previo verificado 2026-12-09 + verificación en vivo 2026-12-11 |
 | 🟠 sin probar | [whisper-subs](https://github.com/GeiserX/whisper-subs) (`whisper-subs`) | GeiserX | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 | 🟠 sin probar | [WikiEpisodeOrder](https://github.com/neilmanfredit/wikiepisodeorder-jellyfin-plugin) (`wikiepisodeorder`) | neilmanfredit | NO VERIFICADA | awesome-jellyfin README 2026-12-11 |
 
