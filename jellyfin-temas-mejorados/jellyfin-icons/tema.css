@@ -1,0 +1,90 @@
+/* Jellyfin-Icons — fork mejorado CiverPlay
+ * Autor original: prayag17 | Licencia: sin LICENSE en raíz (verificado en clon 2026-12-09) | Repo: https://github.com/prayag17/Jellyfin-Icons
+ * Origen CSS: https://cdn.jsdelivr.net/gh/prayag17/Jellyfin-Icons/Outline.css
+ * Cambios nuestros: cadena @import resuelta en un solo archivo local (sin CDN), capa UX CiverPlay al final.
+ * Generado: 2026-12-15T14:19:51 */
+@font-face {
+    font-family: 'Material Icons Outlined';
+    font-style: normal;
+    font-weight: 400;
+    src: url(https://fonts.gstatic.com/s/materialiconsoutlined/v55/gok-H7zzDkdnRel8-DQ6KAXJ69wP1tGnf4ZGhUce.woff2) format('woff2');
+}
+
+.material-icons {
+    font-family: 'Material Icons Outlined' !important;
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+}
+
+.material-icons.play_circle_filled:before {
+    content: "\e039";
+}
+
+.material-icons.favorite:before {
+    content: "\e87e";
+}
+
+.material-icons.info_outline:before {
+    content: "\e88e";
+}
+
+.material-icons.add_circle:before {
+    content: "\e148";
+}
+
+/* ===== Capa UX CiverPlay (mejoras propias, 2026-12-11) ===== */
+/* Foco visible para teclado y control de TV */
+:focus-visible { outline: 3px solid #e8b33d !important; outline-offset: 2px; }
+.card:focus-visible, .emby-button:focus-visible { border-radius: 8px; }
+/* Estados claros */
+.card:hover .cardBox { transform: translateY(-2px); }
+.cardBox { transition: transform .15s ease; }
+/* Táctil móvil: objetivos mínimos 44px */
+@media (max-width: 700px) {
+  .emby-button, .headerButton, .navMenuOption { min-height: 44px; }
+  .cardText { font-size: .95em; line-height: 1.35; }
+  /* blur caro fuera en móvil: mismo look, menos GPU */
+  .backgroundContainer, .backdropContainer { filter: none !important; }
+  * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+}
+/* Legibilidad: texto secundario con contraste suficiente */
+.cardText-secondary, .itemMiscInfo, .overview { color: #d7d7d7 !important; }
+/* Menos movimiento si el usuario lo pide */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+/* Detalle estilo Netflix (orden Rubén 2026-12-11 12:07): Play GRANDE
+   blanco con texto, protagonista y primero; familia sin explicación */
+.mainDetailButtons { display: flex; flex-wrap: wrap; gap: .6em; align-items: center; }
+.mainDetailButtons .btnPlay, .mainDetailButtons .btnResume {
+  background: #fff !important; color: #000 !important;
+  font-size: 1.35em !important; font-weight: 700;
+  padding: .55em 1.5em !important; border-radius: 6px !important;
+  min-height: 56px; order: -1;
+}
+.mainDetailButtons .btnPlay::after { content: " Reproducir"; }
+.mainDetailButtons .btnResume::after { content: " Reanudar"; }
+.mainDetailButtons .btnPlay .material-icons,
+.mainDetailButtons .btnResume .material-icons { font-size: 1.5em; }
+.mainDetailButtons .emby-button:not(.btnPlay):not(.btnResume) {
+  background: rgba(109,109,110,.7) !important; color: #fff !important;
+  border-radius: 6px !important; min-height: 48px; padding: .4em 1.1em !important;
+}
+.detailPageContent .itemName, .detailLogo { font-size: 2.6em; }
+.detailPageContent .overview { font-size: 1.1em; line-height: 1.5; max-width: 42em; }
+@media (max-width: 700px) {
+  .mainDetailButtons .btnPlay, .mainDetailButtons .btnResume {
+    width: 100%; justify-content: center; font-size: 1.5em !important;
+  }
+}
+/* OSD del reproductor: controles grandes y legibles */
+.videoOsdBottom .emby-button { min-width: 48px; min-height: 48px; }

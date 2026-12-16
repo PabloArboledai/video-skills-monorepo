@@ -1,0 +1,175 @@
+0|Hola qué tal humano Espero que te
+1|encuentres muy bien en la clase anterior
+3|vimos Cómo descargar next Clow y
+5|configurar nuestro servidor para que
+7|sirva a next Cloud en esta clase vamos a
+10|terminar con la instalación de next
+12|Cloud preparado pues
+18|empecemos para continuar con la
+20|instalación de next Cloud vamos a abrir
+22|nuestro navegador en la barra de
+24|búsqueda colocamos la dirección IP de
+26|nuestro servidor en mi caso es la 190
+31|3.18.0 pun2 colocamos una diagonal y
+36|después la palabra next cl y damos enter
+39|como podemos observar nos deja acceder a
+42|next Cloud aquí Se nos pide información
+44|para terminar con la instalación en el
+47|primer cuadro de texto nos pide que
+49|coloquemos un nombre de usuario para que
+52|se cree la cuenta de administrador de
+54|next Cloud a este usuario Yo le pondré
+57|human tú le puedes poner el nombre que
+59|tú quieras Ahora nos pide una contraseña
+62|y colocamos una contraseña pues
+64|medianamente fuerte te recomiendo que
+67|estas credenciales las vayas apuntando
+70|ya que este es el usuario administrador
+73|Así que una vez que ya colocaste tu
+75|contraseña nos vamos a deslizar hasta la
+77|sección de almacenamiento y base de
+80|datos primero tenemos esta ruta que
+83|indica dónde se guardarán los datos que
+85|nosotros subamos a next Cloud en Sí esta
+89|ruta no debería de ser problema ya que
+92|los datos Nosotros los vamos a guardar
+94|en un disco externo pero en caso de que
+97|quieras Subir tus datos en tu disco
+99|principal esta ruta que se indica Aquí
+101|sí que es un problema ya que cualquiera
+104|que tenga acceso a tu red local
+106|básicamente va a tener acceso a tu
+109|carpeta de datos todo esto desde el
+111|navegador sin necesidad de Iniciar
+113|sesión con tu cuenta de usuario
+115|rápidamente te explico cuando tú subes
+118|algo a nextcloud todo se guarda en esta
+120|carpeta llamada Data el detalle está en
+123|que esta carpeta está en el directorio
+126|Público de Apache que es la carpeta
+130|html Entonces al ser público cualquiera
+133|puede tener acceso De qué manera pues
+135|mira si nosotros abrimos una nueva
+138|pestaña y colocamos nuestra dirección IP
+140|y después diagonal next Cloud diagonal
+143|Data y damos enter por el momento no nos
+146|muestra nada porque como tal la carpeta
+149|Data no no tiene nada aún pero si te
+151|fijas no nos marcó error tampoco nos
+154|pide alguna credencial para acceder en
+156|caso de que tuviéramos datos en esta
+158|carpeta como fotos archivos o otros
+161|datos se estarían mostrando aquí sin
+164|necesidad de Iniciar sesión sino que
+166|directamente nos mostraría el contenido
+169|de esta carpeta esto es una pequeña
+171|falla de seguridad y no se recomienda
+174|que la carpeta Data se cree en este
+177|directorio para solucionarlo hay que
+179|abrir nuestra terminal vamos a crear una
+182|carpeta Data en un directorio que no sea
+185|público por ejemplo el directorio bar
+188|por lo tanto vamos a colocar el comando
+191|CD espacio diagonal bar y damos enter
+195|Aquí vamos a crear una carpeta llamada
+197|Data para esto colocamos el comando sudo
+200|espacio mkdir espacio Data damos enter y
+205|ahora si colocamos el comando ls - L y
+209|damos ent podemos observar que ahí está
+211|creada nuestra carpeta Data pero indica
+214|que el propietario es el usuario rot
+217|tenemos que indicarle que sea el usuario
+219|ww gu Data para eso vamos a ejecutar El
+222|Comando sudo espacio show espacio - r
+226|mayúscula espacio
+229|www-data dos puntos
+232|www-data espacio Data de esta manera
+236|damos enter volvemos a colocar ls-l
+240|y ahora la carpeta Data ya pertenece al
+243|usuario
+244|www-data nos vamos a regresar a nuestro
+247|navegador y voy a cerrar esta pestaña y
+250|aquí en el instalador en la carpeta de
+252|datos le vamos a indicar la nueva ruta
+255|absoluta donde tenemos creada la carpeta
+258|Data que es en el directorio bar
+261|entonces aquí solo voy a borrar lo que
+263|está aquí en medio quedando de esta
+265|manera diagonal bar diagonal Data con
+268|esto ya estamos solucionando un problema
+271|de seguridad a futuro como dije
+273|estaremos utilizando un almacenamiento
+275|externo pero por si acaso ya
+277|solucionamos este problema así que ya
+280|podemos continuar con lo demás nos vamos
+282|a deslizar un poquito más hacia abajo y
+285|Aquí vamos a colocar los datos de la
+287|base de datos de mysql que creamos en la
+290|clase anterior si no mal Recuerdas estos
+293|datos te dije que los apuntará en algún
+296|bloc de notas o en alguna libreta
+298|entonces inalmente nos pide la cuenta de
+301|la base de datos Ese es el nombre de
+304|usuario de la base de datos en este caso
+307|mi usuario es nextcloud user Así que lo
+310|colocamos aquí ahora en contraseña
+313|colocamos la contraseña del usuario de
+316|la base de datos en mi caso era del 1o
+318|al nu ahora Se nos pide el nombre de la
+321|base de datos si no mal Recuerdas yo a
+324|mi base de datos le he puesto next Clow
+327|en servidor de base de datos lo vamos a
+329|dejar tal cual como está local Host
+332|porque así lo indicamos al crear la base
+334|de datos una vez que ya colocamos todos
+337|estos datos damos en instalar y
+339|esperamos a que se instale next Cloud
+341|con las configuraciones que le hemos
+347|[Música]
+355|indicado si te ha marcado este error no
+358|te preocupes en la barra de búsqueda
+361|vamos a borrar esa URL y colocamos
+363|nuestra dirección IP en mi caso es la
+373|192.168.0.1.com enter y aquí ya tenemos
+376|next Clow instalado como podemos
+379|observar yo cuento con la versión
+382|30.0.4 aquí te recomiendo que explores
+385|un poco todo este entorno de next Clow Y
+388|como dicen los hackers pues ya estamos
+390|dentro de next Cloud podemos presionar
+392|el icono de la carpeta que está en la
+394|parte superior izquierda y aquí ya
+397|podemos empezar a subir archivos Aunque
+399|si subes archivos se guardarán en el
+402|disco duro donde se encuentra tu sistema
+404|operativo específicamente en nuestra
+407|carpeta llamada Data que creamos en el
+409|directorio bar si nos vamos a la
+412|terminal solo para mostrarte no es
+414|necesario que lo hagas nos vamos a
+415|loguear como super usuarios colocando
+418|sudo su demos a Data con el comando CD
+421|Data y ahora damos un ls podemos ver que
+425|ahí está el directorio de nuestro
+427|usuario vamos a acceder con el comando
+429|CD human después accedemos a files y
+433|damos un ls podemos observar que aquí
+436|están los documentos que se muestran en
+439|el navegador si nosotros no hubiéramos
+441|hecho el cambio de la carpeta Data al
+444|directorio bar todos nuestros datos
+446|estarían accesibles para cualquier
+448|persona desde el navegador con esto ya
+451|tenemos nextcloud instalado y
+453|funcionando en la próxima clase te
+456|enseñaré a Cómo conectar un
+457|almacenamiento externo a nuestro
+460|servidor para subir nuestro contenido
+462|multimedia si esta clase te ha gustado
+464|No olvides de dejar tu like y de
+466|compartir este video que eso me ayuda y
+469|me motiva a continuar subiendo más
+471|contenido Mi nombre es José Sánchez o
+473|human y nos vemos en la próxima
+478|clase Oh
+485|[Música]

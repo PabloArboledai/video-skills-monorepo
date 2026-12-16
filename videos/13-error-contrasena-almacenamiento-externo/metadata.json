@@ -1,13 +1,17 @@
 {
-  "title": "Solución: Error de Contraseña al Montar Almacenamiento Externo en Nextcloud",
-  "channel": "Human Technology",
-  "playlist_position": 13,
-  "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
-  "chapters": [],
-  "links": [],
-  "n": 13,
-  "notes": "Confirmado en la pagina de resultados de YouTube (titulo exacto entre comillas + Human Technology): unico resultado (#1), canal Human Technology, 1y ago, 3,998 views. Es el video mas visto del lote. browser.search no devolvio ninguna URL youtube.com/watch?v=... para este video (2 busquedas intentadas), por lo que no se pudo abrir la pagina del video ni extraer descripcion, duracion o capitulos. Titulo verificado tambien en la pagina de la playlist (posicion 13).",
-  "published_approx": "1y ago",
-  "status": "sin_url_descripcion_no_disponible",
-  "views": 3998
+ "title": "Solución: Error de Contraseña al Montar Almacenamiento Externo en Nextcloud",
+ "channel": "Human Technology",
+ "playlist_position": 13,
+ "playlist_url": "https://www.youtube.com/playlist?list=PL9k8nMt_92os2wsIqGTqHtXgT2m_bo6Qm",
+ "chapters": [],
+ "links": [],
+ "n": 13,
+ "notes": "Confirmado en la pagina de resultados de YouTube (titulo exacto entre comillas + Human Technology): unico resultado (#1), canal Human Technology, 1y ago, 3,998 views. Es el video mas visto del lote. browser.search no devolvio ninguna URL youtube.com/watch?v=... para este video (2 busquedas intentadas), por lo que no se pudo abrir la pagina del video ni extraer descripcion, duracion o capitulos. Titulo verificado tambien en la pagina de la playlist (posicion 13). | Transcripción completa (362 segmentos) vía HP One 2026-12-13, tanda 2 (Lenovo IP bloqueada por YouTube IpBlocked/429).",
+ "published_approx": "1y ago",
+ "status": "transcripcion_completa_2026-12-13",
+ "views": 3998,
+ "id": "Iqog7N9cRNU",
+ "url": "https://youtu.be/Iqog7N9cRNU",
+ "duration": 931,
+ "duration_string": "15:31"
 }

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T12:01:10",
+ "actualizado": "2026-12-15T14:24:12",
  "destino": "F:\\civerplay-catalogo\\clones",
- "libre_antes_gb": 820.2,
- "libre_ahora_gb": 819.9,
+ "libre_antes_gb": 603.1,
+ "libre_ahora_gb": 603.0,
  "clones": {
   "jellyfin-on-macos": {
    "origen": "https://github.com/Digital-Shane/jellyfin-on-macos",
@@ -2403,6 +2403,106 @@
    "bytes": 135069964,
    "fecha": "2026-12-11T12:01:10",
    "ms": 11121
+  },
+  "custom-logo-customlogoplugin": {
+   "origen": "https://github.com/WimWamWom/jellyfin-plugin-custom-logo",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "dc78577c70942377df59852516cd15b8d07ab6b0",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 2949532,
+   "fecha": "2026-12-15T14:23:33",
+   "ms": 2985
+  },
+  "media-preview-spkesde": {
+   "origen": "https://github.com/spkesDE/jellyfin-media-preview-plugin",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "18b7423b8447ff6eac133845af418d9aab6475db",
+   "licencia": "MIT License",
+   "bytes": 14947377,
+   "fecha": "2026-12-15T14:23:38",
+   "ms": 5287
+  },
+  "fanart-oficial": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-fanart",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "933264e19f2c1d713234f8c15b7049c2b9e371fe",
+   "licencia": "MIT License",
+   "bytes": 1728596,
+   "fecha": "2026-12-15T14:23:43",
+   "ms": 4842
+  },
+  "open-subtitles-oficial": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-opensubtitles",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "3e1ea6408e3f60502b9222bee0fd741f9963693a",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 26225660,
+   "fecha": "2026-12-15T14:23:50",
+   "ms": 6015
+  },
+  "playback-reporting-oficial": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-playbackreporting",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "814e507d06bf2f8186fabc182401333ae24d5394",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 1280830,
+   "fecha": "2026-12-15T14:23:54",
+   "ms": 3186
+  },
+  "subtitle-extract-oficial": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-subtitleextract",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "8e7fd5a9c2628a1676229725a9175e34bc0a51a7",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 241000,
+   "fecha": "2026-12-15T14:23:57",
+   "ms": 2716
+  },
+  "thetvdb-oficial": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-tvdb",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "f1bcc9edf37d5ee65cf3683e89b76226c09a22eb",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 781830,
+   "fecha": "2026-12-15T14:24:00",
+   "ms": 3023
+  },
+  "tmdb-box-sets-oficial": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-tmdbboxsets",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "947b49933e70f5708b3e76622f78afa9a8e3242b",
+   "licencia": "MIT License",
+   "bytes": 225333,
+   "fecha": "2026-12-15T14:24:03",
+   "ms": 2819
+  },
+  "trakt-oficial": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-trakt",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "fee748471e114df17bdc44fc4e010e0c7ec85d69",
+   "licencia": "The MIT License",
+   "bytes": 1825125,
+   "fecha": "2026-12-15T14:24:07",
+   "ms": 4900
+  },
+  "webhook-oficial": {
+   "origen": "https://github.com/jellyfin/jellyfin-plugin-webhook",
+   "estado": "ok",
+   "accion": "clone",
+   "commit": "ede062d6106092b209d31adcf6d64b81a4be7013",
+   "licencia": "GNU GENERAL PUBLIC LICENSE",
+   "bytes": 806471,
+   "fecha": "2026-12-15T14:24:12",
+   "ms": 4623
   }
  }
 }
