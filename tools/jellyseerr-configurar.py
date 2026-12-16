@@ -51,10 +51,20 @@ def main():
         "applicationUrl": "https://jellyseerr-hp.inea.mx",
         "trustProxy": True,
         "mediaServerType": 2,
+        "localLogin": True,
+        "mediaServerLogin": True,
     })
+    import subprocess as _sp
+    _sal = _sp.run(["ssh", "-o", "BatchMode=yes", "Usuario@192.168.1.86",
+                    "python -c \"import sqlite3;db=sqlite3.connect(r'D:\\civer_media\\data\\data\\jellyfin.db');print(db.execute('select AccessToken from ApiKeys limit 1').fetchone()[0])\""],
+                   capture_output=True, text=True, timeout=60)
+    jellyfin_key = _sal.stdout.strip().splitlines()[-1] if _sal.stdout.strip() else ""
+    print("jellyfin key presente:", bool(jellyfin_key))
     s["jellyfin"] = {
+        "apiKey": jellyfin_key,
+        "serverId": "7752a01bf622422ca345a4e9c6fc4ceb",
         "name": "CiverPlay",
-        "hostname": "192.168.1.86",
+        "ip": "192.168.1.86",
         "port": 8096,
         "useSsl": False,
         "urlBase": "",
@@ -62,7 +72,7 @@ def main():
         "libraries": [],
     }
     s["radarr"] = [{
-        "id": 0, "name": "Radarr HP One", "hostname": "127.0.0.1",
+        "id": 0, "name": "Radarr HP One", "hostname": "192.168.1.134",
         "port": 7878, "apiKey": radarr_key, "useSsl": False,
         "baseUrl": "", "activeProfileId": 1, "activeProfileName": "Any",
         "activeDirectory": "/movies", "is4k": False,
@@ -71,7 +81,7 @@ def main():
         "syncEnabled": True, "preventSearch": False,
     }]
     s["sonarr"] = [{
-        "id": 0, "name": "Sonarr HP One", "hostname": "127.0.0.1",
+        "id": 0, "name": "Sonarr HP One", "hostname": "192.168.1.134",
         "port": 8989, "apiKey": sonarr_key, "useSsl": False,
         "baseUrl": "", "activeProfileId": 1, "activeProfileName": "Any",
         "activeDirectory": "/series", "activeAnimeProfileId": 1,
@@ -81,6 +91,8 @@ def main():
         "externalUrl": "https://sonarr-hp.inea.mx",
         "syncEnabled": True, "preventSearch": False,
     }]
+    s["public"] = {"initialized": True}
+    s.setdefault("network", {})["trustProxy"] = True
     os.makedirs(os.path.dirname(CFG), exist_ok=True)
     json.dump(s, open(CFG, "w"), indent=2)
     print("settings.json escrito, respaldo .bak-20261215 si existia")
