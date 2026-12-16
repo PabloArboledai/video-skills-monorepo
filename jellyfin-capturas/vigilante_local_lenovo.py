@@ -78,7 +78,8 @@ def pid_vivo(pid):
     try:
         out = subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/NH"],
                              capture_output=True, text=True, timeout=30).stdout
-        return str(pid) in out
+        # PID puede reusarse (p.ej. sshd): solo vivo si es python
+        return str(pid) in out and "python" in out.lower()
     except Exception:
         return False
 
