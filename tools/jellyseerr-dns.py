@@ -8,8 +8,11 @@ import json
 import os
 import urllib.request
 
-token = open(os.path.expanduser(
-    "~/.config/cloudflare/wrangler-token")).read().strip()
+for _n in ("dns-edit-token", "wrangler-token"):
+    _p = os.path.expanduser(f"~/.config/cloudflare/{_n}")
+    if os.path.exists(_p):
+        token = open(_p).read().strip()
+        break
 cab = {"Authorization": f"Bearer {token}",
        "Content-Type": "application/json"}
 
