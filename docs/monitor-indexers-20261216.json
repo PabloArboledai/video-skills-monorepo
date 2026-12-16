@@ -1,0 +1,120 @@
+{
+ "plataformas": [
+  {
+   "app": "radarr",
+   "version": "7.0.3.10918",
+   "activo": true,
+   "health": [
+    {
+     "source": "IndexerRssCheck",
+     "type": "warning",
+     "message": "All rss-capable indexers are temporarily unavailable due to recent indexer errors"
+    },
+    {
+     "source": "IndexerSearchCheck",
+     "type": "warning",
+     "message": "All search-capable indexers are temporarily unavailable due to recent indexer errors"
+    },
+    {
+     "source": "IndexerLongTermStatusCheck",
+     "type": "error",
+     "message": "All indexers are unavailable due to failures for more than 6 hours"
+    }
+   ],
+   "indexers": [
+    {
+     "nombre": "YTS (Prowlarr)",
+     "habilitado_por_usuario": false,
+     "activo": false,
+     "protocolo": "torrent"
+    }
+   ]
+  },
+  {
+   "app": "sonarr",
+   "version": "4.0.19.2979",
+   "activo": true,
+   "health": [
+    {
+     "source": "IndexerRssCheck",
+     "type": "warning",
+     "message": "All rss-capable indexers are temporarily unavailable due to recent indexer errors"
+    },
+    {
+     "source": "UpdateCheck",
+     "type": "warning",
+     "message": "New update is available: v4.0.20.3014"
+    },
+    {
+     "source": "IndexerLongTermStatusCheck",
+     "type": "error",
+     "message": "All indexers are unavailable due to failures for more than 6 hours"
+    },
+    {
+     "source": "IndexerSearchCheck",
+     "type": "warning",
+     "message": "All search-capable indexers are temporarily unavailable due to recent indexer errors"
+    }
+   ],
+   "indexers": [
+    {
+     "nombre": "LimeTorrents (Prowlarr)",
+     "habilitado_por_usuario": false,
+     "activo": false,
+     "protocolo": "torrent"
+    }
+   ]
+  },
+  {
+   "app": "prowlarr",
+   "version": "3.1.0.5799",
+   "activo": true,
+   "health": [],
+   "indexers": [
+    {
+     "nombre": "LimeTorrents",
+     "habilitado_por_usuario": true,
+     "activo": true,
+     "protocolo": "torrent"
+    },
+    {
+     "nombre": "The Pirate Bay",
+     "habilitado_por_usuario": true,
+     "activo": true,
+     "protocolo": "torrent"
+    },
+    {
+     "nombre": "YTS",
+     "habilitado_por_usuario": true,
+     "activo": true,
+     "protocolo": "torrent"
+    }
+   ]
+  },
+  {
+   "app": "seerr",
+   "activo": true,
+   "http": 200
+  },
+  {
+   "app": "qbittorrent",
+   "activo": true,
+   "http": 200
+  },
+  {
+   "app": "civerplay",
+   "activo": true,
+   "http": 200
+  }
+ ],
+ "indexers_activos": [
+  "LimeTorrents",
+  "The Pirate Bay",
+  "YTS"
+ ],
+ "indexers_inactivos_no_contemplar": [
+  "YTS (Prowlarr)",
+  "LimeTorrents (Prowlarr)"
+ ],
+ "nota": "solo lectura: indexers manuales intactos, sin busquedas ni descargas disparadas por este monitor"
+}
