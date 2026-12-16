@@ -66,5 +66,8 @@ fi
 echo "== 6. MCP E2E (initialize + tools/list + tools/call) =="
 python3 tools/mcp-probar.py || mal "mcp-probar"
 
+echo "== 7. Jellyseerr E2E dry =="
+python3 tools/jellyseerr-e2e.py --dry || mal "jellyseerr-e2e dry"
+
 echo "== resultado: $([ "$FALLOS" -eq 0 ] && echo VERDE || echo "ROJO ($FALLOS fallos)") =="
 exit "$FALLOS"
