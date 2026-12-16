@@ -73,3 +73,17 @@ E2E VERDE fallos=0. Capturas login: login-publico.png, login-lan.png, login-tail
 - Skill `skills/jellyseerr-operacion/SKILL.md` sincronizada a custom-skills.
 - Tool `tools/jellyseerr-e2e.py --dry` en ci-local paso 7.
 - Workflow `.github/workflows/jellyseerr-health.yml` cada 30 min: dry + publico login 200.
+
+### Incidente 19:16 MST "sigue igual" — causa raíz y corrección
+- Rubén reportó 404/sin carga pese a evidencia 200 previa.
+- Causa raíz medida: migración en vivo Jellyseerr->Seerr (contenedor
+  civerplay-jellyseerr detenido/renombrado legacy, civerplay-seerr 3.5.2
+  arrancando lento bajo load ~35 en HP One) + watchdog con nombre de
+  contenedor viejo y timeout 15s que marcaba 000 y reparaba en bucle.
+- Corrección: watchdog reforzado (detecta civerplay-seerr o
+  civerplay-jellyseerr, solo arranca si está parado, timeout 30s, doble
+  lectura, enfriamiento 10 min), instalado en HP One con respaldo
+  jellyseerr-watchdog.sh.bak-20261215-1916.
+- Verificación 19:27-19:29 MST: watchdog local=200 publico=200;
+  desde Lenovo: publico https://jellyseerr-hp.inea.mx/login 200,
+  LAN 192.168.1.134:5055/login 200, Tailscale 100.104.166.73:5055/login 200.
