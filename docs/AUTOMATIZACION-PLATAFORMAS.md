@@ -75,12 +75,22 @@ con respaldo de `/etc/cloudflared/config.yml`. Reversión: quitar
 contenedor, restaurar respaldo cloudflared y reiniciar
 `plataformas-hp-cloudflared`.
 
-Estado 2026-12-15 ~17:05 MST: ingress `jellyseerr-hp.inea.mx` agregado
-a cloudflared con respaldo; DNS CNAME pendiente (token Cloudflare
-403 en HP One, fwdproxy VM caído, `tools/jellyseerr-dns.py` listo).
-Imagen `ghcr.io/fallenbagel/jellyseerr` descargada, extracción lenta
-con HP One load ~40; contenedor aún no responde :5055. Al levantar:
-correr `tools/jellyseerr-configurar.py`, reiniciar contenedor,
-verificar login Admin y prueba 5 películas + 5 series con contenido
-propio/dominio público o simulado. No se afirma Jellyseerr vivo
-hasta ver HTTP 200 y login.
+Estado 2026-12-15 ~18:15 MST: 🟢 VIVO Y PROBADO. Contenedor
+`civerplay-jellyseerr` :5055 responde; settings inicializados con
+CiverPlay 192.168.1.86:8096 + Radarr /movies + Sonarr /series
+(`tools/jellyseerr-configurar.py`, respaldo previo). Login local
+Admin (correo `capturas`, misma contraseña plataformas, valor solo
+en `~/.config/plataformas-hp/credenciales.txt` 600) 200. Nota:
+Jellyseerr 2.7.3 no autentica contra Jellyfin 12 (header
+MediaBrowser incompleto, 400 medido); login local Admin es la vía.
+Prueba 5+5 (`tools/jellyseerr-prueba-5x5.py`, preventSearch
+temporal durante la prueba, restaurado a false): 10/10 solicitudes
+201 (Night of the Living Dead, Charade, His Girl Friday, The
+General, Nosferatu; Ozzie and Harriet, Bonanza, Beverly
+Hillbillies, Dragnet, One Step Beyond) y los 10 títulos llegaron a
+Radarr (total 6) y Sonarr. Accesos verificados 307: público
+https://jellyseerr-hp.inea.mx, LAN http://192.168.1.134:5055,
+Tailscale http://100.104.166.73:5055. Biblioteca/play: el tramo
+importación→puente→F:\\Peliculas→escaneo→play 206 ya estaba
+probado con archivo propio; estos 10 pedidos quedan en
+Radarr/Sonarr para descargar por las fuentes configuradas.
