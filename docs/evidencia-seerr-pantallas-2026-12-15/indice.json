@@ -1,0 +1,182 @@
+[
+ {
+  "pantalla": "24-usuarios",
+  "vista": "desktop",
+  "ruta": "/users",
+  "archivo": "24-usuarios-desktop.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/users",
+  "titulo": "Usuarios - CiverPlay Pedidos",
+  "segundos": 12.82
+ },
+ {
+  "pantalla": "25-tendencias",
+  "vista": "desktop",
+  "ruta": "/discover/trending",
+  "archivo": "25-tendencias-desktop.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/discover/trending",
+  "titulo": "Tendencias - CiverPlay Pedidos",
+  "segundos": 13.31
+ },
+ {
+  "pantalla": "26-lista-seguimiento",
+  "vista": "desktop",
+  "ruta": "/discover/watchlist",
+  "archivo": "26-lista-seguimiento-desktop.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/discover/watchlist",
+  "titulo": "Tu lista de seguimiento de Plex - CiverPlay Pedidos",
+  "segundos": 11.34
+ },
+ {
+  "pantalla": "27-generos-peliculas",
+  "vista": "desktop",
+  "ruta": "/discover/movies/genres",
+  "archivo": "27-generos-peliculas-desktop.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/discover/movies/genres",
+  "titulo": "Géneros de Películas - CiverPlay Pedidos",
+  "segundos": 13.48
+ },
+ {
+  "pantalla": "28-generos-series",
+  "vista": "desktop",
+  "ruta": "/discover/tv/genres",
+  "archivo": "28-generos-series-desktop.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/discover/tv/genres",
+  "titulo": "Géneros de Series - CiverPlay Pedidos",
+  "segundos": 13.34
+ },
+ {
+  "pantalla": "14-ajustes-notificaciones",
+  "vista": "mobile",
+  "ruta": "/settings/notifications/email",
+  "archivo": "14-ajustes-notificaciones-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/settings/notifications/email",
+  "titulo": "Notificaciones - Ajustes - CiverPlay Pedidos",
+  "segundos": 15.43
+ },
+ {
+  "pantalla": "16-ajustes-jellyfin",
+  "vista": "mobile",
+  "ruta": "/settings/jellyfin",
+  "archivo": "16-ajustes-jellyfin-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/settings/jellyfin",
+  "titulo": "Ajustes - CiverPlay Pedidos",
+  "segundos": 9.28
+ },
+ {
+  "pantalla": "17-ajustes-principal",
+  "vista": "mobile",
+  "ruta": "/settings/main",
+  "archivo": "17-ajustes-principal-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/settings/main",
+  "titulo": "General - Ajustes - CiverPlay Pedidos",
+  "segundos": 10.27
+ },
+ {
+  "pantalla": "18-ajustes-metadata",
+  "vista": "mobile",
+  "ruta": "/settings/metadata",
+  "archivo": "18-ajustes-metadata-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/settings/metadata",
+  "titulo": "General - Ajustes - CiverPlay Pedidos",
+  "segundos": 9.25
+ },
+ {
+  "pantalla": "19-ajustes-red",
+  "vista": "mobile",
+  "ruta": "/settings/network",
+  "archivo": "19-ajustes-red-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/settings/network",
+  "titulo": "Network - Ajustes - CiverPlay Pedidos",
+  "segundos": 9.64
+ },
+ {
+  "pantalla": "20-ajustes-tareas",
+  "vista": "mobile",
+  "ruta": "/settings/jobs",
+  "archivo": "20-ajustes-tareas-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/settings/jobs",
+  "titulo": "Tareas y Caché - Ajustes - CiverPlay Pedidos",
+  "segundos": 9.75
+ },
+ {
+  "pantalla": "21-ajustes-registros",
+  "vista": "mobile",
+  "ruta": "/settings/logs",
+  "archivo": "21-ajustes-registros-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/settings/logs",
+  "titulo": "Registros - Ajustes - CiverPlay Pedidos",
+  "segundos": 10.2
+ },
+ {
+  "pantalla": "22-bloqueo",
+  "vista": "mobile",
+  "ruta": "/blocklist",
+  "archivo": "22-bloqueo-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/blocklist",
+  "titulo": "Blocklist - CiverPlay Pedidos",
+  "segundos": 11.25
+ },
+ {
+  "pantalla": "23-incidencias",
+  "vista": "mobile",
+  "ruta": "/issues",
+  "archivo": "23-incidencias-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/issues",
+  "titulo": "Incidencias - CiverPlay Pedidos",
+  "segundos": 8.85
+ },
+ {
+  "pantalla": "24-usuarios",
+  "vista": "mobile",
+  "ruta": "/users",
+  "archivo": "24-usuarios-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/users",
+  "titulo": "Usuarios - CiverPlay Pedidos",
+  "segundos": 8.99
+ },
+ {
+  "pantalla": "25-tendencias",
+  "vista": "mobile",
+  "ruta": "/discover/trending",
+  "archivo": "25-tendencias-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/discover/trending",
+  "titulo": "Tendencias - CiverPlay Pedidos",
+  "segundos": 13.75
+ },
+ {
+  "pantalla": "26-lista-seguimiento",
+  "vista": "mobile",
+  "ruta": "/discover/watchlist",
+  "archivo": "26-lista-seguimiento-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/discover/watchlist",
+  "titulo": "Tu lista de seguimiento de Plex - CiverPlay Pedidos",
+  "segundos": 14.74
+ },
+ {
+  "pantalla": "27-generos-peliculas",
+  "vista": "mobile",
+  "ruta": "/discover/movies/genres",
+  "archivo": "27-generos-peliculas-mobile.png",
+  "codigo": 200,
+  "url_final": "https://jellyseerr-hp.inea.mx/discover/movies/genres",
+  "titulo": "Géneros de Películas - CiverPlay Pedidos",
+  "segundos": 13.01
+ }
+]
