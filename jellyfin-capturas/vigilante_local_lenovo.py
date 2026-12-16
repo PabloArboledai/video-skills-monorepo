@@ -145,7 +145,7 @@ def main():
         ram = ram_libre_gb()
         lock = os.path.exists(LOCK_PROBADOR)
         log(f"RAM={ram} GB buenas={buenas} probador_lock={lock} lotes={lotes}")
-        if time.time() - filas_t > 600:  # contar filas es caro: cache 10 min
+        if lotes and time.time() - filas_t > 600:  # contar solo tras lote, cache 10 min
             filas = {"resultados_filas": contar_filas("resultados.jsonl"),
                      "cola_reparacion_filas": contar_filas("cola-reparacion.jsonl")}
             filas_t = time.time()
