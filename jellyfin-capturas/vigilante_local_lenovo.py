@@ -138,17 +138,19 @@ def main():
     cfg = config()
     log(f"vigilante local arranca pid={os.getpid()} gate={cfg['gate_ram_gb']}GB "
         f"x{cfg['lecturas_buenas']} lote={cfg['cantidad']} p{cfg['paralelo']}")
-    buenas = 0; lotes = 0
+    buenas = 0; lotes = 0; filas = {}; filas_t = 0
     while True:
         cfg = config()
         ram = ram_libre_gb()
         lock = os.path.exists(LOCK_PROBADOR)
+        log(f"RAM={ram} GB buenas={buenas} probador_lock={lock} lotes={lotes}")
+        if time.time() - filas_t > 600:  # contar filas es caro: cache 10 min
+            filas = {"resultados_filas": contar_filas("resultados.jsonl"),
+                     "cola_reparacion_filas": contar_filas("cola-reparacion.jsonl")}
+            filas_t = time.time()
         guardar_estado({"pid": os.getpid(), "ram_libre_gb": ram,
                         "gate_ram_gb": cfg["gate_ram_gb"], "buenas": buenas,
-                        "probador_lock": lock, "lotes_en_corrida": lotes,
-                        "resultados_filas": contar_filas("resultados.jsonl"),
-                        "cola_reparacion_filas": contar_filas("cola-reparacion.jsonl")})
-        log(f"RAM={ram} GB buenas={buenas} probador_lock={lock} lotes={lotes}")
+                        "probador_lock": lock, "lotes_en_corrida": lotes, **filas})
         if args.una_vez:
             return 0
         if ram is not None and ram >= cfg["gate_ram_gb"] and not lock:
