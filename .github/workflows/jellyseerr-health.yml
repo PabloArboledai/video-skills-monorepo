@@ -1,0 +1,16 @@
+name: jellyseerr-health
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: E2E dry + publico
+        run: |
+          python3 tools/jellyseerr-e2e.py --dry
+          code=$(curl -s -o /dev/null -w '%{http_code}' -m 30 https://jellyseerr-hp.inea.mx/login || echo 000)
+          echo "publico login=$code"
+          test "$code" = "200"

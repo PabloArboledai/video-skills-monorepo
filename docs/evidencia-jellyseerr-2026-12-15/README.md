@@ -45,3 +45,31 @@ Night of the Living Dead, Charade, His Girl Friday, The General, Nosferatu;
 Ozzie and Harriet, Bonanza, Beverly Hillbillies, Dragnet, One Step Beyond.
 Script: tools/jellyseerr-prueba-5x5.py. Sin descargas de copias no
 autorizadas (preventSearch durante la prueba).
+
+## E2E extremo 2026-12-15 19:02-19:18 MST (tools/jellyseerr-e2e.py en HP One)
+
+| chequeo | medida | resultado |
+|---|---|---|
+| via publico | [200,200,200,0,200] p50=7208ms | OK |
+| via lan | [200 x5] p50=3968ms | OK |
+| via tailscale | [200 x5] p50=7512ms | OK |
+| login Admin | 200 | OK |
+| busqueda Night of the Living Dead | 20 hits | OK |
+| solicitud Night of the Living Dead | 201, log: Sent request to Radarr, already monitored | OK |
+| busqueda Bonanza | 3 hits | OK |
+| solicitud Bonanza | 201, log: Sent request to Sonarr, Updated existing series | OK |
+| estado solicitudes | 20 visibles | OK |
+
+E2E VERDE fallos=0. Capturas login: login-publico.png, login-lan.png, login-tailscale.png.
+
+### Watchdog mata/repara controlado
+- Antes: local 200. `docker stop` -> tras-stop=000, publico 502.
+- Watchdog `jellyseerr-watchdog.sh` revivio contenedor (Up, puerto 5055).
+- Arranque lento bajo load ~39 en HP One: Server ready on port 5055 a las 02:16 UTC.
+- Despues: publico https://jellyseerr-hp.inea.mx/login = 200 (37 s bajo carga).
+- Honesto: tiempos altos por load HP One ~39; watchdog curl -m15 marca 000000 intermitente aunque publico responde 200 con timeout mayor.
+
+### CI/CD continuo
+- Skill `skills/jellyseerr-operacion/SKILL.md` sincronizada a custom-skills.
+- Tool `tools/jellyseerr-e2e.py --dry` en ci-local paso 7.
+- Workflow `.github/workflows/jellyseerr-health.yml` cada 30 min: dry + publico login 200.
