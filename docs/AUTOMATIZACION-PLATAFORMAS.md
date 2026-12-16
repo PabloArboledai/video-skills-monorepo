@@ -74,3 +74,13 @@ HP One, nunca impresas), ingress por `tools/jellyseerr-ingress.py`
 con respaldo de `/etc/cloudflared/config.yml`. Reversión: quitar
 contenedor, restaurar respaldo cloudflared y reiniciar
 `plataformas-hp-cloudflared`.
+
+Estado 2026-12-15 ~17:05 MST: ingress `jellyseerr-hp.inea.mx` agregado
+a cloudflared con respaldo; DNS CNAME pendiente (token Cloudflare
+403 en HP One, fwdproxy VM caído, `tools/jellyseerr-dns.py` listo).
+Imagen `ghcr.io/fallenbagel/jellyseerr` descargada, extracción lenta
+con HP One load ~40; contenedor aún no responde :5055. Al levantar:
+correr `tools/jellyseerr-configurar.py`, reiniciar contenedor,
+verificar login Admin y prueba 5 películas + 5 series con contenido
+propio/dominio público o simulado. No se afirma Jellyseerr vivo
+hasta ver HTTP 200 y login.
