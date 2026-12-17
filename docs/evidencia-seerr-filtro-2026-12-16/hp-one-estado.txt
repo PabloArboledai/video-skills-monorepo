@@ -1,0 +1,86 @@
+hp-one-ubuntu-server-incus-host
+2026-12-16T22:11:51-07:00
+ 22:11:51 up 11:07,  3 users,  load average: 9.10, 9.64, 10.19
+seerr5055_login 200 0.300118s
+{"ok": true, "servicio": "puente-fuentes"}
+fuentes_local 200
+LISTEN 0      5                                   127.0.0.1:18798      0.0.0.0:*    users:(("python3",pid=610148,fd=3))     
+LISTEN 0      5                                   127.0.0.1:18797      0.0.0.0:*    users:(("python3",pid=607184,fd=3))     
+LISTEN 0      511                                 127.0.0.1:18796      0.0.0.0:*    users:(("MainThread",pid=1362,fd=21))   
+LISTEN 0      511                                 127.0.0.1:18793      0.0.0.0:*                                            
+LISTEN 0      511                                   0.0.0.0:18799      0.0.0.0:*                                            
+LISTEN 0      511                                   0.0.0.0:18795      0.0.0.0:*                                            
+LISTEN 0      511                                   0.0.0.0:18791      0.0.0.0:*                                            
+LISTEN 0      5                                     0.0.0.0:18790      0.0.0.0:*                                            
+LISTEN 0      4096                                  0.0.0.0:5055       0.0.0.0:*                                            
+LISTEN 0      5                               192.168.1.134:18797      0.0.0.0:*    users:(("python3",pid=607184,fd=5))     
+LISTEN 0      5                                  172.25.0.1:18797      0.0.0.0:*    users:(("python3",pid=607184,fd=4))     
+LISTEN 0      4096                                     [::]:5055          [::]:*                                            
+replica-c11-panel Up 2 hours (healthy) 
+agentes-local-b-cloudflared Up 2 hours 
+agentes-local-cloudflared Up 2 hours 
+civerplay-bazarr Up 3 hours 0.0.0.0:6767->6767/tcp, [::]:6767->6767/tcp
+gemelo-panel Up 9 hours (healthy) 
+docker-agentes-panel-standby-hp-one Up 9 hours (healthy) 
+docker-agentes-panel-hp-one Up 10 hours (healthy) 
+docker-agentes-gateway-hp-one Up 10 hours (healthy) 
+gemelo-gateway Up 10 hours (healthy) 
+gemelo-session-porter Up 11 hours (healthy) 
+gemelo-harvest-index Up 11 hours (healthy) 
+gemelo-twin-watch-c3 Up 11 hours (healthy) 
+gemelo-twin-watch-c2 Up 11 hours (healthy) 
+gemelo-tunnel-watchdog Up 11 hours (healthy) 
+gemelo-session-porter-watch Up 11 hours (healthy) 
+civerplay-seerr Up 11 hours 0.0.0.0:5055->5055/tcp, [::]:5055->5055/tcp
+civerplay-g2-hls-edge-1 Up 11 hours (healthy) 127.0.0.1:28091->8080/tcp
+civerplay-g2-hls-signer-1 Up 11 hours (healthy) 127.0.0.1:28092->8080/tcp
+civerplay-helper-lb-1 Up 11 hours (healthy) 127.0.0.1:28185->8080/tcp, 127.0.0.1:28186->8081/tcp
+civerplay-helper-edge-cache-3 Up 11 hours (healthy) 8080/tcp
+civerplay-helper-edge-cache-2 Up 11 hours (healthy) 8080/tcp
+civerplay-helper-edge-cache-1 Up 11 hours (healthy) 8080/tcp
+civerplay-helper-api-gateway-1 Up 11 hours (healthy) 8080/tcp
+civerplay-helper-origin-adapter-1 Up 11 hours (healthy) 8080/tcp
+civerplay-helper-imgproxy-1 Up 11 hours (healthy) 8080/tcp
+civerplay-helper-signer-1 Up 11 hours (healthy) 8080/tcp
+civerplay-tv-ersatztv Up 11 hours (healthy) 100.104.166.73:8409->8409/tcp
+civerplay-tv-tvheadend Up 11 hours (healthy) 100.104.166.73:9981-9982->9981-9982/tcp
+civerplay-tv-threadfin Up 11 hours (healthy) 100.104.166.73:34400->34400/tcp
+plataformas-hp-lanproxy Up 11 hours 
+admin-token.txt
+agregar-nuevas.json
+autosanar-lock-holder.log
+auto-sanar-lock-holder-ola119a.sh
+autosanar.log
+bot-management-antes-20261216.json
+crontab.bak-20261216-ola119a-preflock
+crontab.bak-20261216-ola120a-prenice
+crontab.ola119a-new
+crontab.ola120a.new
+descubrir.b64
+e2e-admin.py
+e2e-api.py
+fuentes-agrupadas-desktop.png
+fuentes-agrupadas-movil.png
+fuentes-indexers-desktop.png
+fuentes-indexers-movil.png
+fuentes.log
+INFORME.md
+nuevas-20261216.txt
+nuevas-fuentes.txt
+nuevo.b64
+puente.log
+reiniciar.sh
+respaldos-puente-20261216
+revertir-puente.py
+sources
+tools
+/home/miguel/civerplay-fuentes/tools/fuentes-legitimas-caja.py
+/home/miguel/civerplay-fuentes/tools/puente-fuentes.py
+50 23 * * * cp -a /home/miguel/civerplay-epg-externa/civerplay-epg.xml /home/miguel/civerplay-tv-software/fuentes/civerplay-epg.xml # frenteA-tv-epg 2026-12-14 reversible: crontab -l | grep -v frenteA-tv-epg | crontab -
+3-59/5 * * * * /usr/bin/flock -n /home/miguel/civerplay-puente/puente.lock /usr/bin/python3 /home/miguel/civerplay-puente/puente-hp-lenovo.py # ola87-a espaciado 2->5min reversible: restaurar ~/crontab.bak-20261215-ola87-a
+1-59/2 * * * * flock -n ~/jellyseerr-watchdog/lock ~/jellyseerr-watchdog/jellyseerr-watchdog.sh
+*/2 * * * * curl -s -m 5 http://127.0.0.1:18798/ >/dev/null || (cd ~/civerplay-fuentes && setsid python3 tools/fuentes-legitimas-caja.py servir --puerto 18798 >> fuentes.log 2>&1 < /dev/null &)
+*/15 * * * * cd ~/civerplay-fuentes && flock -n .auto-sanar.lock nice -n 10 python3 tools/fuentes-legitimas-caja.py auto-sanar >> autosanar.log 2>&1 # civerplay-fuentes-auto
+17 4 * * * cd ~/civerplay-fuentes && python3 tools/crawler-archive.py --filas 100 >> crawler.log 2>&1 # civerplay-fuentes-auto
+*/10 * * * * curl -s -m 5 http://127.0.0.1:18797/salud >/dev/null || (cd ~/civerplay-fuentes && setsid python3 tools/puente-fuentes.py >> puente.log 2>&1 < /dev/null &) # puente-fuentes-watchdog
+@reboot sleep 30; cd ~/civerplay-fuentes && setsid python3 tools/puente-fuentes.py >> puente.log 2>&1 < /dev/null & # puente-fuentes-watchdog

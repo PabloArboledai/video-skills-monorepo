@@ -1,0 +1,52 @@
+sync motivo=despliegue-frente2 archive_activa=True candidatos=50 disponibles=34 audio_es=0 sin_resolver=14 excluidos={'prelinger': 49, 'opensource_movies': 50}
+
+real	0m16.138s
+user	0m0.804s
+sys	0m0.178s
+{
+ "lista_generado": "2026-12-17T05:16:34.951459+00:00",
+ "disponibles": 34,
+ "con_audio_espanol": 0,
+ "sin_resolver": 14,
+ "excluidos": {
+  "prelinger": 49,
+  "opensource_movies": 50
+ },
+ "tmdb_sin_filtro /api/v1/discover/movies?page=1": 20001,
+ "tmdb_sin_filtro /api/v1/discover/tv?page=1": 20001,
+ "tmdb_sin_filtro /api/v1/discover/trending?page=1": 10000
+}
+1938 Sex Madness tmdb 40091 NO LISTO: sin audio en español
+1955 The Fast And The Furious tmdb 20174 NO LISTO: sin audio en español
+None Dr. Sex. tmdb 135371 NO LISTO: sin audio en español
+1940 His Girl Friday tmdb 3085 NO LISTO: sin audio en español
+1967 Voyage to the Planet of Prehistoric Women tmdb 36530 NO LISTO: sin audio en español
+1959 House on Haunted Hill tmdb 15856 NO LISTO: sin audio en español
+1942 Jungle Book tmdb 23033 NO LISTO: sin audio en español
+2008 Sita Sings the Blues tmdb 20529 NO LISTO: sin audio en español
+1957 The Pied Piper of Hamelin tmdb 117772 NO LISTO: sin audio en español
+1987 Escape From Sobibor tmdb 25318 NO LISTO: sin audio en español
+1945 Nazi Concentration Camps tmdb 207659 NO LISTO: sin audio en español
+1930 Abraham Lincoln tmdb 130816 NO LISTO: sin audio en español
+1946 Dressed To Kill tmdb 20417 NO LISTO: sin audio en español
+1961 Diary of a Nudist tmdb 60991 NO LISTO: sin audio en español
+None The Child Molester (1964) tmdb 214403 NO LISTO: sin audio en español
+1954 Suddenly tmdb 18398 NO LISTO: sin audio en español
+None The Naked Witch tmdb 100671 NO LISTO: sin audio en español
+1946 The Stranger tmdb 20246 NO LISTO: sin audio en español
+1963 McLintock! tmdb 15263 NO LISTO: sin audio en español
+1938 Tarzan's Revenge tmdb 76089 NO LISTO: sin audio en español
+1947 My Favorite Brunette tmdb 18649 NO LISTO: sin audio en español
+1925 The Phantom of the Opera tmdb 964 NO LISTO: sin audio en español
+1939 Gulliver's Travels tmdb 42518 NO LISTO: sin audio en español
+1916 20,000 Leagues Under the Sea tmdb 30266 NO LISTO: sin audio en español
+1925 The Lost World tmdb 2981 NO LISTO: sin audio en español
+None Invasion of the Bee girls tmdb 27084 NO LISTO: sin audio en español
+1954 Killers From Space tmdb 23045 NO LISTO: sin audio en español
+1945 Scarlet Street tmdb 17058 NO LISTO: sin audio en español
+1951 Royal Wedding tmdb 18646 NO LISTO: sin audio en español
+1936 As You Like It tmdb 43870 NO LISTO: sin audio en español
+1941 Meet John Doe tmdb 32574 NO LISTO: sin audio en español
+1939 The Flying Deuces tmdb 22999 NO LISTO: sin audio en español
+1949 Impact tmdb 25503 NO LISTO: sin audio en español
+1973 Horror Express tmdb 993143 NO LISTO: sin audio en español

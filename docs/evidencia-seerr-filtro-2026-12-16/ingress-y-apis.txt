@@ -1,0 +1,126 @@
+/etc/cloudflared/:
+total 92
+drwxr-xr-x   2 root   root    4096 Dec 16 11:47 .
+drwxr-xr-x 170 root   root   12288 Dec 16 07:00 ..
+-rw-------   1 root   root     240 Dec  8 14:17 agentes-hp-one.token
+-rw-rw-r--   1 miguel miguel   175 Mar 19  2026 bebb7adc-ef5d-4f88-9d71-b8815908a483.json
+-rw-r--r--   1 root   root       0 Mar 26  2026 cert.pem
+-rw-------   1 root   root     194 Nov 30 12:43 civer-hp-one.env
+-rw-rw-r--   1 root   root    2317 Dec 16 11:47 config.yml
+-rw-r--r--   1 root   root    1126 Sep  9 00:53 config.yml.bak_20260909065348
+-rw-r--r--   1 root   root    2248 Dec 16 11:47 config.yml.bak-fuentes-20261216
+-rw-rw-r--   1 root   root    1881 Dec 14 12:07 config.yml.bak-g51-mesh-20261214-144052
+-rw-rw-r--   1 root   root    1952 Dec 14 14:40 config.yml.bak-g53-mesh-20261214-145544
+-rw-rw-r--   1 root   root    2177 Dec 15 16:50 config.yml.bak-jellyseerr-20261215
+-rw-rw-r--   1 root   root    2248 Dec 15 16:50 config.yml.bak-jellyseerr404-20261215-1845
+-rw-rw-r--   1 root   root    1330 Dec 10 22:25 config.yml.bak-plataformas-hp-20261213-162602
+-rw-rw-r--   1 root   root    1817 Dec 13 16:27 config.yml.bak-vault-h1-20261214-120657
+-rw-r--r--   1 root   root    1257 Dec 10 22:16 config.yml.bak-volume-platform
+-rw-------   1 root   root     253 Apr  3  2026 discovery-site-prod.env
+-rw-------   1 root   root     253 Apr  2  2026 hub-sync-prod.env
+-rw-rw-r--   1 miguel miguel   254 Jul  8 08:24 memories-prod.env
+-rw-------   1 root   root     254 Mar 31  2026 nextcloud-prod.env
+-rw-------   1 root   root     254 Mar 31  2026 pocketbase-prod.env
+-rw-------   1 root   root     254 Mar 31  2026 stalwart-prod.env
+
+/home/miguel/.cloudflared/:
+total 96
+drwxrwxr-x   2 miguel miguel  4096 Dec 16 19:45 .
+drwxrwx--- 320 miguel miguel 69632 Dec 16 22:08 ..
+-rw-------   1 miguel miguel   240 Dec 16 19:45 agentes-local-b-token
+-rw-------   1 miguel miguel   240 Dec 16 19:45 agentes-local-token
+-rw-r--r--   1 miguel miguel   240 Dec 10 08:41 docker-agentes-hp-one-token
+-rw-------   1 miguel miguel   240 Dec 10 08:41 docker-agentes-token
+-rw-r--r--   1 miguel miguel   240 Dec 10 13:28 gemelo-agentes-token
+/etc/cloudflared/config.yml.bak-jellyseerr404-20261215-1845:62:  - hostname: jellyseerr-hp.inea.mx
+/etc/cloudflared/config.yml.bak-jellyseerr404-20261215-1845:63:    service: http://127.0.0.1:5055
+/etc/cloudflared/config.yml.bak-fuentes-20261216:62:  - hostname: jellyseerr-hp.inea.mx
+/etc/cloudflared/config.yml.bak-fuentes-20261216:63:    service: http://127.0.0.1:5055
+/etc/cloudflared/config.yml:62:  - hostname: jellyseerr-hp.inea.mx
+/etc/cloudflared/config.yml:63:    service: http://127.0.0.1:5055
+/etc/cloudflared/config.yml:64:  - hostname: fuentes-hp.inea.mx
+/etc/cloudflared/config.yml:65:    service: http://127.0.0.1:18798
+active
+root        1309  0.8  0.2 1360268 31416 ?       Ssl  11:06   5:31 /usr/local/bin/cloudflared tunnel --no-autoupdate run --token-file /etc/cloudflared/agentes-hp-one.token
+miguel      1445  0.8  0.2 1360268 32384 ?       Sl   11:06   5:35 /usr/local/bin/cloudflared tunnel --no-autoupdate run
+miguel      1746  0.9  0.2 1294916 32160 ?       Ssl  11:06   6:16 /usr/bin/cloudflared tunnel --metrics 127.0.0.1:20247 run --token-file /home/miguel/.cloudflare/ha-mail-token
+65532       6634  0.8  0.2 1260880 34144 ?       Ssl  11:09   5:54 cloudflared --no-autoupdate tunnel --no-autoupdate run --token-file /run/secrets/cf-token
+65532       6785  0.6  0.2 1260880 34240 ?       Ssl  11:09   4:24 cloudflared --no-autoupdate tunnel --no-autoupdate run --token-file /run/secrets/cf-token
+root       52614  0.8  0.2 1294916 35060 ?       Ssl  11:47   5:19 /usr/bin/cloudflared --no-autoupdate --config /etc/cloudflared/config.yml tunnel run
+65532      54992  0.6  0.2 1261136 35148 ?       Ssl  11:49   4:07 cloudflared --no-autoupdate tunnel --config /etc/cloudflared/config.yml run
+root      528827  0.7  0.3 1260624 38068 ?       Ssl  19:46   1:03 cloudflared --no-autoupdate tunnel --no-autoupdate run --token-file /run/secrets/cf-token
+root      529192  0.7  0.3 1260880 37752 ?       Ssl  19:46   1:03 cloudflared --no-autoupdate tunnel --no-autoupdate run --token-file /run/secrets/cf-token
+ghcr.io/seerr-team/seerr:latest running mounts=/home/miguel/jellyseerr/config:/app/config 
+{"ultima_sync": "2026-12-17T04:51:51+00:00", "motivo": "fuentes", "descubrir_items": 50}
+{
+ "items": [
+  {
+   "id": "el-diablo-viste-a-la-moda_202101",
+   "titulo": "EL DIABLO VISTE A LA MODA",
+   "ano": null,
+   "idioma": "es",
+   "audio_espanol": true,
+   "audio_verificado": "metadata language=spa; pista no verificada",
+   "licencia": "https://creativecommons.org/licenses/by-nd/4.0/",
+   "fuente": "Internet Archive",
+   "url": "https://archive.org/details/el-diablo-viste-a-la-moda_202101",
+   "disponible": true,
+   "seerr": "https://jellyseerr-hp.inea.mx/search?query=EL%20DIABLO%20VISTE%20A%20LA%20MODA"
+  },
+  {
+   "id": "maid-for-pleasure-rotte-a-tutte-le-esperienze-1974-marcel
+{
+ "puente": "vivo",
+ "puerto": 18797,
+ "fuentes": {
+  "rutas": 739,
+  "dominios_raiz_unicos": 592,
+  "categorias_api": {
+   "peliculas": 5,
+   "series-tv": 6,
+   "imagenes": 19,
+   "libros": 16,
+   "revistas-periodicos": 6,
+   "audio-musica": 9,
+   "audiolibros": 1,
+   "catalogo-mixto": 555
+  },
+  "inventario_ia": 149
+ },
+ "consumidores": [
+  {
+   "app": "prowlarr",
+   "puerto": 9696,
+   "indexers": [
+    "Fuentes / Indexers",
+    "LimeTorrents",
+    "The Pirate Bay",
+    "YTS"
+   ],
+   "n_indexers": 4,
+   "redundancia": "ok (>=2 fuentes)",
+   "health": [
+    "IndexerStatusCheck:warning",
+    "ApplicationLongTermStatusCheck:warning"
+   ],
+   "estado": "vivo"
+  },
+  {
+   "app": "radarr",
+   "puerto": 7878,
+   "indexers": [
+    "Fuentes / Indexers",
+    "YTS (Prowlarr)"
+   ],
+   "n_indexers": 2,
+   "redundancia": "ok (>=2 fuentes)",
+   "health": [
+    "IndexerLongTermStatusCheck:warning"
+   ],
+   "estado": "vivo"
+  },
+  {
+   "app": "sonarr",
+   "puerto": 8989,
+   "indexers": [
+    "Fuen

@@ -1,0 +1,20 @@
+settings keys ['clientId', 'jellyfin', 'jobs', 'main', 'metadataSettings', 'migrations', 'network', 'notifications', 'plex', 'public', 'radarr', 'sessionSecret', 'sonarr', 'tautulli', 'vapidPrivate', 'vapidPublic']
+main keys ['apiKey', 'applicationTitle', 'applicationUrl', 'blocklistLanguage', 'blocklistRegion', 'blocklistedTags', 'blocklistedTagsLimit', 'cacheImages', 'defaultPermissions', 'defaultQuotas', 'discoverRegion', 'enableSpecialEpisodes', 'hideAvailable', 'hideBlocklisted', 'hideRequested', 'localLogin', 'locale', 'mediaServerLogin', 'mediaServerType', 'newPlexLogin', 'originalLanguage', 'partialRequestsEnabled', 'streamingRegion', 'trustProxy', 'versionCheck', 'youtubeUrl']
+apiKey present True
+/api/v1/status 200 results 0 total None
+/api/v1/discover/movies?page=1 200 results 20 total 20001
+   movie 1584720 Recep İvedik 8 - Bölüm 1: Veresiye 2026-12-11
+   movie 1003596 Vengadores: Doomsday 2026-12-16
+   movie 1170608 Dune: Parte tres 2026-12-15
+/api/v1/discover/tv?page=1 200 results 20 total 20001
+   tv 337372 Eşref Tek 2026-12-15
+   tv 33238 Running Man 2010-07-11
+   tv 22980 Watch What Happens Live with Andy Cohen 2009-07-16
+/api/v1/discover/trending?page=1 200 results 20 total 10000
+   movie 1003596 Vengadores: Doomsday 2026-12-16
+   movie 1170608 Dune: Parte tres 2026-12-15
+   tv 337372 Eşref Tek 2026-12-15
+/api/v1/search?query=Night%20of%20the%20Living%20Dead&page=1 200 results 20 total 52
+   movie 10331 La noche de los muertos vivientes 1968-10-04
+   movie 19185 La noche de los muertos vivientes 1990-10-19
+   movie 1645603 La noche de los muertos vivientes. Estallido zombi 2026-07-03

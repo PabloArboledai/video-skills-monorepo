@@ -1,0 +1,19 @@
+miguel@100.104.166.73's password: 
+http://127.0.0.1:5055 /api/v1/discover/movies?page=1 -> 200 None total 20001 primero ['Recep İvedik 8 - Bölüm 1: Veresiye', 'Vengadores: Doomsday']
+http://127.0.0.1:5055 /api/v1/discover/tv?page=1 -> 200 None total 20001 primero ['Eşref Tek', 'Running Man']
+http://127.0.0.1:5055 /api/v1/discover/trending?page=1 -> 200 None total 10000 primero ['Vengadores: Doomsday', 'Dune: Parte tres']
+http://127.0.0.1:5055 /api/v1/search?query=Vengadores%20Doomsday -> 200 None total 2 primero ['Vengadores: Doomsday', 'Mesa redonda con el reparto de Vengadores: Doomsday']
+http://127.0.0.1:5055 /api/v1/search?query=House%20on%20Haunted%20Hill -> 200 None total 8 primero ['Return to House on Haunted Hill', 'House on Haunted Hill']
+http://127.0.0.1:5056 /api/v1/discover/movies?page=1 -> 200 solo-disponibles total 40 primero ['Sex Madness', 'The Fast and the Furious']
+http://127.0.0.1:5056 /api/v1/discover/tv?page=1 -> 200 solo-disponibles total 0 primero []
+http://127.0.0.1:5056 /api/v1/discover/trending?page=1 -> 200 solo-disponibles total 40 primero ['Sex Madness', 'The Fast and the Furious']
+http://127.0.0.1:5056 /api/v1/search?query=Vengadores%20Doomsday -> 200 solo-disponibles total 0 primero []
+http://127.0.0.1:5056 /api/v1/search?query=House%20on%20Haunted%20Hill -> 200 solo-disponibles total 1 primero ['La mansión de los horrores']
+http://192.168.1.134:5056 /api/v1/discover/movies?page=1 -> 200 solo-disponibles total 40 primero ['Sex Madness', 'The Fast and the Furious']
+http://192.168.1.134:5056 /api/v1/discover/tv?page=1 -> 200 solo-disponibles total 0 primero []
+http://192.168.1.134:5056 /api/v1/discover/trending?page=1 -> 200 solo-disponibles total 40 primero ['Sex Madness', 'The Fast and the Furious']
+http://192.168.1.134:5056 /api/v1/search?query=Vengadores%20Doomsday -> 200 solo-disponibles total 0 primero []
+http://192.168.1.134:5056 /api/v1/search?query=House%20on%20Haunted%20Hill -> 200 solo-disponibles total 1 primero ['La mansión de los horrores']
+sin auth filtro discover 401
+login passthrough 200
+estado {"generado": "2026-12-17T05:18:51.848489+00:00", "motivo": "despliegue-frente2-v3", "fuente_archive_activa": true, "inventario_total": 149, "candidatos": 50, "excluidos_por_coleccion": {"prelinger": 49, "opensource_movies": 50}, "disponibles": 40, "con_audio_espanol": 0, "sin_resolver": [{"titulo": "CUKESIM's New Job! ( Charles Chaplin-1915)", "ano": null, "motivo": "sin coincidencia exacta titulo

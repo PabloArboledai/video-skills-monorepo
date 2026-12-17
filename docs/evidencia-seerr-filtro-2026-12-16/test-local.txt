@@ -1,0 +1,2 @@
+sync motivo=test archive_activa=True candidatos=50 disponibles=48 audio_es=0 sin_resolver=0 excluidos={'prelinger': 49, 'opensource_movies': 50} 
+OK disponibles=48 sin_resolver=0 401-sin-sesion, discover/search filtrados, passthrough

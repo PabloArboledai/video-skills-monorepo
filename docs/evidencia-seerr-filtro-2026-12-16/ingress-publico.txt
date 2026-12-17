@@ -1,0 +1,9 @@
+ingress jellyseerr-hp -> 5056
+  - hostname: jellyseerr-hp.inea.mx
+    service: http://127.0.0.1:5056
+Validating rules from /etc/cloudflared/config.yml
+OK
+plataformas-hp-cloudflared
+
+active
+plataformas-hp-cloudflared Up 15 seconds

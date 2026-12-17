@@ -1,0 +1,16 @@
+intento1 filtro-salud error code: 1033
+
+intento2 filtro-salud {"ok": true, "servicio": "seerr-filtro", "disponibles": 40}
+intento3 filtro-salud {"ok": true, "servicio": "seerr-filtro", "disponibles": 40}
+intento4 filtro-salud {"ok": true, "servicio": "seerr-filtro", "disponibles": 40}
+intento5 filtro-salud {"ok": true, "servicio": "seerr-filtro", "disponibles": 40}
+https://jellyseerr-hp.inea.mx/login 200 1.292635s
+https://fuentes-hp.inea.mx/api/sync 000 20.003116s
+https://fuentes-hp.inea.mx/descubrir 000 20.002262s
+https://prowlarr-hp.inea.mx/ 302 0.492474s
+https://radarr-hp.inea.mx/ 302 0.476629s
+https://sonarr-hp.inea.mx/ 302 0.541351s
+PUBLICO /api/v1/discover/movies?page=1 200 solo-disponibles total 40 ['El gabinete del doctor Caligari', 'Juan Nadie', 'Luna nueva']
+PUBLICO /api/v1/discover/movies?page=2 200 solo-disponibles total 40 ['Sita Sings the Blues', 'Viaje al planeta de las mujeres prehistóricas', '20.000 leguas de viaje submarino']
+PUBLICO /api/v1/discover/tv?page=1 200 solo-disponibles total 0 []
+PUBLICO /api/v1/search?query=Vengadores%20Doomsday 200 solo-disponibles total 0 []

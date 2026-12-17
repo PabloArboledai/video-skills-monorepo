@@ -1,0 +1,18 @@
+ANTES
+2026-12-17T05:23:17.936497+00:00 orden-popularidad 40
+{
+ "resultados": [
+  {
+   "entrada": "https://archive.org/",
+   "estado": "duplicada"
+  }
+ ]
+}
+t+ 5 2026-12-17T05:23:17.936497+00:00 orden-popularidad 40
+t+ 10 2026-12-17T05:24:02.387786+00:00 fuentes 40
+t+ 15 2026-12-17T05:24:02.387786+00:00 fuentes 40
+t+ 20 2026-12-17T05:24:02.387786+00:00 fuentes 40
+t+ 25 2026-12-17T05:24:02.387786+00:00 fuentes 40
+t+ 30 2026-12-17T05:24:02.387786+00:00 fuentes 40
+{"ultima_sync": "2026-12-17T05:23:54+00:00", "motivo": "fuentes", "descubrir_items": 50}
+{"ok": true, "servicio": "seerr-filtro", "disponibles": 40}

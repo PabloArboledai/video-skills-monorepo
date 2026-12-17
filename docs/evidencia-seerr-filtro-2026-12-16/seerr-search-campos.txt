@@ -1,0 +1,22 @@
+{'hideAvailable': False, 'hideRequested': False, 'discoverRegion': '', 'locale': 'es', 'applicationTitle': 'CiverPlay Pedidos'}
+['adult', 'backdropPath', 'genreIds', 'id', 'mediaInfo', 'mediaType', 'originalLanguage', 'originalTitle', 'overview', 'popularity', 'posterPath', 'releaseDate', 'title', 'video', 'voteAverage', 'voteCount']
+{'id': 10331, 'mediaType': 'movie', 'title': 'La noche de los muertos vivientes', 'originalTitle': 'Night of the Living Dead', 'originalLanguage': 'en', 'releaseDate': '1968-10-04', 'posterPath': '/5cjDlHqfb6CJV9gUcAcSp7jlEs4.jpg', 'mediaInfo': {'downloadStatus': [], 'downloadStatus4k': [], 'id': 1, 'mediaType': 'movie', 'tmdbId': 10331, 'tvdbId': None, 'imdbId': None, 'status': 3, 'status4k': 1, 'createdAt': '2026-12-16T01:09:44.000Z', 'updatedAt': '2026-12-16T01:09:44.000Z', 'lastSeasonChange': '2026-12-16T01:09:44.000Z', 'mediaAddedAt': '2026-12-16T01:09:44.000Z', 'serviceId': 0, 'serviceId4k': None, 'externalServiceId': 5, 'externalServiceId4k': None, 'externalServiceSlug': '10331', 'externalServiceSlug4k': None, 'ratingKey': None, 'ratingKey4k': None, 'jellyfinMediaId': None, 'jellyfinMediaId4k': None, 'watchlists': [], 'serviceUrl': 'https://radarr-hp.inea.mx/movie/10331'}}
+~/civerplay-fuentes/sources/catalogo-inventario.json 149 1797471057.0422401
+~/civerplay-fuentes/sources/descubrir-espanol.json 50 1797480022.0
+~/civerplay-fuentes/sources/fuentes-legitimas.json 739 1797483111.4241548
+~/civerplay-fuentes/sources/sync-estado.json 0 1797483111.4361546
+total 496
+drwxrwxr-x 2 miguel miguel   4096 Dec 16 21:38 .
+drwxrwxr-x 5 miguel miguel   4096 Dec 16 21:54 ..
+-rw-rw-r-- 1 miguel miguel  49413 Dec 16 18:30 catalogo-inventario.json
+-rw-rw-r-- 1 miguel miguel     50 Dec 16 18:44 config.json
+-rw-rw---- 1 miguel miguel  28414 Dec 16 21:00 descubrir-espanol.json
+-rw-rw-r-- 1 miguel miguel     67 Dec 16 18:56 diseno.json
+-rw-rw-r-- 1 miguel miguel     67 Dec 16 18:56 diseno.json.bak-20261216-nombre
+-rw-rw-r-- 1 miguel miguel   4369 Dec 16 18:30 fuentes-antes-autosanar-20261216.json
+-rw-rw-r-- 1 miguel miguel 384450 Dec 16 21:51 fuentes-legitimas.json
+-rw-rw-r-- 1 miguel miguel    920 Dec 16 19:36 idioma-inventario.json
+-rw-rw-r-- 1 miguel miguel    316 Dec 16 19:37 solicitudes.json
+-rw-rw-r-- 1 miguel miguel     93 Dec 16 21:51 sync-estado.json
+a7fcfc9a0a4a1106a2692d106e20a410  /home/miguel/civerplay-fuentes/tools/fuentes-legitimas-caja.py
+f561cb790569c5273dcc4c51858fd551  /home/miguel/civerplay-fuentes/tools/puente-fuentes.py

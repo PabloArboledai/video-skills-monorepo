@@ -1,0 +1,32 @@
+2026-12-16T22:42:41-07:00
+ 22:42:41 up 11:38,  3 users,  load average: 22.96, 38.47, 31.08
+{"ok": true, "servicio": "seerr-filtro", "disponibles": 40}
+publico login 200 0.916593s
+
+{"ok": true, "servicio": "seerr-filtro", "disponibles": 40}
+  - hostname: jellyseerr-hp.inea.mx
+    service: http://127.0.0.1:5056
+/etc/cloudflared/config.yml.bak-seerr-filtro-20261216
+*/2 * * * * curl -s -m 5 http://127.0.0.1:5056/filtro-salud >/dev/null || (cd ~/civerplay-fuentes && setsid python3 tools/seerr-filtro.py servir >> seerr-filtro.log 2>&1 < /dev/null &) # seerr-filtro-watchdog
+@reboot sleep 35; cd ~/civerplay-fuentes && setsid python3 tools/seerr-filtro.py servir >> seerr-filtro.log 2>&1 < /dev/null & # seerr-filtro-watchdog
+civerplay-seerr Up 12 hours
+{
+ "lista_generado": "2026-12-17T05:42:41.480482+00:00",
+ "disponibles": 40,
+ "con_audio_espanol": 0,
+ "sin_resolver": 8,
+ "excluidos": {
+  "prelinger": 49,
+  "opensource_movies": 50
+ },
+ "tmdb_sin_filtro /api/v1/discover/movies?page=1": 20001,
+ "tmdb_sin_filtro /api/v1/discover/tv?page=1": 20001,
+ "tmdb_sin_filtro /api/v1/discover/trending?page=1": 10000
+}
+1919 Das Kabinett des Doktor Caligari ( The Cabinet of Dr. Caligari ) tmdb 234 NO LISTO: sin audio en español
+1941 Meet John Doe tmdb 32574 NO LISTO: sin audio en español
+1940 His Girl Friday tmdb 3085 NO LISTO: sin audio en español
+1963 McLintock! tmdb 15263 NO LISTO: sin audio en español
+1925 The Phantom of the Opera tmdb 964 NO LISTO: sin audio en español
+1945 Scarlet Street tmdb 17058 NO LISTO: sin audio en español
+1959 House on Haunted Hill tmdb 15856 NO LISTO: sin audio en español
