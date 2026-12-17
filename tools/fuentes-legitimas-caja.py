@@ -19,11 +19,15 @@ Uso:
   python3 tools/fuentes-legitimas-caja.py verificar
 """
 import argparse
+import csv
 import html
+import io
+import time
 import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -31,6 +35,7 @@ from urllib.parse import parse_qs, urlparse
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOGO = os.path.join(RAIZ, "sources", "fuentes-legitimas.json")
+INVENTARIO = os.path.join(RAIZ, "sources", "catalogo-inventario.json")
 
 # dominio -> (nombre, tipo, nota de derechos)
 LEGITIMAS = {
@@ -98,16 +103,64 @@ def dominio_legitimo(host):
     return None
 
 
-def verificar_http(url, timeout=15):
-    req = urllib.request.Request(
-        url, method="GET",
-        headers={"User-Agent": "CiverPlay-fuentes/1.0"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            r.read(2048)
-            return {"activo": r.status < 400, "http": r.status}
-    except Exception as e:
-        return {"activo": False, "error": type(e).__name__}
+def verificar_http(url, timeout=15, reintentos=3):
+    """Activo si responde; 403/429 = servidor vivo que limita bots
+    (alcanzable, no caido). Reintenta con espera creciente."""
+    ultimo = {"activo": False, "error": "sin_intento"}
+    for intento in range(max(1, reintentos)):
+        req = urllib.request.Request(
+            url, method="GET",
+            headers={"User-Agent": "CiverPlay-fuentes/1.0 "
+                                   "(+https://fuentes-hp.inea.mx)"})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                r.read(2048)
+                return {"activo": r.status < 400, "http": r.status}
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429):
+                return {"activo": True, "http": e.code,
+                        "nota": "alcanzable; limita bots"}
+            ultimo = {"activo": False, "http": e.code,
+                      "error": f"HTTP{e.code}"}
+        except Exception as e:
+            ultimo = {"activo": False, "error": type(e).__name__}
+        if intento < reintentos - 1:
+            time.sleep(2 * (intento + 1))
+    return ultimo
+
+
+def auto_sanar():
+    """Auto-healing continuo: re-verifica y reactiva toda fuente que
+    responda, salvo las desactivadas/archivadas MANUALMENTE por clic
+    (campo manual=true), que nunca se tocan. Las que sigan caidas
+    quedan contempladas en reintento con contador de fallos."""
+    datos = cargar()
+    informe = []
+    for f in datos["fuentes"]:
+        if f.get("manual") and f.get("estado") in ("desactivada",
+                                                   "archivada"):
+            informe.append({"url": f["url"], "resultado":
+                            "manual_no_tocada"})
+            continue
+        salud = verificar_http(f["url"])
+        f.update({"activo": salud["activo"], "http": salud.get("http"),
+                  "error": salud.get("error"), "nota": salud.get("nota"),
+                  "verificada": ahora()})
+        if salud["activo"]:
+            f["estado"] = "activa"
+            f["no_contemplar"] = False
+            f["fallos"] = 0
+            informe.append({"url": f["url"], "resultado": "activa",
+                            "http": salud.get("http")})
+        else:
+            f["fallos"] = int(f.get("fallos") or 0) + 1
+            f["no_contemplar"] = True
+            f["proximo_reintento"] = "siguiente ciclo auto-sanar"
+            informe.append({"url": f["url"], "resultado": "en_reintento",
+                            "fallos": f["fallos"],
+                            "error": salud.get("error")})
+    guardar(datos)
+    return informe
 
 
 def procesar_lineas(lineas, verificar=True):
@@ -164,6 +217,8 @@ def accion(url, verbo):
                 f["estado"] = {"activar": "activa",
                                "desactivar": "desactivada",
                                "archivar": "archivada"}[verbo]
+                # clic humano manda: auto-sanar nunca reactiva manuales
+                f["manual"] = verbo in ("desactivar", "archivar")
                 f["no_contemplar"] = f["estado"] != "activa" or \
                     f.get("activo") is False
             else:
@@ -188,8 +243,38 @@ def diagnostico():
                          if f.get("estado") == "desactivada"],
         "archivadas": [f["url"] for f in fuentes
                        if f.get("estado") == "archivada"],
+        "manuales_no_tocadas": [f["url"] for f in fuentes
+                                if f.get("manual")],
+        "en_reintento": [{"url": f["url"], "fallos": f.get("fallos", 0),
+                          "error": f.get("error")} for f in fuentes
+                         if f.get("no_contemplar")
+                         and not f.get("manual")],
+        "inventario_items": len(cargar_inventario()),
         "fuentes": fuentes,
     }
+
+
+def cargar_inventario():
+    if os.path.exists(INVENTARIO):
+        try:
+            with open(INVENTARIO, encoding="utf-8") as fh:
+                return json.load(fh).get("items", [])
+        except Exception:
+            return []
+    return []
+
+
+def exportar_csv():
+    salida = io.StringIO()
+    w = csv.writer(salida)
+    w.writerow(["nombre", "url", "tipo", "estado", "activo", "http",
+                "manual", "derechos"])
+    for f in cargar()["fuentes"]:
+        w.writerow([f.get("nombre"), f.get("url"), f.get("tipo"),
+                    f.get("estado", "activa"), f.get("activo"),
+                    f.get("http"), bool(f.get("manual")),
+                    f.get("derechos")])
+    return salida.getvalue()
 
 
 ROBOTS = """# CiverPlay Fuentes - acceso abierto para personas, buscadores e IA
@@ -298,11 +383,55 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <button class="secundario" type="submit">Verificar todas</button></div></form>
 <p class="ayuda">También acepta líneas como <code>https://archive.org/ 2</code>. Solo entran dominios legítimos conocidos; el resto se rechaza con el motivo.</p></section>
 {salida_html}
+<section class="card"><h2>Diagnóstico y auto-solución</h2>
+<p class="ayuda">El sistema se auto-sana en cada ciclo: re-verifica con reintentos y reactiva toda fuente que responda. Solo quedan fuera las que <strong>tú desactives o archives con clic</strong>; esas nunca se tocan. Las caídas quedan contempladas en reintento con contador de fallos.</p>
+<div class="stats"><div class="stat"><b>{len(datos["en_reintento"])}</b><span>en reintento</span></div>
+<div class="stat"><b>{len(datos["manuales_no_tocadas"])}</b><span>manuales (no se tocan)</span></div>
+<div class="stat"><b>{datos["inventario_items"]}</b><span>ítems en inventario</span></div></div>
+<form method="post" action="/auto-sanar"><div class="botones">
+<button type="submit">Auto-sanar ahora</button></div></form>
+<div class="botones"><a href="/exportar.csv"><button class="secundario" type="button">Exportar CSV</button></a>
+<a href="/exportar.json"><button class="secundario" type="button">Exportar JSON</button></a>
+<a href="/inventario"><button class="secundario" type="button">Ver inventario / catálogo</button></a></div></section>
 <section class="card"><h2>Todas las fuentes</h2><div class="tabla"><table>
 <thead><tr><th>Nombre</th><th>URL</th><th>Estado</th><th>Acciones</th></tr></thead>
 <tbody>{filas}</tbody></table></div></section>
 <footer>Acceso público para personas, buscadores y asistentes de IA · <a href="/robots.txt">robots.txt</a> · <a href="/api/estado">API de estado</a></footer>
 </main></body></html>"""
+
+
+def pagina_inventario(q=""):
+    items = cargar_inventario()
+    if q:
+        ql = q.lower()
+        items = [i for i in items
+                 if ql in (i.get("titulo", "") + str(i.get("ano", ""))
+                            ).lower()]
+    filas = ""
+    for i in items[:200]:
+        titulo = html.escape(str(i.get("titulo", "")))
+        url = html.escape(i.get("url", ""), quote=True)
+        buscar = html.escape(
+            "https://jellyseerr-hp.inea.mx/search?query="
+            + urllib.request.quote(str(i.get("titulo", ""))), quote=True)
+        filas += (f'<tr><td><strong>{titulo}</strong>'
+                  f'<span class="tipo">{html.escape(str(i.get("ano") or ""))}'
+                  f' · {html.escape(i.get("coleccion", ""))}</span></td>'
+                  f'<td><a href="{url}">ver en fuente</a></td>'
+                  f'<td>{html.escape(i.get("licencia", "verificar"))}</td>'
+                  f'<td><div class="acciones"><a href="{buscar}">'
+                  f'<button class="mini" type="button">Solicitar en Seerr'
+                  f'</button></a></div></td></tr>')
+    return pagina().replace(
+        "<section class=\"card\"><h2>Diagnóstico",
+        f'''<section class="card"><h2>Inventario del catálogo ({len(items)} ítems)</h2>
+<form method="get" action="/inventario"><label>Buscar título o año</label>
+<textarea name="q" style="min-height:52px" placeholder="Night of the Living Dead">{html.escape(q)}</textarea>
+<div class="botones"><button type="submit">Buscar</button></div></form>
+<div class="tabla"><table><thead><tr><th>Título</th><th>Fuente</th><th>Licencia</th><th>Acción</th></tr></thead>
+<tbody>{filas}</tbody></table></div>
+<p class="ayuda">Catálogo cosechado por API pública de Archive.org (dominio público/CC0, con pausa entre llamadas). Exportar: <a href="/api/inventario">JSON</a>.</p></section>
+<section class="card"><h2>Diagnóstico''', 1)
 
 
 class Manejador(BaseHTTPRequestHandler):
@@ -323,16 +452,41 @@ class Manejador(BaseHTTPRequestHandler):
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                 '<url><loc>https://fuentes-hp.inea.mx/</loc></url></urlset>',
                 "application/xml; charset=utf-8")
+        elif self.path.startswith("/exportar.csv"):
+            self._responder(exportar_csv(), "text/csv; charset=utf-8")
+        elif self.path.startswith("/exportar.json"):
+            self._responder(json.dumps(cargar(), ensure_ascii=False,
+                                       indent=1), "application/json")
+        elif self.path.startswith("/api/inventario"):
+            q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
+            items = cargar_inventario()
+            if q:
+                items = [i for i in items
+                         if q.lower() in str(i.get("titulo", "")).lower()]
+            self._responder(json.dumps({"items": items},
+                                       ensure_ascii=False, indent=1),
+                            "application/json")
+        elif self.path.startswith("/inventario"):
+            q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
+            self._responder(pagina_inventario(q))
         elif self.path.startswith("/api/"):
             self._responder(json.dumps(diagnostico(), ensure_ascii=False,
                                        indent=1), "application/json")
         else:
             self._responder(pagina())
 
+    def do_HEAD(self):
+        # rastreadores/IA usan HEAD: responder como GET sin cuerpo
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.end_headers()
+
     def do_POST(self):
         n = int(self.headers.get("Content-Length", 0))
         datos = parse_qs(self.rfile.read(n).decode("utf-8", "replace"))
-        if self.path.startswith("/accion"):
+        if self.path.startswith("/auto-sanar"):
+            res = auto_sanar()
+        elif self.path.startswith("/accion"):
             res = accion(datos.get("url", [""])[0],
                          datos.get("verbo", [""])[0])
         elif self.path.startswith("/verificar"):
@@ -373,6 +527,8 @@ def main():
     sub.add_parser("listar")
     sub.add_parser("verificar")
     sub.add_parser("diagnostico")
+    sub.add_parser("auto-sanar")
+    sub.add_parser("exportar-csv")
     for verbo in ("activar", "desactivar", "archivar", "quitar"):
         p = sub.add_parser(verbo)
         p.add_argument("url")
@@ -383,6 +539,10 @@ def main():
         HTTPServer((args.host, args.puerto), Manejador).serve_forever()
     elif args.cmd in ("activar", "desactivar", "archivar", "quitar"):
         print(json.dumps(accion(args.url, args.cmd), ensure_ascii=False))
+    elif args.cmd == "auto-sanar":
+        print(json.dumps(auto_sanar(), ensure_ascii=False, indent=1))
+    elif args.cmd == "exportar-csv":
+        print(exportar_csv())
     elif args.cmd == "diagnostico":
         print(json.dumps(diagnostico(), ensure_ascii=False, indent=1))
     elif args.cmd == "agregar":
