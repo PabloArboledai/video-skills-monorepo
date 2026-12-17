@@ -12,7 +12,7 @@ a{color:#ffd166}code{background:#222;padding:.1em .35em;border-radius:4px}
 pre{background:#1c1c1c;padding:12px;border-radius:8px;overflow-x:auto}
 figure{margin:14px 0}img{max-width:100%;border-radius:10px;border:1px solid #333}
 figcaption{color:#bbb;font-size:.9em;margin-top:6px}
-table{border-collapse:collapse;width:100%}td,th{border:1px solid #444;padding:8px;text-align:left}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #444;padding:8px;text-align:left;vertical-align:top}
 .aviso{background:#2a2113;border:1px solid #e8b33d;border-radius:8px;padding:12px}
 @media(min-width:700px){.par{display:grid;grid-template-columns:1fr 1fr;gap:14px}}
 </style>
@@ -20,13 +20,20 @@ table{border-collapse:collapse;width:100%}td,th{border:1px solid #444;padding:8p
 <body>
 <main>
 <h1>🎬 Tutorial familiar: pedir películas y series y verlas en CiverPlay</h1>
-<p>Guía paso a paso desde cero. Solo necesitas el teléfono o la computadora y
-tu contraseña de las plataformas (pídela a Rubén en persona; aquí no se
-escribe ninguna contraseña).</p>
+<p>Guía paso a paso desde cero, en español latino. Solo necesitas el celular
+o la computadora y tu contraseña de las plataformas (pídela a Rubén en
+persona; aquí no se escribe ninguna contraseña).</p>
+<p><small>Actualizado: 2026-12-16 (noche, hora de Ciudad Juárez).</small></p>
+<p class="aviso"><strong>Regla de la casa: audio en español obligatorio.</strong>
+Una película o serie solo se marca <strong>lista</strong> si trae audio en
+español (latino de preferencia). Los subtítulos en español ayudan, pero
+<strong>no sustituyen</strong> el audio. Si un título solo se consigue en
+inglés, queda como <strong>NO LISTO</strong> aunque se pueda reproducir.</p>
 <table>
 <tr><th>Quiero…</th><th>Enlace</th></tr>
+<tr><td>Ver solo lo que sí está en nuestras fuentes, en español</td><td><a href="https://fuentes-hp.inea.mx/descubrir">fuentes-hp.inea.mx/descubrir</a></td></tr>
 <tr><td>Pedir una película o serie</td><td><a href="https://jellyseerr-hp.inea.mx">jellyseerr-hp.inea.mx</a></td></tr>
-<tr><td>Agregar fuentes en masa</td><td><a href="https://fuentes-hp.inea.mx">fuentes-hp.inea.mx</a></td></tr>
+<tr><td>Agregar fuentes en masa (Fuentes / Indexers)</td><td><a href="https://fuentes-hp.inea.mx">fuentes-hp.inea.mx</a></td></tr>
 <tr><td>Ver la película ya lista</td><td><a href="https://civerplay.com">civerplay.com</a></td></tr>
 </table>
 
@@ -42,109 +49,165 @@ quedaba en «Iniciando sesión...». La vía buena es el login local
 <code>capturas</code>.</p>
 <div class="par">
 <figure><img src="capturas/01-login-desktop.png" alt="Login Seerr computadora"><figcaption>Login en computadora</figcaption></figure>
-<figure><img src="capturas/01-login-movil.png" alt="Login Seerr móvil"><figcaption>Login en móvil</figcaption></figure>
+<figure><img src="capturas/01-login-movil.png" alt="Login Seerr celular"><figcaption>Login en celular</figcaption></figure>
 </div>
 
-<h2>Paso 2. Ver el inicio (Descubrir)</h2>
-<p>Al entrar llegas al inicio: arriba el buscador y abajo
-<strong>Descubrir</strong>, <strong>Películas</strong>, <strong>Series</strong>
-y <strong>Solicitudes</strong>. Si ves un círculo girando, espera unos
-segundos: está cargando el catálogo.</p>
+<h2>Paso 2. Descubrir filtrado: primero lo que sí hay en español</h2>
+<p>El <strong>Descubrir</strong> de adentro de Seerr muestra el catálogo
+mundial completo, incluido mucho que no está en nuestras fuentes ni en
+español. Para no perder tiempo, empieza en la página filtrada:</p>
+<ol>
+<li>Abre <a href="https://fuentes-hp.inea.mx/descubrir">fuentes-hp.inea.mx/descubrir</a></li>
+<li>Ahí solo salen títulos que están en <strong>nuestras fuentes</strong> y
+marcados con español. Busca por nombre si ya sabes qué quieres.</li>
+<li>Toca <strong>Solicitar en Seerr</strong> en el título: te lleva a Seerr
+con ese título listo para pedir (Paso 5 o 6).</li>
+</ol>
+<p>Ojo, con honestidad: «en español» en esa lista viene de los datos de la
+fuente; la pista de audio se verifica antes de marcar algo como listo. Si al
+final no trae audio en español, no se marca listo.</p>
+
+<h2>Paso 3. Ver el inicio de Seerr</h2>
+<p>Al entrar a Seerr llegas al inicio: arriba el buscador («Buscar películas
+y series») y a un lado <strong>Descubrir</strong>, <strong>Películas</strong>,
+<strong>Series</strong> y <strong>Solicitudes</strong>. Si ves tarjetas
+grises o un círculo girando, espera unos segundos: está cargando el
+catálogo.</p>
 <div class="par">
 <figure><img src="capturas/02-home-desktop.png" alt="Inicio Seerr computadora"><figcaption>Inicio en computadora</figcaption></figure>
-<figure><img src="capturas/02-home-movil.png" alt="Inicio Seerr móvil"><figcaption>Inicio en móvil</figcaption></figure>
+<figure><img src="capturas/02-home-movil.png" alt="Inicio Seerr celular"><figcaption>Inicio en celular</figcaption></figure>
 </div>
 
-<h2>Paso 3. Buscar la película o serie</h2>
+<h2>Paso 4. Buscar la película o serie</h2>
 <ol>
 <li>Toca el buscador de arriba.</li>
-<li>Escribe el nombre, por ejemplo <code>Night of the Living Dead</code> o <code>Bonanza</code>.</li>
-<li>Toca el resultado correcto (revisa el año).</li>
+<li>Escribe el nombre tal como se conoce (muchos títulos están en inglés en
+el catálogo, por ejemplo <code>Bonanza</code>).</li>
+<li>Toca el resultado correcto (revisa el año para no confundirte).</li>
 </ol>
 <div class="par">
 <figure><img src="capturas/03-busqueda-desktop.png" alt="Búsqueda computadora"><figcaption>Búsqueda en computadora</figcaption></figure>
-<figure><img src="capturas/03-busqueda-movil.png" alt="Búsqueda móvil"><figcaption>Búsqueda en móvil</figcaption></figure>
+<figure><img src="capturas/03-busqueda-movil.png" alt="Búsqueda celular"><figcaption>Búsqueda en celular</figcaption></figure>
 </div>
 
-<h2>Paso 4. Solicitar una película</h2>
+<h2>Paso 5. Solicitar una película</h2>
 <ol>
 <li>En la ficha de la película toca <strong>Solicitar</strong>.</li>
 <li>Confirma. Queda registrada y aprobada automáticamente.</li>
-<li>El sistema busca en la fuente legítima, descarga, guarda en el disco de
-películas y la deja lista en CiverPlay.</li>
+<li>El sistema busca en las fuentes conectadas, descarga, guarda en el disco
+de películas y la deja en CiverPlay <strong>solo como lista si trae audio
+en español</strong>.</li>
 </ol>
 <div class="par">
 <figure><img src="capturas/04-pelicula-desktop.png" alt="Detalle película computadora"><figcaption>Película en computadora</figcaption></figure>
-<figure><img src="capturas/04-pelicula-movil.png" alt="Detalle película móvil"><figcaption>Película en móvil</figcaption></figure>
+<figure><img src="capturas/04-pelicula-movil.png" alt="Detalle película celular"><figcaption>Película en celular</figcaption></figure>
 </div>
 
-<h2>Paso 5. Solicitar una serie</h2>
+<h2>Paso 6. Solicitar una serie</h2>
 <ol>
 <li>En la ficha de la serie toca <strong>Solicitar</strong>.</li>
 <li>Elige las temporadas que quieres (o todas).</li>
-<li>Confirma. Cada episodio conseguido se guarda en el disco de series.</li>
+<li>Confirma. Cada episodio que se consiga con audio en español se guarda en
+el disco de series y aparece en CiverPlay.</li>
 </ol>
 <div class="par">
 <figure><img src="capturas/05-serie-desktop.png" alt="Detalle serie computadora"><figcaption>Serie en computadora</figcaption></figure>
-<figure><img src="capturas/05-serie-movil.png" alt="Detalle serie móvil"><figcaption>Serie en móvil</figcaption></figure>
+<figure><img src="capturas/05-serie-movil.png" alt="Detalle serie celular"><figcaption>Serie en celular</figcaption></figure>
 </div>
 
-<h2>Paso 6. Revisar tus solicitudes</h2>
-<p>En <strong>Solicitudes</strong> ves el estado:
-<strong>Pendiente</strong> (registrado), <strong>Aprobada/Procesando</strong>
-(el sistema trabaja) y <strong>Disponible</strong> (ya en CiverPlay).</p>
+<h2>Paso 7. Revisar tus solicitudes</h2>
+<p>En <strong>Solicitudes</strong> ves todo lo pedido y su estado:
+<strong>Pendiente</strong> (registrado, esperando proceso),
+<strong>Aprobada / Procesando</strong> (el sistema ya trabaja en ello) y
+<strong>Disponible</strong> (ya está en CiverPlay, a reproducir). Si un
+título se consiguió solo en inglés, <strong>no</strong> se marca listo:
+avisa a Rubén en vez de darlo por bueno con subtítulos.</p>
 <div class="par">
 <figure><img src="capturas/06-solicitudes-desktop.png" alt="Solicitudes computadora"><figcaption>Solicitudes en computadora</figcaption></figure>
-<figure><img src="capturas/06-solicitudes-movil.png" alt="Solicitudes móvil"><figcaption>Solicitudes en móvil</figcaption></figure>
+<figure><img src="capturas/06-solicitudes-movil.png" alt="Solicitudes celular"><figcaption>Solicitudes en celular</figcaption></figure>
 </div>
 
-<h2>Paso 7. Caja de fuentes en masa</h2>
+<h2>Paso 8. Fuentes / Indexers: agregar fuentes en masa</h2>
+<p>Sirve para agregar muchas fuentes de una vez (por ejemplo Archive.org y
+alternativas de dominio público o licencia libre).</p>
 <ol>
 <li>Abre <a href="https://fuentes-hp.inea.mx">fuentes-hp.inea.mx</a></li>
-<li>Pega la lista en la caja grande, una dirección por línea:</li>
+<li>Pega la lista en la caja grande <strong>Agregar en masa</strong>,
+<strong>una dirección por línea</strong>:</li>
 </ol>
 <pre>https://archive.org/
 https://archive.org/details/prelinger
 https://www.loc.gov/
 https://images.nasa.gov/</pre>
 <ol start="3">
-<li>Toca <strong>Agregar todas</strong>.</li>
-<li>Las <strong>activas</strong> quedan registradas; las
-<strong>inactivas</strong> se marcan «no contemplar».</li>
-<li>En la tabla puedes activar, desactivar, archivar o quitar por fila.</li>
+<li>Toca <strong>Agregar todas</strong>. No hay lista blanca escondida: lo
+que pegues se comprueba y se registra; si algo no responde, queda marcado
+«no contemplar» y no estorba.</li>
+<li><strong>Conteos honestos:</strong> arriba ves <strong>fuentes
+únicas</strong> (un dominio raíz = una fuente, por ejemplo todo
+<code>archive.org</code> cuenta como 1) y aparte las <strong>rutas /
+subcolecciones</strong>. En la captura del 2026-12-16: 127 fuentes únicas,
+178 rutas, 126 activas, 1 «no contemplar». Los números cambian conforme se
+agregan fuentes.</li>
+<li>Cada fuente es una fila; con <strong>Ver rutas / subcolecciones</strong>
+ves lo que trae adentro, y por fila puedes activar, desactivar, archivar o
+quitar. Al agregar o activar una fuente, el Descubrir filtrado (Paso 2) se
+actualiza solo.</li>
 </ol>
 <div class="par">
-<figure><img src="capturas/07-fuentes-desktop.png" alt="Fuentes computadora"><figcaption>Fuentes en computadora</figcaption></figure>
-<figure><img src="capturas/07-fuentes-movil.png" alt="Fuentes móvil"><figcaption>Fuentes en móvil</figcaption></figure>
+<figure><img src="capturas/07-fuentes-desktop.png" alt="Fuentes / Indexers computadora"><figcaption>Fuentes / Indexers en computadora (2026-12-16)</figcaption></figure>
+<figure><img src="capturas/07-fuentes-movil.png" alt="Fuentes / Indexers celular"><figcaption>Fuentes / Indexers en celular</figcaption></figure>
 </div>
 
-<h2>Paso 8. Reproducir en CiverPlay</h2>
+<h2>Paso 9. Reproducir en CiverPlay</h2>
 <ol>
-<li>Abre <a href="https://civerplay.com">civerplay.com</a> y entra con tu perfil.</li>
-<li>Busca lo que pediste y toca <strong>Reproducir</strong> (▶).</li>
-<li>Si aún no aparece, revisa Solicitudes (Paso 6).</li>
+<li>Abre <a href="https://civerplay.com">civerplay.com</a> y entra con tu cuenta.</li>
+<li>Elige tu perfil (si te pide PIN, es el de 4 dígitos de tu perfil).</li>
+<li>Busca la película o serie que pediste.</li>
+<li>Antes de darle play, revisa que el audio diga <strong>español</strong>.
+Si solo dice inglés, no está lista: avisa a Rubén (los subtítulos no lo
+arreglan).</li>
+<li>Toca <strong>Reproducir</strong> (▶). Si ya la empezaste, usa
+<strong>▶ Reanudar</strong> para seguir donde ibas, o <strong>Ver desde el
+inicio</strong> para empezar de cero.</li>
+<li>Si aún no aparece, revisa Solicitudes (Paso 7): quizá sigue en
+proceso.</li>
 </ol>
 <figure><img src="capturas/08-civerplay-detalle.jpg" alt="Detalle en CiverPlay">
-<figcaption>Evidencia real: película pedida por Seerr, guardada en el disco
-físico y reproducida en CiverPlay.</figcaption></figure>
+<figcaption>Evidencia real de que el camino completo funciona (pedido →
+descarga → disco → reproducción). Ese título de ejemplo quedó marcado
+<strong>NO LISTO</strong> porque su audio es en inglés: es justo la regla de
+la casa en acción, no un título recomendado.</figcaption></figure>
 
-<h2>¿Y los discos y los «watchdogs»? (simple)</h2>
-<p>Las películas viven en un disco físico y las series en otro, conectados a
-la Lenovo de la casa. Un <strong>watchdog</strong> es un vigilante
-automático: revisa cada pocos minutos que los discos sigan detectados
-—aunque la computadora se reinicie—, que los pedidos no se atoren y que las
-páginas sigan despiertas. Tú no haces nada: si algo se cae, se levanta solo.
-Si aun así no abre, avisa a Rubén con una captura.</p>
+<h2>¿Y los discos y los «watchdogs»? (explicación simple)</h2>
+<p>Las películas viven en un disco físico (<code>F:\Peliculas</code>) y las
+series en otro (<code>I:\Series</code>) conectados a la Lenovo de la casa.
+Un <strong>watchdog</strong> es un vigilante automático: cada pocos minutos
+revisa que los discos sigan detectados —incluso después de reiniciar la
+computadora— y, si una letra de disco cambió, la reasigna. Otros vigilantes
+revisan que los pedidos no se queden atorados y que Seerr y Fuentes /
+Indexers sigan despiertos. Tú no tienes que hacer nada de eso: si algo se
+cae, el vigilante lo levanta solo. Si aun así no abre, avisa a Rubén con una
+captura.</p>
 
 <h2>Problemas frecuentes</h2>
 <table>
 <tr><th>Problema</th><th>Qué hacer</th></tr>
-<tr><td>Se queda en «Iniciando sesión...»</td><td>Entra con usuario <code>capturas</code>, no con <code>admin</code>.</td></tr>
-<tr><td>La página tarda o gira</td><td>Espera unos segundos y recarga una vez.</td></tr>
-<tr><td>Error 1033</td><td>El túnel de la casa está despertando; espera 1–2 minutos y recarga.</td></tr>
-<tr><td>No aparece en CiverPlay</td><td>Revisa Solicitudes; si dice Disponible y no se ve, avisa a Rubén.</td></tr>
-<tr><td>Una fuente sale inactiva</td><td>Queda «no contemplar»; no hay que hacer nada.</td></tr>
+<tr><td>Se queda en «Iniciando sesión...»</td><td>Sal y entra con usuario <code>capturas</code> (Paso 1), no con <code>admin</code>.</td></tr>
+<tr><td>La página tarda o salen tarjetas grises</td><td>Espera unos segundos y recarga una sola vez.</td></tr>
+<tr><td>Error 1033</td><td>La computadora de la casa se está despertando o reiniciando; espera 1–2 minutos y recarga. Si sigue igual después de 5 minutos, avisa a Rubén con captura.</td></tr>
+<tr><td>No encuentro el título en Descubrir filtrado</td><td>Puede que no esté en nuestras fuentes en español todavía. Búscalo en Seerr (Paso 4) y solicítalo; o agrega la fuente en el Paso 8.</td></tr>
+<tr><td>La película solo trae audio en inglés</td><td>No está lista, aunque tenga subtítulos. Avisa a Rubén; no la des por buena.</td></tr>
+<tr><td>Mi pedido no aparece en CiverPlay</td><td>Revisa <strong>Solicitudes</strong> (Paso 7); si dice Disponible y no se ve, avisa a Rubén.</td></tr>
+<tr><td>Una fuente sale «no contemplar»</td><td>No respondió al comprobarla; no hay que hacer nada.</td></tr>
+<tr><td>Los conteos de Fuentes se ven distintos a la captura</td><td>Normal: crecen conforme se agregan fuentes. Fíjate en «fuentes únicas», no en rutas.</td></tr>
 </table>
+
+<h2>Evidencia de que todo el camino funciona</h2>
+<p>Pedido en Seerr → aprobación → descarga de fuente conectada → importación
+→ disco físico de la Lenovo → escaneo → reproducción verificada en
+CiverPlay, con película y episodio de serie; y la regla de audio en español
+marcando NO LISTO lo que solo trae inglés.</p>
 </main>
 </body>
 </html>
