@@ -30,6 +30,10 @@ CALLS = {
     "video-analysis": [
         ("list_video_files", {}, ""),
     ],
+    "catalogo-espanol": [
+        ("resumen", {}, "titulos_total"),
+        ("verificar", {}, "ok"),
+    ],
 }
 
 
