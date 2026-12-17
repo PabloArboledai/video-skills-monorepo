@@ -1023,6 +1023,15 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 </style></head><body><main>
 <header class="hero"><div class="marca">CiverPlay · Catálogo abierto</div>
 <h1>Fuentes / Indexers</h1>
+<nav class="acciones" aria-label="Administración Rubén">
+<a href="/"><button class="mini" type="button">Inicio admin</button></a>
+<a href="/inventario"><button class="mini" type="button">Inventario</button></a>
+<a href="/descubrir"><button class="mini" type="button">Catálogo backend</button></a>
+<a href="/api/docs"><button class="mini" type="button">API Swagger</button></a>
+<a href="https://jellyseerr-hp.inea.mx"><button class="mini" type="button">Seerr (familia pide)</button></a>
+<a href="https://civerplay.com"><button class="mini" type="button">CiverPlay (familia ve)</button></a>
+</nav>
+<p class="ayuda">Acceso de administración para Rubén: esta página es el backend. La familia solo usa Seerr para pedir y CiverPlay para ver.</p>
 <p class="lede"><strong>Audio en español obligatorio:</strong> sin audio en español nada se marca listo; los subtítulos son apoyo. Pega una lista de fuentes. El sistema comprueba si cada una está activa y la registra para aprovecharla en CiverPlay. Las inactivas quedan marcadas «no contemplar».</p>
 <div class="stats"><div class="stat"><b>{datos["fuentes_unicas"]}</b><span>fuentes únicas (dominio raíz)</span></div>
 <div class="stat"><b>{datos["rutas_total"]}</b><span>rutas / subcolecciones</span></div>
@@ -1202,6 +1211,14 @@ class Manejador(BaseHTTPRequestHandler):
                          "Content-Type, X-Admin-Token")
         self.end_headers()
         self.wfile.write(cuerpo)
+
+    def _redirect303(self, destino="/?ok=1"):
+        # PRG: tras POST de formulario, 303 a GET para que recargar
+        # nunca pida "confirmar reenvío" (ERR_CACHE_MISS en móvil)
+        self.send_response(303)
+        self.send_header("Location", destino)
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
 
     def do_OPTIONS(self):
         self.send_response(204)
@@ -1474,8 +1491,8 @@ class Manejador(BaseHTTPRequestHandler):
         else:
             lista = datos.get("lista", [""])[0]
             res = procesar_lineas(lista.splitlines())
-        self._responder(pagina(json.dumps(res, ensure_ascii=False,
-                                          indent=1)))
+        # Formularios HTML: siempre PRG 303 -> GET (sin ERR_CACHE_MISS)
+        self._redirect303("/?ok=1")
 
     def do_PUT(self):
         self.do_POST()
