@@ -39,6 +39,8 @@ INVENTARIO = os.path.join(RAIZ, "sources", "catalogo-inventario.json")
 DISENO = os.path.join(RAIZ, "sources", "diseno.json")
 CONFIG = os.path.join(RAIZ, "sources", "config.json")
 IDIOMA = os.path.join(RAIZ, "sources", "idioma-inventario.json")
+DESCUBRIR = os.path.join(RAIZ, "sources", "descubrir-espanol.json")
+SYNC = os.path.join(RAIZ, "sources", "sync-estado.json")
 SOLICITUDES = os.path.join(RAIZ, "sources", "solicitudes.json")
 REGLA_IDIOMA = ("Audio en español obligatorio y prioritario: sin audio "
                 "en español NO se marca listo; los subtítulos en "
@@ -355,8 +357,13 @@ def auto_sanar():
                             "fallos": f["fallos"],
                             "error": salud.get("error")})
     guardar(datos)
+    registrar_sync()
     return informe
 
+
+def registrar_sync(motivo="fuentes"):
+    guardar_json(SYNC, {"ultima_sync": ahora(), "motivo": motivo,
+                        "descubrir_items": len(cargar_descubrir())})
 
 def procesar_lineas(lineas, verificar=True):
     datos = cargar()
@@ -400,6 +407,7 @@ def procesar_lineas(lineas, verificar=True):
                            "activo": salud["activo"],
                            "http": salud.get("http")})
     guardar(datos)
+    registrar_sync()
     return resultados
 
 
@@ -502,6 +510,18 @@ def cargar_inventario():
     return items
 
 
+def cargar_descubrir(q=""):
+    items = leer_json(DESCUBRIR, {}).get("items", [])
+    if q:
+        items = [i for i in items if q.lower() in i.get("titulo","").lower()]
+    return items
+
+def disponibilidad(titulo):
+    q = titulo.lower()
+    hits = [i for i in cargar_descubrir() if q in i.get("titulo","").lower()]
+    return {"titulo": titulo, "disponible_en_indexer": bool(hits), "resultados": hits,
+            "sync": leer_json(SYNC, {})}
+
 def exportar_csv():
     salida = io.StringIO()
     w = csv.writer(salida)
@@ -535,6 +555,9 @@ OPENAPI = {
              "type": "object", "properties": {"urls": {
               "type": "array", "items": {"type": "string"}}}}}}},
             "responses": {"200": {"description": "resultados por URL"}}}},
+  "/api/descubrir": {"get": {"summary": "Descubrir filtrado: solo titulos disponibles en el indexer, espanol primero (?q=)", "responses": {"200": {"description": "OK"}}}},
+  "/api/disponibilidad": {"get": {"summary": "Disponibilidad por titulo (?titulo=)", "responses": {"200": {"description": "OK"}}}},
+  "/api/sync": {"get": {"summary": "Estado sincronizacion tiempo real fuentes->descubrir/Seerr", "responses": {"200": {"description": "OK"}}}},
   "/api/categorias": {"get": {"summary": "Conteo por categoria",
                               "responses": {"200": {"description": "OK"}}}},
   "/api/estado": {"get": {"summary": "Diagnostico completo",
@@ -802,7 +825,7 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <button type="submit">Auto-sanar ahora</button></div></form>
 <div class="botones"><a href="/exportar.csv"><button class="secundario" type="button">Exportar CSV</button></a>
 <a href="/exportar.json"><button class="secundario" type="button">Exportar JSON</button></a>
-<a href="/inventario"><button class="secundario" type="button">Ver inventario / catálogo</button></a></div></section>
+<a href="/descubrir"><button class="secundario" type="button">Descubrir en español</button></a> <a href="/inventario"><button class="secundario" type="button">Ver inventario / catálogo</button></a></div></section>
 <section class="card"><h2>Fuentes por tipo</h2>
 <div class="acciones"><a href="/"><button class="mini" type="button">todas</button></a>{chips}</div>
 <p class="ayuda">Conteo honesto: las rutas de un mismo dominio (ej. archive.org/details/…) son <strong>una sola fuente</strong> con varias subcolecciones, no fuentes diferentes. Los filtros cuentan fuentes únicas por tipo.</p></section>
@@ -850,6 +873,20 @@ def pagina_inventario(q=""):
 <section class="card"><h2>Diagnóstico''', 1)
 
 
+def pagina_descubrir(q=""):
+    items = cargar_descubrir(q)
+    filas = "".join(
+        f'<tr><td><strong>{html.escape(i["titulo"])}</strong>'
+        f'<span class="tipo">{html.escape(str(i.get("ano") or ""))} · audio: metadata es, pista sin verificar · NO LISTO hasta verificar audio español</span></td>'
+        f'<td><a href="{html.escape(i["url"],quote=True)}">fuente</a></td>'
+        f'<td><a href="{html.escape(i["seerr"],quote=True)}"><button class="mini" type="button">Solicitar en Seerr</button></a></td></tr>'
+        for i in items)
+    return pagina().replace("<section class=\"card\"><h2>Diagnóstico",
+        f'<section class="card"><h2>Descubrir en español ({len(items)} disponibles en el indexer)</h2>'
+        '<p class="ayuda">Solo aparecen títulos que están en nuestras fuentes. Si no está aquí, no se ofrece en Seerr desde este catálogo. Sincronización automática al agregar fuentes.</p>'
+        f'<form method="get" action="/descubrir"><label>Buscar</label><textarea name="q" style="min-height:52px">{html.escape(q)}</textarea><div class="botones"><button type="submit">Buscar</button></div></form>'
+        f'<div class="tabla"><table><tbody>{filas}</tbody></table></div></section><section class="card"><h2>Diagnóstico',1)
+
 class Manejador(BaseHTTPRequestHandler):
     def _responder(self, cuerpo, tipo="text/html; charset=utf-8", codigo=200):
         if isinstance(cuerpo, str):
@@ -887,6 +924,17 @@ class Manejador(BaseHTTPRequestHandler):
         elif self.path.startswith("/exportar.json"):
             self._responder(json.dumps(cargar(), ensure_ascii=False,
                                        indent=1), "application/json")
+        elif self.path.startswith("/api/descubrir"):
+            q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
+            self._responder(json.dumps({"items": cargar_descubrir(q), "sync": leer_json(SYNC, {})}, ensure_ascii=False, indent=1), "application/json")
+        elif self.path.startswith("/api/disponibilidad"):
+            t = parse_qs(urlparse(self.path).query).get("titulo", [""])[0]
+            self._responder(json.dumps(disponibilidad(t), ensure_ascii=False, indent=1), "application/json")
+        elif self.path.startswith("/api/sync"):
+            self._responder(json.dumps(leer_json(SYNC, {}), ensure_ascii=False), "application/json")
+        elif self.path.startswith("/descubrir"):
+            q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
+            self._responder(pagina_descubrir(q))
         elif self.path.startswith("/api/inventario"):
             q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
             items = cargar_inventario()
