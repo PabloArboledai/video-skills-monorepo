@@ -161,7 +161,42 @@ META = {
  "pixabay.com": ("imagenes", "global", "foto/video/musica Pixabay", "CiverPlay, Lidarr"),
  "wikisource.org": ("libros", "global", "textos fuente PD/CC", "Readarr"),
  "biodiversitylibrary.org": ("libros", "global", "libros/revistas biodiversidad PD", "Readarr"),
+ "tubitv.com": ("peliculas", "EEUU/global", "cine y TV gratis con anuncios", "Radarr, Sonarr, CiverPlay"),
+ "plutotv.com": ("series-tv", "global", "TV y cine gratis con anuncios", "Sonarr, Radarr, CiverPlay"),
+ "filmpreservation.org": ("peliculas", "EEUU", "preservacion cine, peliculas restauradas", "Radarr, CiverPlay"),
+ "arte.tv": ("series-tv", "Europa", "TV cultural europea gratis", "Sonarr, CiverPlay"),
+ "rtve.es": ("series-tv", "Espana", "TV y radio publica espanola", "Sonarr, CiverPlay"),
+ "pbs.org": ("series-tv", "EEUU", "TV publica EEUU documentales/series", "Sonarr, CiverPlay"),
+ "manybooks.net": ("libros", "global", "ebooks gratis clasicos e indie", "Readarr"),
+ "feedbooks.com": ("libros", "global", "ebooks dominio publico", "Readarr"),
+ "ndl.iitkgp.ac.in": ("libros", "India", "biblioteca digital nacional India", "Readarr"),
+ "pgdp.net": ("libros", "global", "Distributed Proofreaders, textos PD", "Readarr"),
+ "gutenberg.net.au": ("libros", "Australia", "Project Gutenberg Australia PD", "Readarr"),
+ "ebooksgratuits.com": ("libros", "Francia", "ebooks gratuitos en frances PD", "Readarr"),
+ "rawpixel.com": ("imagenes", "global", "imagenes dominio publico/CC0", "CiverPlay"),
+ "burst.shopify.com": ("imagenes", "global", "foto stock gratuita Burst", "CiverPlay"),
+ "stocksnap.io": ("imagenes", "global", "foto stock CC0", "CiverPlay"),
+ "gratisography.com": ("imagenes", "global", "foto gratuita", "CiverPlay"),
+ "picjumbo.com": ("imagenes", "global", "foto stock gratuita", "CiverPlay"),
+ "kaboompics.com": ("imagenes", "global", "foto stock gratuita", "CiverPlay"),
+ "incompetech.com": ("audio-musica", "global", "musica CC Kevin MacLeod", "Lidarr"),
+ "bensound.com": ("audio-musica", "global", "musica royalty-free", "Lidarr"),
+ "audionautix.com": ("audio-musica", "global", "musica CC", "Lidarr"),
+ "chosic.com": ("audio-musica", "global", "musica gratuita CC", "Lidarr"),
+ "doabooks.org": ("libros", "global", "libros academicos acceso abierto", "Readarr"),
+ "oapen.org": ("libros", "Europa", "libros academicos acceso abierto", "Readarr"),
+ "arxiv.org": ("revistas-periodicos", "global", "preprints academicos abiertos", "Readarr"),
+ "redalyc.org": ("revistas-periodicos", "Latinoamerica", "revistas cientificas abiertas", "Readarr"),
+ "scielo.org": ("revistas-periodicos", "Latinoamerica", "revistas cientificas abiertas", "Readarr"),
+ "dialnet.unirioja.es": ("revistas-periodicos", "Espana", "revistas/tesis espanolas", "Readarr"),
+ "dp.la": ("catalogo-mixto", "EEUU", "Digital Public Library of America", "CiverPlay, Readarr"),
+ "britishmuseum.org": ("imagenes", "Reino Unido", "coleccion British Museum CC", "CiverPlay"),
+ "trove.nla.gov.au": ("catalogo-mixto", "Australia", "Trove: libros, periodicos, foto Australia", "Readarr, CiverPlay"),
+ "nfb.ca": ("peliculas", "Canada", "National Film Board cine gratis", "Radarr, CiverPlay"),
+ "getty.edu": ("imagenes", "EEUU", "Getty Open Content CC0", "CiverPlay"),
+ "clevelandart.org": ("imagenes", "EEUU", "Cleveland Museum Open Access CC0", "CiverPlay"),
 }
+
 # Sin lista blanca: entra cualquier dominio activo por HTTP, salvo
 # indexers conocidos de copias no autorizadas.
 BLOQUEADOS = ("thepiratebay", "yts.", "yify", "limetorrents", "1337x",
@@ -174,11 +209,63 @@ CATEGORIAS = ["peliculas", "series-tv", "imagenes", "libros",
 
 
 def meta_de(url):
-    dom = dominio_legitimo(urlparse(url).hostname)
-    cat, pais, cont, plat = META.get(
-        dom, ("catalogo-mixto", "global", "verificar", "CiverPlay"))
+    host = (urlparse(url).hostname or "").lower()
+    dom = dominio_legitimo(host)
+    cat, pais, cont, plat = META.get(dom) or META.get(host) or \
+        META.get(fuente_raiz(url)) or \
+        ("catalogo-mixto", "global", "verificar", "CiverPlay")
     return {"categoria": cat, "pais": pais, "contenidos": cont,
             "plataformas": plat}
+
+
+# --- Agrupacion honesta: rutas de un mismo dominio = UNA fuente ---
+SUFIJOS_DOBLES = ("gob.mx", "gob.cl", "gov.au", "gov.uk", "co.uk",
+                  "org.uk", "ac.uk", "com.mx", "com.au", "edu.au",
+                  "gob.es", "org.mx")
+
+def fuente_raiz(url):
+    """Dominio raiz de la fuente: archive.org/details/x y
+    archive.org/details/y son la MISMA fuente con dos rutas."""
+    host = (urlparse(url).hostname or "").lower()
+    if host.startswith("www."):
+        host = host[4:]
+    conocido = dominio_legitimo(host)
+    if conocido:
+        raiz = conocido[4:] if conocido.startswith("www.") else conocido
+        # subdominios conocidos se quedan en su dominio registrable
+        partes = raiz.split(".")
+        if raiz.endswith(SUFIJOS_DOBLES):
+            return ".".join(partes[-3:])
+        return ".".join(partes[-2:]) if len(partes) > 2 else raiz
+    partes = host.split(".")
+    if len(partes) >= 3 and ".".join(partes[-2:]) in SUFIJOS_DOBLES:
+        return ".".join(partes[-3:])
+    return ".".join(partes[-2:]) if len(partes) >= 2 else host
+
+
+def agrupar(fuentes):
+    """Agrupa rutas por fuente raiz. Conteo honesto: 1 fuente,
+    N rutas/subcolecciones."""
+    grupos = {}
+    for f in fuentes:
+        raiz = fuente_raiz(f["url"])
+        g = grupos.setdefault(raiz, {
+            "dominio": raiz, "nombre": f.get("nombre") or raiz,
+            "rutas": [], "categorias": set(), "activas": 0})
+        g["rutas"].append(f)
+        if f.get("categoria"):
+            g["categorias"].add(f["categoria"])
+        if f.get("estado", "activa") == "activa" and f.get("activo"):
+            g["activas"] += 1
+    salida = []
+    for g in grupos.values():
+        g = dict(g)
+        g["categorias"] = sorted(g["categorias"])
+        g["total_rutas"] = len(g["rutas"])
+        g["activa"] = g["activas"] > 0
+        salida.append(g)
+    return sorted(salida, key=lambda g: (-g["total_rutas"],
+                                         g["dominio"]))
 
 
 def ahora():
@@ -340,7 +427,15 @@ def diagnostico():
     for f in fuentes:
         for k, v in meta_de(f["url"]).items():
             f.setdefault(k, v)
+    grupos = agrupar(fuentes)
     return {
+        # conteo honesto: fuentes unicas (dominio raiz) vs rutas
+        "fuentes_unicas": len(grupos),
+        "rutas_total": len(fuentes),
+        "activas_unicas": sum(1 for g in grupos if g["activa"]),
+        "grupos": [{k: v for k, v in g.items() if k != "rutas"}
+                   | {"rutas": [r["url"] for r in g["rutas"]]}
+                   for g in grupos],
         "total": len(fuentes),
         "activas": sum(1 for f in fuentes
                        if f.get("estado", "activa") == "activa"
@@ -358,9 +453,13 @@ def diagnostico():
                          if f.get("no_contemplar")
                          and not f.get("manual")],
         "inventario_items": len(cargar_inventario()),
-        "categorias": {c: sum(1 for f in fuentes
-                               if f.get("categoria") == c)
+        # categorias: fuentes unicas por tipo (no rutas infladas)
+        "categorias": {c: sum(1 for g in grupos
+                               if c in g["categorias"])
                        for c in CATEGORIAS},
+        "categorias_rutas": {c: sum(1 for f in fuentes
+                                     if f.get("categoria") == c)
+                             for c in CATEGORIAS},
         "fuentes": fuentes,
     }
 
@@ -476,7 +575,15 @@ def correr_tests():
     ok("inventario", isinstance(cargar_inventario(), list), f"items={d['inventario_items']}")
     ok("admin_sin_token_rechaza", not token_admin_ok(""))
     ok("exportar_csv", exportar_csv().startswith("nombre,url"))
+    ok("agrupacion_raiz", fuente_raiz(
+        "https://archive.org/details/prelinger") == "archive.org"
+        and fuente_raiz("https://archive.org/details/classic_tv")
+        == "archive.org"
+        and d["fuentes_unicas"] <= d["rutas_total"],
+        f"unicas={d['fuentes_unicas']} rutas={d['rutas_total']}")
     return {"ok": all(p["ok"] for p in pruebas), "pruebas": pruebas,
+            "fuentes_unicas": d["fuentes_unicas"],
+            "rutas_total": d["rutas_total"],
             "total": d["total"], "activas": d["activas"]}
 
 
@@ -543,32 +650,41 @@ def pagina(salida="", cat=""):
         f'{c} ({datos["categorias"].get(c, 0)})</button></a>'
         for c in CATEGORIAS)
     filas = ""
-    for f in datos["fuentes"]:
-        if cat and f.get("categoria") != cat:
+    for g in agrupar(datos["fuentes"]):
+        rutas = [f for f in g["rutas"]
+                 if not cat or f.get("categoria") == cat]
+        if cat and not rutas:
             continue
-        estado = f.get("estado", "activa")
-        activa = bool(f.get("activo")) and estado == "activa"
+        activa = any(f.get("estado", "activa") == "activa"
+                     and f.get("activo") for f in rutas)
         salud = "Activa" if activa else "No contemplar"
         clase = "ok" if activa else "off"
-        url = html.escape(f["url"], quote=True)
-        botones = "".join(
-            f'<form method="post" action="/accion">'
-            f'<input type="hidden" name="url" value="{url}">'
-            f'<button class="mini" name="verbo" value="{v}">{v}</button></form>'
-            for v in ("activar", "desactivar", "archivar", "quitar"))
+        detalle = ""
+        for f in rutas:
+            url = html.escape(f["url"], quote=True)
+            botones = "".join(
+                f'<form method="post" action="/accion">'
+                f'<input type="hidden" name="url" value="{url}">'
+                f'<button class="mini" name="verbo" value="{v}">{v}</button></form>'
+                for v in ("activar", "desactivar", "archivar", "quitar"))
+            detalle += (
+                f'<div class="ruta"><a href="{url}">{html.escape(f["url"])}</a>'
+                f'<span class="tipo">{html.escape(f.get("categoria", ""))} · '
+                f'{html.escape(f.get("pais", ""))} · '
+                f'{html.escape(f.get("estado", "activa"))}'
+                f'{" · HTTP " + str(f["http"]) if f.get("http") else ""}</span>'
+                f'<span class="tipo">{html.escape(f.get("contenidos", ""))}</span>'
+                f'<span class="tipo">Perfecta para: '
+                f'{html.escape(f.get("plataformas", ""))}</span>'
+                f'<div class="acciones">{botones}</div></div>')
         filas += (
-            f'<tr><td><strong>{html.escape(f["nombre"])}</strong>'
-            f'<span class="tipo">{html.escape(f.get("tipo", ""))}</span></td>'
-            f'<td><a href="{url}">{html.escape(f["url"])}</a>'
-            f'<span class="tipo">{html.escape(f.get("categoria", ""))} · '
-            f'{html.escape(f.get("pais", ""))}</span>'
-            f'<span class="tipo">{html.escape(f.get("contenidos", ""))}</span>'
-            f'<span class="tipo">Perfecta para: '
-            f'{html.escape(f.get("plataformas", ""))}</span></td>'
-            f'<td><span class="badge {clase}">{salud}</span>'
-            f'<span class="tipo">{html.escape(estado)}'
-            f'{" · HTTP " + str(f["http"]) if f.get("http") else ""}</span></td>'
-            f'<td><div class="acciones">{botones}</div></td></tr>')
+            f'<tr><td><strong>{html.escape(g["nombre"])}</strong>'
+            f'<span class="tipo">{html.escape(g["dominio"])}</span></td>'
+            f'<td><strong>{len(rutas)} ruta(s)</strong>'
+            f'<span class="tipo">tipos: {html.escape(", ".join(g["categorias"]))}</span>'
+            f'<details><summary>Ver rutas / subcolecciones</summary>'
+            f'{detalle}</details></td>'
+            f'<td><span class="badge {clase}">{salud}</span></td></tr>')
     salida_html = (f'<section class="resultado"><h2>Resultado</h2>'
                    f'<pre>{html.escape(salida)}</pre></section>') if salida else ""
     return f"""<!doctype html>
@@ -602,7 +718,7 @@ th{{color:var(--suave);font-size:.82rem;text-transform:uppercase;letter-spacing:
 a{{color:var(--acento2);overflow-wrap:anywhere}}.tipo{{display:block;color:var(--suave);font-size:.86rem;margin-top:3px}}
 .badge{{display:inline-block;border-radius:999px;padding:3px 10px;font-size:.84rem;font-weight:750}}
 .badge.ok{{background:#173b2a;color:var(--ok)}}.badge.off{{background:#3d2b18;color:var(--off)}}
-.acciones{{display:flex;flex-wrap:wrap;gap:6px}}button.mini{{padding:6px 10px;font-size:.82rem;background:var(--panel2);color:var(--texto);border:1px solid var(--borde);text-transform:capitalize}}
+.acciones{{display:flex;flex-wrap:wrap;gap:6px}}.ruta{{padding:10px 0;border-bottom:1px dashed var(--borde)}}details summary{{cursor:pointer;color:var(--acento2);margin-top:6px}}button.mini{{padding:6px 10px;font-size:.82rem;background:var(--panel2);color:var(--texto);border:1px solid var(--borde);text-transform:capitalize}}
 pre{{white-space:pre-wrap;overflow-wrap:anywhere;background:#0d1119;border:1px solid var(--borde);border-radius:14px;padding:14px;color:#cfe3ff}}
 footer{{color:var(--suave);text-align:center;padding-top:18px}}
 @media(max-width:640px){{main{{padding:18px 12px 40px}}.card{{padding:16px}}button{{width:100%}}.acciones button{{width:auto}}}}
@@ -610,8 +726,9 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <header class="hero"><div class="marca">CiverPlay · Catálogo abierto</div>
 <h1>Fuentes / Indexers</h1>
 <p class="lede">Pega una lista de fuentes. El sistema comprueba si cada una está activa y la registra para aprovecharla en CiverPlay. Las inactivas quedan marcadas «no contemplar».</p>
-<div class="stats"><div class="stat"><b>{datos["total"]}</b><span>fuentes registradas</span></div>
-<div class="stat"><b>{datos["activas"]}</b><span>activas</span></div>
+<div class="stats"><div class="stat"><b>{datos["fuentes_unicas"]}</b><span>fuentes únicas (dominio raíz)</span></div>
+<div class="stat"><b>{datos["rutas_total"]}</b><span>rutas / subcolecciones</span></div>
+<div class="stat"><b>{datos["activas_unicas"]}</b><span>fuentes activas</span></div>
 <div class="stat"><b>{len(datos["inactivas_no_contemplar"])}</b><span>no contemplar</span></div></div></header>
 <section class="card"><h2>Agregar en masa</h2>
 <form method="post" action="/agregar">
@@ -634,9 +751,9 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <a href="/inventario"><button class="secundario" type="button">Ver inventario / catálogo</button></a></div></section>
 <section class="card"><h2>Fuentes por tipo</h2>
 <div class="acciones"><a href="/"><button class="mini" type="button">todas</button></a>{chips}</div>
-<p class="ayuda">Cada fuente tiene un tipo exclusivo, país, contenidos y plataformas perfectas (Radarr películas, Sonarr series, Lidarr música, Readarr libros/revistas, CiverPlay reproducción).</p></section>
-<section class="card"><h2>Todas las fuentes</h2><div class="tabla"><table>
-<thead><tr><th>Nombre</th><th>URL</th><th>Estado</th><th>Acciones</th></tr></thead>
+<p class="ayuda">Conteo honesto: las rutas de un mismo dominio (ej. archive.org/details/…) son <strong>una sola fuente</strong> con varias subcolecciones, no fuentes diferentes. Los filtros cuentan fuentes únicas por tipo.</p></section>
+<section class="card"><h2>Todas las fuentes (agrupadas por dominio raíz)</h2><div class="tabla"><table>
+<thead><tr><th>Fuente (dominio raíz)</th><th>Rutas / subcolecciones</th><th>Estado</th></tr></thead>
 <tbody>{filas}</tbody></table></div></section>
 <footer>Acceso público para personas, buscadores y asistentes de IA · <a href="/robots.txt">robots.txt</a> · <a href="/api/docs">API Swagger</a> · <a href="/ayuda-cicd">Ayuda CI/CD</a> · <a href="/api/estado">API de estado</a></footer>
 </main></body></html>"""
@@ -762,9 +879,15 @@ class Manejador(BaseHTTPRequestHandler):
             if cat:
                 fuentes = [f for f in fuentes
                            if f.get("categoria") == cat]
-            self._responder(json.dumps({"fuentes": fuentes},
-                                       ensure_ascii=False, indent=1),
-                            "application/json")
+            grupos = agrupar(fuentes)
+            self._responder(json.dumps(
+                {"fuentes_unicas": len(grupos),
+                 "rutas_total": len(fuentes),
+                 "grupos": [{k: v for k, v in g.items() if k != "rutas"}
+                            | {"rutas": [r["url"] for r in g["rutas"]]}
+                            for g in grupos],
+                 "fuentes": fuentes},
+                ensure_ascii=False, indent=1), "application/json")
         elif self.path.startswith("/api/tests"):
             self._responder(json.dumps(correr_tests(), ensure_ascii=False, indent=1), "application/json")
         elif self.path.startswith("/ayuda-cicd"):
