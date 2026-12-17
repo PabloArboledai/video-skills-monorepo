@@ -228,13 +228,12 @@ def _sync(motivo="manual"):
                 continue
             try:
                 r, nota = resolver(item)
-            except Exception as e:  # Seerr caido: conservar lista anterior
-                anterior = leer_json(LISTA, {})
-                if anterior.get("items"):
-                    print(f"sync abortado ({type(e).__name__}); "
-                          "se conserva la lista anterior")
-                    return anterior
-                raise
+            except Exception as e:  # un titulo no aborta todo el sync
+                sin_resolver.append({"titulo": item.get("titulo"),
+                                     "ano": item.get("ano"),
+                                     "motivo": f"error busqueda {type(e).__name__}"})
+                time.sleep(1)
+                continue
             if not r:
                 sin_resolver.append({"titulo": item.get("titulo"),
                                      "ano": item.get("ano"),
