@@ -1,0 +1,201 @@
+nombre	pais	url	espanol	tipo	notas
+Tubi	Estados Unidos	https://tubitv.com/	parcial	AVOD/FAST	Gratis con anuncios; películas y series; disponible también en México y parte de Latinoamérica
+Pluto TV	Estados Unidos	https://pluto.tv/	sí	FAST/AVOD	Gratis con anuncios; canales lineales y catálogo en España y Latinoamérica
+Plex	Estados Unidos	https://plex.tv/	sí	FAST/AVOD	Gratis con anuncios; canales y películas; cuenta gratuita opcional
+The Roku Channel	Estados Unidos	https://www.roku.com/	parcial	FAST/AVOD	Gratis con anuncios; catálogo y canales según país y dispositivo
+Xumo Play	Estados Unidos	https://xumo.com/	no	FAST/AVOD	Gratis con anuncios; principalmente Estados Unidos
+Sling Freestream	Estados Unidos	https://www.sling.com/	parcial	FAST/AVOD	Nivel gratuito con anuncios sin suscripción de pago
+Fawesome	Estados Unidos	https://fawesome.tv/	no	AVOD/FAST	Gratis con anuncios; películas y series
+Popcornflix	Estados Unidos	https://www.popcornflix.com/	no	AVOD	Gratis con anuncios; cine independiente y de género
+DistroTV	Estados Unidos	https://distrotv.com/	parcial	FAST	Gratis con anuncios; canales internacionales
+FilmRise	Estados Unidos	https://filmrise.com/	parcial	AVOD/FAST	Gratis con anuncios; catálogo y canales temáticos
+Local Now	Estados Unidos	https://localnow.com/	no	FAST/AVOD	Gratis con anuncios; noticias locales y entretenimiento
+Samsung TV Plus	Corea del Sur	https://www.samsung.com/	sí	FAST	Gratis con anuncios en televisores y dispositivos Samsung compatibles
+LG Channels	Corea del Sur	https://www.lg.com/	sí	FAST	Gratis con anuncios en televisores LG compatibles
+Vizio WatchFree+	Estados Unidos	https://www.vizio.com/	no	FAST/AVOD	Gratis con anuncios en televisores Vizio
+Rakuten TV	Japón	https://rakuten.tv/	sí	AVOD/FAST	Sección gratuita con anuncios; fuerte presencia en España y Europa
+Runtime	España	https://runtime.tv/	sí	FAST/AVOD	Gratis con anuncios; canales de cine y series
+rlaxx TV	Alemania	https://rlaxx.com/	parcial	FAST	Gratis con anuncios; canales temáticos en Europa
+wedotv	Alemania	https://wedotv.com/	parcial	FAST/AVOD	Gratis con anuncios; canales y películas según país
+Zattoo	Suiza	https://zattoo.com/	parcial	FAST/freemium	Nivel gratuito de televisión en directo según país
+Filmzie	Eslovaquia	https://filmzie.com/	parcial	AVOD	Gratis con anuncios; películas independientes
+Rakuten Viki	Estados Unidos	https://www.viki.com/	sí	AVOD/freemium	Series asiáticas con subtítulos en español; parte gratuita con anuncios
+iQIYI	China	https://www.iq.com/	sí	AVOD/freemium	Series y películas asiáticas con subtítulos en español; parte gratuita
+WeTV	China	https://wetv.vip/	sí	AVOD/freemium	Series asiáticas con subtítulos en español; parte gratuita
+Crunchyroll	Estados Unidos	https://www.crunchyroll.com/	sí	freemium/FAST	Anime con opciones gratuitas limitadas y canal FAST según país
+YouTube	Estados Unidos	https://www.youtube.com/	sí	AVOD/educativa	Películas gratuitas con anuncios en algunos países y canales oficiales
+Dailymotion	Francia	https://www.dailymotion.com/	sí	AVOD	Video gratuito con anuncios de canales y creadores oficiales
+Vimeo	Estados Unidos	https://vimeo.com/	sí	AVOD/educativa	Cortos y video gratuito de creadores y canales oficiales
+TED	Estados Unidos	https://www.ted.com/	sí	educativa	Charlas gratuitas con subtítulos en español
+Khan Academy	Estados Unidos	https://es.khanacademy.org/	sí	educativa	Clases y videos educativos gratuitos en español
+Internet Archive	Estados Unidos	https://archive.org/	parcial	archivo	Cine y televisión de dominio público o con licencia verificable por título
+RTVE Play	España	https://www.rtve.es/play/	sí	pública	Televisión pública española; gratis con registro gratuito; parte con geobloqueo
+Atresplayer	España	https://www.atresplayer.com/	sí	canal/AVOD	Directos y catálogo gratuito con anuncios de Atresmedia
+Mediaset Infinity España	España	https://www.mediasetinfinity.es/	sí	canal/AVOD	Directos y catálogo gratuito con anuncios de Mediaset España
+Tivify	España	https://tivify.tv/	sí	FAST/freemium	Televisión en abierto española; nivel gratuito
+eFilm	España	https://efilm.online/	sí	biblioteca	Cine gratuito con carné de biblioteca pública participante
+3Cat	España	https://www.3cat.cat/	parcial	pública	Televisión pública catalana; principalmente en catalán
+EITB	España	https://www.eitb.eus/	parcial	pública	Televisión pública vasca; euskera y español
+Canal Sur Más	España	https://www.canalsurmas.es/	sí	pública	Televisión pública andaluza gratuita
+À Punt	España	https://www.apuntmedia.es/	parcial	pública	Televisión pública valenciana; valenciano y español
+beteve	España	https://beteve.cat/	parcial	pública	Televisión pública de Barcelona; principalmente en catalán
+Telemadrid	España	https://www.telemadrid.es/	sí	pública	Televisión pública de la Comunidad de Madrid
+CRTVG	España	https://www.crtvg.gal/	parcial	pública	Televisión pública gallega; principalmente en gallego
+Castilla-La Mancha Media	España	https://www.cmmedia.es/	sí	pública	Televisión pública de Castilla-La Mancha
+Aragón TV	España	https://www.aragontelevision.es/	sí	pública	Televisión pública de Aragón
+IB3	España	https://ib3.org/	parcial	pública	Televisión pública de Baleares; catalán y español
+Canal Extremadura	España	https://www.canalextremadura.es/	sí	pública	Televisión pública de Extremadura
+La 7 Región de Murcia	España	https://la7tv.es/	sí	pública	Televisión pública de la Región de Murcia
+RTPA	España	https://www.rtpa.es/	sí	pública	Televisión pública de Asturias
+Movistar Plus+ Plan Gratuito	España	https://www.movistarplus.es/	sí	freemium	Plan gratuito con registro y sin tarjeta según oferta vigente
+DKISS	España	https://dkiss.es/	sí	canal	Canal en abierto español con emisión y contenidos en línea
+DMAX España	España	https://dmax.es/	sí	canal	Canal en abierto español de documentales y entretenimiento
+Biblioteca Nacional de España	España	https://www.bne.es/	sí	biblioteca/educativa	Archivo y contenidos culturales y audiovisuales gratuitos
+Biblioteca Virtual Miguel de Cervantes	España	https://www.cervantesvirtual.com/	sí	educativa/biblioteca	Archivo cultural y audiovisual en español
+UNED	España	https://www.uned.es/	sí	educativa	Universidad pública a distancia; videos y clases gratuitas
+eBiblio	España	https://ebiblio.es/	sí	biblioteca	Préstamo digital gratuito con carné de biblioteca pública
+ViX	Estados Unidos	https://vix.com/	sí	AVOD/FAST	Nivel gratuito con anuncios; telenovelas cine y canales en español
+Canela TV	Estados Unidos	https://canela.tv/	sí	AVOD/FAST	Gratis con anuncios; entretenimiento en español para Estados Unidos y Latinoamérica
+Mercado Play	México	https://www.mercadolibre.com.mx/play	sí	AVOD	Gratis con anuncios y cuenta de Mercado Libre; según país
+Retina Latina	Colombia	https://www.retinalatina.org/	sí	pública	Cine latinoamericano gratuito; mayoría para Latinoamérica y el Caribe
+RTVCPlay	Colombia	https://rtvcplay.co/	sí	pública	Plataforma gratuita del sistema de medios públicos de Colombia
+CINE.AR Play	Argentina	https://play.cine.ar/	sí	pública	Cine y series argentinas; catálogo completo principalmente en Argentina
+OndaMedia	Chile	https://ondamedia.cl/	sí	pública	Cine chileno gratuito con registro; parte solo en Chile
+Nuestro Cine MX	México	https://nuestrocine.mx/	sí	pública	Cine mexicano del IMCINE; gran parte gratuita
+CNTV Play	Chile	https://cntvplay.cl/	sí	pública	Series y contenidos financiados por el Consejo Nacional de Televisión
+TV Pública Argentina	Argentina	https://www.tvpublica.com.ar/	sí	pública	Televisión pública argentina en directo y a la carta
+Telefe	Argentina	https://telefe.com/	sí	canal/AVOD	Directo y contenidos gratuitos con anuncios
+eltrece	Argentina	https://www.eltrece.tv/	sí	canal/AVOD	Directo y contenidos gratuitos con anuncios
+América TV Argentina	Argentina	https://www.americatv.com.ar/	sí	canal	Directo y contenidos del canal argentino
+elnueve	Argentina	https://www.elnueve.com.ar/	sí	canal	Directo y contenidos del canal argentino
+TV Azteca	México	https://www.tvazteca.com/	sí	canal/AVOD	Directos y contenidos gratuitos con anuncios
+Las Estrellas	México	https://www.lasestrellas.tv/	sí	canal	Directo y contenidos de Televisa en abierto
+Canal Once	México	https://canalonce.mx/	sí	pública/educativa	Televisión pública del Instituto Politécnico Nacional
+Canal 22	México	https://canal22.org.mx/	sí	pública/educativa	Televisión pública cultural mexicana
+TV UNAM	México	https://tv.unam.mx/	sí	educativa	Televisión universitaria gratuita
+Caracol Play	Colombia	https://caracolplay.com/	sí	canal/AVOD	Contenidos gratuitos y de pago de Caracol Televisión
+Canal RCN	Colombia	https://www.canalrcn.com/	sí	canal	Directo y contenidos de RCN Televisión
+Señal Colombia	Colombia	https://www.senalcolombia.tv/	sí	pública	Canal público colombiano en directo y a la carta
+Teleantioquia	Colombia	https://www.teleantioquia.co/	sí	pública	Canal público regional colombiano
+TV Perú	Perú	https://www.tvperu.gob.pe/	sí	pública	Televisión pública peruana
+Latina Perú	Perú	https://latina.pe/	sí	canal	Directo y contenidos del canal peruano
+América TV Perú	Perú	https://americartv.com.pe/	sí	canal	Directo y contenidos del canal peruano
+Panamericana	Perú	https://panamericana.pe/	sí	canal	Directo y contenidos del canal peruano
+Ecuavisa	Ecuador	https://www.ecuavisa.com/	sí	canal	Directo y contenidos del canal ecuatoriano
+Teleamazonas	Ecuador	https://www.teleamazonas.com/	sí	canal	Directo y contenidos del canal ecuatoriano
+RTS Ecuador	Ecuador	https://www.rts.com.ec/	sí	canal	Directo y contenidos del canal ecuatoriano
+TVN Chile	Chile	https://www.tvn.cl/	sí	pública	Televisión pública chilena en directo y a la carta
+Mega Chile	Chile	https://www.mega.cl/	sí	canal	Directo y contenidos de Megamedia
+Canal 13 Chile	Chile	https://www.13.cl/	sí	canal	Directo y contenidos del canal chileno
+Chilevision	Chile	https://www.chilevision.cl/	sí	canal	Directo y contenidos del canal chileno
+TV Ciudad	Uruguay	https://www.tvciudad.uy/	sí	pública	Canal público de Montevideo
+TNU	Uruguay	https://www.tnu.com.uy/	sí	pública	Televisión pública uruguaya
+Antel TV	Uruguay	https://www.antel.com.uy/	sí	pública/FAST	Contenidos y canales gratuitos de la empresa pública Antel según acceso
+SNT	Paraguay	https://www.snt.com.py/	sí	canal	Directo y contenidos del canal paraguayo
+Telefuturo	Paraguay	https://www.telefuturo.com.py/	sí	canal	Directo y contenidos del canal paraguayo
+Unitel Bolivia	Bolivia	https://unitel.tv/	sí	canal	Directo y contenidos del canal boliviano
+BBC iPlayer	Reino Unido	https://www.bbc.co.uk/iplayer	parcial	pública	Gratis en Reino Unido con licencia de televisión; subtítulos según título
+ITVX	Reino Unido	https://www.itv.com/	no	canal/AVOD	Gratis con anuncios en Reino Unido
+Channel 4	Reino Unido	https://www.channel4.com/	no	canal/AVOD	Gratis con anuncios en Reino Unido
+Channel 5	Reino Unido	https://www.channel5.com/	no	canal/AVOD	Gratis con anuncios en Reino Unido
+STV Player	Reino Unido	https://stv.tv/	no	canal/AVOD	Gratis con anuncios en Escocia y resto del Reino Unido según derechos
+S4C Clic	Reino Unido	https://www.s4c.cymru/	no	pública	Televisión pública en galés con subtítulos en inglés
+U	Reino Unido	https://u.co.uk/	no	canal/AVOD	Canales gratuitos de UKTV con anuncios
+RTE Player	Irlanda	https://www.rte.ie/player/	no	pública	Televisión pública irlandesa gratuita
+TG4	Irlanda	https://www.tg4.ie/	no	pública	Televisión pública en irlandés con subtítulos
+france.tv	Francia	https://www.france.tv/	no	pública	Televisión pública francesa gratuita
+ARTE	Francia	https://www.arte.tv/	sí	pública	Cine y documentales gratuitos; versión en español
+TF1+	Francia	https://www.tf1.fr/	no	canal/AVOD	Gratis con anuncios en Francia
+M6+	Francia	https://www.m6.fr/	no	canal/AVOD	Gratis con anuncios en Francia
+TV5MONDE+	Francia	https://www.tv5monde.com/	parcial	pública	Contenidos francófonos gratuitos; subtítulos según título
+INA	Francia	https://www.ina.fr/	no	archivo	Archivo audiovisual francés; parte gratuita
+Lumni	Francia	https://www.lumni.fr/	no	educativa	Plataforma educativa pública francesa
+ARD Mediathek	Alemania	https://www.ardmediathek.de/	no	pública	Televisión pública alemana gratuita
+ZDF	Alemania	https://www.zdf.de/	no	pública	Televisión pública alemana gratuita
+RTL+ Alemania	Alemania	https://www.rtl.de/	no	canal/freemium	Nivel gratuito con anuncios en Alemania
+DW	Alemania	https://www.dw.com/	sí	pública	Deutsche Welle en español; noticias y documentales gratuitos
+funk	Alemania	https://funk.net/	no	pública	Contenidos públicos alemanes para público joven
+KiKA	Alemania	https://www.kika.de/	no	pública	Televisión pública infantil alemana
+Joyn	Alemania	https://www.joyn.de/	no	FAST/AVOD	Gratis con anuncios en Alemania Austria y Suiza según derechos
+RaiPlay	Italia	https://www.raiplay.it/	no	pública	Televisión pública italiana gratuita
+Mediaset Infinity Italia	Italia	https://mediasetinfinity.it/	no	canal/AVOD	Gratis con anuncios en Italia
+La7	Italia	https://www.la7.it/	no	canal	Directo y contenidos del canal italiano
+RTP Play	Portugal	https://www.rtp.pt/play	parcial	pública	Televisión pública portuguesa; parte disponible fuera de Portugal
+TVI Player	Portugal	https://tviplayer.iol.pt/	no	canal/AVOD	Gratis con anuncios en Portugal
+OPTO SIC	Portugal	https://opto.sic.pt/	no	canal/freemium	Contenidos gratuitos y de pago de SIC
+NPO Start	Países Bajos	https://npo.nl/	no	pública	Televisión pública neerlandesa gratuita
+KIJK	Países Bajos	https://kijk.nl/	no	canal/AVOD	Gratis con anuncios en Países Bajos
+VRT MAX	Bélgica	https://www.vrt.be/vrtmax	no	pública	Televisión pública flamenca gratuita
+RTBF Auvio	Bélgica	https://www.rtbf.be/auvio	no	pública	Televisión pública francófona belga
+VTM GO	Bélgica	https://vtmgo.be/	no	canal/AVOD	Gratis con anuncios en Bélgica
+SVT Play	Suecia	https://www.svtplay.se/	no	pública	Televisión pública sueca gratuita
+UR Play	Suecia	https://urplay.se/	no	educativa	Televisión educativa pública sueca
+TV4 Play	Suecia	https://www.tv4play.se/	no	canal/freemium	Nivel gratuito con anuncios en Suecia
+NRK TV	Noruega	https://tv.nrk.no/	no	pública	Televisión pública noruega gratuita
+DR TV	Dinamarca	https://www.dr.dk/drtv	no	pública	Televisión pública danesa gratuita
+Yle Areena	Finlandia	https://areena.yle.fi/	no	pública	Televisión pública finlandesa gratuita
+Ruutu	Finlandia	https://www.ruutu.fi/	no	canal/freemium	Nivel gratuito con anuncios en Finlandia
+MTV Katsomo	Finlandia	https://www.mtv.fi/	no	canal/freemium	Nivel gratuito con anuncios en Finlandia
+RUV	Islandia	https://www.ruv.is/	no	pública	Televisión pública islandesa gratuita
+SRF Play	Suiza	https://www.srf.ch/play	no	pública	Televisión pública suiza en alemán
+RTS Play	Suiza	https://www.rts.ch/play	no	pública	Televisión pública suiza en francés
+RSI Play	Suiza	https://www.rsi.ch/play	no	pública	Televisión pública suiza en italiano
+Play Suisse	Suiza	https://www.playsuisse.ch/	no	pública	Series y películas suizas gratuitas con registro
+ORF ON	Austria	https://on.orf.at/	no	pública	Televisión pública austriaca gratuita
+ServusTV	Austria	https://www.servustv.com/	no	canal	Directo y contenidos gratuitos en Austria y Alemania según derechos
+TVP VOD	Polonia	https://vod.tvp.pl/	no	pública	Televisión pública polaca; parte gratuita
+PBS	Estados Unidos	https://www.pbs.org/	parcial	pública/educativa	Televisión pública estadounidense; contenidos gratuitos y educativos
+Kanopy	Estados Unidos	https://www.kanopy.com/	parcial	biblioteca	Cine gratuito con biblioteca o universidad participante
+Hoopla	Estados Unidos	https://www.hoopladigital.com/	parcial	biblioteca	Películas y series gratuitas con carné de biblioteca participante
+CBC Gem	Canadá	https://www.cbc.ca/	parcial	pública	Televisión pública canadiense; nivel gratuito con anuncios
+ICI Tou.tv	Canadá	https://ici.tou.tv/	no	pública	Televisión pública canadiense en francés
+Global TV	Canadá	https://globaltv.com/	no	canal/AVOD	Directo y contenidos gratuitos con anuncios en Canadá
+Citytv	Canadá	https://www.citytv.com/	no	canal/AVOD	Directo y contenidos gratuitos con anuncios en Canadá
+CTV	Canadá	https://www.ctv.ca/	no	canal/AVOD	Directo y contenidos gratuitos con anuncios en Canadá
+TVA+	Canadá	https://www.tva.ca/	no	canal/AVOD	Contenidos gratuitos en francés en Canadá
+Tele-Quebec	Canadá	https://www.telequebec.tv/	no	pública/educativa	Televisión pública y educativa de Quebec
+Knowledge Network	Canadá	https://www.knowledge.ca/	no	pública/educativa	Televisión pública educativa de Columbia Británica
+NFB ONF	Canadá	https://www.nfb.ca/	parcial	pública/educativa	Cortos documentales y animación gratuitos del National Film Board
+TVO	Canadá	https://www.tvo.org/	no	educativa	Televisión educativa pública de Ontario
+ABC	Estados Unidos	https://abc.com/	parcial	canal	Directos y episodios gratuitos según acceso y proveedor
+NBC	Estados Unidos	https://www.nbc.com/	parcial	canal	Episodios gratuitos con anuncios según título
+CBS	Estados Unidos	https://www.cbs.com/	parcial	canal	Episodios y directos gratuitos según acceso
+FOX	Estados Unidos	https://www.fox.com/	parcial	canal	Episodios gratuitos con anuncios según título
+The CW	Estados Unidos	https://www.cwtv.com/	no	canal/AVOD	Series gratuitas con anuncios en Estados Unidos
+BYUtv	Estados Unidos	https://www.byutv.org/	parcial	educativa/familiar	Contenidos familiares y educativos gratuitos
+NASA	Estados Unidos	https://www.nasa.gov/	sí	educativa	Videos y transmisiones educativas gratuitas; parte en español
+ABC iview	Australia	https://www.abc.net.au/iview	no	pública	Televisión pública australiana gratuita
+SBS On Demand	Australia	https://www.sbs.com.au/ondemand	parcial	pública	Películas y series internacionales gratuitas en Australia
+7plus	Australia	https://7plus.com.au/	no	canal/AVOD	Gratis con anuncios en Australia
+9Now	Australia	https://www.9now.com.au/	no	canal/AVOD	Gratis con anuncios en Australia
+10Play	Australia	https://10play.com.au/	no	canal/AVOD	Gratis con anuncios en Australia
+TVNZ+	Nueva Zelanda	https://www.tvnz.co.nz/	no	pública/AVOD	Gratis con anuncios en Nueva Zelanda
+ThreeNow	Nueva Zelanda	https://www.threenow.co.nz/	no	canal/AVOD	Gratis con anuncios en Nueva Zelanda
+Māori Televisión	Nueva Zelanda	https://www.maoritelevision.com/	no	pública	Televisión pública maorí gratuita
+NHK	Japón	https://www.nhk.or.jp/	parcial	pública	Televisión pública japonesa; contenidos internacionales gratuitos
+TVer	Japón	https://tver.jp/	no	canal/AVOD	Gratis con anuncios en Japón
+ABEMA	Japón	https://abema.tv/	no	FAST/freemium	Canales gratuitos y nivel de pago en Japón
+KBS	Corea del Sur	https://www.kbs.co.kr/	parcial	pública	Televisión pública coreana; contenidos gratuitos según país
+MBC	Corea del Sur	https://www.imbc.com/	no	canal	Directo y contenidos del canal coreano
+EBS	Corea del Sur	https://www.ebs.co.kr/	no	educativa	Televisión educativa pública coreana
+Viu	China	https://www.viu.com/	parcial	AVOD/freemium	Series asiáticas; nivel gratuito en países participantes
+meWATCH	Singapur	https://www.mewatch.sg/	no	canal/freemium	Contenidos gratuitos de Mediacorp en Singapur
+iWantTFC	Filipinas	https://iwanttfc.com/	parcial	canal/freemium	Contenidos filipinos gratuitos y de pago según país
+GMA Network	Filipinas	https://www.gmanetwork.com/	no	canal	Directo y contenidos del canal filipino
+Vidio	Indonesia	https://www.vidio.com/	no	AVOD/freemium	Contenidos gratuitos con anuncios en Indonesia
+RCTI+	Indonesia	https://www.rctiplus.com/	no	FAST/AVOD	Canales y contenidos gratuitos en Indonesia
+JioHotstar	India	https://www.hotstar.com/	no	freemium	Contenidos gratuitos y de pago según país
+MX Player	India	https://www.mxplayer.in/	no	AVOD	Gratis con anuncios en India
+ZEE5	India	https://www.zee5.com/	parcial	freemium	Contenidos gratuitos y de pago; subtítulos según título
+Sony LIV	India	https://www.sonyliv.com/	no	freemium	Contenidos gratuitos y de pago en India
+JioCinema	India	https://www.jiocinema.com/	no	AVOD/freemium	Contenidos gratuitos con anuncios en India
+Thai PBS	Tailandia	https://www.thaipbs.or.th/	no	pública	Televisión pública tailandesa gratuita
+TrueID	Tailandia	https://trueid.net/	no	AVOD/freemium	Contenidos gratuitos y de pago en Tailandia
+VTV	Vietnam	https://vtv.vn/	no	pública	Televisión pública vietnamita gratuita
+Shahid	Arabia Saudita	https://shahid.mbc.net/	no	AVOD/freemium	Contenidos árabes gratuitos y de pago según país
+SABC+	Sudáfrica	https://sabcplus.co.za/	no	pública	Televisión pública sudafricana gratuita
+e.tv	Sudáfrica	https://www.etv.co.za/	no	canal	Directo y contenidos del canal sudafricano
+Citizen TV	Kenia	https://www.citizen.digital/	no	canal	Directo y contenidos del canal keniano
+Channels Television	Nigeria	https://www.channelstv.com/	no	canal	Directo y contenidos del canal nigeriano
+tabii	Turquía	https://www.tabii.com/	parcial	pública/freemium	Plataforma de TRT con contenidos gratuitos y subtítulos según título
+Globoplay	Brasil	https://globoplay.globo.com/	no	canal/freemium	Nivel gratuito con contenidos y directos según acceso en Brasil

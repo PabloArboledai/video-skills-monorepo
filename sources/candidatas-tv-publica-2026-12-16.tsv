@@ -1,0 +1,201 @@
+emisora_publica	pais	url	audio_espanol
+RTVE Play	España	https://www.rtve.es	si
+3Cat / TV3 (CCMA)	España	https://www.3cat.cat	desconocido
+Canal Sur (RTVA)	España	https://www.canalsur.es	si
+Telemadrid (RTVM)	España	https://www.telemadrid.es	si
+EITB / ETB	España	https://www.eitb.eus	si
+TVG (CRTVG)	España	https://www.crtvg.gal	desconocido
+À Punt	España	https://www.apuntmedia.es	si
+Aragón TV (CARTV)	España	https://www.aragontelevision.es	si
+IB3	España	https://www.ib3.org	desconocido
+CMM Castilla-La Mancha Media	España	https://www.cmmedia.es	si
+Canal Extremadura	España	https://www.canalextremadura.es	si
+TPA Asturias (RTPA)	España	https://www.rtpa.es	si
+Televisión Canaria (RTVC)	España	https://www.rtvc.es	si
+La 7 Región de Murcia	España	https://www.la7tv.es	si
+France Télévisions / france.tv	Francia	https://www.france.tv	no
+ARTE	Francia/Alemania	https://www.arte.tv	si
+TV5Monde	Francia	https://www.tv5monde.com	desconocido
+France 24 (France Médias Monde)	Francia	https://www.france24.com	si
+BBC / BBC iPlayer	Reino Unido	https://www.bbc.co.uk	no
+Channel 4	Reino Unido	https://www.channel4.com	no
+S4C	Reino Unido	https://www.s4c.cymru	no
+RTÉ	Irlanda	https://www.rte.ie	no
+TG4	Irlanda	https://www.tg4.ie	no
+ARD Mediathek	Alemania	https://www.ardmediathek.de	no
+ZDF	Alemania	https://www.zdf.de	no
+Deutsche Welle (DW)	Alemania	https://www.dw.com	si
+3sat	Alemania/Austria/Suiza	https://www.3sat.de	no
+ORF	Austria	https://www.orf.at	no
+SRF	Suiza	https://www.srf.ch	no
+RTS	Suiza	https://www.rts.ch	no
+RSI	Suiza	https://www.rsi.ch	no
+SWI swissinfo.ch (SRG SSR)	Suiza	https://www.swissinfo.ch	si
+VRT	Bélgica	https://www.vrt.be	no
+RTBF	Bélgica	https://www.rtbf.be	no
+BRF	Bélgica	https://www.brf.be	no
+NPO	Países Bajos	https://www.npo.nl	no
+NOS	Países Bajos	https://www.nos.nl	no
+DR	Dinamarca	https://www.dr.dk	no
+TV 2 Danmark	Dinamarca	https://www.tv2.dk	no
+NRK	Noruega	https://www.nrk.no	no
+SVT	Suecia	https://www.svt.se	no
+UR Play (Utbildningsradion)	Suecia	https://urplay.se	desconocido
+Yle	Finlandia	https://yle.fi	no
+RÚV	Islandia	https://www.ruv.is	no
+RTP	Portugal	https://www.rtp.pt	no
+RaiPlay (RAI)	Italia	https://www.raiplay.it	no
+ERT / ERTFLIX	Grecia	https://www.ert.gr	no
+CyBC / RIK	Chipre	https://www.cybc.com.cy	no
+TVM (PBS Malta)	Malta	https://www.tvm.com.mt	no
+TVP	Polonia	https://www.tvp.pl	no
+Česká televize	Chequia	https://www.ceskatelevize.cz	no
+STVR	Eslovaquia	https://www.stvr.sk	no
+MTVA / Médiaklikk	Hungría	https://mediaklikk.hu	no
+TVR	Rumania	https://www.tvr.ro	no
+BNT	Bulgaria	https://www.bnt.bg	no
+HRT	Croacia	https://www.hrt.hr	no
+RTV Slovenija	Eslovenia	https://www.rtvslo.si	no
+RTS	Serbia	https://www.rts.rs	no
+BHRT	Bosnia y Herzegovina	https://www.bhrt.ba	no
+RTRS	Bosnia y Herzegovina	https://www.rtrs.tv	no
+RTCG	Montenegro	https://www.rtcg.me	no
+MRT	Macedonia del Norte	https://www.mrt.com.mk	no
+RTSH	Albania	https://www.rtsh.al	no
+ERR	Estonia	https://www.err.ee	no
+LSM / LTV	Letonia	https://www.lsm.lv	no
+LRT	Lituania	https://www.lrt.lt	no
+Suspilne	Ucrania	https://suspilne.media	no
+Belteleradio / TVR Belarus	Bielorrusia	https://www.tvr.by	no
+TRM / Moldova 1	Moldavia	https://www.trm.md	no
+GPB / 1TV Georgia	Georgia	https://1tv.ge	no
+Public TV of Armenia	Armenia	https://www.1tv.am	no
+İTV (Ictimai TV)	Azerbaiyán	https://itv.az	no
+TRT	Turquía	https://www.trt.net.tr	desconocido
+TRT World	Turquía	https://www.trtworld.com	no
+PBS	Estados Unidos	https://www.pbs.org	desconocido
+CBC / CBC Gem	Canadá	https://www.cbc.ca	no
+Radio-Canada / ICI TOU.TV	Canadá	https://ici.radio-canada.ca	no
+TVO	Canadá	https://www.tvo.org	no
+Télé-Québec	Canadá	https://www.telequebec.tv	no
+Canal Once (IPN)	México	https://canalonce.mx	si
+Canal 22	México	https://www.canal22.org.mx	si
+SPR / Canal Catorce	México	https://www.spr.gob.mx	si
+TV UNAM	México	https://tv.unam.mx	si
+Capital 21	México	https://www.capital21.tv	si
+Canal 44 / UdeG TV	México	https://www.udgtv.com	si
+TNH Canal 8	Honduras	https://tnh.gob.hn	si
+TVES Canal 10	El Salvador	https://tves.gob.sv	si
+SINART / Canal 13 Costa Rica	Costa Rica	https://www.sinart.go.cr	si
+SERTV Panamá	Panamá	https://www.sertv.gob.pa	si
+ICRT / Cubavisión	Cuba	https://www.icrt.cu	si
+RTVD Canal 4	República Dominicana	https://www.rtvd.gob.do	si
+WIPR Puerto Rico	Puerto Rico	https://wipr.pr.gov	si
+Señal Colombia (RTVC)	Colombia	https://www.senalcolombia.gov.co	si
+Canal Capital Bogotá	Colombia	https://www.canalcapital.gov.co	si
+Teleantioquia	Colombia	https://www.teleantioquia.co	si
+Telecaribe	Colombia	https://www.telecaribe.co	si
+Telepacífico	Colombia	https://telepacifico.com	si
+Canal Trece Colombia	Colombia	https://canaltrece.com.co	si
+VTV Venezuela	Venezuela	https://vtv.gob.ve	si
+TVES Venezuela	Venezuela	https://www.tves.gob.ve	si
+Ecuador TV	Ecuador	https://www.ecuadortv.ec	si
+TV Perú (IRTP)	Perú	https://www.tvperu.gob.pe	si
+Bolivia TV	Bolivia	https://www.boliviatv.bo	si
+Paraguay TV	Paraguay	https://paraguaytv.gov.py	si
+TNU Uruguay	Uruguay	https://www.tnu.com.uy	si
+TV Ciudad Montevideo	Uruguay	https://www.tvciudad.uy	si
+TV Pública Argentina	Argentina	https://www.tvpublica.com.ar	si
+CONT.AR	Argentina	https://cont.ar	si
+Cine.ar (INCAA)	Argentina	https://cine.ar	si
+Pakapaka	Argentina	https://www.pakapaka.gob.ar	si
+DeporTV	Argentina	https://www.deportv.gob.ar	si
+TVN Chile	Chile	https://www.tvn.cl	si
+TV Brasil (EBC)	Brasil	https://tvbrasil.ebc.com.br	no
+TV Cultura	Brasil	https://tvcultura.com.br	no
+Rede Minas	Brasil	https://redeminas.tv	no
+NCN Guyana	Guyana	https://ncnguyana.com	no
+STVS Surinam	Surinam	https://www.stvs.sr	no
+TTT Trinidad y Tobago	Trinidad y Tobago	https://www.ttt.live	no
+PBC Jamaica	Jamaica	https://pbcjamaica.org	no
+CBC Barbados	Barbados	https://www.cbc.bb	no
+ZNS Bahamas	Bahamas	https://znstv.com	no
+NHK	Japón	https://www.nhk.or.jp	desconocido
+KBS	Corea del Sur	https://www.kbs.co.kr	no
+EBS	Corea del Sur	https://www.ebs.co.kr	no
+Arirang TV	Corea del Sur	https://www.arirang.com	desconocido
+MBC	Corea del Sur	https://www.imbc.com	no
+CCTV	China	https://www.cctv.com	desconocido
+CGTN	China	https://www.cgtn.com	si
+PTS Taiwán	Taiwán	https://www.pts.org.tw	no
+TaiwanPlus	Taiwán	https://www.taiwanplus.com	no
+RTHK	Hong Kong	https://www.rthk.hk	no
+MNB Mongolia	Mongolia	https://www.mnb.mn	no
+Doordarshan / DD India	India	https://ddindia.gov.in	no
+PTV Pakistán	Pakistán	https://ptv.com.pk	no
+Bangladesh Television (BTV)	Bangladés	https://www.btv.gov.bd	no
+Sri Lanka Rupavahini	Sri Lanka	https://www.rupavahini.lk	no
+ITN Sri Lanka	Sri Lanka	https://www.itn.lk	no
+Nepal Television	Nepal	https://ntv.org.np	no
+BBS Bután	Bután	https://www.bbs.bt	no
+PSM Maldivas	Maldivas	https://psm.mv	no
+MRTV Myanmar	Myanmar	https://www.mrtv.gov.mm	no
+Thai PBS	Tailandia	https://www.thaipbs.or.th	no
+NBT / PRD Tailandia	Tailandia	https://www.prd.go.th	no
+VTV Vietnam	Vietnam	https://vtv.vn	no
+TVK Camboya	Camboya	https://tvk.gov.kh	no
+RTM Malasia	Malasia	https://www.rtm.gov.my	no
+Mediacorp Singapur	Singapur	https://www.mediacorp.sg	no
+TVRI Indonesia	Indonesia	https://tvri.go.id	no
+PTV Filipinas	Filipinas	https://ptv.ph	no
+RTB Brunéi	Brunéi	https://www.rtb.gov.bn	no
+RTTL Timor Oriental	Timor Oriental	https://rttl.tl	desconocido
+Kan 11 (IPBC)	Israel	https://www.kan.org.il	no
+Palestine TV (PBC)	Palestina	https://www.pbc.ps	no
+Jordan TV (JRTV)	Jordania	https://www.jrtv.jo	no
+Télé Liban	Líbano	https://www.teleliban.com.lb	no
+Iraqi Media Network	Irak	https://imn.iq	no
+IRIB Irán	Irán	https://www.irib.ir	desconocido
+Saudi Broadcasting Authority	Arabia Saudita	https://www.sba.sa	no
+Dubai TV / Dubai Media	Emiratos Árabes Unidos	https://www.dubaitv.ae	no
+Abu Dhabi TV	Emiratos Árabes Unidos	https://www.adtv.ae	no
+Qatar Media Corporation	Catar	https://www.qmc.qa	no
+Al Jazeera	Catar	https://www.aljazeera.com	desconocido
+Kuwait TV / Ministerio de Información	Kuwait	https://media.gov.kw	no
+Oman TV	Omán	https://tv.om	no
+Maspero / ERTU Egipto	Egipto	https://www.maspero.eg	no
+SNRT Marruecos	Marruecos	https://www.snrt.ma	no
+2M Marruecos	Marruecos	https://www.2m.ma	desconocido
+ENTV Argelia	Argelia	https://www.entv.dz	no
+Watania / TV Tunisienne	Túnez	https://www.watania.tn	no
+SABC	Sudáfrica	https://www.sabc.co.za	no
+NTA Nigeria	Nigeria	https://www.nta.ng	no
+GBC Ghana	Ghana	https://www.gbcghanaonline.com	no
+KBC Kenia	Kenia	https://www.kbc.go.ke	no
+TBC Tanzania	Tanzania	https://www.tbc.go.tz	no
+UBC Uganda	Uganda	https://ubc.go.ug	no
+EBC Etiopía	Etiopía	https://www.ebc.et	no
+ZNBC Zambia	Zambia	https://www.znbc.co.zm	no
+ZBC Zimbabue	Zimbabue	https://www.zbc.co.zw	no
+NBC Namibia	Namibia	https://www.nbc.na	no
+BTV Botsuana	Botsuana	https://www.btv.gov.bw	no
+TVM Mozambique	Mozambique	https://www.tvm.co.mz	no
+TPA Angola	Angola	https://www.tpa.ao	no
+RTS Senegal	Senegal	https://www.rts.sn	no
+ORTM Malí	Malí	https://www.ortm.ml	no
+RTB Burkina Faso	Burkina Faso	https://www.rtb.bf	no
+RTI Costa de Marfil	Costa de Marfil	https://www.rti.ci	no
+CRTV Camerún	Camerún	https://www.crtv.cm	no
+RTNC RD Congo	RD Congo	https://www.rtnc.cd	no
+RBA Ruanda	Ruanda	https://www.rba.co.rw	no
+MBC Mauricio	Mauricio	https://www.mbc.mu	no
+SBC Seychelles	Seychelles	https://www.sbc.sc	no
+ABC iview / ABC Australia	Australia	https://www.abc.net.au	no
+SBS On Demand	Australia	https://www.sbs.com.au	desconocido
+TVNZ	Nueva Zelanda	https://www.tvnz.co.nz	no
+RNZ	Nueva Zelanda	https://www.rnz.co.nz	no
+Whakaata Māori	Nueva Zelanda	https://www.maoritelevision.com	no
+FBC Fiyi	Fiyi	https://www.fbc.com.fj	no
+NBC Papúa Nueva Guinea	Papúa Nueva Guinea	https://www.nbc.com.pg	no
+SIBC Islas Salomón	Islas Salomón	https://www.sibc.com.sb	no
+VBTC Vanuatu	Vanuatu	https://www.vbtc.vu	no
