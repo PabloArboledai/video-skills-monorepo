@@ -75,7 +75,75 @@ LEGITIMAS = {
     "wellcomecollection.org": ("Wellcome Collection", "imagenes", "licencia por item"),
     "oldbookillustrations.com": ("Old Book Illustrations", "imagenes", "dominio publico"),
     "lifeofpix.com": ("Life of Pix", "imagenes", "gratuito, verificar licencia"),
+    "musopen.org": ("Musopen", "musica", "musica clasica dominio publico"),
+    "imslp.org": ("IMSLP", "musica", "partituras dominio publico, verificar pais"),
+    "si.edu": ("Smithsonian Open Access", "imagenes", "CC0 marcado"),
+    "metmuseum.org": ("Met Open Access", "imagenes", "CC0 marcado"),
+    "artic.edu": ("Art Institute of Chicago", "imagenes", "CC0 marcado"),
+    "hathitrust.org": ("HathiTrust", "libros", "dominio publico marcado"),
+    "doaj.org": ("DOAJ", "revistas", "revistas academicas acceso abierto"),
+    "unsplash.com": ("Unsplash", "imagenes", "licencia Unsplash"),
+    "pexels.com": ("Pexels", "video", "licencia Pexels foto/video"),
+    "pixabay.com": ("Pixabay", "imagenes", "licencia Pixabay"),
+    "wikisource.org": ("Wikisource", "libros", "dominio publico/CC"),
+    "biodiversitylibrary.org": ("Biodiversity Heritage Library", "libros", "dominio publico/CC"),
 }
+
+# dominio -> (categoria exclusiva, pais, contenidos, plataformas perfectas)
+META = {
+ "archive.org": ("peliculas", "EEUU/global", "peliculas, series clasicas, libros, audio, revistas", "Radarr, Sonarr, Readarr, Lidarr, CiverPlay, Seerr"),
+ "loc.gov": ("revistas-periodicos", "EEUU", "periodicos historicos, fotos, cine, mapas", "Readarr, CiverPlay"),
+ "images.nasa.gov": ("imagenes", "EEUU", "foto y video espacial", "CiverPlay"),
+ "images-api.nasa.gov": ("imagenes", "EEUU", "API foto/video espacial", "CiverPlay"),
+ "commons.wikimedia.org": ("imagenes", "global", "imagen, audio, video licencia libre", "CiverPlay, Lidarr"),
+ "upload.wikimedia.org": ("imagenes", "global", "archivos licencia libre", "CiverPlay"),
+ "europeana.eu": ("catalogo-mixto", "Europa", "arte, libros, foto, audiovisual", "CiverPlay, Readarr"),
+ "openbeelden.nl": ("series-tv", "Paises Bajos", "TV y cine archivo abierto", "Sonarr, Radarr, CiverPlay"),
+ "publicdomainreview.org": ("catalogo-mixto", "global", "curaduria dominio publico", "CiverPlay, Readarr"),
+ "gutenberg.org": ("libros", "EEUU/global", "ebooks dominio publico", "Readarr"),
+ "librivox.org": ("audiolibros", "global", "audiolibros dominio publico", "Lidarr, CiverPlay"),
+ "catalog.archives.gov": ("catalogo-mixto", "EEUU", "archivo federal foto/video/docs", "CiverPlay"),
+ "player.bfi.org.uk": ("peliculas", "Reino Unido", "cine gratuito BFI", "Radarr, CiverPlay"),
+ "ina.fr": ("series-tv", "Francia", "TV/radio archivo frances", "Sonarr, CiverPlay"),
+ "eso.org": ("imagenes", "Europa/Chile", "astrofoto y video CC", "CiverPlay"),
+ "coverr.co": ("peliculas", "global", "video stock gratuito", "CiverPlay"),
+ "mixkit.co": ("peliculas", "global", "video stock gratuito", "CiverPlay"),
+ "standardebooks.org": ("libros", "global", "ebooks dominio publico editados", "Readarr"),
+ "openlibrary.org": ("libros", "global", "catalogo y prestamo libros", "Readarr"),
+ "cervantesvirtual.com": ("libros", "Espana", "literatura espanola", "Readarr"),
+ "memoriachilena.gob.cl": ("libros", "Chile", "patrimonio chileno libros/foto/audio", "Readarr, CiverPlay"),
+ "freemusicarchive.org": ("audio-musica", "global", "musica CC", "Lidarr"),
+ "ccmixter.org": ("audio-musica", "global", "musica CC/remix", "Lidarr"),
+ "jamendo.com": ("audio-musica", "global", "musica licencia por pista", "Lidarr"),
+ "rijksmuseum.nl": ("imagenes", "Paises Bajos", "arte open data", "CiverPlay"),
+ "digitalcollections.nypl.org": ("imagenes", "EEUU", "foto/grabados dominio publico", "CiverPlay"),
+ "wellcomecollection.org": ("imagenes", "Reino Unido", "ciencia/medicina imagen y libros", "CiverPlay, Readarr"),
+ "oldbookillustrations.com": ("imagenes", "global", "ilustraciones libros antiguos PD", "CiverPlay"),
+ "lifeofpix.com": ("imagenes", "global", "foto gratuita", "CiverPlay"),
+ "musopen.org": ("audio-musica", "global", "musica clasica PD", "Lidarr"),
+ "imslp.org": ("audio-musica", "global", "partituras PD", "Lidarr, Readarr"),
+ "si.edu": ("imagenes", "EEUU", "Smithsonian CC0 foto/objetos", "CiverPlay"),
+ "metmuseum.org": ("imagenes", "EEUU", "arte Met CC0", "CiverPlay"),
+ "artic.edu": ("imagenes", "EEUU", "arte Chicago CC0", "CiverPlay"),
+ "hathitrust.org": ("libros", "EEUU/global", "libros/revistas PD", "Readarr"),
+ "doaj.org": ("revistas-periodicos", "global", "revistas academicas abiertas", "Readarr"),
+ "unsplash.com": ("imagenes", "global", "foto stock licencia Unsplash", "CiverPlay"),
+ "pexels.com": ("peliculas", "global", "foto/video stock Pexels", "CiverPlay"),
+ "pixabay.com": ("imagenes", "global", "foto/video/musica Pixabay", "CiverPlay, Lidarr"),
+ "wikisource.org": ("libros", "global", "textos fuente PD/CC", "Readarr"),
+ "biodiversitylibrary.org": ("libros", "global", "libros/revistas biodiversidad PD", "Readarr"),
+}
+CATEGORIAS = ["peliculas", "series-tv", "imagenes", "libros",
+              "revistas-periodicos", "audio-musica", "audiolibros",
+              "catalogo-mixto"]
+
+
+def meta_de(url):
+    dom = dominio_legitimo(urlparse(url).hostname)
+    cat, pais, cont, plat = META.get(
+        dom, ("catalogo-mixto", "global", "verificar", "CiverPlay"))
+    return {"categoria": cat, "pais": pais, "contenidos": cont,
+            "plataformas": plat}
 
 
 def ahora():
@@ -196,7 +264,8 @@ def procesar_lineas(lineas, verificar=True):
                   "derechos": nota, "activo": salud["activo"],
                   "http": salud.get("http"), "error": salud.get("error"),
                   "no_contemplar": salud["activo"] is False,
-                  "agregada": ahora(), "verificada": ahora()}
+                  "agregada": ahora(), "verificada": ahora(),
+                  **meta_de(url)}
         datos["fuentes"].append(fuente)
         existentes.add(url)
         resultados.append({"entrada": url, "estado": "agregada",
@@ -232,6 +301,9 @@ def accion(url, verbo):
 def diagnostico():
     datos = cargar()
     fuentes = datos["fuentes"]
+    for f in fuentes:
+        for k, v in meta_de(f["url"]).items():
+            f.setdefault(k, v)
     return {
         "total": len(fuentes),
         "activas": sum(1 for f in fuentes
@@ -250,6 +322,9 @@ def diagnostico():
                          if f.get("no_contemplar")
                          and not f.get("manual")],
         "inventario_items": len(cargar_inventario()),
+        "categorias": {c: sum(1 for f in fuentes
+                               if f.get("categoria") == c)
+                       for c in CATEGORIAS},
         "fuentes": fuentes,
     }
 
@@ -267,10 +342,13 @@ def cargar_inventario():
 def exportar_csv():
     salida = io.StringIO()
     w = csv.writer(salida)
-    w.writerow(["nombre", "url", "tipo", "estado", "activo", "http",
-                "manual", "derechos"])
+    w.writerow(["nombre", "url", "categoria", "pais", "contenidos",
+                "plataformas", "estado", "activo", "http", "manual",
+                "derechos"])
     for f in cargar()["fuentes"]:
-        w.writerow([f.get("nombre"), f.get("url"), f.get("tipo"),
+        m = meta_de(f["url"])
+        w.writerow([f.get("nombre"), f.get("url"), m["categoria"],
+                    m["pais"], m["contenidos"], m["plataformas"],
                     f.get("estado", "activa"), f.get("activo"),
                     f.get("http"), bool(f.get("manual")),
                     f.get("derechos")])
@@ -309,10 +387,16 @@ Sitemap: https://fuentes-hp.inea.mx/sitemap.xml
 """
 
 
-def pagina(salida=""):
+def pagina(salida="", cat=""):
     datos = diagnostico()
+    chips = "".join(
+        f'<a href="/?cat={c}"><button class="mini" type="button">'
+        f'{c} ({datos["categorias"].get(c, 0)})</button></a>'
+        for c in CATEGORIAS)
     filas = ""
     for f in datos["fuentes"]:
+        if cat and f.get("categoria") != cat:
+            continue
         estado = f.get("estado", "activa")
         activa = bool(f.get("activo")) and estado == "activa"
         salud = "Activa" if activa else "No contemplar"
@@ -326,7 +410,12 @@ def pagina(salida=""):
         filas += (
             f'<tr><td><strong>{html.escape(f["nombre"])}</strong>'
             f'<span class="tipo">{html.escape(f.get("tipo", ""))}</span></td>'
-            f'<td><a href="{url}">{html.escape(f["url"])}</a></td>'
+            f'<td><a href="{url}">{html.escape(f["url"])}</a>'
+            f'<span class="tipo">{html.escape(f.get("categoria", ""))} · '
+            f'{html.escape(f.get("pais", ""))}</span>'
+            f'<span class="tipo">{html.escape(f.get("contenidos", ""))}</span>'
+            f'<span class="tipo">Perfecta para: '
+            f'{html.escape(f.get("plataformas", ""))}</span></td>'
             f'<td><span class="badge {clase}">{salud}</span>'
             f'<span class="tipo">{html.escape(estado)}'
             f'{" · HTTP " + str(f["http"]) if f.get("http") else ""}</span></td>'
@@ -393,6 +482,9 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <div class="botones"><a href="/exportar.csv"><button class="secundario" type="button">Exportar CSV</button></a>
 <a href="/exportar.json"><button class="secundario" type="button">Exportar JSON</button></a>
 <a href="/inventario"><button class="secundario" type="button">Ver inventario / catálogo</button></a></div></section>
+<section class="card"><h2>Fuentes por tipo</h2>
+<div class="acciones"><a href="/"><button class="mini" type="button">todas</button></a>{chips}</div>
+<p class="ayuda">Cada fuente tiene un tipo exclusivo, país, contenidos y plataformas perfectas (Radarr películas, Sonarr series, Lidarr música, Readarr libros/revistas, CiverPlay reproducción).</p></section>
 <section class="card"><h2>Todas las fuentes</h2><div class="tabla"><table>
 <thead><tr><th>Nombre</th><th>URL</th><th>Estado</th><th>Acciones</th></tr></thead>
 <tbody>{filas}</tbody></table></div></section>
@@ -473,7 +565,8 @@ class Manejador(BaseHTTPRequestHandler):
             self._responder(json.dumps(diagnostico(), ensure_ascii=False,
                                        indent=1), "application/json")
         else:
-            self._responder(pagina())
+            cat = parse_qs(urlparse(self.path).query).get("cat", [""])[0]
+            self._responder(pagina(cat=cat))
 
     def do_HEAD(self):
         # rastreadores/IA usan HEAD: responder como GET sin cuerpo
