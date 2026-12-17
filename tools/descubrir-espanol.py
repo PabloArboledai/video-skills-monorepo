@@ -16,6 +16,7 @@ def cosechar(rows=80):
     for d in docs:
         items.append({"id":d["identifier"],"titulo":d.get("title",""),"ano":d.get("year"),
           "idioma":"es","audio_espanol":True,"audio_verificado":"metadata language=spa (no pista)",
+          "derechos_verificados":False,"audio_pista_verificada":False,
           "licencia":d.get("licenseurl",""),"fuente":"Internet Archive",
           "url":f"https://archive.org/details/{d['identifier']}","disponible":True,
           "seerr":f"https://jellyseerr-hp.inea.mx/search?query={urllib.parse.quote(d.get('title',''))}"})

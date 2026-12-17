@@ -27,6 +27,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -362,8 +363,24 @@ def auto_sanar():
 
 
 def registrar_sync(motivo="fuentes"):
+    """Sync al agregar/activar/desactivar/quitar fuente: marca el estado
+    y lanza en segundo plano el filtro de Seerr (solo disponibles) para
+    que su descubrimiento se actualice sin reiniciar nada. El proxy de
+    Seerr ademas vigila este archivo por mtime como respaldo."""
     guardar_json(SYNC, {"ultima_sync": ahora(), "motivo": motivo,
                         "descubrir_items": len(cargar_descubrir())})
+    if os.environ.get("SEERR_FILTRO_SYNC") == "0":
+        return
+    filtro = os.path.join(RAIZ, "tools", "seerr-filtro.py")
+    if os.path.exists(filtro):
+        try:
+            import subprocess
+            subprocess.Popen(
+                [sys.executable, filtro, "sync", motivo],
+                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                start_new_session=True)
+        except Exception:
+            pass  # el proxy re-sincroniza solo al ver el mtime nuevo
 
 def procesar_lineas(lineas, verificar=True):
     datos = cargar()
@@ -430,6 +447,7 @@ def accion(url, verbo):
                 return {"url": url, "estado": "error",
                         "motivo": "verbo desconocido"}
             guardar(datos)
+            registrar_sync(motivo=f"accion-{verbo}")
             return {"url": url, "accion": verbo, "estado": "ok"}
     return {"url": url, "estado": "no_encontrada"}
 
@@ -510,11 +528,81 @@ def cargar_inventario():
     return items
 
 
-def cargar_descubrir(q=""):
-    items = leer_json(DESCUBRIR, {}).get("items", [])
+def _norm(texto):
+    """Minúsculas sin acentos: «pelicula» encuentra «Película»."""
+    s = unicodedata.normalize("NFKD", str(texto or ""))
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
+def enriquecer_descubrir(item):
+    """Estado honesto por título.
+
+    La licencia que declara quien subió el ítem a Archive.org NO prueba
+    derechos (hay subidas de terceros con licencia CC falsa) y
+    language=spa NO prueba la pista de audio. Solo se habilita
+    «Solicitar» con derechos_verificados y audio_pista_verificada
+    explícitos en el dato; por defecto ambos son False.
+    """
+    i = dict(item)
+    i["derechos_verificados"] = bool(i.get("derechos_verificados"))
+    i["audio_pista_verificada"] = bool(i.get("audio_pista_verificada"))
+    i["listo"] = i["derechos_verificados"] and i["audio_pista_verificada"]
+    i["solicitar_habilitado"] = i["listo"]
+    faltan = []
+    if not i["derechos_verificados"]:
+        faltan.append("derechos sin verificar")
+    if not i["audio_pista_verificada"]:
+        faltan.append("pista de audio en español sin verificar")
+    i["motivo_no_listo"] = "; ".join(faltan)
+    return i
+
+
+def cargar_descubrir(q="", decada="", estado="", fuente=""):
+    items = [enriquecer_descubrir(i)
+             for i in leer_json(DESCUBRIR, {}).get("items", [])]
     if q:
-        items = [i for i in items if q.lower() in i.get("titulo","").lower()]
+        tokens = _norm(q).split()
+        items = [i for i in items
+                 if all(t in _norm(i.get("titulo", "")) for t in tokens)]
+    if decada:
+        try:
+            d = int(decada)
+            items = [i for i in items
+                     if isinstance(i.get("ano"), int)
+                     and d <= i["ano"] < d + 10]
+        except (TypeError, ValueError):
+            pass
+    if estado == "listos":
+        items = [i for i in items if i["listo"]]
+    elif estado == "pendientes":
+        items = [i for i in items if not i["listo"]]
+    if fuente:
+        items = [i for i in items
+                 if _norm(fuente) in _norm(i.get("fuente", ""))]
+    # Listos primero; dentro, año más reciente primero (sin año al final).
+    items.sort(key=lambda i: (not i["listo"],
+                              -(i["ano"] if isinstance(i.get("ano"), int)
+                                else -1)))
     return items
+
+
+def resumen_descubrir(mostrados):
+    total = [enriquecer_descubrir(i)
+             for i in leer_json(DESCUBRIR, {}).get("items", [])]
+    return {
+        "total_catalogo": len(total),
+        "mostrados": len(mostrados),
+        # Conteo honesto: 1 fuente única aunque haya 50 títulos/rutas.
+        "fuentes_unicas": len({i.get("fuente", "") for i in mostrados}),
+        "listos": sum(1 for i in mostrados if i["listo"]),
+        "pendientes": sum(1 for i in mostrados if not i["listo"]),
+        "solicitar_habilitado": sum(
+            1 for i in mostrados if i["solicitar_habilitado"]),
+        "con_ano": sum(1 for i in mostrados
+                       if isinstance(i.get("ano"), int)),
+        "sin_ano": sum(1 for i in mostrados
+                       if not isinstance(i.get("ano"), int)),
+    }
 
 def disponibilidad(titulo):
     q = titulo.lower()
@@ -555,7 +643,7 @@ OPENAPI = {
              "type": "object", "properties": {"urls": {
               "type": "array", "items": {"type": "string"}}}}}}},
             "responses": {"200": {"description": "resultados por URL"}}}},
-  "/api/descubrir": {"get": {"summary": "Descubrir filtrado: solo titulos disponibles en el indexer, espanol primero (?q=)", "responses": {"200": {"description": "OK"}}}},
+  "/api/descubrir": {"get": {"summary": "Descubrir en espanol: ?q= (sin acentos) &decada=1930 &estado=listos|pendientes &fuente= ; resumen honesto; solicitar solo con derechos+audio verificados", "responses": {"200": {"description": "OK"}}}},
   "/api/disponibilidad": {"get": {"summary": "Disponibilidad por titulo (?titulo=)", "responses": {"200": {"description": "OK"}}}},
   "/api/sync": {"get": {"summary": "Estado sincronizacion tiempo real fuentes->descubrir/Seerr", "responses": {"200": {"description": "OK"}}}},
   "/api/categorias": {"get": {"summary": "Conteo por categoria",
@@ -797,6 +885,16 @@ a{{color:var(--acento2);overflow-wrap:anywhere}}.tipo{{display:block;color:var(-
 .badge.ok{{background:#173b2a;color:var(--ok)}}.badge.off{{background:#3d2b18;color:var(--off)}}
 .acciones{{display:flex;flex-wrap:wrap;gap:6px}}.ruta{{padding:10px 0;border-bottom:1px dashed var(--borde)}}details summary{{cursor:pointer;color:var(--acento2);margin-top:6px}}button.mini{{padding:6px 10px;font-size:.82rem;background:var(--panel2);color:var(--texto);border:1px solid var(--borde);text-transform:capitalize}}
 pre{{white-space:pre-wrap;overflow-wrap:anywhere;background:#0d1119;border:1px solid var(--borde);border-radius:14px;padding:14px;color:#cfe3ff}}
+.filtros{{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px;align-items:end;margin:14px 0}}
+.filtros label{{display:block;color:var(--suave);font-size:.86rem;margin-bottom:5px}}
+.filtros input,.filtros select{{width:100%;border:1px solid var(--borde);border-radius:12px;background:#0d1119;color:var(--texto);padding:11px 12px;font:inherit}}
+.tarjetas{{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:16px}}
+.tarjeta{{background:var(--panel2);border:1px solid var(--borde);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}}
+.tarjeta h3{{margin:0;font-size:1.02rem;line-height:1.3;overflow-wrap:anywhere}}
+.tarjeta .meta{{color:var(--suave);font-size:.88rem}}
+.tarjeta .acciones{{margin-top:auto}}
+button:disabled{{opacity:.45;cursor:not-allowed}}
+@media(max-width:640px){{.filtros{{grid-template-columns:1fr}}}}
 footer{{color:var(--suave);text-align:center;padding-top:18px}}
 @media(max-width:640px){{main{{padding:18px 12px 40px}}.card{{padding:16px}}button{{width:100%}}.acciones button{{width:auto}}}}
 </style></head><body><main>
@@ -873,19 +971,67 @@ def pagina_inventario(q=""):
 <section class="card"><h2>Diagnóstico''', 1)
 
 
-def pagina_descubrir(q=""):
-    items = cargar_descubrir(q)
-    filas = "".join(
-        f'<tr><td><strong>{html.escape(i["titulo"])}</strong>'
-        f'<span class="tipo">{html.escape(str(i.get("ano") or ""))} · audio: metadata es, pista sin verificar · NO LISTO hasta verificar audio español</span></td>'
-        f'<td><a href="{html.escape(i["url"],quote=True)}">fuente</a></td>'
-        f'<td><a href="{html.escape(i["seerr"],quote=True)}"><button class="mini" type="button">Solicitar en Seerr</button></a></td></tr>'
-        for i in items)
-    return pagina().replace("<section class=\"card\"><h2>Diagnóstico",
-        f'<section class="card"><h2>Descubrir en español ({len(items)} disponibles en el indexer)</h2>'
-        '<p class="ayuda">Solo aparecen títulos que están en nuestras fuentes. Si no está aquí, no se ofrece en Seerr desde este catálogo. Sincronización automática al agregar fuentes.</p>'
-        f'<form method="get" action="/descubrir"><label>Buscar</label><textarea name="q" style="min-height:52px">{html.escape(q)}</textarea><div class="botones"><button type="submit">Buscar</button></div></form>'
-        f'<div class="tabla"><table><tbody>{filas}</tbody></table></div></section><section class="card"><h2>Diagnóstico',1)
+def pagina_descubrir(q="", decada="", estado=""):
+    items = cargar_descubrir(q, decada, estado)
+    r = resumen_descubrir(items)
+    decadas = sorted({(i["ano"] // 10) * 10
+                      for i in cargar_descubrir()
+                      if isinstance(i.get("ano"), int)}, reverse=True)
+    opc_dec = '<option value="">Todas las décadas</option>' + "".join(
+        f'<option value="{d}"{" selected" if str(d) == str(decada) else ""}>'
+        f'Años {d}</option>' for d in decadas)
+    opc_est = "".join(
+        f'<option value="{v}"{" selected" if v == estado else ""}>{t}</option>'
+        for v, t in (("", "Todos"), ("listos", "Listos (verificados)"),
+                     ("pendientes", "Pendientes de verificar")))
+    tarjetas = ""
+    for i in items:
+        titulo = html.escape(str(i.get("titulo", "")))
+        ano = i.get("ano") if isinstance(i.get("ano"), int) else "año sin dato"
+        if i["solicitar_habilitado"]:
+            boton = (f'<a href="{html.escape(i.get("seerr", ""), quote=True)}">'
+                     '<button type="button">Solicitar en Seerr</button></a>')
+            badge = '<span class="badge ok">LISTO</span>'
+        else:
+            boton = ('<button type="button" disabled '
+                     f'title="{html.escape(i["motivo_no_listo"], quote=True)}">'
+                     'Solicitar (pendiente verificar)</button>')
+            badge = '<span class="badge off">NO LISTO</span>'
+        tarjetas += (
+            f'<article class="tarjeta"><h3>{titulo}</h3>'
+            f'<div class="meta">{ano} · {html.escape(str(i.get("fuente", "")))}'
+            f'<br>Audio: español según metadata, pista sin verificar'
+            f'<br>Licencia declarada, derechos sin verificar</div>'
+            f'<div>{badge}</div>'
+            f'<div class="meta">{html.escape(i["motivo_no_listo"])}</div>'
+            f'<div class="acciones">{boton} '
+            f'<a href="{html.escape(i.get("url", ""), quote=True)}">'
+            'Ver en la fuente</a></div></article>')
+    if not tarjetas:
+        tarjetas = '<p class="ayuda">Sin resultados con esos filtros.</p>'
+    seccion = (
+        '<section class="card"><h2>Descubrir en español '
+        f'({r["mostrados"]} de {r["total_catalogo"]} títulos · '
+        f'{r["fuentes_unicas"]} fuente(s) única(s))</h2>'
+        '<p class="ayuda">Solo títulos que están en nuestras fuentes. '
+        'Conteo honesto: títulos y rutas no son fuentes; la fuente única '
+        'se cuenta por dominio raíz. «Solicitar» se habilita solo con '
+        'derechos verificados y pista de audio en español verificada; '
+        f'hoy habilitados: {r["solicitar_habilitado"]}, '
+        f'pendientes: {r["pendientes"]}.</p>'
+        '<form class="filtros" method="get" action="/descubrir">'
+        '<div><label for="q">Buscar título (sin acentos también)</label>'
+        f'<input id="q" type="search" name="q" value="{html.escape(q, quote=True)}" '
+        'placeholder="Ej.: frankenstein, pelicula, albañiles"></div>'
+        f'<div><label for="decada">Década</label><select id="decada" '
+        f'name="decada">{opc_dec}</select></div>'
+        f'<div><label for="estado">Estado</label><select id="estado" '
+        f'name="estado">{opc_est}</select></div>'
+        '<button type="submit">Buscar</button></form>'
+        f'<div class="tarjetas">{tarjetas}</div></section>')
+    return pagina().replace(
+        "<section class=\"card\"><h2>Diagnóstico",
+        seccion + "<section class=\"card\"><h2>Diagnóstico", 1)
 
 class Manejador(BaseHTTPRequestHandler):
     def _responder(self, cuerpo, tipo="text/html; charset=utf-8", codigo=200):
@@ -925,16 +1071,25 @@ class Manejador(BaseHTTPRequestHandler):
             self._responder(json.dumps(cargar(), ensure_ascii=False,
                                        indent=1), "application/json")
         elif self.path.startswith("/api/descubrir"):
-            q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
-            self._responder(json.dumps({"items": cargar_descubrir(q), "sync": leer_json(SYNC, {})}, ensure_ascii=False, indent=1), "application/json")
+            qs = parse_qs(urlparse(self.path).query)
+            items = cargar_descubrir(qs.get("q", [""])[0],
+                                     qs.get("decada", [""])[0],
+                                     qs.get("estado", [""])[0],
+                                     qs.get("fuente", [""])[0])
+            self._responder(json.dumps(
+                {"items": items, "resumen": resumen_descubrir(items),
+                 "sync": leer_json(SYNC, {})},
+                ensure_ascii=False, indent=1), "application/json")
         elif self.path.startswith("/api/disponibilidad"):
             t = parse_qs(urlparse(self.path).query).get("titulo", [""])[0]
             self._responder(json.dumps(disponibilidad(t), ensure_ascii=False, indent=1), "application/json")
         elif self.path.startswith("/api/sync"):
             self._responder(json.dumps(leer_json(SYNC, {}), ensure_ascii=False), "application/json")
         elif self.path.startswith("/descubrir"):
-            q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
-            self._responder(pagina_descubrir(q))
+            qs = parse_qs(urlparse(self.path).query)
+            self._responder(pagina_descubrir(
+                qs.get("q", [""])[0], qs.get("decada", [""])[0],
+                qs.get("estado", [""])[0]))
         elif self.path.startswith("/api/inventario"):
             q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
             items = cargar_inventario()
