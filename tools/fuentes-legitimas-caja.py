@@ -41,6 +41,7 @@ DISENO = os.path.join(RAIZ, "sources", "diseno.json")
 CONFIG = os.path.join(RAIZ, "sources", "config.json")
 IDIOMA = os.path.join(RAIZ, "sources", "idioma-inventario.json")
 DESCUBRIR = os.path.join(RAIZ, "sources", "descubrir-espanol.json")
+CATALOGO_ES = os.path.join(RAIZ, "sources", "catalogo-espanol-oficial.json")
 SYNC = os.path.join(RAIZ, "sources", "sync-estado.json")
 SOLICITUDES = os.path.join(RAIZ, "sources", "solicitudes.json")
 REGLA_IDIOMA = ("Audio en español obligatorio y prioritario: sin audio "
@@ -622,6 +623,11 @@ def enriquecer_descubrir(item):
         i["audio_dialecto"] = declarado
     i["listo"] = i["derechos_verificados"] and i["audio_pista_verificada"]
     i["solicitar_habilitado"] = i["listo"]
+    # Catalogo oficial ES: seleccionable y reproducible en enlace oficial
+    # aunque no sea descargable a disco (sin licencia de descarga).
+    i["seleccionable"] = bool(i.get("url"))
+    i["ver_oficial"] = i.get("url", "")
+    i["descargable"] = bool(i.get("descargable")) and i["listo"]
     faltan = []
     if not i["derechos_verificados"]:
         faltan.append("derechos sin verificar")
@@ -631,10 +637,19 @@ def enriquecer_descubrir(item):
     return i
 
 
+def _items_descubrir_crudos():
+    items = list(leer_json(DESCUBRIR, {}).get("items", []))
+    claves = {(i.get("titulo"), i.get("url")) for i in items}
+    for i in leer_json(CATALOGO_ES, {}).get("items", []):
+        clave = (i.get("titulo"), i.get("url"))
+        if clave not in claves:
+            items.append(i); claves.add(clave)
+    return items
+
+
 def cargar_descubrir(q="", decada="", estado="", fuente="",
                      tipo="", audio=""):
-    items = [enriquecer_descubrir(i)
-             for i in leer_json(DESCUBRIR, {}).get("items", [])]
+    items = [enriquecer_descubrir(i) for i in _items_descubrir_crudos()]
     if q:
         tokens = _norm(q).split()
         items = [i for i in items
@@ -670,8 +685,7 @@ def cargar_descubrir(q="", decada="", estado="", fuente="",
 
 
 def resumen_descubrir(mostrados):
-    total = [enriquecer_descubrir(i)
-             for i in leer_json(DESCUBRIR, {}).get("items", [])]
+    total = [enriquecer_descubrir(i) for i in _items_descubrir_crudos()]
     return {
         "total_catalogo": len(total),
         "mostrados": len(mostrados),
@@ -681,6 +695,10 @@ def resumen_descubrir(mostrados):
         "pendientes": sum(1 for i in mostrados if not i["listo"]),
         "solicitar_habilitado": sum(
             1 for i in mostrados if i["solicitar_habilitado"]),
+        "seleccionables": sum(1 for i in mostrados if i["seleccionable"]),
+        "descargables_disco": sum(1 for i in mostrados if i["descargable"]),
+        "solo_enlace_oficial": sum(
+            1 for i in mostrados if i["seleccionable"] and not i["descargable"]),
         "con_ano": sum(1 for i in mostrados
                        if isinstance(i.get("ano"), int)),
         "sin_ano": sum(1 for i in mostrados
@@ -1110,7 +1128,7 @@ def pagina_descubrir(q="", decada="", estado="", fuente="",
                      ("generico", "Audio español genérico"),
                      ("sin-verificar", "Audio sin verificar")))
     tarjetas = ""
-    for i in items:
+    for i in items[:300]:
         titulo = html.escape(str(i.get("titulo", "")))
         ano = i.get("ano") if isinstance(i.get("ano"), int) else "año sin dato"
         if i["solicitar_habilitado"]:
@@ -1137,8 +1155,9 @@ def pagina_descubrir(q="", decada="", estado="", fuente="",
             f'<div>{badge}</div>'
             f'<div class="meta">{html.escape(i["motivo_no_listo"])}</div>'
             f'<div class="acciones">{boton} '
-            f'<a href="{html.escape(i.get("url", ""), quote=True)}">'
-            'Ver en la fuente</a></div></article>')
+            f'<a href="{html.escape(i.get("url", ""), quote=True)}" '
+            'target="_blank" rel="noopener"><button type="button">'
+            '▶ Reproducir en fuente oficial</button></a></div></article>')
     if not tarjetas:
         tarjetas = '<p class="ayuda">Sin resultados con esos filtros.</p>'
     seccion = (
@@ -1149,6 +1168,8 @@ def pagina_descubrir(q="", decada="", estado="", fuente="",
         'Conteo honesto: títulos y rutas no son fuentes; la fuente única '
         'se cuenta por dominio raíz. «Solicitar» se habilita solo con '
         'derechos verificados y pista de audio en español verificada; '
+        f'seleccionables con enlace oficial: {r["seleccionables"]}, '
+        f'descargables a disco: {r["descargables_disco"]}, '
         f'hoy habilitados: {r["solicitar_habilitado"]}, '
         f'pendientes: {r["pendientes"]}.</p>'
         '<form class="filtros" method="get" action="/descubrir">'
