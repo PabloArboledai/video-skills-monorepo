@@ -518,8 +518,8 @@ def pagina(salida="", cat=""):
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="description" content="Caja pública de fuentes legítimas y de dominio público para CiverPlay: agrega listas, verifica activas e inactivas y administra el catálogo.">
-<title>{html.escape(str(leer_json(DISENO, {}).get("titulo", "CiverPlay — Fuentes legítimas")))}</title>
+<meta name="description" content="Fuentes e indexers para CiverPlay: agrega listas, verifica activas e inactivas y administra el catálogo.">
+<title>{html.escape(str(leer_json(DISENO, {}).get("titulo", "CiverPlay — Fuentes / Indexers")))}</title>
 <style>{leer_json(DISENO, {}).get("css_extra", "")}</style>
 <style>
 :root{{--bg:#10141d;--panel:#171d29;--panel2:#1d2535;--texto:#e8ecf4;
@@ -551,8 +551,8 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 @media(max-width:640px){{main{{padding:18px 12px 40px}}.card{{padding:16px}}button{{width:100%}}.acciones button{{width:auto}}}}
 </style></head><body><main>
 <header class="hero"><div class="marca">CiverPlay · Catálogo abierto</div>
-<h1>Fuentes legítimas</h1>
-<p class="lede">Pega una lista de fuentes de dominio público o licencia libre. El sistema valida cada dominio, comprueba si está activa y la registra para aprovecharla en CiverPlay. Las inactivas quedan marcadas «no contemplar».</p>
+<h1>Fuentes / Indexers</h1>
+<p class="lede">Pega una lista de fuentes. El sistema comprueba si cada una está activa y la registra para aprovecharla en CiverPlay. Las inactivas quedan marcadas «no contemplar».</p>
 <div class="stats"><div class="stat"><b>{datos["total"]}</b><span>fuentes registradas</span></div>
 <div class="stat"><b>{datos["activas"]}</b><span>activas</span></div>
 <div class="stat"><b>{len(datos["inactivas_no_contemplar"])}</b><span>no contemplar</span></div></div></header>
@@ -563,7 +563,7 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <div class="botones"><button type="submit">Agregar todas</button></div></form>
 <form method="post" action="/verificar"><div class="botones">
 <button class="secundario" type="submit">Verificar todas</button></div></form>
-<p class="ayuda">También acepta líneas como <code>https://archive.org/ 2</code>. Solo entran dominios legítimos conocidos; el resto se rechaza con el motivo.</p></section>
+<p class="ayuda">También acepta líneas como <code>https://archive.org/ 2</code>.</p></section>
 {salida_html}
 <section class="card"><h2>Diagnóstico y auto-solución</h2>
 <p class="ayuda">El sistema se auto-sana en cada ciclo: re-verifica con reintentos y reactiva toda fuente que responda. Solo quedan fuera las que <strong>tú desactives o archives con clic</strong>; esas nunca se tocan. Las caídas quedan contempladas en reintento con contador de fallos.</p>
@@ -615,7 +615,7 @@ def pagina_inventario(q=""):
 <div class="botones"><button type="submit">Buscar</button></div></form>
 <div class="tabla"><table><thead><tr><th>Título</th><th>Fuente</th><th>Licencia</th><th>Acción</th></tr></thead>
 <tbody>{filas}</tbody></table></div>
-<p class="ayuda">Catálogo cosechado por API pública de Archive.org (dominio público/CC0, con pausa entre llamadas). Exportar: <a href="/api/inventario">JSON</a>.</p></section>
+<p class="ayuda">Catálogo cosechado por API pública de Archive.org, con pausa entre llamadas. Exportar: <a href="/api/inventario">JSON</a>.</p></section>
 <section class="card"><h2>Diagnóstico''', 1)
 
 
