@@ -393,7 +393,7 @@ def exportar_csv():
 
 OPENAPI = {
  "openapi": "3.0.0",
- "info": {"title": "CiverPlay Fuentes API", "version": "1.0",
+ "info": {"title": "CiverPlay Fuentes / Indexers API", "version": "2.0", "contact": {"name": "Agentes CiverPlay", "url": "https://fuentes-hp.inea.mx/api/docs"},
           "description": "API publica sin clave para personas y agentes: "
                          "fuentes por categoria, estado, inventario y "
                          "agregar en masa. Sin lista blanca; solo se "
@@ -422,30 +422,87 @@ OPENAPI = {
                         "put": {"summary": "Admin: guardar config", "responses": {"200": {"description": "OK"}}}},
   "/api/admin/codigo": {"get": {"summary": "Admin: leer codigo fuente", "responses": {"200": {"description": "OK"}}},
                         "put": {"summary": "Admin: editar codigo (valida sintaxis, respaldo)", "responses": {"200": {"description": "OK"}}}},
-  "/exportar.csv": {"get": {"summary": "Exportar CSV",
+  "/api/tests": {"get": {"summary": "Pruebas automatizadas del servidor (salud, OpenAPI, categorias, inventario, robots, admin 401)",
+                            "tags": ["CI/CD"],
+                            "responses": {"200": {"description": "OK con resultados por prueba"}}}},
+  "/ayuda-cicd": {"get": {"summary": "Ayuda CI/CD para agentes: runbook revivir/sanar, estado de pruebas",
+                            "tags": ["CI/CD"],
+                            "responses": {"200": {"description": "HTML ayuda"}}}},
+  "/api/admin/auto-sanar": {"post": {"summary": "Admin: auto-sanar fuentes (X-Admin-Token)", "tags": ["Admin"],
+                            "responses": {"200": {"description": "OK"}}}},
+  "/exportar.json": {"get": {"summary": "Exportar JSON", "tags": ["Exportar"],
+                            "responses": {"200": {"description": "JSON"}}}},
+  "/exportar.csv": {"get": {"summary": "Exportar CSV", "tags": ["Exportar"],
                             "responses": {"200": {"description": "CSV"}}}}}}
 
 PAGINA_API_DOCS = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
-<title>CiverPlay Fuentes — API pública</title>
+<title>Fuentes / Indexers — API para agentes (Swagger)</title>
+<link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css">
+<style>body{margin:0;background:#10141d;color:#e8ecf4;font:16px/1.6 system-ui}
+main{max-width:1060px;margin:0 auto;padding:24px 18px}code{color:#7cc7ff}
+pre{background:#0d1119;border:1px solid #2b3548;border-radius:14px;padding:14px;overflow-x:auto}
+a{color:#7cc7ff}.swagger-ui{background:#f7f8fa;border-radius:16px;padding:8px}</style></head><body><main>
+<h1>API de Fuentes / Indexers para agentes</h1>
+<p>Swagger UI profesional: prueba cada endpoint desde aqui. Lectura y agregar fuentes sin clave, CORS abierto. Admin (diseno/config/codigo/acciones) con cabecera <code>X-Admin-Token</code> (token en HP One <code>~/civerplay-fuentes/admin-token.txt</code>, 600).</p>
+<p><a href="/ayuda-cicd">Ayuda CI/CD: pruebas, revivir y sanar</a> · <a href="/api/tests">Correr pruebas automatizadas</a> · <a href="/api/openapi.json">OpenAPI JSON</a> · <a href="/">Volver</a></p>
+<div id="swagger-ui"></div>
+<h2>Ejemplos curl</h2><pre>curl https://fuentes-hp.inea.mx/api/categorias
+curl "https://fuentes-hp.inea.mx/api/fuentes?cat=peliculas"
+curl https://fuentes-hp.inea.mx/api/estado
+curl https://fuentes-hp.inea.mx/api/tests
+curl -X POST https://fuentes-hp.inea.mx/api/fuentes -H "Content-Type: application/json" -d '{"urls":["https://archive.org/"]}'
+curl -X POST https://fuentes-hp.inea.mx/api/admin/auto-sanar -H "X-Admin-Token: $TOKEN"</pre>
+<h2>CLI (backend)</h2><pre>python3 tools/fuentes-legitimas-caja.py diagnostico
+python3 tools/fuentes-legitimas-caja.py agregar lista.txt
+python3 tools/fuentes-legitimas-caja.py verificar
+python3 tools/fuentes-legitimas-caja.py auto-sanar
+python3 tools/fuentes-legitimas-caja.py servir --puerto 18798</pre>
+</main>
+<script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+<script>window.onload=()=>{SwaggerUIBundle({url:"/api/openapi.json",dom_id:"#swagger-ui",deepLinking:true})}</script>
+</body></html>"""
+
+def correr_tests():
+    d = diagnostico()
+    pruebas = []
+    def ok(nombre, cond, detalle=""):
+        pruebas.append({"prueba": nombre, "ok": bool(cond), "detalle": detalle})
+    ok("diagnostico_total", d["total"] > 0, f"total={d['total']} activas={d['activas']}")
+    ok("categorias", bool(d["categorias"]), str(d["categorias"]))
+    ok("openapi_valido", OPENAPI.get("openapi") == "3.0.0" and "/api/tests" in OPENAPI["paths"])
+    ok("robots_allow", "Google-Extended" in ROBOTS and "Disallow" not in ROBOTS)
+    ok("inventario", isinstance(cargar_inventario(), list), f"items={d['inventario_items']}")
+    ok("admin_sin_token_rechaza", not token_admin_ok(""))
+    ok("exportar_csv", exportar_csv().startswith("nombre,url"))
+    return {"ok": all(p["ok"] for p in pruebas), "pruebas": pruebas,
+            "total": d["total"], "activas": d["activas"]}
+
+
+PAGINA_AYUDA_CICD = """<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuentes — Ayuda CI/CD para agentes</title>
 <style>body{margin:0;background:#10141d;color:#e8ecf4;font:16px/1.6 system-ui}
 main{max-width:900px;margin:0 auto;padding:28px 18px}code{color:#7cc7ff}
-pre{background:#0d1119;border:1px solid #2b3548;border-radius:14px;padding:14px;overflow-x:auto}
-a{color:#7cc7ff}</style></head><body><main>
-<h1>API pública de fuentes</h1>
-<p>Sin clave, con CORS abierto, para todo el mundo y agentes (Manus, Gemini, ChatGPT, Muse). Sin lista blanca: entra cualquier fuente activa por HTTP; solo se rechazan indexers conocidos de copias no autorizadas.</p>
-<h2>Endpoints</h2><ul>
-<li><code>GET /api/fuentes</code> · <code>?cat=libros</code> (peliculas, series-tv, imagenes, libros, revistas-periodicos, audio-musica, audiolibros, catalogo-mixto)</li>
-<li><code>POST /api/fuentes</code> JSON <code>{"urls":["https://ejemplo.org/"]}</code></li>
-<li><code>GET /api/categorias</code> · <code>GET /api/estado</code> · <code>GET /api/inventario?q=</code></li>
-<li><code>GET /exportar.csv</code> · <code>GET /exportar.json</code> · <code>GET /api/openapi.json</code></li></ul>
-<h2>Ejemplos</h2><pre>curl https://fuentes-hp.inea.mx/api/categorias
-curl "https://fuentes-hp.inea.mx/api/fuentes?cat=peliculas"
-curl -X POST https://fuentes-hp.inea.mx/api/fuentes \
-  -H "Content-Type: application/json" \
-  -d '{"urls":["https://archive.org/","https://www.gutenberg.org/"]}'</pre>
-<p><a href="/">Volver a la caja de fuentes</a></p></main></body></html>"""
+pre{background:#0d1119;border:1px solid #2b3548;border-radius:14px;padding:14px;overflow-x:auto}a{color:#7cc7ff}</style>
+</head><body><main><h1>Ayuda CI/CD para agentes</h1>
+<p>Estado y pruebas: <a href="/api/tests">/api/tests</a> · <a href="/api/estado">/api/estado</a> · <a href="/api/docs">Swagger</a></p>
+<h2>Flujo seguro (GitOps)</h2><pre>1. Editar en repo, CI local verde: bash ci-local.sh
+2. Commit + push con recibo (ls-remote == HEAD)
+3. Pull/clone en HP One ~/civerplay-fuentes, respaldo previo
+4. Reiniciar servicio, verificar publico 200 x5 + /api/tests ok
+5. Si falla: revertir al respaldo, nunca dejar roto</pre>
+<h2>Revivir / sanar</h2><pre>curl https://fuentes-hp.inea.mx/api/tests
+curl -X POST https://fuentes-hp.inea.mx/api/admin/auto-sanar -H "X-Admin-Token: $TOKEN"
+# En HP One: watchdog cada 2 min levanta el servicio; auto-healing cada 15 min
+# Manual con clic nunca se toca; caidas quedan en reintento</pre>
+<h2>Problemas frecuentes</h2><ul>
+<li>502/1033: tunel o servicio caido; watchdog lo levanta, verificar /api/estado.</li>
+<li>Fuente no contemplar: respondio mal; auto-healing reintenta, o boton Activar.</li>
+<li>Admin 401: falta X-Admin-Token (ruta 600 en HP One).</li></ul>
+<p><a href="/">Volver</a></p></main></body></html>"""
+
 
 ROBOTS = """# CiverPlay Fuentes - acceso abierto para personas, buscadores e IA
 User-agent: *
@@ -581,7 +638,7 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <section class="card"><h2>Todas las fuentes</h2><div class="tabla"><table>
 <thead><tr><th>Nombre</th><th>URL</th><th>Estado</th><th>Acciones</th></tr></thead>
 <tbody>{filas}</tbody></table></div></section>
-<footer>Acceso público para personas, buscadores y asistentes de IA · <a href="/robots.txt">robots.txt</a> · <a href="/api/estado">API de estado</a></footer>
+<footer>Acceso público para personas, buscadores y asistentes de IA · <a href="/robots.txt">robots.txt</a> · <a href="/api/docs">API Swagger</a> · <a href="/ayuda-cicd">Ayuda CI/CD</a> · <a href="/api/estado">API de estado</a></footer>
 </main></body></html>"""
 
 
@@ -708,6 +765,10 @@ class Manejador(BaseHTTPRequestHandler):
             self._responder(json.dumps({"fuentes": fuentes},
                                        ensure_ascii=False, indent=1),
                             "application/json")
+        elif self.path.startswith("/api/tests"):
+            self._responder(json.dumps(correr_tests(), ensure_ascii=False, indent=1), "application/json")
+        elif self.path.startswith("/ayuda-cicd"):
+            self._responder(PAGINA_AYUDA_CICD)
         elif self.path.startswith("/api/docs"):
             self._responder(PAGINA_API_DOCS)
         elif self.path.startswith("/api/"):
@@ -823,6 +884,7 @@ def main():
     sub.add_parser("verificar")
     sub.add_parser("diagnostico")
     sub.add_parser("auto-sanar")
+    sub.add_parser("tests")
     sub.add_parser("exportar-csv")
     for verbo in ("activar", "desactivar", "archivar", "quitar"):
         p = sub.add_parser(verbo)
@@ -834,6 +896,8 @@ def main():
         HTTPServer((args.host, args.puerto), Manejador).serve_forever()
     elif args.cmd in ("activar", "desactivar", "archivar", "quitar"):
         print(json.dumps(accion(args.url, args.cmd), ensure_ascii=False))
+    elif args.cmd == "tests":
+        print(json.dumps(correr_tests(), ensure_ascii=False, indent=1))
     elif args.cmd == "auto-sanar":
         print(json.dumps(auto_sanar(), ensure_ascii=False, indent=1))
     elif args.cmd == "exportar-csv":
