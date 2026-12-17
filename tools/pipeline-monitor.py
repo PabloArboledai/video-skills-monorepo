@@ -84,13 +84,24 @@ def eta_descarga(sizeleft, muestras):
 
 
 def medianas_pasos(titulos):
-    """Mediana real (s) de cada tramo entre pasos consecutivos."""
+    """Mediana real (s) por tramo. Excluye tramos contaminados: si el fin
+    es '1a vez observado' y el inicio ya existía antes de monitorear ese
+    título, la duración sería la edad del título, no del paso."""
     tramos = {}
     for t in titulos.values():
         marcas = t.get("marcas") or {}
+        fuentes = t.get("fuente_marca") or {}
+        visto = t.get("visto_desde") or 0
         for a, b in zip(PASOS, PASOS[1:]):
-            if marcas.get(a) and marcas.get(b) and marcas[b] >= marcas[a]:
-                tramos.setdefault(f"{a}->{b}", []).append(marcas[b] - marcas[a])
+            if not (marcas.get(a) and marcas.get(b) and marcas[b] >= marcas[a]):
+                continue
+            fin_observado = "1a vez observado" in (fuentes.get(b) or "")
+            inicio_observado = "1a vez observado" in (fuentes.get(a) or "")
+            if fin_observado and not inicio_observado and marcas[a] <= visto + 30:
+                continue
+            if fin_observado and inicio_observado and marcas[a] <= visto + 30:
+                continue
+            tramos.setdefault(f"{a}->{b}", []).append(marcas[b] - marcas[a])
     return {k: {"mediana_s": round(statistics.median(v), 1), "n": len(v),
                 "min_s": round(min(v), 1), "max_s": round(max(v), 1)}
             for k, v in tramos.items()}
@@ -192,11 +203,45 @@ class Monitor:
         t = self.estado["titulos"].get(clave)
         if not t:
             t = {"clave": clave, "titulo": titulo, "tipo": tipo,
-                 "marcas": {}, "fuente_marca": {}}
+                 "marcas": {}, "fuente_marca": {}, "visto_desde": ahora()}
             self.estado["titulos"][clave] = t
         if titulo:
             t["titulo"] = titulo
         return t
+
+    _qbit_cookie = None
+    _qbit_ultimo_login = 0
+
+    def _qbit_torrents(self):
+        import http.cookiejar, urllib.parse
+        def pedir():
+            h = {"Cookie": self._qbit_cookie} if self._qbit_cookie else {}
+            return get_json("http://127.0.0.1:8080/api/v2/torrents/info", h)
+        c, torr, ms = pedir()
+        if c == 403 and ahora() - self._qbit_ultimo_login > 300:
+            self._qbit_ultimo_login = ahora()
+            clave = None
+            try:
+                for linea in open(f"{HOME}/.config/plataformas-hp/credenciales.txt"):
+                    if linea.startswith("contrasena="):
+                        clave = linea.strip().split("=", 1)[1]
+            except OSError:
+                pass
+            if clave:
+                datos = urllib.parse.urlencode(
+                    {"username": "Admin", "password": clave}).encode()
+                req = urllib.request.Request(
+                    "http://127.0.0.1:8080/api/v2/auth/login", data=datos,
+                    headers={"Referer": "http://127.0.0.1:8080"})
+                try:
+                    with urllib.request.urlopen(req, timeout=8) as r:
+                        cookie = r.headers.get("Set-Cookie", "")
+                    self._qbit_cookie = cookie.split(";")[0] or None
+                except Exception:
+                    self._qbit_cookie = None
+                if self._qbit_cookie:
+                    c, torr, ms = pedir()
+        return c, torr, ms
 
     def sondear(self):
         t_ini = ahora()
@@ -251,7 +296,8 @@ class Monitor:
                     t[app] = {"id": it.get("id"), "monitored": it.get("monitored"),
                               "has_file": it.get("hasFile"),
                               "path": it.get("path")}
-                    if it.get("hasFile"):
+                    eps = (it.get("statistics") or {}).get("episodeFileCount") or 0
+                    if it.get("hasFile") or eps:
                         self._marcar(t, "importado", t_ini,
                                      f"{app}.hasFile (1a vez observado)")
             c, cola, ms = get_json(f"http://127.0.0.1:{port}/api/v3/queue"
@@ -306,7 +352,7 @@ class Monitor:
                         self._marcar(t, "importado", ts, f"{app}.history {tipo_ev}")
 
         # --- qBittorrent: velocidad/ETA del cliente (etiquetada) ---
-        c, torr, ms = get_json("http://127.0.0.1:8080/api/v2/torrents/info")
+        c, torr, ms = self._qbit_torrents()
         fuentes["qbittorrent"] = {"http": c, "ms": ms,
                                   "total": len(torr) if isinstance(torr, list) else None}
         por_hash = {x.get("hash", "").lower(): x for x in torr} \
@@ -336,7 +382,7 @@ class Monitor:
         fuentes["civerplay_lenovo"] = {"http": c, "ms": ms,
                                        "version": (b or {}).get("Version")
                                        if isinstance(b, dict) else None}
-        c, b, ms = get_json("http://127.0.0.1:18798/api/estado", timeout=5)
+        c, b, ms = get_json("http://127.0.0.1:18798/robots.txt", timeout=3)
         fuentes["fuentes"] = {"http": c, "ms": ms}
 
         # --- armar salida por título ---
@@ -351,7 +397,7 @@ class Monitor:
                 paso_actual = "descargando"  # re-descarga/mejora en curso
             tiempos = {}
             for a, b in zip(PASOS, PASOS[1:]):
-                if marcas.get(a) and marcas.get(b):
+                if marcas.get(a) and marcas.get(b) and marcas[b] >= marcas[a]:
                     tiempos[f"{a}->{b}"] = round(marcas[b] - marcas[a], 1)
             item = {"clave": clave, "titulo": t.get("titulo"), "tipo": t["tipo"],
                     "paso_actual": paso_actual,
@@ -505,6 +551,11 @@ def selftest():
     assert tot == 930 and not faltan, (tot, faltan)
     tot2, faltan2 = eta_total(300, "descargando", {})
     assert tot2 is None and len(faltan2) == 3, (tot2, faltan2)
+    contaminado = {"c": {"visto_desde": 100000,
+                         "marcas": {"importado": 1000, "puente": 100000},
+                         "fuente_marca": {"importado": "radarr.history",
+                                          "puente": "manifiesto (1a vez observado)"}}}
+    assert "importado->puente" not in medianas_pasos(contaminado)
     print("selftest OK: ETA medido, medianas y ETA total sin inventar")
 
 
