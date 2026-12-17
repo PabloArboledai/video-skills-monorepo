@@ -93,3 +93,13 @@ Rubén los puso.
   `index,follow`.
 - UI rediseñada: tema oscuro suave (no quema los ojos), tarjetas,
   estadísticas, badges activa/no contemplar, responsive móvil.
+- Cloudflare: `is_robots_txt_managed=false`, `ai_training/ai_search/ai_user=disabled`
+  (respaldo previo `~/civerplay-fuentes/bot-management-antes-20261216.json` en HP One),
+  purga de caché de `/`, `/robots.txt`, `/sitemap.xml`.
+- Verificación pública: robots propio con Allow para Google-Extended,
+  GPTBot, ClaudeBot, PerplexityBot, ChatGPT-User; curl con esos
+  User-Agent a la home = **200** todos (Claude/Perplexity daban 403 antes).
+- E2E agregar público: `archive.org/details/opensource_movies` agregada,
+  catálogo HP One 12 fuentes / 10 activas.
+- Capturas nuevo diseño: `docs/evidencia-fuentes-2026-12-16/fuentes-nuevo-desktop.png`
+  y `fuentes-nuevo-movil.png` (Playwright Lenovo, sitio público).
