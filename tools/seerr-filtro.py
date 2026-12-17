@@ -61,7 +61,8 @@ SETTINGS = os.environ.get(
     "SEERR_SETTINGS",
     os.path.expanduser("~/jellyseerr/config/settings.json"))
 PUERTO = int(os.environ.get("SEERR_FILTRO_PUERTO", "5056"))
-COLECCIONES_OK = {"feature_films", "classic_tv"}
+COLECCIONES_OK = {"feature_films", "classic_tv", "oficial_es"}
+CATALOGO_ES = os.path.join(RAIZ, "sources", "catalogo-espanol-oficial.json")
 
 
 def ahora():
@@ -156,7 +157,7 @@ def sin_articulo(norm):
 def resolver(item):
     """Busca el titulo en Seerr y exige coincidencia exacta + ano +-2."""
     ano = item.get("ano")
-    tipo = "tv" if item.get("coleccion") == "classic_tv" else "movie"
+    tipo = "tv" if item.get("coleccion") == "classic_tv" or item.get("tipo") in ("serie", "tv") else "movie"
     for q in variantes(item.get("titulo")):
         if not q:
             continue
@@ -204,6 +205,12 @@ def sync(motivo="manual"):
 
 def _sync(motivo="manual"):
     inventario = leer_json(INVENTARIO, {}).get("items", [])
+    # Catalogo oficial en espanol (TV hispana/archivos): peliculas+series
+    # con audio espanol y evidencia por titulo; se fusiona sin duplicar URL.
+    urls = {i.get("url") for i in inventario}
+    for i in leer_json(CATALOGO_ES, {}).get("items", []):
+        if i.get("url") not in urls:
+            inventario.append(dict(i, coleccion=i.get("coleccion", "oficial_es")))
     marcas = {str(m.get("titulo", "")).lower(): m
               for m in leer_json(IDIOMA, {}).get("items", [])}
     activa = fuente_archive_activa()
@@ -215,8 +222,10 @@ def _sync(motivo="manual"):
             excluidos[i.get("coleccion")] = \
                 excluidos.get(i.get("coleccion"), 0) + 1
     items, sin_resolver, vistos = [], [], set()
-    if activa:
+    if True:
         for item in candidatos:
+            if not activa and "archive.org" in (item.get("url") or ""):
+                continue
             try:
                 r, nota = resolver(item)
             except Exception as e:  # Seerr caido: conservar lista anterior
@@ -236,7 +245,7 @@ def _sync(motivo="manual"):
                 continue
             vistos.add(clave)
             marca = marcas.get(str(item.get("titulo", "")).lower(), {})
-            audio_es = bool(marca.get("audio_espanol"))
+            audio_es = bool(item.get("audio_espanol") or marca.get("audio_espanol"))
             items.append({
                 "tmdbId": r.get("id"), "mediaType": r.get("mediaType"),
                 "titulo_fuente": item.get("titulo"), "ano": item.get("ano"),
@@ -245,6 +254,8 @@ def _sync(motivo="manual"):
                 "licencia": item.get("licencia"),
                 "descargas": item.get("descargas") or 0,
                 "audio_espanol": audio_es,
+                "audio_evidencia": item.get("audio_evidencia") or marca.get("evidencia"),
+                "descargable": bool(item.get("descargable")),
                 "listo": audio_es,
                 "estado_idioma": ("listo: audio español" if audio_es
                                   else "NO LISTO: sin audio en español"),
@@ -296,7 +307,7 @@ def vigilar_sync():
     except OSError:
         lista_mtime = 0
     cambiado = False
-    for ruta in (SYNC_ESTADO, FUENTES, INVENTARIO):
+    for ruta in (SYNC_ESTADO, FUENTES, INVENTARIO, CATALOGO_ES):
         try:
             if os.path.getmtime(ruta) > lista_mtime + 1:
                 cambiado = True
