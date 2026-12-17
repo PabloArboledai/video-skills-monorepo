@@ -17,9 +17,7 @@ compartir en el navegador: abre `index.html` de esta carpeta.
 
 | Quiero… | Enlace |
 |---|---|
-| Ver solo lo que sí está en nuestras fuentes, en español | https://fuentes-hp.inea.mx/descubrir |
 | Pedir una película o serie | https://jellyseerr-hp.inea.mx |
-| Agregar fuentes en masa (Fuentes / Indexers) | https://fuentes-hp.inea.mx |
 | Ver la película ya lista | https://civerplay.com |
 
 ## Paso 1. Entrar a Seerr (la ventanilla de pedidos)
@@ -35,21 +33,13 @@ compartir en el navegador: abre `index.html` de esta carpeta.
 ![Login computadora](capturas/01-login-desktop.png)
 ![Login celular](capturas/01-login-movil.png)
 
-## Paso 2. Descubrir filtrado: primero lo que sí hay en español
+## Paso 2. Descubrir dentro de Seerr (solo lo disponible)
 
-El **Descubrir** de adentro de Seerr muestra el catálogo mundial completo,
-incluido mucho que no está en nuestras fuentes ni en español. Para no
-perder tiempo, empieza en la página filtrada:
+La familia **solo usa Seerr para pedir y CiverPlay para ver**. Fuentes/Indexers es backend de plataformas: alimenta el catálogo, nadie entra ahí ni reproduce en sitios externos.
 
-1. Abre https://fuentes-hp.inea.mx/descubrir
-2. Ahí solo salen títulos que están en **nuestras fuentes** y marcados con
-   español. Busca por nombre si ya sabes qué quieres.
-3. Toca **Solicitar en Seerr** en el título: te lleva a Seerr con ese
-   título listo para pedir (Paso 5 o 6).
-
-Ojo, con honestidad: «en español» en esa lista viene de los datos de la
-fuente; la pista de audio se verifica antes de marcar algo como listo
-(regla de arriba). Si al final no trae audio en español, no se marca listo.
+1. En Seerr toca **Descubrir**, **Películas** o **Series**.
+2. Solo salen títulos disponibles en nuestras fuentes.
+3. Toca el título y **Solicitar** (Paso 5 o 6).
 
 ## Paso 3. Ver el inicio de Seerr
 

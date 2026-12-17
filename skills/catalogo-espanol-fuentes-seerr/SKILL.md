@@ -19,8 +19,7 @@ cochinada: no se reporta como hecho.
    verificada (reproducida/ffprobe, no solo ficha) = NO LISTO.
 3. **Descargable solo con licencia/derechos de descarga verificados** y
    enlace directo oficial. Streaming oficial sin licencia de descarga =
-   `descargable=false`, se reproduce en el enlace oficial, no se baja a
-   disco. Nunca indexers de copias no autorizadas ni elusión DRM;
+   `descargable=false`, no se baja a disco ni se ofrece reproducción externa a la familia. Nunca indexers de copias no autorizadas ni elusión DRM;
    Byparr/FlareSolverr no se instalan para ese fin.
 4. **Sin limitaciones inventadas**: nada de listas blancas ni bloqueos que
    Rubén no pidió. Si una limitación es indispensable, se avisa antes,
@@ -39,7 +38,8 @@ cochinada: no se reporta como hecho.
    en vivo. Una lectura interna buena no prueba acceso real: verificar
    como usuario desde fuera, varias lecturas seguidas. Las capturas de
    Rubén mandan sobre cualquier lectura interna.
-10. **Nombre simple**: «Fuentes / Indexers». Nada de «fuentes legítimas»
+10. **Fuentes = backend solo**: familia solo Seerr/CiverPlay; Descubrir/externos en admin oculto, sin botón externo.
+11. **Nombre simple**: «Fuentes / Indexers». Nada de «fuentes legítimas»
     en UI ni en nombres visibles.
 
 ## Procedimiento (resumen; detalle en el runbook)

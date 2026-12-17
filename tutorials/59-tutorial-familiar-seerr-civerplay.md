@@ -2,7 +2,7 @@
 
 Guía para compartir con la familia, en español latino (actualizada
 2026-12-16): Descubrir filtrado en español
-(https://fuentes-hp.inea.mx/descubrir, solo lo que sí está en nuestras
+(https://jellyseerr-hp.inea.mx, solo lo que sí está en nuestras
 fuentes), pedir en Seerr con login `capturas`, buscar, solicitar
 película/serie, revisar solicitudes, Fuentes / Indexers en masa
 (https://fuentes-hp.inea.mx, conteos honestos por fuente única) y

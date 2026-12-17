@@ -1046,7 +1046,7 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <button type="submit">Auto-sanar ahora</button></div></form>
 <div class="botones"><a href="/exportar.csv"><button class="secundario" type="button">Exportar CSV</button></a>
 <a href="/exportar.json"><button class="secundario" type="button">Exportar JSON</button></a>
-<a href="/descubrir"><button class="secundario" type="button">Descubrir en español</button></a> <a href="/inventario"><button class="secundario" type="button">Ver inventario / catálogo</button></a></div></section>
+<span class="ayuda">Backend de plataformas: el catálogo alimenta Seerr y CiverPlay. La familia solo usa Seerr para pedir y CiverPlay para ver.</span></div></section>
 <section class="card"><h2>Fuentes por tipo</h2>
 <div class="acciones"><a href="/"><button class="mini" type="button">todas</button></a>{chips}</div>
 <p class="ayuda">Conteo honesto: las rutas de un mismo dominio (ej. archive.org/details/…) son <strong>una sola fuente</strong> con varias subcolecciones, no fuentes diferentes. Los filtros cuentan fuentes únicas por tipo.</p></section>
@@ -1077,7 +1077,7 @@ def pagina_inventario(q=""):
                   f' · Subtítulos es: {"sí" if i.get("subtitulos_espanol") else "no"}</span>'
                   f'<span class="tipo">{html.escape(str(i.get("ano") or ""))}'
                   f' · {html.escape(i.get("coleccion", ""))}</span></td>'
-                  f'<td><a href="{url}">ver en fuente</a></td>'
+                  f'<td>{html.escape(i.get("coleccion", ""))}</td>'
                   f'<td>{html.escape(i.get("licencia", "verificar"))}</td>'
                   f'<td><div class="acciones"><a href="{buscar}">'
                   f'<button class="mini" type="button">Solicitar en Seerr'
@@ -1154,21 +1154,18 @@ def pagina_descubrir(q="", decada="", estado="", fuente="",
             f'<br>Licencia declarada, derechos sin verificar</div>'
             f'<div>{badge}</div>'
             f'<div class="meta">{html.escape(i["motivo_no_listo"])}</div>'
-            f'<div class="acciones">{boton} '
-            f'<a href="{html.escape(i.get("url", ""), quote=True)}" '
-            'target="_blank" rel="noopener"><button type="button">'
-            '▶ Reproducir en fuente oficial</button></a></div></article>')
+            f'<div class="acciones">{boton}</div></article>')
     if not tarjetas:
         tarjetas = '<p class="ayuda">Sin resultados con esos filtros.</p>'
     seccion = (
-        '<section class="card"><h2>Descubrir en español '
+        '<section class="card"><h2>Admin oculto · Catálogo backend en español '
         f'({r["mostrados"]} de {r["total_catalogo"]} títulos · '
         f'{r["fuentes_unicas"]} fuente(s) única(s))</h2>'
         '<p class="ayuda">Solo títulos que están en nuestras fuentes. '
         'Conteo honesto: títulos y rutas no son fuentes; la fuente única '
         'se cuenta por dominio raíz. «Solicitar» se habilita solo con '
         'derechos verificados y pista de audio en español verificada; '
-        f'seleccionables con enlace oficial: {r["seleccionables"]}, '
+        f'seleccionables en Seerr/CiverPlay: {r["seleccionables"]}, '
         f'descargables a disco: {r["descargables_disco"]}, '
         f'hoy habilitados: {r["solicitar_habilitado"]}, '
         f'pendientes: {r["pendientes"]}.</p>'

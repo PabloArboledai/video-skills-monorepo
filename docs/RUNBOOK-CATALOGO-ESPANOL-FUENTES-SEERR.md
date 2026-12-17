@@ -14,7 +14,7 @@ MCP solo lectura: `mcp-servers/catalogo-espanol/server.py`.
 | Fuentes / Indexers | https://fuentes-hp.inea.mx (HP One :18798, watchdog 2 min) | Caja de fuentes, inventario, descubrir, API |
 | API/Swagger | https://fuentes-hp.inea.mx/api/docs | Agentes/Manus sin acceso a servidores |
 | Pruebas | https://fuentes-hp.inea.mx/api/tests | Salud + conteos honestos |
-| Descubrir ES | https://fuentes-hp.inea.mx/descubrir | Títulos seleccionables en español |
+| Catálogo backend (admin oculto) | `/descubrir` sin enlace en UI familiar | Alimenta Seerr/CiverPlay; familia nunca entra ni reproduce externo |
 | Seerr | https://jellyseerr-hp.inea.mx (HP One :5055) | Ventanilla familiar de pedidos |
 | Indexer agregador | Prowlarr «Fuentes / Indexers» → Radarr/Sonarr | Una entrada = todo el catálogo |
 | Catálogo ES | `sources/catalogo-espanol-oficial.json` | 1.791 títulos oficiales (375 películas + 1.416 series, 2026-12-17) |
@@ -36,7 +36,7 @@ sha256 a disco → escaneo → play CiverPlay con audio español verificado.
    ffprobe de la pista, NO LISTO para disco.
 3. **Descargable solo con licencia/derechos de descarga verificados**
    + enlace directo oficial. Streaming oficial = `descargable=false`,
-   botón «Reproducir en fuente oficial». No indexers de copias no
+   sin botón externo en UI. No indexers de copias no
    autorizadas, no elusión DRM, no Byparr/FlareSolverr para eso.
 4. **Sin limitaciones inventadas** (caso lista blanca 2026-12-16 que
    rechazó 59 fuentes de Manus: eliminada). Limitación indispensable =
@@ -55,7 +55,8 @@ sha256 a disco → escaneo → play CiverPlay con audio español verificado.
 9. **Evidencia real o no se afirma**: curl/log/captura en vivo, varias
    lecturas externas seguidas, como usuario real. Capturas de Rubén
    mandan. Si el sync/despliegue no corrió, se dice pendiente.
-10. **Nombre simple** «Fuentes / Indexers» en todo lo visible.
+10. **Fuentes = backend solo**: familia/amigos solo Seerr (pedir) y CiverPlay (ver). Descubrir/externos quedan en sección admin oculta sin enlace familiar; nada de «Reproducir en fuente oficial».
+11. **Nombre simple** «Fuentes / Indexers» en todo lo visible.
 
 ## 3. Procedimiento paso a paso
 
@@ -117,7 +118,7 @@ búsqueda de un título en español, capturas desktop+móvil en
 Solo títulos con licencia + audio español verificado: importación →
 puente sha256 a `F:\Peliculas`/`I:\Series` → escaneo 204 → play 206 →
 pista de audio español confirmada. Si falta algo, NO LISTO y se dice
-qué falta. Streaming oficial se reproduce en enlace oficial.
+qué falta. Streaming oficial sin derechos de descarga no se baja ni se ofrece como reproducción externa a la familia; queda NO LISTO hasta tener archivo en disco con audio español.
 
 ### Paso 9 — Reportar
 Semáforo 🟢🔵🟠🟡🔴, tabla antes/después, recibo GitHub, capturas.
