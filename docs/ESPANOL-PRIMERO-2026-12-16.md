@@ -43,3 +43,19 @@ https://fuentes-hp.inea.mx/api/docs
 - `GET /api/admin/solicitudes`
 - Ya existían: `accion`, `auto-sanar`, `diseno`, `config`, `codigo`
   (GET|PUT, valida sintaxis + respaldo)
+
+## Evidencia E2E (2026-12-16 noche MST)
+- OpenSubtitles API: 29 subtítulos es; descargado `.es.srt` 60.121 B
+  junto al video en HP One y sincronizado por puente a Lenovo
+  `F:\Peliculas\Night of the Living Dead (1968)\`.
+- CiverPlay Lenovo: escaneo dirigido 204; MediaStreams
+  `Subtitle spa subrip`, `Video und h264`, `Audio und aac`;
+  `audio_espanol=false`, `listo=false`,
+  estado `NO LISTO: sin audio en español`.
+- Bazarr: `civerplay-bazarr` Up, HTTP 200 en :6767, provider
+  opensubtitlescom, use_radarr/use_sonarr, mounts /movies /series;
+  viejo renombrado `bazarr-legacy-20261216` (reversible).
+- API pública: `/api/tests` ok 10/10 (incluye regla idioma y admin
+  ampliada), OpenAPI 2.1 con 11 rutas admin; admin sin token 401,
+  con token diagnóstico/solicitar OK.
+- CI local verde; recibo GitHub main == HEAD (ver commit).
