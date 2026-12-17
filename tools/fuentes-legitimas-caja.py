@@ -19,6 +19,7 @@ Uso:
   python3 tools/fuentes-legitimas-caja.py verificar
 """
 import argparse
+import html
 import json
 import os
 import re
@@ -173,38 +174,117 @@ def diagnostico():
     }
 
 
+ROBOTS = """# CiverPlay Fuentes - acceso abierto para personas, buscadores e IA
+User-agent: *
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://fuentes-hp.inea.mx/sitemap.xml
+"""
+
+
 def pagina(salida=""):
+    datos = diagnostico()
     filas = ""
-    for f in cargar()["fuentes"]:
+    for f in datos["fuentes"]:
         estado = f.get("estado", "activa")
-        salud = "activa" if f.get("activo") else "inactiva"
+        activa = bool(f.get("activo")) and estado == "activa"
+        salud = "Activa" if activa else "No contemplar"
+        clase = "ok" if activa else "off"
+        url = html.escape(f["url"], quote=True)
         botones = "".join(
-            f'<form method="post" action="/accion" style="display:inline">'
-            f'<input type="hidden" name="url" value="{f["url"]}">'
-            f'<button name="verbo" value="{v}">{v}</button></form>'
+            f'<form method="post" action="/accion">'
+            f'<input type="hidden" name="url" value="{url}">'
+            f'<button class="mini" name="verbo" value="{v}">{v}</button></form>'
             for v in ("activar", "desactivar", "archivar", "quitar"))
-        filas += (f"<tr><td>{f['nombre']}</td><td>{f['url']}</td>"
-                  f"<td>{estado}</td><td>{salud} {f.get('http') or ''}</td>"
-                  f"<td>{botones}</td></tr>")
-    return f"""<!doctype html><html lang="es"><meta charset="utf-8">
-<title>CiverPlay — Caja de fuentes legítimas</title>
-<body style="font-family:sans-serif;max-width:980px;margin:2em auto">
-<h1>Caja de fuentes legítimas</h1>
-<p>Pega la lista, una URL por línea. Se valida dominio legítimo/dominio
-público, se verifica activo/inactivo y se registra en el catálogo.
-Los inactivos quedan marcados «no contemplar».</p>
+        filas += (
+            f'<tr><td><strong>{html.escape(f["nombre"])}</strong>'
+            f'<span class="tipo">{html.escape(f.get("tipo", ""))}</span></td>'
+            f'<td><a href="{url}">{html.escape(f["url"])}</a></td>'
+            f'<td><span class="badge {clase}">{salud}</span>'
+            f'<span class="tipo">{html.escape(estado)}'
+            f'{" · HTTP " + str(f["http"]) if f.get("http") else ""}</span></td>'
+            f'<td><div class="acciones">{botones}</div></td></tr>')
+    salida_html = (f'<section class="resultado"><h2>Resultado</h2>'
+                   f'<pre>{html.escape(salida)}</pre></section>') if salida else ""
+    return f"""<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="description" content="Caja pública de fuentes legítimas y de dominio público para CiverPlay: agrega listas, verifica activas e inactivas y administra el catálogo.">
+<title>CiverPlay — Fuentes legítimas</title>
+<style>
+:root{{--bg:#10141d;--panel:#171d29;--panel2:#1d2535;--texto:#e8ecf4;
+--suave:#aeb8ca;--borde:#2b3548;--acento:#e3b341;--acento2:#7cc7ff;
+--ok:#62d69a;--off:#f0a35e}}
+*{{box-sizing:border-box}}body{{margin:0;background:radial-gradient(900px 500px at 80% -10%,#26334d 0,var(--bg) 55%);color:var(--texto);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}}
+main{{max-width:1060px;margin:0 auto;padding:28px 18px 56px}}
+.hero{{padding:28px 0 18px}}.marca{{color:var(--acento);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem}}
+h1{{font-size:clamp(2rem,6vw,3.4rem);line-height:1.05;margin:.25em 0}}h2{{margin:0 0 14px}}
+.lede{{color:var(--suave);max-width:720px;font-size:1.08rem}}
+.stats{{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}}
+.stat,.card{{background:color-mix(in srgb,var(--panel) 92%,transparent);border:1px solid var(--borde);border-radius:18px;box-shadow:0 14px 36px #0005}}
+.stat{{padding:16px}}.stat b{{display:block;font-size:1.8rem;color:var(--acento2)}}.stat span{{color:var(--suave)}}
+.card{{padding:22px;margin:16px 0}}textarea{{width:100%;min-height:190px;resize:vertical;border:1px solid var(--borde);border-radius:14px;background:#0d1119;color:var(--texto);padding:14px;font:15px/1.5 ui-monospace,Consolas,monospace}}
+textarea:focus,button:focus-visible,a:focus-visible{{outline:3px solid var(--acento2);outline-offset:2px}}
+.botones{{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}}
+button{{border:0;border-radius:999px;padding:12px 20px;font-weight:750;cursor:pointer;background:var(--acento);color:#201804}}
+button.secundario{{background:var(--panel2);color:var(--texto);border:1px solid var(--borde)}}
+.ayuda{{color:var(--suave);font-size:.94rem}}code{{color:var(--acento2)}}
+.tabla{{overflow-x:auto}}table{{width:100%;border-collapse:collapse;min-width:760px}}
+th,td{{text-align:left;vertical-align:top;padding:13px 10px;border-bottom:1px solid var(--borde)}}
+th{{color:var(--suave);font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}}
+a{{color:var(--acento2);overflow-wrap:anywhere}}.tipo{{display:block;color:var(--suave);font-size:.86rem;margin-top:3px}}
+.badge{{display:inline-block;border-radius:999px;padding:3px 10px;font-size:.84rem;font-weight:750}}
+.badge.ok{{background:#173b2a;color:var(--ok)}}.badge.off{{background:#3d2b18;color:var(--off)}}
+.acciones{{display:flex;flex-wrap:wrap;gap:6px}}button.mini{{padding:6px 10px;font-size:.82rem;background:var(--panel2);color:var(--texto);border:1px solid var(--borde);text-transform:capitalize}}
+pre{{white-space:pre-wrap;overflow-wrap:anywhere;background:#0d1119;border:1px solid var(--borde);border-radius:14px;padding:14px;color:#cfe3ff}}
+footer{{color:var(--suave);text-align:center;padding-top:18px}}
+@media(max-width:640px){{main{{padding:18px 12px 40px}}.card{{padding:16px}}button{{width:100%}}.acciones button{{width:auto}}}}
+</style></head><body><main>
+<header class="hero"><div class="marca">CiverPlay · Catálogo abierto</div>
+<h1>Fuentes legítimas</h1>
+<p class="lede">Pega una lista de fuentes de dominio público o licencia libre. El sistema valida cada dominio, comprueba si está activa y la registra para aprovecharla en CiverPlay. Las inactivas quedan marcadas «no contemplar».</p>
+<div class="stats"><div class="stat"><b>{datos["total"]}</b><span>fuentes registradas</span></div>
+<div class="stat"><b>{datos["activas"]}</b><span>activas</span></div>
+<div class="stat"><b>{len(datos["inactivas_no_contemplar"])}</b><span>no contemplar</span></div></div></header>
+<section class="card"><h2>Agregar en masa</h2>
 <form method="post" action="/agregar">
-<textarea name="lista" rows="10" style="width:100%"
-placeholder="https://archive.org/&#10;https://archive.org/details/prelinger&#10;https://www.loc.gov/&#10;https://images.nasa.gov/"></textarea>
-<br><button type="submit" style="font-size:1.2em">Agregar todas</button>
-</form>
-<form method="post" action="/verificar">
-<button type="submit">Verificar todas (diagnóstico)</button></form>
-<h2>Todas las fuentes</h2>
-<table border="1" cellspacing="0" cellpadding="6">
-<tr><th>Nombre</th><th>URL</th><th>Estado</th><th>Salud</th><th>Acciones</th></tr>
-{filas}</table>
-<pre>{salida}</pre></body></html>"""
+<label for="lista">Una URL por línea</label>
+<textarea id="lista" name="lista" placeholder="https://archive.org/&#10;https://archive.org/details/prelinger&#10;https://www.loc.gov/&#10;https://images.nasa.gov/"></textarea>
+<div class="botones"><button type="submit">Agregar todas</button></div></form>
+<form method="post" action="/verificar"><div class="botones">
+<button class="secundario" type="submit">Verificar todas</button></div></form>
+<p class="ayuda">También acepta líneas como <code>https://archive.org/ 2</code>. Solo entran dominios legítimos conocidos; el resto se rechaza con el motivo.</p></section>
+{salida_html}
+<section class="card"><h2>Todas las fuentes</h2><div class="tabla"><table>
+<thead><tr><th>Nombre</th><th>URL</th><th>Estado</th><th>Acciones</th></tr></thead>
+<tbody>{filas}</tbody></table></div></section>
+<footer>Acceso público para personas, buscadores y asistentes de IA · <a href="/robots.txt">robots.txt</a> · <a href="/api/estado">API de estado</a></footer>
+</main></body></html>"""
 
 
 class Manejador(BaseHTTPRequestHandler):
@@ -217,7 +297,15 @@ class Manejador(BaseHTTPRequestHandler):
         self.wfile.write(cuerpo)
 
     def do_GET(self):
-        if self.path.startswith("/api/"):
+        if self.path.startswith("/robots.txt"):
+            self._responder(ROBOTS, "text/plain; charset=utf-8")
+        elif self.path.startswith("/sitemap.xml"):
+            self._responder(
+                '<?xml version="1.0" encoding="UTF-8"?>'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                '<url><loc>https://fuentes-hp.inea.mx/</loc></url></urlset>',
+                "application/xml; charset=utf-8")
+        elif self.path.startswith("/api/"):
             self._responder(json.dumps(diagnostico(), ensure_ascii=False,
                                        indent=1), "application/json")
         else:

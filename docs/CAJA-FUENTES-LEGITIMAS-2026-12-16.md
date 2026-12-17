@@ -81,3 +81,15 @@ Rubén los puso.
 - Capturas desktop+móvil en `docs/evidencia-fuentes-2026-12-16/`
   (Playwright Lenovo, HTTP 200, título verificado; captura por LAN
   porque el DNS local aún propagaba, público verificado por curl).
+
+## Acceso abierto a robots/IA + rediseño (2026-12-16 18:12 MST)
+
+- Rubén mostró que Gemini no podía analizar el sitio: Cloudflare servía
+  un `robots.txt` gestionado con `Disallow: /` para Google-Extended,
+  GPTBot y ClaudeBot.
+- El módulo ahora sirve su propio `/robots.txt` con `Allow: /` para
+  `*`, Google-Extended, GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot,
+  Claude-User, PerplexityBot y CCBot, más `/sitemap.xml` y meta robots
+  `index,follow`.
+- UI rediseñada: tema oscuro suave (no quema los ojos), tarjetas,
+  estadísticas, badges activa/no contemplar, responsive móvil.
