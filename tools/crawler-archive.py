@@ -22,10 +22,11 @@ from datetime import datetime, timezone
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(RAIZ, "sources", "catalogo-inventario.json")
-COLECCIONES = ["prelinger", "feature_films", "opensource_movies"]
+COLECCIONES = [("prelinger", "pelicula"), ("feature_films", "pelicula"),
+               ("opensource_movies", "pelicula"), ("classic_tv", "serie")]
 
 
-def cosechar(coleccion, filas):
+def cosechar(coleccion, filas, tipo="pelicula"):
     q = f"collection:{coleccion} AND mediatype:movies"
     params = urllib.parse.urlencode({
         "q": q, "fl[]": ["identifier", "title", "year",
@@ -52,17 +53,17 @@ def cosechar(coleccion, filas):
             "url": f"https://archive.org/details/{d['identifier']}",
             "licencia": d.get("licenseurl") or
             "dominio publico (coleccion), verificar por titulo",
-            "descargas": d.get("downloads", 0), "tipo": "pelicula"})
+            "descargas": d.get("downloads", 0), "tipo": tipo})
     return items
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--filas", type=int, default=50)
+    ap.add_argument("--filas", type=int, default=300)
     args = ap.parse_args()
     todos, vistos = [], set()
-    for col in COLECCIONES:
-        items = cosechar(col, args.filas)
+    for col, tipo in COLECCIONES:
+        items = cosechar(col, args.filas, tipo)
         nuevos = [i for i in items if i["id"] not in vistos]
         vistos.update(i["id"] for i in nuevos)
         todos.extend(nuevos)
