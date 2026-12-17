@@ -155,7 +155,12 @@ def get_json(url, headers=None, timeout=8):
     req = urllib.request.Request(url, headers=headers or {})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status, json.loads(r.read() or b"null"), round((time.time() - t0) * 1000)
+            cuerpo = r.read()
+            try:
+                datos = json.loads(cuerpo or b"null")
+            except Exception:
+                datos = cuerpo[:200].decode("utf-8", "replace")
+            return r.status, datos, round((time.time() - t0) * 1000)
     except urllib.error.HTTPError as e:
         return e.code, None, round((time.time() - t0) * 1000)
     except Exception as e:
@@ -457,16 +462,16 @@ DASHBOARD = """<!doctype html><html lang=es><head><meta charset=utf-8>
 <meta name=viewport content="width=device-width,initial-scale=1">
 <title>Pipeline Seerr → CiverPlay</title><style>
 body{font-family:system-ui,sans-serif;margin:16px;background:#111;color:#eee}
-table{border-collapse:collapse;width:100%;font-size:14px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
 td,th{border-bottom:1px solid #333;padding:6px;text-align:left;vertical-align:top}
 .bar{background:#333;height:10px;border-radius:5px;min-width:90px}
 .bar i{display:block;height:10px;background:#4caf50;border-radius:5px}
 small{color:#aaa}.ok{color:#4caf50}.mal{color:#f44336}.esp{color:#ffb300}
 </style></head><body><h2>Pipeline Seerr → Radarr/Sonarr → descarga → puente → CiverPlay</h2>
 <p id=meta>Cargando…</p><div id=fuentes></div>
-<table><thead><tr><th>Título</th><th>Paso</th><th>Progreso</th><th>Velocidad medida</th>
+<div class=wrap><table><thead><tr><th>Título</th><th>Paso</th><th>Progreso</th><th>Velocidad medida</th>
 <th>ETA descarga</th><th>ETA total</th><th>Tiempos por paso (s)</th></tr></thead>
-<tbody id=filas></tbody></table>
+<tbody id=filas></tbody></table></div>
 <script>
 const fmt=s=>s==null?'—':s<90?Math.round(s)+' s':s<5400?Math.round(s/60)+' min':(s/3600).toFixed(1)+' h';
 const mbps=b=>b==null?'—':(b/1048576).toFixed(2)+' MB/s';
