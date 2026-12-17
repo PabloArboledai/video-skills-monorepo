@@ -25,6 +25,17 @@ enfriamiento() { # $1=marca $2=segundos; 0 si puede actuar
   return 1
 }
 
+# Prioridad CPU: HP One 2 núcleos load 24-43; sin shares Seerr tardaba
+# login 19-20 s, con 8192 bajó a 1,1-1,8 s (medido 2026-12-15 23:11 MST).
+NOMBRE_CPU=$(contenedor)
+if [ -n "$NOMBRE_CPU" ]; then
+  SHARES=$(docker inspect -f '{{.HostConfig.CpuShares}}' "$NOMBRE_CPU" 2>/dev/null || echo 0)
+  if [ "$SHARES" != "8192" ]; then
+    docker update --cpu-shares 8192 "$NOMBRE_CPU" >/dev/null 2>&1 \
+      && echo "$(ts) cpu-shares $SHARES->8192 en $NOMBRE_CPU" >>"$LOG"
+  fi
+fi
+
 LOCAL=$(codigo http://127.0.0.1:5055/login)
 if [ "$LOCAL" != "200" ]; then
   sleep 20
