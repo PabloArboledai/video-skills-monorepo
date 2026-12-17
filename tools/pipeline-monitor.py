@@ -502,6 +502,11 @@ cargar();setInterval(cargar,10000);
 MONITOR = Monitor()
 
 
+class Servidor(ThreadingHTTPServer):
+    daemon_threads = True
+    request_queue_size = 64  # HP One bajo carga: backlog 5 rechazaba curl
+
+
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -593,7 +598,7 @@ def main():
     servidores = []
     for host in ("127.0.0.1", "192.168.1.134"):
         try:
-            srv = ThreadingHTTPServer((host, args.puerto), Handler)
+            srv = Servidor((host, args.puerto), Handler)
             servidores.append(srv)
             threading.Thread(target=srv.serve_forever, daemon=True).start()
             print(f"escuchando {host}:{args.puerto}", flush=True)
