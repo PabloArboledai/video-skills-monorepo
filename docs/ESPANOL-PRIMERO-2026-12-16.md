@@ -19,12 +19,12 @@ en inglés y eso es inaceptable. Regla nueva, en pipeline, inventario y UI:
 
 ## Dónde vive la regla
 
-- `tools/pipeline-legitimo.py`: cada ítem lleva `audio_idioma`,
+- `tools/pipeline-fuentes.py`: cada ítem lleva `audio_idioma`,
   `audio_espanol`, `subtitulos_espanol`, `listo`; estado
   `NO LISTO: sin audio en español` aunque el play funcione.
 - `tools/espanol-primero.py`: `estado|subtitulos-es|bazarr|marcar|todo`
   en HP One; marca NFO + `sources/idioma-inventario.json`.
-- Caja Fuentes (`tools/fuentes-legitimas-caja.py`): inventario con
+- Caja Fuentes (`tools/fuentes-caja.py`): inventario con
   `audio_idioma/audio_espanol/subtitulos_espanol/listo/estado_idioma`,
   banner en UI, conteos en `/api/estado`, prueba en `/api/tests`.
 

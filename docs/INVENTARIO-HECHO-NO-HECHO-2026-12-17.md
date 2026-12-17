@@ -10,7 +10,7 @@ Conteo honesto: no se inventan 500. Abajo se enumeran artefactos verificables en
 - 🟢 Fuentes backend oculto familia, sin reproducción externa, 524 y ERR_CACHE_MISS corregidos.
 - 🟢 Catálogo español cosechado 1.791 títulos (375 películas + 1.416 series), seleccionable backend.
 - 🟢 Indexer Fuentes/Indexers conectado Prowlarr/Radarr/Sonarr; puente HP One→Lenovo sha256.
-- 🟢 Pipeline legítimo E2E Night/Ozzie hasta play 206 (inglés, NO LISTO español).
+- 🟢 Pipeline E2E Night/Ozzie hasta play 206 (inglés, NO LISTO español).
 - 🟢 Monitor pipeline tiempo real commit bea8732 (verificar despliegue en cierre de ese frente).
 - 🟢 Skills/tools/MCP/runbook catálogo español; CI local verde en cierres citados; pushes con recibo citados.
 - 🟢 Canales enumerados 578 videos; curso Jellyfin transcripts; galería 108/108; forks 26/26; hover preview verificado.
@@ -143,7 +143,7 @@ Conteo honesto: no se inventan 500. Abajo se enumeran artefactos verificables en
 10. `tools/espanol-primero.py`
 11. `tools/fuentes-1000-verificar.py`
 12. `tools/fuentes-integrar-lotes.py`
-13. `tools/fuentes-legitimas-caja.py`
+13. `tools/fuentes-caja.py`
 14. `tools/fuentes-taxonomia.py`
 15. `tools/generate_tutorials.py`
 16. `tools/jellyfin-api.sh`
@@ -164,8 +164,8 @@ Conteo honesto: no se inventan 500. Abajo se enumeran artefactos verificables en
 31. `tools/monitor-salud-indexers.py`
 32. `tools/pipeline-50-espanol.py`
 33. `tools/pipeline-estado-corto.py`
-34. `tools/pipeline-fuente-legitima.py`
-35. `tools/pipeline-legitimo.py`
+34. `tools/pipeline-fuente.py`
+35. `tools/pipeline-fuentes.py`
 36. `tools/pipeline-monitor.py`
 37. `tools/pipeline-verificar-play.py`
 38. `tools/pipeline-verificar.py`
@@ -202,7 +202,7 @@ Conteo honesto: no se inventan 500. Abajo se enumeran artefactos verificables en
 5. `docs/AVISO-A-AGENTES.md`
 6. `docs/BALANCEO-NUBE.md`
 7. `docs/BOOTSTRAP.md`
-8. `docs/CAJA-FUENTES-LEGITIMAS-2026-12-16.md`
+8. `docs/CAJA-FUENTES-2026-12-16.md`
 9. `docs/CATALOGO-ESPANOL-SELECCIONABLE-2026-12-17.md`
 10. `docs/CONECTIVIDAD-NUNCA-RENDIRSE.md`
 11. `docs/COSECHA-CATALOGOS-ESPANOL-2026-12-17.md`
@@ -221,9 +221,9 @@ Conteo honesto: no se inventan 500. Abajo se enumeran artefactos verificables en
 24. `docs/INSTALACION-SKILLS-MCP.md`
 25. `docs/INTEGRACION-CIVERPLAY-2026-12-09.md`
 26. `docs/INTEGRACIONES.md`
-27. `docs/LISTA-MUNDIAL-FUENTES-LEGITIMAS-2026-12-16.md`
+27. `docs/LISTA-MUNDIAL-FUENTES-2026-12-16.md`
 28. `docs/MODULOS-GEMINI-INTEGRACION-2026-12-16.md`
-29. `docs/PIPELINE-LEGITIMO-E2E-2026-12-16.md`
+29. `docs/PIPELINE-FUENTES-E2E-2026-12-16.md`
 30. `docs/PIPELINE-MONITOR.md`
 31. `docs/PIPELINE-SEERR-VERIFICACION-2026-12-15.md`
 32. `docs/PRUEBA-FRENTE-ANALISIS-2026-12-09.md`

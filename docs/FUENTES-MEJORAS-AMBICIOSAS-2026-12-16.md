@@ -23,11 +23,11 @@ Enlace: https://fuentes-hp.inea.mx · Inventario: https://fuentes-hp.inea.mx/inv
 
 1. **Crawler multi-fuente**: NASA API, Wikimedia Commons API, Library of Congress API, Gutenberg/LibriVox feeds — mismo inventario, deduplicado por título+año.
 2. **Catálogo gigante incremental**: paginación Archive.org por cursor, decenas de miles de ítems PD, índice de búsqueda local (SQLite FTS) servido en el módulo.
-3. **Exportar a disco local**: botón «Descargar a CiverPlay» que usa el pipeline legítimo ya probado (descarga → importación → puente → escaneo → play).
+3. **Exportar a disco local**: botón «Descargar a CiverPlay» que usa el pipeline ya probado (descarga → importación → puente → escaneo → play).
 4. **Integración stack**: pedidos Seerr que coincidan con inventario PD se resuelven solos; Radarr/Sonarr monitoreados se cruzan contra inventario antes de buscar fuera.
 5. **Salud predictiva**: historial de latencia/fallos por fuente, gráfica, alerta solo si una fuente manual o crítica cae >24 h.
 6. **Filtros por licencia/calidad/año/género** y colecciones curadas para la familia (clásicos, infantil PD, documentales).
 7. **API para agentes**: MCP del inventario (buscar, solicitar, diagnosticar) para que cualquier agente consulte sin navegador.
 8. **Espejo edge**: inventario JSON cacheado en Cloudflare para lectura mundial instantánea; escritura solo en HP One.
 
-Reglas: solo fuentes legítimas/dominio público, respetar robots y rate-limits, nada se desactiva sin clic manual, todo reversible.
+Reglas: solo fuentes/dominio público, respetar robots y rate-limits, nada se desactiva sin clic manual, todo reversible.

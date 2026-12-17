@@ -39,7 +39,7 @@ cochinada: no se reporta como hecho.
    como usuario desde fuera, varias lecturas seguidas. Las capturas de
    Rubén mandan sobre cualquier lectura interna.
 10. **Fuentes = backend solo**: familia solo Seerr/CiverPlay; Descubrir/externos en admin oculto, sin botón externo.
-11. **Nombre simple**: «Fuentes / Indexers». Nada de «fuentes legítimas»
+11. **Nombre simple**: «Fuentes / Indexers». Nada de «fuentes»
     en UI ni en nombres visibles.
 
 ## Procedimiento (resumen; detalle en el runbook)

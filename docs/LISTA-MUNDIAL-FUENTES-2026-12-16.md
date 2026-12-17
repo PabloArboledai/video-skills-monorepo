@@ -1,4 +1,4 @@
-# Lista mundial de fuentes legítimas / dominio público
+# Lista mundial de fuentes / dominio público
 
 Verificada en vivo desde HP One el 2026-12-16: 54 candidatas probadas, 34 con HTTP 200 incluidas abajo. Las que respondieron 401/403/429 por protección anti-bot (Europeana, Pexels, Pixabay, Unsplash, Gallica, HathiTrust, Smithsonian, Met, etc.) no se incluyeron en la lista copiable hasta verificarlas como activas; no significa que estén muertas.
 
@@ -12,9 +12,9 @@ Verificada en vivo desde HP One el 2026-12-16: 54 candidatas probadas, 34 con HT
 1. Abre https://fuentes-hp.inea.mx
 2. Copia la lista de abajo completa.
 3. Pégala en la caja, una URL por línea.
-4. Toca **Agregar todas**. El sistema valida dominio legítimo, verifica activo/inactivo, deduplica y registra. Las caídas quedan «no contemplar».
+4. Toca **Agregar todas**. El sistema valida dominio, verifica activo/inactivo, deduplica y registra. Las caídas quedan «no contemplar».
 
-La lista también vive en `sources/lista-mundial-fuentes-legitimas.txt`.
+La lista también vive en `sources/lista-mundial-fuentes.txt`.
 
 ## Lista copiable (34 fuentes, HTTP 200 verificado)
 

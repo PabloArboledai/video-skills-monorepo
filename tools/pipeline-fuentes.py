@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pipeline legitimo Seerr->Radarr/Sonarr->descarga->importacion (HP One).
+"""Pipeline de fuentes Seerr->Radarr/Sonarr->descarga->importacion (HP One).
 
 Solo fuentes de dominio publico verificables (Archive.org, marca CC0/PD).
 No toca indexers manuales, no dispara busquedas en indexers, no descarga
@@ -19,9 +19,9 @@ import urllib.request
 
 HOME = os.path.expanduser("~")
 ARR = os.path.join(HOME, "civerplay-arr")
-DL = os.path.join(ARR, "downloads-legitimos")
+DL = os.path.join(ARR, "downloads-fuentes")
 
-# Catalogo legitimo verificado: titulo en Radarr/Sonarr -> Archive.org PD.
+# Catalogo de fuentes verificado: titulo en Radarr/Sonarr -> Archive.org PD.
 CATALOGO = [
     {
         "tipo": "movie", "app": "radarr", "port": 7878, "tmdbId": 10331,
@@ -117,7 +117,7 @@ def main():
             continue
         arr_id = match[0]["id"]
         reg["arr_id"] = arr_id
-        # 2) Descarga legitima directa (sin indexers)
+        # 2) Descarga directa directa (sin indexers)
         local, tamano, como = descargar(item)
         reg.update({"descarga": como, "bytes": tamano,
                     "sha256": sha256(local)})

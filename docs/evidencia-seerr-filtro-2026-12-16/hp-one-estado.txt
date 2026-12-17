@@ -74,13 +74,13 @@ respaldos-puente-20261216
 revertir-puente.py
 sources
 tools
-/home/miguel/civerplay-fuentes/tools/fuentes-legitimas-caja.py
+/home/miguel/civerplay-fuentes/tools/fuentes-caja.py
 /home/miguel/civerplay-fuentes/tools/puente-fuentes.py
 50 23 * * * cp -a /home/miguel/civerplay-epg-externa/civerplay-epg.xml /home/miguel/civerplay-tv-software/fuentes/civerplay-epg.xml # frenteA-tv-epg 2026-12-14 reversible: crontab -l | grep -v frenteA-tv-epg | crontab -
 3-59/5 * * * * /usr/bin/flock -n /home/miguel/civerplay-puente/puente.lock /usr/bin/python3 /home/miguel/civerplay-puente/puente-hp-lenovo.py # ola87-a espaciado 2->5min reversible: restaurar ~/crontab.bak-20261215-ola87-a
 1-59/2 * * * * flock -n ~/jellyseerr-watchdog/lock ~/jellyseerr-watchdog/jellyseerr-watchdog.sh
-*/2 * * * * curl -s -m 5 http://127.0.0.1:18798/ >/dev/null || (cd ~/civerplay-fuentes && setsid python3 tools/fuentes-legitimas-caja.py servir --puerto 18798 >> fuentes.log 2>&1 < /dev/null &)
-*/15 * * * * cd ~/civerplay-fuentes && flock -n .auto-sanar.lock nice -n 10 python3 tools/fuentes-legitimas-caja.py auto-sanar >> autosanar.log 2>&1 # civerplay-fuentes-auto
+*/2 * * * * curl -s -m 5 http://127.0.0.1:18798/ >/dev/null || (cd ~/civerplay-fuentes && setsid python3 tools/fuentes-caja.py servir --puerto 18798 >> fuentes.log 2>&1 < /dev/null &)
+*/15 * * * * cd ~/civerplay-fuentes && flock -n .auto-sanar.lock nice -n 10 python3 tools/fuentes-caja.py auto-sanar >> autosanar.log 2>&1 # civerplay-fuentes-auto
 17 4 * * * cd ~/civerplay-fuentes && python3 tools/crawler-archive.py --filas 100 >> crawler.log 2>&1 # civerplay-fuentes-auto
 */10 * * * * curl -s -m 5 http://127.0.0.1:18797/salud >/dev/null || (cd ~/civerplay-fuentes && setsid python3 tools/puente-fuentes.py >> puente.log 2>&1 < /dev/null &) # puente-fuentes-watchdog
 @reboot sleep 30; cd ~/civerplay-fuentes && setsid python3 tools/puente-fuentes.py >> puente.log 2>&1 < /dev/null & # puente-fuentes-watchdog

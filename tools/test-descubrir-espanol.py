@@ -8,7 +8,7 @@ import sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = importlib.util.spec_from_file_location(
-    "caja", os.path.join(RAIZ, "tools", "fuentes-legitimas-caja.py"))
+    "caja", os.path.join(RAIZ, "tools", "fuentes-caja.py"))
 caja = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(caja)
 

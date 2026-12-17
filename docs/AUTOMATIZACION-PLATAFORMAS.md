@@ -1,7 +1,7 @@
 # Automatización de plataformas — Radarr/Sonarr → biblioteca local → CiverPlay
 
 Orden Rubén 2026-12-15 15:19 MST. Medido en vivo 2026-12-15 ~15:25 MST.
-Límite permanente: solo fuentes legítimas/propias/dominio público, cero
+Límite permanente: solo fuentes/propias/dominio público, cero
 compras, no indexers de copias no autorizadas. Credenciales solo por ruta
 (config.xml en HP One, DB Jellyfin en Lenovo), nunca valores en repo.
 
@@ -19,7 +19,7 @@ compras, no indexers de copias no autorizadas. Credenciales solo por ruta
 
 ## Circuito
 
-1. Buscar en Radarr/Sonarr (fuentes legítimas/propias) → qBittorrent descarga
+1. Buscar en Radarr/Sonarr (fuentes/propias) → qBittorrent descarga
    a `/downloads` (HP One, volumen compartido entre los tres contenedores).
 2. Radarr importa a `/movies`, Sonarr a `/series`
    (`/home/miguel/civerplay-arr/{movies,series}` en HP One).

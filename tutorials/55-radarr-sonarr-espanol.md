@@ -13,4 +13,4 @@ Las películas bajan solo en inglés por el perfil de idioma/calidad de Radarr (
 5. Verificar en Jellyfin que la pista por defecto es español.
 
 ## Conexión ecosistema
-Stack *arr en HP One (prowlarr/sonarr/radarr/qbittorrent), español latino por defecto en CiverPlay, cola de calidad. Sin indexers para copias no autorizadas: solo biblioteca propia/fuentes legítimas.
+Stack *arr en HP One (prowlarr/sonarr/radarr/qbittorrent), español latino por defecto en CiverPlay, cola de calidad. Sin indexers para copias no autorizadas: solo biblioteca propia/fuentes.

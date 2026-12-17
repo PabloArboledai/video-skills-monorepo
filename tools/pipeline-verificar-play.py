@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verifica play en CiverPlay de los titulos del pipeline legitimo.
+"""Verifica play en CiverPlay de los titulos del pipeline de fuentes.
 Corre en Lenovo: API key de DB local sin imprimirla. Escaneo dirigido
 de las rutas exactas + busqueda por Path + stream parcial 206."""
 import json

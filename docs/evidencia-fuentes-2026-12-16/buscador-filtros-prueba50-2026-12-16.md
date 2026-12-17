@@ -1,6 +1,6 @@
 # Buscador español latino — filtros tipo/fuente/audio + prueba 50 (2026-12-16 noche MST)
 
-## Implementado (tools/fuentes-legitimas-caja.py)
+## Implementado (tools/fuentes-caja.py)
 - Filtro `tipo=pelicula|serie|sin-clasificar` (UI + API): solo de campo
   explícito tipo/type/mediatype; sin campo = sin-clasificar, no se inventa.
 - Filtro `fuente=` también en UI (select con fuentes del catálogo).

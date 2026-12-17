@@ -4,7 +4,7 @@
 Corre en HP One (lee API keys de config.xml en runtime, nunca las imprime)
 o en cualquier nodo con variables RADARR_API_KEY/SONARR_API_KEY/JELLYFIN_API_KEY.
 Solo lectura salvo --configurar (snapshot previo, reversible).
-Fuentes: solo legítimas/propias/dominio público; no configura indexers.
+Fuentes: solo/propias/dominio público; no configura indexers.
 """
 import argparse
 import json

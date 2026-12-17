@@ -25,11 +25,11 @@ LAN filtrada: http://192.168.1.134:5056   (directo :5055 = sin filtro, admin/rev
 
 ## Sync al agregar fuente
 
-- `fuentes-legitimas-caja.registrar_sync()` (agregar/activar/desactivar/
+- `fuentes-caja.registrar_sync()` (agregar/activar/desactivar/
   quitar/auto-sanar; `accion()` antes no sincronizaba, corregido) lanza
   `seerr-filtro.py sync` en segundo plano, con candado anti-avalancha y
   coalescencia si llegan varios a la vez.
-- El proxy además vigila el mtime de `sync-estado.json`/`fuentes-legitimas.json`/
+- El proxy además vigila el mtime de `sync-estado.json`/`fuentes.json`/
   `catalogo-inventario.json` y re-sincroniza solo; la lista se recarga por
   mtime sin reiniciar. Si archive.org se desactiva, la lista queda vacía.
 - Prueba en vivo: POST agregar fuente 05:23:54 UTC → lista regenerada

@@ -44,7 +44,7 @@ Archivos de Rubén: `Módulo 2 Tipos de Indexadores` y `Módulo 3 Registros/API 
    metadata por fuente y rol/puerto de cada herramienta del stack.
 2. `tools/fuentes-taxonomia.py`: clasifica el catálogo por
    `tipo_acceso`/`auth` y cuenta **honesto por dominio raíz**.
-   Medido sobre `sources/fuentes-legitimas.json` (56 rutas):
+   Medido sobre `sources/fuentes.json` (56 rutas):
    **32 fuentes únicas**; archive.org = 15 rutas de 1 fuente,
    loc.gov = 7 rutas de 1 fuente. 52 público-abierto, 4 registro-gratuito.
    (El vivo en HP One lleva más rutas; la deduplicación UI la trabaja

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pipeline legitimo: inspecciona Prowlarr/Seerr en HP One sin imprimir claves."""
+"""Pipeline de fuentes: inspecciona Prowlarr/Seerr en HP One sin imprimir claves."""
 import json,re,urllib.request,os
 HOME=os.path.expanduser('~')
 def key(app):

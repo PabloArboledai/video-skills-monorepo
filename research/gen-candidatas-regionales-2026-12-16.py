@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # Genera candidatas-regionales-2026-12-16.tsv
 # Columnas: nombre, pais, url, espanol, categoria
-# Solo instituciones/cadenas legitimas: filmotecas/cinematecas regionales y
-# TV autonómica/regional/municipal/provincial/estatal pública o local legítima.
+# Solo instituciones/cadenas: filmotecas/cinematecas regionales y
+# TV autonómica/regional/municipal/provincial/estatal pública o local.
 # Prioridad español: España + América Latina primero.
 import csv, pathlib
 from urllib.parse import urlparse

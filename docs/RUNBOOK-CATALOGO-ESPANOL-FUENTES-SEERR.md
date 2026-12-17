@@ -146,7 +146,7 @@ Probado en CI vía `tools/mcp-probar.py` (initialize+tools/list+tools/call).
 - Lista blanca sin avisar que rechazó fuentes de Manus.
 - URL interna del indexer (`172.25.0.1:18797`) abriendo en negro:
   URL alcanzable verificada con clic.
-- Nombre «Fuentes Legitimas»: renombrado a «Fuentes / Indexers».
+- Nombre simple «Fuentes / Indexers» en UI, docs y skills.
 
 ## 6. Checklist de cierre (todo o no se cierra)
 

@@ -48,7 +48,7 @@ def marcas_idioma():
     return {str(m.get("titulo","")).lower(): m for m in d.get("items", [])}
 
 def catalogo():
-    d = load_json(os.path.join(BASE, "sources/fuentes-legitimas.json"), {})
+    d = load_json(os.path.join(BASE, "sources/fuentes.json"), {})
     return d.get("fuentes", []) if isinstance(d, dict) else []
 
 def http_json(url, timeout=12, headers=None):

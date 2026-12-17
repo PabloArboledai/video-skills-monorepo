@@ -13,7 +13,7 @@ from urllib.parse import urlparse
 
 BASE = os.path.join(os.path.dirname(__file__), "..")
 TAX = os.path.join(BASE, "sources", "taxonomia-fuentes.json")
-CAT = os.path.join(BASE, "sources", "fuentes-legitimas.json")
+CAT = os.path.join(BASE, "sources", "fuentes.json")
 
 # Dominios conocidos que piden cuenta gratuita para aprovecharlos al maximo.
 REGISTRO = ("jamendo.com", "openlibrary.org", "hathitrust.org",

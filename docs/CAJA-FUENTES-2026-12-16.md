@@ -1,4 +1,4 @@
-# Caja masiva de fuentes legítimas — 2026-12-16
+# Caja masiva de fuentes — 2026-12-16
 
 Pedido de Rubén: una caja/formulario donde pegar una lista tipo tabla
 (`https://archive.org/`, `https://archive.org/ 2`, …) y que se agregue
@@ -6,22 +6,22 @@ automáticamente donde debe, con detección activo/inactivo.
 
 ## Implementado
 
-- Herramienta/formulario: `tools/fuentes-legitimas-caja.py`
+- Herramienta/formulario: `tools/fuentes-caja.py`
   - `servir --puerto 18798` → formulario local con caja de texto:
     pegar lista, botón «Agregar todas».
   - `agregar lista.txt` / `agregar -` (stdin) → misma caja por CLI.
   - `listar`, `verificar` → catálogo y re-chequeo activo/inactivo.
 - Cada línea: extrae la URL (acepta `url 2`, `nombre | url`), valida
-  dominio contra lista blanca de fuentes legítimas/dominio público,
+  dominio contra lista blanca de fuentes/dominio público,
   verifica HTTP, deduplica y registra en
-  `sources/fuentes-legitimas.json`. Inactivo = `no_contemplar: true`.
+  `sources/fuentes.json`. Inactivo = `no_contemplar: true`.
 - Dominio fuera de la lista blanca: rechazado con motivo. No se agregan
   indexers de copias no autorizadas a Prowlarr/Radarr/Sonarr, no se toca
   lo que Rubén puso manualmente, no se disparan descargas.
 
 ## Prueba en vivo (2026-12-16)
 
-- Semilla de 9 líneas: 7 agregadas, 1 rechazada (dominio no legítimo),
+- Semilla de 9 líneas: 7 agregadas, 1 rechazada (dominio no),
   1 duplicada (`https://archive.org/ 2`).
 - Formulario HTTP local: título OK, POST agregó
   `https://www.gutenberg.org/` con verificación activo HTTP 200.
@@ -38,7 +38,7 @@ automáticamente donde debe, con detección activo/inactivo.
 | openbeelden.nl | 000 | inactiva, no contemplar |
 | gutenberg.org | 200 | activa |
 
-## Alternativas legítimas verificadas (tipo archive.org 2, 3…)
+## Alternativas verificadas (tipo archive.org 2, 3…)
 
 1. Internet Archive / Prelinger — verificar licencia por título (Usage).
 2. Library of Congress (loc.gov, National Screening Room) — derechos por ítem.
@@ -103,3 +103,11 @@ Rubén los puso.
   catálogo HP One 12 fuentes / 10 activas.
 - Capturas nuevo diseño: `docs/evidencia-fuentes-2026-12-16/fuentes-nuevo-desktop.png`
   y `fuentes-nuevo-movil.png` (Playwright Lenovo, sitio público).
+
+## Renombre 2026-12-17
+
+Nombre simple «Fuentes / Indexers» en UI, docs, skills y archivos:
+`tools/fuentes-caja.py`, catálogo `sources/fuentes.json`, lista
+`sources/lista-mundial-fuentes.txt`. Al desplegar en HP One, mover el
+catálogo anterior a `sources/fuentes.json` y actualizar cron/watchdog
+al nuevo nombre de herramienta antes de reiniciar el servicio.

@@ -17,7 +17,7 @@ Este proxy se pone delante sin parchear Seerr (actualizaciones intactas):
   declarada falsa (Ant-Man, FNAF marcados dominio publico).
 - Todo lo demas pasa tal cual (login, detalle, solicitudes, admin).
 - Sin autenticacion valida se devuelve el 401 de Seerr, igual que antes.
-- Sync al agregar fuente: fuentes-legitimas-caja.registrar_sync() lanza
+- Sync al agregar fuente: fuentes-caja.registrar_sync() lanza
   `seerr-filtro.py sync` al agregar/activar/desactivar/quitar/auto-sanar,
   y este proxy ademas vigila los mtime de sync-estado/fuentes/inventario
   y re-sincroniza solo si cambiaron. La lista se recarga por mtime sin
@@ -50,7 +50,7 @@ from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FUENTES = os.path.join(RAIZ, "sources", "fuentes-legitimas.json")
+FUENTES = os.path.join(RAIZ, "sources", "fuentes.json")
 INVENTARIO = os.path.join(RAIZ, "sources", "catalogo-inventario.json")
 IDIOMA = os.path.join(RAIZ, "sources", "idioma-inventario.json")
 SYNC_ESTADO = os.path.join(RAIZ, "sources", "sync-estado.json")

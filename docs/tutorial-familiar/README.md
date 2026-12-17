@@ -176,7 +176,7 @@ Pedido en Seerr → aprobación → descarga de fuente conectada → importació
 → disco físico de la Lenovo → escaneo → reproducción verificada en
 CiverPlay, con película y episodio de serie; y la regla de audio en
 español marcando NO LISTO lo que solo trae inglés. Detalle técnico:
-`docs/PIPELINE-LEGITIMO-E2E-2026-12-16.md`,
+`docs/PIPELINE-FUENTES-E2E-2026-12-16.md`,
 `docs/DESCUBRIR-ESPANOL-2026-12-16.md`,
 `docs/ESPANOL-PRIMERO-2026-12-16.md`, capturas de las pantallas de Seerr
 en `docs/evidencia-seerr-pantallas-2026-12-15/` y de Fuentes / Indexers

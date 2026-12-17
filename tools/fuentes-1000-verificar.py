@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Verifica candidatas de fuentes peliculas/series: dedupe por dominio raiz,
-HTTP concurrente, conteo honesto unicas vs rutas. Solo fuentes legitimas."""
+HTTP concurrente, conteo honesto unicas vs rutas. Solo fuentes."""
 import csv, json, sys, concurrent.futures, urllib.request, urllib.error
 from urllib.parse import urlparse
 from collections import Counter

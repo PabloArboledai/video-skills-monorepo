@@ -54,7 +54,7 @@ bash ci-local.sh                         -> VERDE (91 py, 27 sh, 42 skills,
 ```
 
 ## Siguiente paso (dueño despliegue HP One, sin pisar otros frentes)
-Desplegar `tools/fuentes-legitimas-caja.py` a HP One
+Desplegar `tools/fuentes-caja.py` a HP One
 `~/civerplay-fuentes/` con respaldo, verificar público
 `/descubrir`, `/api/descubrir`, `/api/tests` ×5 y capturar
 desktop+móvil. Reversible: restaurar respaldo.

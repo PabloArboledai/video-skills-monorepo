@@ -1,6 +1,6 @@
 ---
 name: plataformas-automatizacion
-description: Automatización Radarr/Sonarr/qBittorrent en HP One hacia biblioteca local CiverPlay en Lenovo, notificación MediaBrowser, chequeo y E2E con archivo propio. Solo fuentes legítimas/propias/dominio público.
+description: Automatización Radarr/Sonarr/qBittorrent en HP One hacia biblioteca local CiverPlay en Lenovo, notificación MediaBrowser, chequeo y E2E con archivo propio. Solo fuentes/propias/dominio público.
 ---
 
 # Plataformas automatización

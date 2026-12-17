@@ -23,9 +23,9 @@ curl -X POST https://fuentes-hp.inea.mx/api/admin/auto-sanar -H "X-Admin-Token: 
 
 ## CLI / backend
 ```bash
-python3 tools/fuentes-legitimas-caja.py diagnostico|verificar|auto-sanar|tests|exportar-csv
-python3 tools/fuentes-legitimas-caja.py agregar lista.txt
-python3 tools/fuentes-legitimas-caja.py servir --puerto 18798
+python3 tools/fuentes-caja.py diagnostico|verificar|auto-sanar|tests|exportar-csv
+python3 tools/fuentes-caja.py agregar lista.txt
+python3 tools/fuentes-caja.py servir --puerto 18798
 ```
 
 ## CI/CD y runbook

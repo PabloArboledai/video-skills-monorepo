@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
-"""Caja masiva de fuentes legitimas para CiverPlay.
+"""Caja masiva de fuentes para CiverPlay.
 
 Pega una lista de URLs (una por linea, estilo tabla) y el sistema:
-  1. valida que el dominio sea de una fuente legitima/dominio publico
+  1. valida que el dominio sea de una fuente/dominio publico
      conocida (lista blanca; todo lo demas se rechaza con motivo),
   2. verifica activo/inactivo por HTTP,
-  3. registra en el catalogo sources/fuentes-legitimas.json
+  3. registra en el catalogo sources/fuentes.json
      (deduplicado; los inactivos quedan marcados no_contemplar).
 
 NO agrega indexers de copias no autorizadas a Prowlarr/Radarr/Sonarr,
 no toca lo que el usuario puso manualmente y no dispara descargas.
 
 Uso:
-  python3 tools/fuentes-legitimas-caja.py servir [--puerto 18798]
-  python3 tools/fuentes-legitimas-caja.py agregar lista.txt
-  echo "https://archive.org/" | python3 tools/fuentes-legitimas-caja.py agregar -
-  python3 tools/fuentes-legitimas-caja.py listar
-  python3 tools/fuentes-legitimas-caja.py verificar
+  python3 tools/fuentes-caja.py servir [--puerto 18798]
+  python3 tools/fuentes-caja.py agregar lista.txt
+  echo "https://archive.org/" | python3 tools/fuentes-caja.py agregar -
+  python3 tools/fuentes-caja.py listar
+  python3 tools/fuentes-caja.py verificar
 """
 import argparse
 import copy
@@ -38,7 +38,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATALOGO = os.path.join(RAIZ, "sources", "fuentes-legitimas.json")
+CATALOGO = os.path.join(RAIZ, "sources", "fuentes.json")
 INVENTARIO = os.path.join(RAIZ, "sources", "catalogo-inventario.json")
 DISENO = os.path.join(RAIZ, "sources", "diseno.json")
 CONFIG = os.path.join(RAIZ, "sources", "config.json")
@@ -95,7 +95,7 @@ def token_admin_ok(cabecera):
     return bool(esperado) and cabecera == esperado
 
 # dominio -> (nombre, tipo, nota de derechos)
-LEGITIMAS = {
+CONOCIDAS = {
     "archive.org": ("Internet Archive", "archivo",
                     "verificar licencia por titulo (Usage)"),
     "loc.gov": ("Library of Congress", "archivo",
@@ -238,7 +238,7 @@ CATEGORIAS = ["peliculas", "series-tv", "imagenes", "libros",
 
 def meta_de(url):
     host = (urlparse(url).hostname or "").lower()
-    dom = dominio_legitimo(host)
+    dom = dominio_conocido(host)
     cat, pais, cont, plat = META.get(dom) or META.get(host) or \
         META.get(fuente_raiz(url)) or \
         ("catalogo-mixto", "global", "verificar", "CiverPlay")
@@ -257,7 +257,7 @@ def fuente_raiz(url):
     host = (urlparse(url).hostname or "").lower()
     if host.startswith("www."):
         host = host[4:]
-    conocido = dominio_legitimo(host)
+    conocido = dominio_conocido(host)
     if conocido:
         raiz = conocido[4:] if conocido.startswith("www.") else conocido
         # subdominios conocidos se quedan en su dominio registrable
@@ -310,9 +310,9 @@ def guardar(datos):
         json.dump(datos, f, ensure_ascii=False, indent=1)
 
 
-def dominio_legitimo(host):
+def dominio_conocido(host):
     host = (host or "").lower()
-    for dom in LEGITIMAS:
+    for dom in CONOCIDAS:
         if host == dom or host.endswith("." + dom):
             return dom
     return None
@@ -420,11 +420,11 @@ def procesar_lineas(lineas, verificar=True):
                 "entrada": url, "estado": "rechazada",
                 "motivo": "indexer conocido de copias no autorizadas"})
             continue
-        dom = dominio_legitimo(host)
+        dom = dominio_conocido(host)
         if url in existentes:
             resultados.append({"entrada": url, "estado": "duplicada"})
             continue
-        nombre, tipo, nota = LEGITIMAS.get(
+        nombre, tipo, nota = CONOCIDAS.get(
             dom, (host, "catalogo-mixto",
                   "fuente agregada por usuario/agente; verificar derechos"))
         salud = verificar_http(url) if verificar else {"activo": None}
@@ -849,11 +849,11 @@ curl -X POST https://fuentes-hp.inea.mx/api/admin/fuentes -H "X-Admin-Token: $TO
 curl -X POST https://fuentes-hp.inea.mx/api/admin/solicitar -H "X-Admin-Token: $TOKEN" -H "Content-Type: application/json" -d '{"titulo":"Ejemplo","tipo":"pelicula"}'
 curl -X POST https://fuentes-hp.inea.mx/api/admin/inventario/idioma -H "X-Admin-Token: $TOKEN" -H "Content-Type: application/json" -d '{"titulo":"Ejemplo","audio_idioma":"es","audio_espanol":true}'</pre>
 <p><strong>Regla de idioma:</strong> audio en español obligatorio y prioritario. Sin audio en español un título NO se marca listo; subtítulos en español son apoyo, no sustituyen. Agentes externos (Manus y otros) administran todo por esta API con token, sin acceso a los servidores: fuentes, inventario, solicitar, diagnóstico, diseño y config.</p>
-<h2>CLI (backend)</h2><pre>python3 tools/fuentes-legitimas-caja.py diagnostico
-python3 tools/fuentes-legitimas-caja.py agregar lista.txt
-python3 tools/fuentes-legitimas-caja.py verificar
-python3 tools/fuentes-legitimas-caja.py auto-sanar
-python3 tools/fuentes-legitimas-caja.py servir --puerto 18798</pre>
+<h2>CLI (backend)</h2><pre>python3 tools/fuentes-caja.py diagnostico
+python3 tools/fuentes-caja.py agregar lista.txt
+python3 tools/fuentes-caja.py verificar
+python3 tools/fuentes-caja.py auto-sanar
+python3 tools/fuentes-caja.py servir --puerto 18798</pre>
 </main>
 <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
 <script>window.onload=()=>{SwaggerUIBundle({url:"/api/openapi.json",dom_id:"#swagger-ui",deepLinking:true})}</script>
@@ -1410,7 +1410,7 @@ class Manejador(BaseHTTPRequestHandler):
                 with open(os.path.abspath(__file__), encoding="utf-8") as fh:
                     codigo = fh.read()
                 self._responder(json.dumps(
-                    {"archivo": "tools/fuentes-legitimas-caja.py",
+                    {"archivo": "tools/fuentes-caja.py",
                      "bytes": len(codigo), "codigo": codigo},
                     ensure_ascii=False), "application/json")
             else:
@@ -1545,7 +1545,7 @@ class Manejador(BaseHTTPRequestHandler):
                 res = {"config": obj, "estado": "guardado"}
             elif self.path.startswith("/api/admin/codigo"):
                 nuevo = obj.get("codigo", "")
-                compile(nuevo, "fuentes-legitimas-caja.py", "exec")
+                compile(nuevo, "fuentes-caja.py", "exec")
                 ruta = os.path.abspath(__file__)
                 with open(ruta + ".bak-api", "w", encoding="utf-8") as fh:
                     fh.write(open(ruta, encoding="utf-8").read())

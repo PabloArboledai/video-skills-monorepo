@@ -553,7 +553,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -566,7 +566,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -579,7 +579,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -592,7 +592,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -605,7 +605,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -618,7 +618,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -631,7 +631,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -644,7 +644,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -657,7 +657,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -670,7 +670,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -683,7 +683,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -696,7 +696,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -709,7 +709,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -722,7 +722,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -735,7 +735,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -748,7 +748,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -761,7 +761,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -774,7 +774,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -787,7 +787,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -800,7 +800,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -813,7 +813,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -826,7 +826,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -839,7 +839,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -852,7 +852,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -865,7 +865,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -878,7 +878,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -891,7 +891,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -904,7 +904,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -917,7 +917,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -930,7 +930,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -943,7 +943,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -956,7 +956,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -969,7 +969,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -982,7 +982,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -995,7 +995,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -1008,7 +1008,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -1021,7 +1021,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -1034,7 +1034,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -1047,7 +1047,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
@@ -1060,7 +1060,7 @@ MANUALES.append({
     "instalacion": "Clon en Lenovo F:\\civerplay-catalogo\\clones; despliegue según README oficial, uno a uno con snapshot.",
     "css_import": None, "manifest_url": None, "comandos": [],
     "reversion": "Detener servicio/contenedor y quitar clon.",
-    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes legítimas/biblioteca propia",
+    "riesgo": "medio: revisar README/licencia antes de desplegar; solo fuentes/biblioteca propia",
     "estado_prueba": "sin-probar", "captura": None,
     "fuente_dato": "investigación ecosistema 2026-12-15 fuera de awesome-jellyfin",
 })
