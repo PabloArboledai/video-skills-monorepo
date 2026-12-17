@@ -8,6 +8,8 @@ from collections import Counter
 def raiz(url):
     h = urlparse(url).netloc.lower().removeprefix("www.")
     p = h.split(".")
+    if len(p) >= 3 and p[-2] in ("gob","gov","ac","co","org","edu") and len(p[-1]) == 2:
+        return ".".join(p[-3:])
     return ".".join(p[-2:]) if len(p) >= 2 else h
 
 def check(row):
@@ -27,7 +29,7 @@ for path in sys.argv[1:]:
         cat="series-tv" if "tv-publica" in path else "peliculas"
         for r in csv.DictReader(f, delimiter="\t"):
             if r.get("url","").startswith("http"):
-                rows.append({"nombre":r.get("nombre") or r.get("emisora_publica",""),"pais":r.get("pais",""),"url":r["url"],"espanol":r.get("espanol") or r.get("audio_espanol",""),"categoria":cat})
+                rows.append({"nombre":r.get("nombre") or r.get("emisora_publica",""),"pais":r.get("pais",""),"url":r["url"],"espanol":r.get("espanol") or r.get("audio_espanol",""),"categoria":r.get("categoria") or cat})
 seen={}
 for r in rows: seen.setdefault(raiz(r["url"]), r)
 uniq=list(seen.values())

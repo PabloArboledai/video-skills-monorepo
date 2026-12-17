@@ -1,0 +1,251 @@
+nombre	pais	url	espanol	categoria
+Universidad Complutense de Madrid	Espana	https://www.ucm.es/	si	biblioteca-digital-video
+Universidad Autonoma de Madrid	Espana	https://www.uam.es/	si	mediateca
+Universidad Carlos III de Madrid	Espana	https://www.uc3m.es/	si	tv-universitaria
+Universidad Politecnica de Madrid	Espana	https://www.upm.es/	si	mediateca
+Universidad Rey Juan Carlos	Espana	https://www.urjc.es/	si	tv-universitaria
+Universidad de Alcala	Espana	https://www.uah.es/	si	biblioteca-digital-video
+Universidad Nacional de Educacion a Distancia	Espana	https://www.uned.es/	si	tv-universitaria
+Universitat de Barcelona	Espana	https://www.ub.edu/	si	tv-universitaria
+Universitat Autonoma de Barcelona	Espana	https://www.uab.cat/	si	cine-universitario
+Universitat Politecnica de Catalunya	Espana	https://www.upc.edu/	si	mediateca
+Universitat Pompeu Fabra	Espana	https://www.upf.edu/	si	cine-universitario
+Universitat de Girona	Espana	https://www.udg.edu/	si	biblioteca-digital-video
+Universitat de Lleida	Espana	https://www.udl.cat/	si	repositorio-audiovisual
+Universitat Rovira i Virgili	Espana	https://www.urv.cat/	si	tv-universitaria
+Universitat Oberta de Catalunya	Espana	https://www.uoc.edu/	si	biblioteca-digital-video
+Universitat de Valencia	Espana	https://www.uv.es/	si	tv-universitaria
+Universitat Politecnica de Valencia	Espana	https://www.upv.es/	si	mediateca
+Universidad de Alicante	Espana	https://www.ua.es/	si	biblioteca-digital-video
+Universitat Jaume I	Espana	https://www.uji.es/	si	tv-universitaria
+Universidad Miguel Hernandez de Elche	Espana	https://www.umh.es/	si	mediateca
+Universidade de Vigo	Espana	https://www.uvigo.gal/	si	tv-universitaria
+Universidade de Santiago de Compostela	Espana	https://www.usc.gal/	si	biblioteca-digital-video
+Universidade da Coruna	Espana	https://www.udc.gal/	si	mediateca
+Universidad de Sevilla	Espana	https://www.us.es/	si	tv-universitaria
+Universidad de Granada	Espana	https://www.ugr.es/	si	tv-universitaria
+Universidad de Malaga	Espana	https://www.uma.es/	si	cine-universitario
+Universidad de Cordoba	Espana	https://www.uco.es/	si	biblioteca-digital-video
+Universidad de Cadiz	Espana	https://www.uca.es/	si	mediateca
+Universidad de Huelva	Espana	https://www.uhu.es/	si	repositorio-audiovisual
+Universidad de Jaen	Espana	https://www.ujaen.es/	si	tv-universitaria
+Universidad de Almeria	Espana	https://www.ual.es/	si	biblioteca-digital-video
+Universidad Pablo de Olavide	Espana	https://www.upo.es/	si	mediateca
+Universidad de Zaragoza	Espana	https://www.unizar.es/	si	tv-universitaria
+Universidad de Salamanca	Espana	https://www.usal.es/	si	archivo-audiovisual
+Universidad de Valladolid	Espana	https://www.uva.es/	si	biblioteca-digital-video
+Universidad de Leon	Espana	https://www.unileon.es/	si	tv-universitaria
+Universidad de Burgos	Espana	https://www.ubu.es/	si	mediateca
+Universidad de Castilla-La Mancha	Espana	https://www.uclm.es/	si	tv-universitaria
+Universidad de Extremadura	Espana	https://www.unex.es/	si	biblioteca-digital-video
+Universidad de Murcia	Espana	https://www.um.es/	si	tv-universitaria
+Universidad Politecnica de Cartagena	Espana	https://www.upct.es/	si	mediateca
+Universidad de Oviedo	Espana	https://www.uniovi.es/	si	biblioteca-digital-video
+Universidad de Cantabria	Espana	https://www.unican.es/	si	mediateca
+Universidad del Pais Vasco	Espana	https://www.ehu.eus/	si	tv-universitaria
+Universidad de Navarra	Espana	https://www.unav.edu/	si	cine-universitario
+Universidad Publica de Navarra	Espana	https://www.unavarra.es/	si	biblioteca-digital-video
+Universitat de les Illes Balears	Espana	https://www.uib.cat/	si	tv-universitaria
+Universidad de Las Palmas de Gran Canaria	Espana	https://www.ulpgc.es/	si	mediateca
+Universidad de La Laguna	Espana	https://www.ull.es/	si	tv-universitaria
+Universidad de La Rioja	Espana	https://www.unirioja.es/	si	biblioteca-digital-video
+Universidad Nacional Autonoma de Mexico	Mexico	https://www.unam.mx/	si	archivo-audiovisual
+Instituto Politecnico Nacional	Mexico	https://www.ipn.mx/	si	tv-universitaria
+Universidad Autonoma Metropolitana	Mexico	https://www.uam.mx/	si	cine-universitario
+Universidad de Guadalajara	Mexico	https://www.udg.mx/	si	tv-universitaria
+Universidad Autonoma de Nuevo Leon	Mexico	https://www.uanl.mx/	si	tv-universitaria
+Benemerita Universidad Autonoma de Puebla	Mexico	https://www.buap.mx/	si	tv-universitaria
+Universidad Veracruzana	Mexico	https://www.uv.mx/	si	tv-universitaria
+Universidad de Colima	Mexico	https://www.ucol.mx/	si	mediateca
+Universidad Autonoma de Sinaloa	Mexico	https://www.uas.edu.mx/	si	tv-universitaria
+Universidad Autonoma del Estado de Mexico	Mexico	https://www.uaemex.mx/	si	tv-universitaria
+Universidad Autonoma del Estado de Morelos	Mexico	https://www.uaem.mx/	si	mediateca
+Universidad Autonoma de Chihuahua	Mexico	https://www.uach.mx/	si	biblioteca-digital-video
+Universidad Juarez Autonoma de Tabasco	Mexico	https://www.ujat.mx/	si	tv-universitaria
+Universidad Autonoma de Yucatan	Mexico	https://www.uady.mx/	si	mediateca
+Universidad Autonoma del Estado de Quintana Roo	Mexico	https://www.uqroo.mx/	si	biblioteca-digital-video
+Universidad Autonoma de Baja California Sur	Mexico	https://www.uabcs.mx/	si	tv-universitaria
+Universidad Autonoma de Baja California	Mexico	https://www.uabc.mx/	si	mediateca
+Universidad de Sonora	Mexico	https://www.unison.mx/	si	tv-universitaria
+Universidad Autonoma de Coahuila	Mexico	https://www.uadec.mx/	si	biblioteca-digital-video
+Universidad Autonoma de San Luis Potosi	Mexico	https://www.uaslp.mx/	si	mediateca
+Universidad de Guanajuato	Mexico	https://www.ugto.mx/	si	tv-universitaria
+Universidad Michoacana de San Nicolas de Hidalgo	Mexico	https://www.umich.mx/	si	biblioteca-digital-video
+Universidad Autonoma de Guerrero	Mexico	https://www.uagro.mx/	si	tv-universitaria
+Universidad Autonoma del Estado de Hidalgo	Mexico	https://www.uaeh.edu.mx/	si	tv-universitaria
+Universidad Autonoma de Tamaulipas	Mexico	https://www.uat.edu.mx/	si	mediateca
+Universidad Autonoma de Chiapas	Mexico	https://www.unach.mx/	si	biblioteca-digital-video
+Universidad Juarez del Estado de Durango	Mexico	https://www.ujed.mx/	si	tv-universitaria
+Universidad Autonoma de Aguascalientes	Mexico	https://www.uaa.mx/	si	tv-universitaria
+Universidad Autonoma de Ciudad Juarez	Mexico	https://www.uacj.mx/	si	mediateca
+Tecnologico Nacional de Mexico	Mexico	https://www.tecnm.mx/	si	biblioteca-digital-video
+Tecnologico de Monterrey	Mexico	https://www.tec.mx/	si	mediateca
+Instituto Tecnologico Autonomo de Mexico	Mexico	https://www.itam.mx/	si	biblioteca-digital-video
+Universidad Iberoamericana	Mexico	https://www.ibero.mx/	si	cine-universitario
+Universidad de las Americas Puebla	Mexico	https://www.udlap.mx/	si	cine-universitario
+Universidad Pedagogica Nacional	Mexico	https://www.upn.mx/	si	mediateca
+Universidad de Buenos Aires	Argentina	https://www.uba.ar/	si	cine-universitario
+Universidad Nacional de La Plata	Argentina	https://www.unlp.edu.ar/	si	tv-universitaria
+Universidad Nacional de Cordoba	Argentina	https://www.unc.edu.ar/	si	tv-universitaria
+Universidad Nacional de Rosario	Argentina	https://www.unr.edu.ar/	si	mediateca
+Universidad Nacional del Litoral	Argentina	https://www.unl.edu.ar/	si	tv-universitaria
+Universidad Nacional de Cuyo	Argentina	https://www.uncu.edu.ar/	si	mediateca
+Universidad Nacional de Tucuman	Argentina	https://www.unt.edu.ar/	si	tv-universitaria
+Universidad Nacional de Mar del Plata	Argentina	https://www.mdp.edu.ar/	si	biblioteca-digital-video
+Universidad Nacional del Nordeste	Argentina	https://www.unne.edu.ar/	si	mediateca
+Universidad Nacional de Misiones	Argentina	https://www.unam.edu.ar/	si	tv-universitaria
+Universidad Nacional de San Juan	Argentina	https://www.unsj.edu.ar/	si	biblioteca-digital-video
+Universidad Nacional de San Luis	Argentina	https://www.unsl.edu.ar/	si	mediateca
+Universidad Nacional de Rio Cuarto	Argentina	https://www.unrc.edu.ar/	si	tv-universitaria
+Universidad Nacional del Sur	Argentina	https://www.uns.edu.ar/	si	biblioteca-digital-video
+Universidad Nacional de La Pampa	Argentina	https://www.unlpam.edu.ar/	si	mediateca
+Universidad Nacional de la Patagonia San Juan Bosco	Argentina	https://www.unp.edu.ar/	si	biblioteca-digital-video
+Universidad Nacional de Rio Negro	Argentina	https://www.unrn.edu.ar/	si	cine-universitario
+Universidad Nacional de Catamarca	Argentina	https://www.unca.edu.ar/	si	mediateca
+Universidad Nacional de La Rioja	Argentina	https://www.unlar.edu.ar/	si	tv-universitaria
+Universidad Nacional de Santiago del Estero	Argentina	https://www.unse.edu.ar/	si	biblioteca-digital-video
+Universidad Nacional de Jujuy	Argentina	https://www.unju.edu.ar/	si	mediateca
+Universidad Nacional de Salta	Argentina	https://www.unsa.edu.ar/	si	tv-universitaria
+Universidad Nacional de Entre Rios	Argentina	https://www.uner.edu.ar/	si	mediateca
+Universidad Tecnologica Nacional	Argentina	https://www.utn.edu.ar/	si	biblioteca-digital-video
+Universidad Nacional de Quilmes	Argentina	https://www.unq.edu.ar/	si	tv-universitaria
+Universidad Nacional de Colombia	Colombia	https://www.unal.edu.co/	si	cine-universitario
+Universidad de Antioquia	Colombia	https://www.udea.edu.co/	si	tv-universitaria
+Universidad del Valle	Colombia	https://www.univalle.edu.co/	si	cine-universitario
+Universidad de los Andes	Colombia	https://www.uniandes.edu.co/	si	mediateca
+Pontificia Universidad Javeriana	Colombia	https://www.javeriana.edu.co/	si	cine-universitario
+Universidad del Rosario	Colombia	https://www.urosario.edu.co/	si	biblioteca-digital-video
+Universidad Externado de Colombia	Colombia	https://www.uexternado.edu.co/	si	mediateca
+Universidad Santo Tomas	Colombia	https://www.usantotomas.edu.co/	si	tv-universitaria
+Universidad de La Sabana	Colombia	https://www.unisabana.edu.co/	si	mediateca
+Universidad EAFIT	Colombia	https://www.eafit.edu.co/	si	biblioteca-digital-video
+Universidad Icesi	Colombia	https://www.icesi.edu.co/	si	mediateca
+Universidad Autonoma de Bucaramanga	Colombia	https://www.unab.edu.co/	si	tv-universitaria
+Universidad Industrial de Santander	Colombia	https://www.uis.edu.co/	si	tv-universitaria
+Universidad Pedagogica y Tecnologica de Colombia	Colombia	https://www.uptc.edu.co/	si	mediateca
+Universidad Tecnologica de Pereira	Colombia	https://www.utp.edu.co/	si	tv-universitaria
+Universidad de Caldas	Colombia	https://www.ucaldas.edu.co/	si	biblioteca-digital-video
+Universidad del Quindio	Colombia	https://www.uniquindio.edu.co/	si	mediateca
+Universidad del Tolima	Colombia	https://www.ut.edu.co/	si	biblioteca-digital-video
+Universidad del Cauca	Colombia	https://www.unicauca.edu.co/	si	tv-universitaria
+Universidad de Narino	Colombia	https://www.udenar.edu.co/	si	mediateca
+Universidad de Chile	Chile	https://www.uchile.cl/	si	archivo-audiovisual
+Pontificia Universidad Catolica de Chile	Chile	https://www.uc.cl/	si	tv-universitaria
+Universidad de Santiago de Chile	Chile	https://www.usach.cl/	si	tv-universitaria
+Universidad de Concepcion	Chile	https://www.udec.cl/	si	tv-universitaria
+Pontificia Universidad Catolica de Valparaiso	Chile	https://www.pucv.cl/	si	tv-universitaria
+Universidad de Valparaiso	Chile	https://www.uv.cl/	si	cine-universitario
+Universidad Tecnica Federico Santa Maria	Chile	https://www.usm.cl/	si	mediateca
+Universidad Austral de Chile	Chile	https://www.uach.cl/	si	tv-universitaria
+Universidad de La Frontera	Chile	https://www.ufro.cl/	si	tv-universitaria
+Universidad de Talca	Chile	https://www.utalca.cl/	si	mediateca
+Universidad del Bio-Bio	Chile	https://www.ubb.cl/	si	biblioteca-digital-video
+Universidad de Antofagasta	Chile	https://www.uantof.cl/	si	tv-universitaria
+Universidad Catolica del Norte	Chile	https://www.ucn.cl/	si	mediateca
+Universidad de La Serena	Chile	https://www.userena.cl/	si	biblioteca-digital-video
+Universidad de Playa Ancha	Chile	https://www.upla.cl/	si	tv-universitaria
+Universidad Metropolitana de Ciencias de la Educacion	Chile	https://www.umce.cl/	si	mediateca
+Universidad Tecnologica Metropolitana	Chile	https://www.utem.cl/	si	biblioteca-digital-video
+Universidad Diego Portales	Chile	https://www.udp.cl/	si	cine-universitario
+Universidad Nacional Mayor de San Marcos	Peru	https://www.unmsm.edu.pe/	si	archivo-audiovisual
+Pontificia Universidad Catolica del Peru	Peru	https://www.pucp.edu.pe/	si	archivo-audiovisual
+Universidad Nacional de Ingenieria	Peru	https://www.uni.edu.pe/	si	mediateca
+Universidad Nacional Agraria La Molina	Peru	https://www.lamolina.edu.pe/	si	biblioteca-digital-video
+Universidad Peruana Cayetano Heredia	Peru	https://www.cayetano.edu.pe/	si	mediateca
+Universidad del Pacifico	Peru	https://www.up.edu.pe/	si	biblioteca-digital-video
+Universidad de Lima	Peru	https://www.ulima.edu.pe/	si	cine-universitario
+Universidad de San Martin de Porres	Peru	https://www.usmp.edu.pe/	si	tv-universitaria
+Universidad Peruana de Ciencias Aplicadas	Peru	https://www.upc.edu.pe/	si	mediateca
+Universidad Tecnologica del Peru	Peru	https://www.utp.edu.pe/	si	biblioteca-digital-video
+Universidad Ricardo Palma	Peru	https://www.urp.edu.pe/	si	mediateca
+Universidad Nacional Federico Villarreal	Peru	https://www.unfv.edu.pe/	si	biblioteca-digital-video
+Universidad Central del Ecuador	Ecuador	https://www.uce.edu.ec/	si	tv-universitaria
+Escuela Politecnica Nacional	Ecuador	https://www.epn.edu.ec/	si	mediateca
+Escuela Superior Politecnica del Litoral	Ecuador	https://www.espol.edu.ec/	si	biblioteca-digital-video
+Pontificia Universidad Catolica del Ecuador	Ecuador	https://www.puce.edu.ec/	si	mediateca
+Universidad San Francisco de Quito	Ecuador	https://www.usfq.edu.ec/	si	cine-universitario
+Universidad de Las Americas	Ecuador	https://www.udla.edu.ec/	si	cine-universitario
+Universidad de Cuenca	Ecuador	https://www.ucuenca.edu.ec/	si	tv-universitaria
+Universidad de Guayaquil	Ecuador	https://www.ug.edu.ec/	si	mediateca
+Universidad Mayor de San Andres	Bolivia	https://www.umsa.bo/	si	tv-universitaria
+Universidad Mayor de San Simon	Bolivia	https://www.umss.edu.bo/	si	mediateca
+Universidad Autonoma Gabriel Rene Moreno	Bolivia	https://www.uagrm.edu.bo/	si	tv-universitaria
+Universidad Catolica Boliviana San Pablo	Bolivia	https://www.ucb.edu.bo/	si	biblioteca-digital-video
+Universidad Mayor Real y Pontificia de San Francisco Xavier de Chuquisaca	Bolivia	https://www.usfx.bo/	si	mediateca
+Universidad Tecnica de Oruro	Bolivia	https://www.uto.edu.bo/	si	biblioteca-digital-video
+Universidad de la Republica	Uruguay	https://www.udelar.edu.uy/	si	tv-universitaria
+Universidad ORT Uruguay	Uruguay	https://www.ort.edu.uy/	si	cine-universitario
+Universidad Catolica del Uruguay	Uruguay	https://www.ucu.edu.uy/	si	mediateca
+Universidad de Montevideo	Uruguay	https://www.um.edu.uy/	si	biblioteca-digital-video
+Universidad Nacional de Asuncion	Paraguay	https://www.una.py/	si	tv-universitaria
+Universidad Catolica Nuestra Senora de la Asuncion	Paraguay	https://www.uca.edu.py/	si	mediateca
+Universidad Nacional del Este	Paraguay	https://www.une.edu.py/	si	biblioteca-digital-video
+Universidad Central de Venezuela	Venezuela	https://www.ucv.ve/	si	tv-universitaria
+Universidad de Los Andes	Venezuela	https://www.ula.ve/	si	cine-universitario
+Universidad del Zulia	Venezuela	https://www.luz.edu.ve/	si	tv-universitaria
+Universidad de Carabobo	Venezuela	https://www.uc.edu.ve/	si	mediateca
+Universidad Simon Bolivar	Venezuela	https://www.usb.ve/	si	biblioteca-digital-video
+Universidad de San Carlos de Guatemala	Guatemala	https://www.usac.edu.gt/	si	tv-universitaria
+Universidad Rafael Landivar	Guatemala	https://www.url.edu.gt/	si	mediateca
+Universidad del Valle de Guatemala	Guatemala	https://www.uvg.edu.gt/	si	biblioteca-digital-video
+Universidad Francisco Marroquin	Guatemala	https://www.ufm.edu/	si	mediateca
+Universidad de Costa Rica	Costa Rica	https://www.ucr.ac.cr/	si	tv-universitaria
+Universidad Nacional de Costa Rica	Costa Rica	https://www.una.ac.cr/	si	mediateca
+Instituto Tecnologico de Costa Rica	Costa Rica	https://www.tec.ac.cr/	si	biblioteca-digital-video
+Universidad de Panama	Panama	https://www.up.ac.pa/	si	tv-universitaria
+Universidad Tecnologica de Panama	Panama	https://www.utp.ac.pa/	si	mediateca
+Universidad Autonoma de Santo Domingo	Republica Dominicana	https://www.uasd.edu.do/	si	tv-universitaria
+Pontificia Universidad Catolica Madre y Maestra	Republica Dominicana	https://www.pucmm.edu.do/	si	mediateca
+Universidad Nacional Pedro Henriquez Urena	Republica Dominicana	https://www.unphu.edu.do/	si	biblioteca-digital-video
+Universidad de La Habana	Cuba	https://www.uh.cu/	si	mediateca
+Universidad Tecnologica de La Habana Jose Antonio Echeverria	Cuba	https://www.cujae.edu.cu/	si	biblioteca-digital-video
+Universidad de Puerto Rico	Puerto Rico	https://www.upr.edu/	si	tv-universitaria
+Universidad Interamericana de Puerto Rico	Puerto Rico	https://www.inter.edu/	si	mediateca
+Universidade de Sao Paulo	Brasil	https://www.usp.br/	parcial	tv-universitaria
+Universidade Federal do Rio de Janeiro	Brasil	https://www.ufrj.br/	parcial	mediateca
+Universidade Estadual de Campinas	Brasil	https://www.unicamp.br/	parcial	biblioteca-digital-video
+Universidade Federal de Minas Gerais	Brasil	https://www.ufmg.br/	parcial	tv-universitaria
+Universidade Federal do Rio Grande do Sul	Brasil	https://www.ufrgs.br/	parcial	mediateca
+Universidade de Brasilia	Brasil	https://www.unb.br/	parcial	tv-universitaria
+Universidade Federal da Bahia	Brasil	https://www.ufba.br/	parcial	cine-universitario
+Pontificia Universidade Catolica do Rio de Janeiro	Brasil	https://www.puc-rio.br/	parcial	cine-universitario
+Universidade de Lisboa	Portugal	https://www.ulisboa.pt/	parcial	mediateca
+Universidade do Porto	Portugal	https://www.up.pt/	parcial	biblioteca-digital-video
+Universidade de Coimbra	Portugal	https://www.uc.pt/	parcial	archivo-audiovisual
+Universidade do Minho	Portugal	https://www.uminho.pt/	parcial	tv-universitaria
+Harvard University	Estados Unidos	https://www.harvard.edu/	no	biblioteca-digital-video
+Massachusetts Institute of Technology	Estados Unidos	https://www.mit.edu/	no	mediateca
+Stanford University	Estados Unidos	https://www.stanford.edu/	no	biblioteca-digital-video
+Yale University	Estados Unidos	https://www.yale.edu/	no	archivo-audiovisual
+Columbia University	Estados Unidos	https://www.columbia.edu/	no	cine-universitario
+New York University	Estados Unidos	https://www.nyu.edu/	no	cine-universitario
+University of California Los Angeles	Estados Unidos	https://www.ucla.edu/	no	archivo-audiovisual
+University of California Berkeley	Estados Unidos	https://www.berkeley.edu/	no	archivo-audiovisual
+University of Texas at Austin	Estados Unidos	https://www.utexas.edu/	no	archivo-audiovisual
+University of Michigan	Estados Unidos	https://www.umich.edu/	no	biblioteca-digital-video
+University of Washington	Estados Unidos	https://www.washington.edu/	no	tv-universitaria
+Indiana University	Estados Unidos	https://www.iu.edu/	no	archivo-audiovisual
+University of Southern California	Estados Unidos	https://www.usc.edu/	no	cine-universitario
+University of Oxford	Reino Unido	https://www.ox.ac.uk/	no	biblioteca-digital-video
+University of Cambridge	Reino Unido	https://www.cam.ac.uk/	no	biblioteca-digital-video
+University College London	Reino Unido	https://www.ucl.ac.uk/	no	mediateca
+London School of Economics and Political Science	Reino Unido	https://www.lse.ac.uk/	no	biblioteca-digital-video
+University of Edinburgh	Reino Unido	https://www.ed.ac.uk/	no	mediateca
+University of Manchester	Reino Unido	https://www.manchester.ac.uk/	no	biblioteca-digital-video
+University of Toronto	Canada	https://www.utoronto.ca/	no	biblioteca-digital-video
+McGill University	Canada	https://www.mcgill.ca/	no	mediateca
+University of British Columbia	Canada	https://www.ubc.ca/	no	cine-universitario
+Sorbonne Universite	Francia	https://www.sorbonne-universite.fr/	no	mediateca
+Sciences Po	Francia	https://www.sciencespo.fr/	no	biblioteca-digital-video
+Humboldt-Universitat zu Berlin	Alemania	https://www.hu-berlin.de/	no	mediateca
+Ludwig-Maximilians-Universitat Munchen	Alemania	https://www.lmu.de/	no	biblioteca-digital-video
+Sapienza Universita di Roma	Italia	https://www.uniroma1.it/	no	mediateca
+Alma Mater Studiorum Universita di Bologna	Italia	https://www.unibo.it/	no	cine-universitario
+Universiteit van Amsterdam	Paises Bajos	https://www.uva.nl/	no	mediateca
+KU Leuven	Belgica	https://www.kuleuven.be/	no	biblioteca-digital-video
+University of Copenhagen	Dinamarca	https://www.ku.dk/	no	mediateca
+University of Oslo	Noruega	https://www.uio.no/	no	biblioteca-digital-video
+University of Helsinki	Finlandia	https://www.helsinki.fi/	no	mediateca
+Trinity College Dublin	Irlanda	https://www.tcd.ie/	no	biblioteca-digital-video
+University of Tokyo	Japon	https://www.u-tokyo.ac.jp/	no	mediateca
+National University of Singapore	Singapur	https://www.nus.edu.sg/	no	biblioteca-digital-video

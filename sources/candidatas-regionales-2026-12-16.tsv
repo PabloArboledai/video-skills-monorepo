@@ -1,0 +1,251 @@
+nombre	pais	url	espanol	categoria
+Filmoteca Española	España	https://www.cultura.gob.es/cultura/areas/cine/mc/fe/portada.html	si	filmoteca_regional
+Filmoteca de Catalunya	España	https://www.filmoteca.cat	parcial	filmoteca_regional
+Filmoteca Vasca - Euskadiko Filmategia	España	https://www.filmotecavasca.com	si	filmoteca_regional
+Filmoteca de Andalucía	España	https://www.juntadeandalucia.es/cultura/filmotecadeandalucia	si	filmoteca_regional
+Filmoteca Valenciana - IVC	España	https://ivc.gva.es	parcial	filmoteca_regional
+Filmoteca de Extremadura	España	https://filmotecaextremadura.juntaex.es	si	filmoteca_regional
+Filmoteca de Castilla y León	España	https://www.filmotecacyl.es	si	filmoteca_regional
+Filmoteca Regional de Murcia Francisco Rabal	España	https://www.filmotecamurcia.com	si	filmoteca_regional
+Filmoteca de Navarra	España	https://www.filmotecanavarra.com	si	filmoteca_regional
+Filmoteca de Cantabria	España	https://www.filmotecacantabria.es	si	filmoteca_regional
+Filmoteca de Albacete	España	https://www.filmotecaalbacete.com	si	filmoteca_regional
+Filmoteca de Zaragoza	España	https://www.zaragoza.es/sede/portal/cultura/filmoteca	si	filmoteca_regional
+Filmoteca Canaria	España	https://www.gobiernodecanarias.org/cultura/filmotecacanaria	si	filmoteca_regional
+Arxiu del So i de la Imatge de Mallorca	España	https://www.conselldemallorca.net	parcial	filmoteca_regional
+Filmoteca de Asturias	España	https://www.asturias.es	si	filmoteca_regional
+Filmoteca de La Rioja	España	https://www.larioja.org	si	filmoteca_regional
+Centro Galego de Artes da Imaxe - Filmoteca de Galicia	España	https://www.cgai.xunta.gal	parcial	filmoteca_regional
+Fototeca de la Diputación de Huesca	España	https://www.dphuesca.es	si	filmoteca_regional
+3Cat / TV3 (CCMA)	España	https://www.3cat.cat	parcial	tv_autonomica
+Telemadrid	España	https://www.telemadrid.es	si	tv_autonomica
+Canal Sur (RTVA)	España	https://www.canalsur.es	si	tv_autonomica
+EITB / ETB	España	https://www.eitb.eus	si	tv_autonomica
+TVG (CRTVG)	España	https://www.crtvg.gal	parcial	tv_autonomica
+À Punt	España	https://www.apuntmedia.es	parcial	tv_autonomica
+Aragón TV	España	https://www.aragontelevision.es	si	tv_autonomica
+CMM Castilla-La Mancha Media	España	https://www.cmmedia.es	si	tv_autonomica
+Canal Extremadura	España	https://www.canalextremadura.es	si	tv_autonomica
+TPA Asturias (RTPA)	España	https://www.rtpa.es	si	tv_autonomica
+IB3	España	https://www.ib3.org	parcial	tv_autonomica
+Televisión Canaria (RTVC)	España	https://www.rtvc.es	si	tv_autonomica
+La 7 Región de Murcia	España	https://www.la7tv.es	si	tv_autonomica
+CyLTV Castilla y León Televisión	España	https://www.cyltv.es	si	tv_autonomica
+Navarra Televisión	España	https://www.navarratelevision.es	si	tv_autonomica
+Televisión Melilla	España	https://www.tvmelilla.es	si	tv_autonomica
+Radio Televisión Ceuta	España	https://www.rtvce.es	si	tv_autonomica
+betevé Barcelona	España	https://beteve.cat	parcial	tv_municipal
+Canal Málaga	España	https://www.canalmalaga.es	si	tv_municipal
+Onda Cádiz	España	https://www.ondacadiz.es	si	tv_municipal
+7 TV Andalucía	España	https://www.7tvandalucia.es	si	tv_municipal
+TeleBilbao	España	https://www.telebilbao.es	si	tv_municipal
+Hamaika Telebista	España	https://hamaika.eus	parcial	tv_municipal
+Televigo	España	https://www.televigo.com	parcial	tv_municipal
+Telemiño Ourense	España	https://www.telemino.com	parcial	tv_municipal
+Telelugo	España	https://www.telelugo.tv	parcial	tv_municipal
+Canal Rías Baixas	España	https://www.canalriasbaixas.com	parcial	tv_municipal
+Correo TV Galicia	España	https://www.correotv.es	si	tv_municipal
+TG7 Televisión Municipal de Granada	España	https://www.tg7.es	si	tv_municipal
+Interalmería TV	España	https://www.interalmeria.tv	si	tv_municipal
+Teleonuba Huelva	España	https://www.teleonuba.es	si	tv_municipal
+Huelva TV	España	https://www.huelvatv.com	si	tv_municipal
+101 TV Málaga	España	https://www.101tv.es	si	tv_municipal
+RTV Marbella	España	https://www.rtvmarbella.tv	si	tv_municipal
+Fuengirola TV	España	https://www.fuengirolatv.com	si	tv_municipal
+Levante TV Valencia	España	https://www.levantetv.es	si	tv_municipal
+7 TeleValencia	España	https://www.7televalencia.com	si	tv_municipal
+Alacantí TV	España	https://www.alacantitv.com	parcial	tv_municipal
+Información TV Alicante	España	https://www.informaciontv.es	si	tv_municipal
+Mediterráneo TV Castellón	España	https://www.mediterraneotv.es	si	tv_municipal
+Popular TV Región de Murcia	España	https://www.populartvrm.es	si	tv_municipal
+TeleCartagena	España	https://www.telecartagena.es	si	tv_municipal
+Imás TV Castilla-La Mancha	España	https://www.imastv.es	si	tv_municipal
+TeleToledo	España	https://www.teletoledo.es	si	tv_municipal
+La 8 Burgos	España	https://www.la8burgos.es	si	tv_municipal
+La 8 León	España	https://www.la8leon.es	si	tv_municipal
+La 8 Valladolid	España	https://www.la8valladolid.es	si	tv_municipal
+La 8 Salamanca	España	https://www.la8salamanca.es	si	tv_municipal
+Huesca TV	España	https://www.huescatv.com	si	tv_municipal
+Canal 6 Navarra	España	https://www.canal6navarra.com	si	tv_municipal
+Xaloa Telebista	España	https://www.xaloatelebista.eus	parcial	tv_municipal
+TVR Televisión Rioja	España	https://www.tvrioja.es	si	tv_municipal
+Badalona Comunicació	España	https://www.badalonacomunicacio.cat	parcial	tv_municipal
+Televisió de Girona	España	https://www.tvgirona.com	parcial	tv_municipal
+Canal Taronja	España	https://www.canaltaronja.cat	parcial	tv_municipal
+Canal Reus	España	https://www.canalreus.cat	parcial	tv_municipal
+Vallès Visió	España	https://www.vallesvisio.cat	parcial	tv_municipal
+ETV Llobregat	España	https://etv.cat	parcial	tv_municipal
+Olot TV	España	https://www.olot.tv	parcial	tv_municipal
+Lleida TV	España	https://www.lleidatv.cat	parcial	tv_municipal
+TAC12 Tarragona	España	https://www.tac12.tv	parcial	tv_municipal
+8madrid TV	España	https://www.8madrid.tv	si	tv_municipal
+Cineteca Nacional de México	México	https://www.cinetecanacional.net	si	cinemateca_regional
+Filmoteca de la UNAM	México	https://www.filmoteca.unam.mx	si	cinemateca_regional
+IMCINE - Instituto Mexicano de Cinematografía	México	https://www.imcine.gob.mx	si	cinemateca_regional
+Cineteca Nuevo León - CONARTE	México	https://www.conarte.org.mx	si	cinemateca_regional
+Cineteca FICG Jalisco	México	https://www.ficg.mx	si	cinemateca_regional
+Sistema de Información Cultural - Cinetecas de México	México	https://sic.cultura.gob.mx	si	cinemateca_regional
+Cinemateca de Bogotá	Colombia	https://www.cinematecadebogota.gov.co	si	cinemateca_regional
+Fundación Patrimonio Fílmico Colombiano	Colombia	https://patrimoniofilmico.org.co	si	cinemateca_regional
+Museo del Cine de Buenos Aires	Argentina	https://museodelcineba.org	si	cinemateca_regional
+INCAA - Instituto Nacional de Cine y Artes Audiovisuales	Argentina	https://www.incaa.gob.ar	si	cinemateca_regional
+Cineteca Nacional de Chile - Centro Cultural La Moneda	Chile	https://www.cclm.cl	si	cinemateca_regional
+Cineteca Virtual Universidad de Chile	Chile	https://cinetecavirtual.uchile.cl	si	cinemateca_regional
+Filmoteca PUCP	Perú	https://centroculturalpucp.com	si	cinemateca_regional
+Cinemateca Uruguaya	Uruguay	https://www.cinemateca.org.uy	si	cinemateca_regional
+Archivo Nacional de la Imagen y la Palabra - SODRE	Uruguay	https://sodre.gub.uy	si	cinemateca_regional
+Fundación Cinemateca del Paraguay	Paraguay	https://www.cinefestpy.org	si	cinemateca_regional
+Cinemateca Boliviana	Bolivia	https://www.cinematecaboliviana.net	si	cinemateca_regional
+Cinemateca Nacional del Ecuador - Casa de la Cultura	Ecuador	https://casadelacultura.gob.ec	si	cinemateca_regional
+Cinemateca de Cuba - ICAIC	Cuba	https://www.icaic.cu	si	cinemateca_regional
+Cinemateca Dominicana - DGCINE	República Dominicana	https://dgcine.gob.do	si	cinemateca_regional
+Centro de Cine de Costa Rica	Costa Rica	https://www.centrodecine.go.cr	si	cinemateca_regional
+Cinemateca Universitaria UPNFM	Honduras	https://www.upnfm.edu.hn	si	cinemateca_regional
+Cinemateca Brasileira	Brasil	https://www.cinemateca.org.br	no	cinemateca_regional
+Museu da Imagem e do Som de São Paulo	Brasil	https://www.mis-sp.org.br	no	cinemateca_regional
+Arquivo Nacional de Brasil	Brasil	https://www.arquivonacional.gov.br	no	cinemateca_regional
+Instituto de Cultura Puertorriqueña - Archivo de Imágenes en Movimiento	Puerto Rico	https://www.icp.pr.gov	si	cinemateca_regional
+Centro Nacional Autónomo de Cinematografía	Venezuela	https://www.cnac.gob.ve	si	cinemateca_regional
+Instituto Nicaragüense de Cultura - Cinemateca Nacional	Nicaragua	https://www.inc.gob.ni	si	cinemateca_regional
+CLAIM - Coordinadora Latinoamericana de Archivos de Imágenes en Movimiento	Internacional	https://claimnet.org	si	cinemateca_regional
+OaxacaCine	México	https://www.oaxacacine.com	si	cinemateca_regional
+Canal Once	México	https://canalonce.mx	si	tv_regional
+Canal 22	México	https://www.canal22.org.mx	si	tv_regional
+TV UNAM	México	https://tv.unam.mx	si	tv_regional
+Capital 21 Ciudad de México	México	https://www.capital21.cdmx.gob.mx	si	tv_regional
+Radio y Televisión Mexiquense	México	https://radioytvmexiquense.mx	si	tv_regional
+Telemax Sonora	México	https://www.telemax.com.mx	si	tv_regional
+TVMÁS Veracruz	México	https://www.tvmas.mx	si	tv_regional
+TV4 Guanajuato	México	https://tv4.gob.mx	si	tv_regional
+SIZART Zacatecas	México	https://sizart.org.mx	si	tv_regional
+Radio y Televisión de Aguascalientes	México	https://www.ryta.gob.mx	si	tv_regional
+CORTV Oaxaca	México	https://www.cortv.gob.mx	si	tv_regional
+Radio y Televisión de Guerrero	México	https://rtg.gob.mx	si	tv_regional
+TVT Tabasco	México	https://www.tvt.gob.mx	si	tv_regional
+SQCS Quintana Roo	México	https://sqcs.gob.mx	si	tv_regional
+SICOM Puebla	México	https://sicom.gob.mx	si	tv_regional
+Canal Capital Bogotá	Colombia	https://www.canalcapital.gov.co	si	tv_regional
+Telemedellín	Colombia	https://www.telemedellin.tv	si	tv_regional
+Teleantioquia	Colombia	https://www.teleantioquia.co	si	tv_regional
+Telecaribe	Colombia	https://www.telecaribe.com.co	si	tv_regional
+Telepacífico	Colombia	https://telepacifico.com	si	tv_regional
+Telecafé	Colombia	https://www.telecafe.tv	si	tv_regional
+Canal TRO	Colombia	https://www.canaltro.com	si	tv_regional
+Canal Trece Colombia	Colombia	https://www.canal13.com.co	si	tv_regional
+Teleislas San Andrés	Colombia	https://www.teleislas.com.co	si	tv_regional
+Citytv Bogotá	Colombia	https://www.citytv.com.co	si	tv_regional
+TV Pública Argentina	Argentina	https://www.tvpublica.com.ar	si	tv_regional
+Canal 10 Córdoba - UNC	Argentina	https://www.canal10.com.ar	si	tv_regional
+Canal 10 Tucumán	Argentina	https://www.canal10tucuman.com.ar	si	tv_regional
+Canal 7 Mendoza	Argentina	https://www.canal7mendoza.com.ar	si	tv_regional
+Canal 12 Misiones	Argentina	https://www.canal12misiones.com.ar	si	tv_regional
+Lapacho TV Formosa	Argentina	https://www.lapachotv.com.ar	si	tv_regional
+Encuentro	Argentina	https://encuentro.gob.ar	si	tv_regional
+Pakapaka	Argentina	https://pakapaka.gob.ar	si	tv_regional
+TVN Chile	Chile	https://www.tvn.cl	si	tv_regional
+UCV TV Valparaíso	Chile	https://www.ucvtv.cl	si	tv_regional
+TVU Concepción	Chile	https://www.tvu.cl	si	tv_regional
+UATV Temuco	Chile	https://www.uatv.cl	si	tv_regional
+Canal 9 Biobío	Chile	https://www.canal9.cl	si	tv_regional
+Antofagasta TV	Chile	https://www.antofagasta.tv	si	tv_regional
+TV Perú	Perú	https://www.tvperu.gob.pe	si	tv_regional
+Ecuador TV	Ecuador	https://www.ecuadortv.ec	si	tv_regional
+TC Televisión Ecuador	Ecuador	https://www.tctelevision.com	si	tv_regional
+Ecuavisa	Ecuador	https://www.ecuavisa.com	si	tv_regional
+Red Uno Bolivia	Bolivia	https://www.reduno.com.bo	si	tv_regional
+Unitel Bolivia	Bolivia	https://unitel.bo	si	tv_regional
+ATB Bolivia	Bolivia	https://www.atb.com.bo	si	tv_regional
+Paraguay TV	Paraguay	https://www.paraguaytv.gov.py	si	tv_regional
+SNT Paraguay	Paraguay	https://www.snt.com.py	si	tv_regional
+Telefuturo Paraguay	Paraguay	https://www.telefuturo.com.py	si	tv_regional
+TV Ciudad Montevideo	Uruguay	https://tvciudad.uy	si	tv_regional
+Canal 5 Uruguay	Uruguay	https://www.canal5.com.uy	si	tv_regional
+Teledoce Uruguay	Uruguay	https://www.teledoce.com	si	tv_regional
+Venezolana de Televisión	Venezuela	https://www.vtv.gob.ve	si	tv_regional
+TVes Venezuela	Venezuela	https://www.tves.gob.ve	si	tv_regional
+Globovisión	Venezuela	https://www.globovision.com	si	tv_regional
+Cubavisión	Cuba	https://www.cubavision.icrt.cu	si	tv_regional
+Tele Rebelde	Cuba	https://www.telerebelde.icrt.cu	si	tv_regional
+Canal Habana	Cuba	https://www.canalhabana.icrt.cu	si	tv_regional
+RTVD República Dominicana	República Dominicana	https://rtvd.gob.do	si	tv_regional
+Telemicro República Dominicana	República Dominicana	https://www.telemicro.com.do	si	tv_regional
+Antena 7 República Dominicana	República Dominicana	https://www.antena7.com.do	si	tv_regional
+WIPR Puerto Rico	Puerto Rico	https://www.wipr.tv	si	tv_regional
+WAPA TV Puerto Rico	Puerto Rico	https://www.wapa.tv	si	tv_regional
+SINART Costa Rica	Costa Rica	https://sinart.go.cr	si	tv_regional
+SERTV Panamá	Panamá	https://www.sertv.gob.pa	si	tv_regional
+Guatevisión	Guatemala	https://www.guatevision.com	si	tv_regional
+TNH Honduras	Honduras	https://www.tnh.gob.hn	si	tv_regional
+Canal 6 Nicaragua	Nicaragua	https://www.canal6.com.ni	si	tv_regional
+Canal 10 El Salvador	El Salvador	https://www.canal10.gob.sv	si	tv_regional
+TV Cultura São Paulo	Brasil	https://tvcultura.com.br	no	tv_regional
+Cinémathèque française	Francia	https://www.cinematheque.fr	no	cinemateca_regional
+Cinémathèque de Toulouse	Francia	https://www.cinemathequetoulouse.com	no	cinemateca_regional
+Cinémathèque de Grenoble	Francia	https://www.cinemathequedegrenoble.fr	no	cinemateca_regional
+Cinémathèque de Bretagne	Francia	https://www.cinematheque-bretagne.fr	no	cinemateca_regional
+Institut Lumière Lyon	Francia	https://www.institut-lumiere.org	no	cinemateca_regional
+Forum des Images París	Francia	https://www.forumdesimages.fr	no	cinemateca_regional
+CINEMATEK Bruselas	Bélgica	https://cinematek.be	no	cinemateca_regional
+Cinémathèque suisse	Suiza	https://www.cinematheque.ch	no	cinemateca_regional
+Cinemateca Portuguesa	Portugal	https://www.cinemateca.pt	no	cinemateca_regional
+Fondazione Cineteca di Bologna	Italia	https://cinetecadibologna.it	no	cinemateca_regional
+Cineteca Milano	Italia	https://www.cinetecamilano.it	no	cinemateca_regional
+Museo Nazionale del Cinema Torino	Italia	https://www.museocinema.it	no	cinemateca_regional
+La Cineteca del Friuli	Italia	https://www.cinetecadelfriuli.org	no	cinemateca_regional
+Deutsche Kinemathek Berlín	Alemania	https://www.deutsche-kinemathek.de	no	cinemateca_regional
+DFF Deutsches Filminstitut & Filmmuseum Frankfurt	Alemania	https://www.dff.film	no	cinemateca_regional
+Arsenal Institut für Film und Videokunst Berlín	Alemania	https://www.arsenal-berlin.de	no	cinemateca_regional
+Eye Filmmuseum Ámsterdam	Países Bajos	https://www.eyefilm.nl	no	cinemateca_regional
+BFI National Archive	Reino Unido	https://www.bfi.org.uk	no	cinemateca_regional
+IFI Irish Film Archive	Irlanda	https://ifi.ie	no	cinemateca_regional
+Greek Film Archive - Tainiothiki	Grecia	https://www.tainiothiki.gr	no	cinemateca_regional
+Bayerischer Rundfunk BR	Alemania	https://www.br.de	no	tv_regional
+WDR	Alemania	https://www.wdr.de	no	tv_regional
+NDR	Alemania	https://www.ndr.de	no	tv_regional
+SWR	Alemania	https://www.swr.de	no	tv_regional
+MDR	Alemania	https://www.mdr.de	no	tv_regional
+rbb Rundfunk Berlin-Brandenburg	Alemania	https://www.rbb-online.de	no	tv_regional
+hr Hessischer Rundfunk	Alemania	https://www.hr.de	no	tv_regional
+SR Saarländischer Rundfunk	Alemania	https://www.sr.de	no	tv_regional
+Radio Bremen	Alemania	https://www.radiobremen.de	no	tv_regional
+S4C Gales	Reino Unido	https://www.s4c.cymru	no	tv_regional
+STV Escocia	Reino Unido	https://stv.tv	no	tv_regional
+TG4 Irlanda	Irlanda	https://www.tg4.ie	no	tv_regional
+RTÉ Irlanda	Irlanda	https://www.rte.ie	no	tv_regional
+DR Dinamarca	Dinamarca	https://www.dr.dk	no	tv_regional
+SVT Suecia	Suecia	https://www.svt.se	no	tv_regional
+NRK Noruega	Noruega	https://www.nrk.no	no	tv_regional
+Yle Finlandia	Finlandia	https://yle.fi	no	tv_regional
+VRT Flandes	Bélgica	https://www.vrt.be	no	tv_regional
+RTBF Valonia	Bélgica	https://www.rtbf.be	no	tv_regional
+NPO Países Bajos	Países Bajos	https://npo.nl	no	tv_regional
+Omrop Fryslân	Países Bajos	https://www.omropfryslan.nl	no	tv_regional
+L1 Limburg	Países Bajos	https://www.l1.nl	no	tv_regional
+Omroep Brabant	Países Bajos	https://www.omroepbrabant.nl	no	tv_regional
+RTV Noord Groningen	Países Bajos	https://www.rtvnoord.nl	no	tv_regional
+AT5 Ámsterdam	Países Bajos	https://www.at5.nl	no	tv_regional
+Cinémathèque québécoise	Canadá	https://www.cinematheque.qc.ca	no	cinemateca_regional
+TVO Ontario	Canadá	https://www.tvo.org	no	tv_provincial
+Télé-Québec	Canadá	https://www.telequebec.tv	no	tv_provincial
+Knowledge Network Columbia Británica	Canadá	https://www.knowledge.ca	no	tv_provincial
+CBC Canadá	Canadá	https://www.cbc.ca	no	tv_regional
+APTN Canadá	Canadá	https://www.aptn.ca	no	tv_regional
+PBS	Estados Unidos	https://www.pbs.org	parcial	tv_regional
+GBH Boston	Estados Unidos	https://www.wgbh.org	parcial	tv_regional
+WNET Nueva York	Estados Unidos	https://www.wnet.org	parcial	tv_regional
+KQED San Francisco	Estados Unidos	https://www.kqed.org	parcial	tv_regional
+WTTW Chicago	Estados Unidos	https://www.wttw.com	parcial	tv_regional
+OPB Oregón	Estados Unidos	https://www.opb.org	parcial	tv_regional
+Arizona PBS	Estados Unidos	https://azpbs.org	parcial	tv_regional
+Twin Cities PBS Minnesota	Estados Unidos	https://www.tpt.org	parcial	tv_regional
+Anthology Film Archives Nueva York	Estados Unidos	https://www.anthologyfilmarchives.org	no	cinemateca_regional
+George Eastman Museum Rochester	Estados Unidos	https://www.eastman.org	no	cinemateca_regional
+ABC Australia	Australia	https://www.abc.net.au	no	tv_regional
+SBS Australia	Australia	https://www.sbs.com.au	parcial	tv_regional
+ACMI Melbourne	Australia	https://www.acmi.net.au	no	cinemateca_regional
+National Film and Sound Archive Australia	Australia	https://www.nfsa.gov.au	no	cinemateca_regional
+TVNZ Nueva Zelanda	Nueva Zelanda	https://www.tvnz.co.nz	no	tv_regional
+Korean Film Archive	Corea del Sur	https://www.koreafilm.or.kr	no	cinemateca_regional
+National Film Archive of Japan	Japón	https://www.nfaj.go.jp	no	cinemateca_regional
+Hong Kong Film Archive	Hong Kong	https://www.filmarchive.gov.hk	no	cinemateca_regional
+Asian Film Archive Singapur	Singapur	https://www.asianfilmarchive.org	no	cinemateca_regional
