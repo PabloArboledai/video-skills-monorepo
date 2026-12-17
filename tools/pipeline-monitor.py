@@ -170,9 +170,14 @@ class Monitor:
 
     def _cargar(self):
         try:
-            return json.load(open(ESTADO))
+            estado = json.load(open(ESTADO))
         except Exception:
             return {"titulos": {}, "muestras": {}}
+        for t in estado.get("titulos", {}).values():
+            # títulos de antes de visto_desde: sus tramos ya cerrados con
+            # marca observada no entran a medianas (edad, no duración)
+            t.setdefault("visto_desde", ahora())
+        return estado
 
     def _guardar(self):
         os.makedirs(BASE, exist_ok=True)
