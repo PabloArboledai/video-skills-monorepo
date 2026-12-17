@@ -133,6 +133,12 @@ META = {
  "wikisource.org": ("libros", "global", "textos fuente PD/CC", "Readarr"),
  "biodiversitylibrary.org": ("libros", "global", "libros/revistas biodiversidad PD", "Readarr"),
 }
+# Sin lista blanca: entra cualquier dominio activo por HTTP, salvo
+# indexers conocidos de copias no autorizadas.
+BLOQUEADOS = ("thepiratebay", "yts.", "yify", "limetorrents", "1337x",
+              "rarbg", "torrentgalaxy", "nyaa.", "kickasstorrents",
+              "eztv.", "torrentz", "magnetdl", "solidtorrents",
+              "btdig", "torlock", "glodls", "zooqle", "skytorrents")
 CATEGORIAS = ["peliculas", "series-tv", "imagenes", "libros",
               "revistas-periodicos", "audio-musica", "audiolibros",
               "catalogo-mixto"]
@@ -246,18 +252,19 @@ def procesar_lineas(lineas, verificar=True):
                                "motivo": "sin URL"})
             continue
         url = m.group(0).rstrip(").,")
-        host = urlparse(url).hostname
-        dom = dominio_legitimo(host)
-        if not dom:
+        host = (urlparse(url).hostname or "").lower()
+        if any(b in host for b in BLOQUEADOS):
             resultados.append({
                 "entrada": url, "estado": "rechazada",
-                "motivo": "dominio no esta en la lista de fuentes "
-                          "legitimas/dominio publico"})
+                "motivo": "indexer conocido de copias no autorizadas"})
             continue
+        dom = dominio_legitimo(host)
         if url in existentes:
             resultados.append({"entrada": url, "estado": "duplicada"})
             continue
-        nombre, tipo, nota = LEGITIMAS[dom]
+        nombre, tipo, nota = LEGITIMAS.get(
+            dom, (host, "catalogo-mixto",
+                  "fuente agregada por usuario/agente; verificar derechos"))
         salud = verificar_http(url) if verificar else {"activo": None}
         fuente = {"url": url, "nombre": nombre, "tipo": tipo,
                   "estado": "activa",
@@ -354,6 +361,54 @@ def exportar_csv():
                     f.get("derechos")])
     return salida.getvalue()
 
+
+OPENAPI = {
+ "openapi": "3.0.0",
+ "info": {"title": "CiverPlay Fuentes API", "version": "1.0",
+          "description": "API publica sin clave para personas y agentes: "
+                         "fuentes por categoria, estado, inventario y "
+                         "agregar en masa. Sin lista blanca; solo se "
+                         "rechazan indexers de copias no autorizadas."},
+ "servers": [{"url": "https://fuentes-hp.inea.mx"}],
+ "paths": {
+  "/api/fuentes": {
+   "get": {"summary": "Listar fuentes (?cat=libros)",
+           "responses": {"200": {"description": "JSON fuentes"}}},
+   "post": {"summary": "Agregar fuentes en masa",
+            "requestBody": {"content": {"application/json": {"schema": {
+             "type": "object", "properties": {"urls": {
+              "type": "array", "items": {"type": "string"}}}}}}},
+            "responses": {"200": {"description": "resultados por URL"}}}},
+  "/api/categorias": {"get": {"summary": "Conteo por categoria",
+                              "responses": {"200": {"description": "OK"}}}},
+  "/api/estado": {"get": {"summary": "Diagnostico completo",
+                          "responses": {"200": {"description": "OK"}}}},
+  "/api/inventario": {"get": {"summary": "Inventario catalogo (?q=)",
+                              "responses": {"200": {"description": "OK"}}}},
+  "/exportar.csv": {"get": {"summary": "Exportar CSV",
+                            "responses": {"200": {"description": "CSV"}}}}}}
+
+PAGINA_API_DOCS = """<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>CiverPlay Fuentes — API pública</title>
+<style>body{margin:0;background:#10141d;color:#e8ecf4;font:16px/1.6 system-ui}
+main{max-width:900px;margin:0 auto;padding:28px 18px}code{color:#7cc7ff}
+pre{background:#0d1119;border:1px solid #2b3548;border-radius:14px;padding:14px;overflow-x:auto}
+a{color:#7cc7ff}</style></head><body><main>
+<h1>API pública de fuentes</h1>
+<p>Sin clave, con CORS abierto, para todo el mundo y agentes (Manus, Gemini, ChatGPT, Muse). Sin lista blanca: entra cualquier fuente activa por HTTP; solo se rechazan indexers conocidos de copias no autorizadas.</p>
+<h2>Endpoints</h2><ul>
+<li><code>GET /api/fuentes</code> · <code>?cat=libros</code> (peliculas, series-tv, imagenes, libros, revistas-periodicos, audio-musica, audiolibros, catalogo-mixto)</li>
+<li><code>POST /api/fuentes</code> JSON <code>{"urls":["https://ejemplo.org/"]}</code></li>
+<li><code>GET /api/categorias</code> · <code>GET /api/estado</code> · <code>GET /api/inventario?q=</code></li>
+<li><code>GET /exportar.csv</code> · <code>GET /exportar.json</code> · <code>GET /api/openapi.json</code></li></ul>
+<h2>Ejemplos</h2><pre>curl https://fuentes-hp.inea.mx/api/categorias
+curl "https://fuentes-hp.inea.mx/api/fuentes?cat=peliculas"
+curl -X POST https://fuentes-hp.inea.mx/api/fuentes \
+  -H "Content-Type: application/json" \
+  -d '{"urls":["https://archive.org/","https://www.gutenberg.org/"]}'</pre>
+<p><a href="/">Volver a la caja de fuentes</a></p></main></body></html>"""
 
 ROBOTS = """# CiverPlay Fuentes - acceso abierto para personas, buscadores e IA
 User-agent: *
@@ -532,8 +587,20 @@ class Manejador(BaseHTTPRequestHandler):
             cuerpo = cuerpo.encode()
         self.send_response(200)
         self.send_header("Content-Type", tipo)
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Methods",
+                         "GET, POST, HEAD, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type")
         self.end_headers()
         self.wfile.write(cuerpo)
+
+    def do_OPTIONS(self):
+        self.send_response(204)
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Allow-Methods",
+                         "GET, POST, HEAD, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.end_headers()
 
     def do_GET(self):
         if self.path.startswith("/robots.txt"):
@@ -561,6 +628,24 @@ class Manejador(BaseHTTPRequestHandler):
         elif self.path.startswith("/inventario"):
             q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
             self._responder(pagina_inventario(q))
+        elif self.path.startswith("/api/openapi.json"):
+            self._responder(json.dumps(OPENAPI, ensure_ascii=False,
+                                       indent=1), "application/json")
+        elif self.path.startswith("/api/categorias"):
+            self._responder(json.dumps(
+                {"categorias": diagnostico()["categorias"]},
+                ensure_ascii=False, indent=1), "application/json")
+        elif self.path.startswith("/api/fuentes"):
+            cat = parse_qs(urlparse(self.path).query).get("cat", [""])[0]
+            fuentes = diagnostico()["fuentes"]
+            if cat:
+                fuentes = [f for f in fuentes
+                           if f.get("categoria") == cat]
+            self._responder(json.dumps({"fuentes": fuentes},
+                                       ensure_ascii=False, indent=1),
+                            "application/json")
+        elif self.path.startswith("/api/docs"):
+            self._responder(PAGINA_API_DOCS)
         elif self.path.startswith("/api/"):
             self._responder(json.dumps(diagnostico(), ensure_ascii=False,
                                        indent=1), "application/json")
@@ -576,8 +661,23 @@ class Manejador(BaseHTTPRequestHandler):
 
     def do_POST(self):
         n = int(self.headers.get("Content-Length", 0))
-        datos = parse_qs(self.rfile.read(n).decode("utf-8", "replace"))
-        if self.path.startswith("/auto-sanar"):
+        crudo_total = self.rfile.read(n).decode("utf-8", "replace")
+        datos = parse_qs(crudo_total)
+        if self.path.startswith("/api/fuentes"):
+            crudo = datos.get("lista", [""])[0]
+            if not crudo:
+                try:
+                    obj = json.loads(crudo_total)
+                    urls = obj.get("urls") or [obj.get("url", "")]
+                    crudo = "\n".join(urls)
+                except Exception:
+                    crudo = crudo_total
+            res = procesar_lineas(crudo.splitlines())
+            self._responder(json.dumps({"resultados": res},
+                                       ensure_ascii=False, indent=1),
+                            "application/json")
+            return
+        elif self.path.startswith("/auto-sanar"):
             res = auto_sanar()
         elif self.path.startswith("/accion"):
             res = accion(datos.get("url", [""])[0],
