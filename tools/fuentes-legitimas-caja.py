@@ -36,6 +36,35 @@ from urllib.parse import parse_qs, urlparse
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOGO = os.path.join(RAIZ, "sources", "fuentes-legitimas.json")
 INVENTARIO = os.path.join(RAIZ, "sources", "catalogo-inventario.json")
+DISENO = os.path.join(RAIZ, "sources", "diseno.json")
+CONFIG = os.path.join(RAIZ, "sources", "config.json")
+# Token admin: archivo 600 fuera del repo (solo ruta, nunca valor en git)
+TOKEN_FILE = os.environ.get(
+    "FUENTES_ADMIN_TOKEN_FILE",
+    os.path.join(RAIZ, "admin-token.txt"))
+
+
+def leer_json(ruta, defecto):
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return defecto
+
+
+def guardar_json(ruta, datos):
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=1)
+
+
+def token_admin_ok(cabecera):
+    try:
+        with open(TOKEN_FILE, encoding="utf-8") as f:
+            esperado = f.read().strip()
+    except Exception:
+        return False
+    return bool(esperado) and cabecera == esperado
 
 # dominio -> (nombre, tipo, nota de derechos)
 LEGITIMAS = {
@@ -385,6 +414,14 @@ OPENAPI = {
                           "responses": {"200": {"description": "OK"}}}},
   "/api/inventario": {"get": {"summary": "Inventario catalogo (?q=)",
                               "responses": {"200": {"description": "OK"}}}},
+  "/api/admin/accion": {"post": {"summary": "Admin: activar/desactivar/archivar/quitar (X-Admin-Token)",
+                                 "responses": {"200": {"description": "OK"}}}},
+  "/api/admin/diseno": {"get": {"summary": "Admin: leer diseno", "responses": {"200": {"description": "OK"}}},
+                        "put": {"summary": "Admin: redisenar sitio (titulo, css_extra)", "responses": {"200": {"description": "OK"}}}},
+  "/api/admin/config": {"get": {"summary": "Admin: leer config", "responses": {"200": {"description": "OK"}}},
+                        "put": {"summary": "Admin: guardar config", "responses": {"200": {"description": "OK"}}}},
+  "/api/admin/codigo": {"get": {"summary": "Admin: leer codigo fuente", "responses": {"200": {"description": "OK"}}},
+                        "put": {"summary": "Admin: editar codigo (valida sintaxis, respaldo)", "responses": {"200": {"description": "OK"}}}},
   "/exportar.csv": {"get": {"summary": "Exportar CSV",
                             "responses": {"200": {"description": "CSV"}}}}}}
 
@@ -482,7 +519,8 @@ def pagina(salida="", cat=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="description" content="Caja pública de fuentes legítimas y de dominio público para CiverPlay: agrega listas, verifica activas e inactivas y administra el catálogo.">
-<title>CiverPlay — Fuentes legítimas</title>
+<title>{html.escape(str(leer_json(DISENO, {}).get("titulo", "CiverPlay — Fuentes legítimas")))}</title>
+<style>{leer_json(DISENO, {}).get("css_extra", "")}</style>
 <style>
 :root{{--bg:#10141d;--panel:#171d29;--panel2:#1d2535;--texto:#e8ecf4;
 --suave:#aeb8ca;--borde:#2b3548;--acento:#e3b341;--acento2:#7cc7ff;
@@ -582,10 +620,10 @@ def pagina_inventario(q=""):
 
 
 class Manejador(BaseHTTPRequestHandler):
-    def _responder(self, cuerpo, tipo="text/html; charset=utf-8"):
+    def _responder(self, cuerpo, tipo="text/html; charset=utf-8", codigo=200):
         if isinstance(cuerpo, str):
             cuerpo = cuerpo.encode()
-        self.send_response(200)
+        self.send_response(codigo)
         self.send_header("Content-Type", tipo)
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods",
@@ -628,6 +666,32 @@ class Manejador(BaseHTTPRequestHandler):
         elif self.path.startswith("/inventario"):
             q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
             self._responder(pagina_inventario(q))
+        elif self.path.startswith("/api/admin/"):
+            if not token_admin_ok(self.headers.get("X-Admin-Token", "")):
+                self._responder(json.dumps({"error": "token admin requerido"}),
+                                "application/json", 401)
+            elif self.path.startswith("/api/admin/diseno"):
+                self._responder(json.dumps(leer_json(DISENO, {}),
+                                           ensure_ascii=False, indent=1),
+                                "application/json")
+            elif self.path.startswith("/api/admin/config"):
+                self._responder(json.dumps(leer_json(CONFIG, {}),
+                                           ensure_ascii=False, indent=1),
+                                "application/json")
+            elif self.path.startswith("/api/admin/codigo"):
+                with open(os.path.abspath(__file__), encoding="utf-8") as fh:
+                    codigo = fh.read()
+                self._responder(json.dumps(
+                    {"archivo": "tools/fuentes-legitimas-caja.py",
+                     "bytes": len(codigo), "codigo": codigo},
+                    ensure_ascii=False), "application/json")
+            else:
+                self._responder(json.dumps(
+                    {"admin": True, "endpoints": [
+                        "POST /api/admin/accion", "POST /api/admin/auto-sanar",
+                        "GET|PUT /api/admin/diseno", "GET|PUT /api/admin/config",
+                        "GET|PUT /api/admin/codigo"]},
+                    ensure_ascii=False, indent=1), "application/json")
         elif self.path.startswith("/api/openapi.json"):
             self._responder(json.dumps(OPENAPI, ensure_ascii=False,
                                        indent=1), "application/json")
@@ -663,7 +727,42 @@ class Manejador(BaseHTTPRequestHandler):
         n = int(self.headers.get("Content-Length", 0))
         crudo_total = self.rfile.read(n).decode("utf-8", "replace")
         datos = parse_qs(crudo_total)
-        if self.path.startswith("/api/fuentes"):
+        if self.path.startswith("/api/admin/"):
+            if not token_admin_ok(self.headers.get("X-Admin-Token", "")):
+                self._responder(json.dumps({"error": "token admin requerido"}),
+                                "application/json", 401)
+                return
+            try:
+                obj = json.loads(crudo_total or "{}")
+            except Exception:
+                obj = {}
+            if self.path.startswith("/api/admin/accion"):
+                res = accion(obj.get("url", ""), obj.get("verbo", ""))
+            elif self.path.startswith("/api/admin/auto-sanar"):
+                res = {"resultados": auto_sanar()}
+            elif self.path.startswith("/api/admin/diseno"):
+                guardar_json(DISENO, obj)
+                res = {"diseno": obj, "estado": "guardado"}
+            elif self.path.startswith("/api/admin/config"):
+                guardar_json(CONFIG, obj)
+                res = {"config": obj, "estado": "guardado"}
+            elif self.path.startswith("/api/admin/codigo"):
+                nuevo = obj.get("codigo", "")
+                compile(nuevo, "fuentes-legitimas-caja.py", "exec")
+                ruta = os.path.abspath(__file__)
+                with open(ruta + ".bak-api", "w", encoding="utf-8") as fh:
+                    fh.write(open(ruta, encoding="utf-8").read())
+                with open(ruta, "w", encoding="utf-8") as fh:
+                    fh.write(nuevo)
+                res = {"estado": "codigo_guardado_con_respaldo",
+                       "bytes": len(nuevo),
+                       "nota": "reiniciar servicio para aplicar"}
+            else:
+                res = {"error": "endpoint admin desconocido"}
+            self._responder(json.dumps(res, ensure_ascii=False, indent=1),
+                            "application/json")
+            return
+        elif self.path.startswith("/api/fuentes"):
             crudo = datos.get("lista", [""])[0]
             if not crudo:
                 try:
@@ -703,6 +802,9 @@ class Manejador(BaseHTTPRequestHandler):
             res = procesar_lineas(lista.splitlines())
         self._responder(pagina(json.dumps(res, ensure_ascii=False,
                                           indent=1)))
+
+    def do_PUT(self):
+        self.do_POST()
 
     def log_message(self, *a):
         pass
