@@ -534,6 +534,66 @@ def _norm(texto):
     return "".join(c for c in s if not unicodedata.combining(c)).lower()
 
 
+TIPOS_DESCUBRIR = ("pelicula", "serie", "sin-clasificar")
+DIALECTOS_AUDIO = ("latino", "castellano", "generico", "sin-verificar")
+# Ranking de audio: latino primero (preferencia Rubén), luego castellano,
+# genérico y al final sin verificar. Aplica dentro de listos/pendientes.
+_RANGO_DIALECTO = {d: n for n, d in enumerate(DIALECTOS_AUDIO)}
+_TIPO_MAPA = {
+    "pelicula": "pelicula", "movie": "pelicula", "film": "pelicula",
+    "cine": "pelicula", "largometraje": "pelicula",
+    "serie": "serie", "series": "serie", "tv": "serie",
+    "television": "serie", "tv-series": "serie", "show": "serie",
+}
+_DIALECTO_LATINO = {
+    "latino", "latam", "espanol-latino", "audio-latino", "es-419",
+    "es-mx", "es-ar", "es-co", "es-cl", "es-pe", "es-ve", "es-ec",
+    "es-gt", "es-cu", "es-bo", "es-do", "es-hn", "es-py", "es-sv",
+    "es-ni", "es-cr", "es-pa", "es-uy", "es-pr",
+}
+_DIALECTO_CASTELLANO = {
+    "castellano", "espana", "espanol-castellano", "audio-castellano",
+    "castilian", "es-es",
+}
+_DIALECTO_GENERICO = {"es", "spa", "esp", "espanol", "spanish",
+                      "generico"}
+
+
+def _valor_norm(valor):
+    return _norm(valor).strip().replace("_", "-").replace(" ", "-")
+
+
+def _tipo_de(item):
+    """Tipo SOLO desde campo explícito (tipo/type/mediatype).
+
+    Sin campo explícito el ítem queda 'sin-clasificar': el título
+    («La Película», «Temporada 2») y el criterio de cosecha del
+    catálogo no prueban el tipo de cada ítem, y no se inventa.
+    """
+    for campo in ("tipo", "type", "mediatype"):
+        v = _valor_norm(item.get(campo, ""))
+        if v in _TIPO_MAPA:
+            return _TIPO_MAPA[v]
+    return "sin-clasificar"
+
+
+def _dialecto_declarado(item):
+    """Dialecto que declara la metadata (audio_dialecto/dialecto/
+    idioma/audio_idioma), sin que eso pruebe la pista real."""
+    for campo in ("audio_dialecto", "dialecto", "idioma",
+                  "audio_idioma"):
+        v = _valor_norm(item.get(campo, ""))
+        if not v:
+            continue
+        if v in _DIALECTO_LATINO:
+            return "latino"
+        if v in _DIALECTO_CASTELLANO:
+            return "castellano"
+        if v in _DIALECTO_GENERICO or v.startswith("es-"):
+            return "generico"
+    return "sin-verificar"
+
+
 def enriquecer_descubrir(item):
     """Estado honesto por título.
 
@@ -542,10 +602,24 @@ def enriquecer_descubrir(item):
     language=spa NO prueba la pista de audio. Solo se habilita
     «Solicitar» con derechos_verificados y audio_pista_verificada
     explícitos en el dato; por defecto ambos son False.
+
+    audio_dialecto efectivo: sin pista verificada es 'sin-verificar'
+    aunque la metadata declare latino/castellano/genérico (eso queda
+    en audio_dialecto_declarado); los subtítulos nunca cuentan como
+    audio. Con pista verificada y sin dialecto declarado: 'generico'.
     """
     i = dict(item)
     i["derechos_verificados"] = bool(i.get("derechos_verificados"))
     i["audio_pista_verificada"] = bool(i.get("audio_pista_verificada"))
+    i["tipo"] = _tipo_de(item)
+    declarado = _dialecto_declarado(item)
+    i["audio_dialecto_declarado"] = declarado
+    if not i["audio_pista_verificada"]:
+        i["audio_dialecto"] = "sin-verificar"
+    elif declarado == "sin-verificar":
+        i["audio_dialecto"] = "generico"
+    else:
+        i["audio_dialecto"] = declarado
     i["listo"] = i["derechos_verificados"] and i["audio_pista_verificada"]
     i["solicitar_habilitado"] = i["listo"]
     faltan = []
@@ -557,7 +631,8 @@ def enriquecer_descubrir(item):
     return i
 
 
-def cargar_descubrir(q="", decada="", estado="", fuente=""):
+def cargar_descubrir(q="", decada="", estado="", fuente="",
+                     tipo="", audio=""):
     items = [enriquecer_descubrir(i)
              for i in leer_json(DESCUBRIR, {}).get("items", [])]
     if q:
@@ -579,8 +654,16 @@ def cargar_descubrir(q="", decada="", estado="", fuente=""):
     if fuente:
         items = [i for i in items
                  if _norm(fuente) in _norm(i.get("fuente", ""))]
-    # Listos primero; dentro, año más reciente primero (sin año al final).
+    # tipo=pelicula|serie solo devuelve clasificados como tal;
+    # sin-clasificar nunca se cuela en ninguno de los dos.
+    if tipo in TIPOS_DESCUBRIR:
+        items = [i for i in items if i["tipo"] == tipo]
+    if audio in DIALECTOS_AUDIO:
+        items = [i for i in items if i["audio_dialecto"] == audio]
+    # Listos primero; dentro de cada grupo, audio latino > castellano
+    # > genérico > sin verificar; luego año reciente (sin año al final).
     items.sort(key=lambda i: (not i["listo"],
+                              _RANGO_DIALECTO[i["audio_dialecto"]],
                               -(i["ano"] if isinstance(i.get("ano"), int)
                                 else -1)))
     return items
@@ -602,12 +685,24 @@ def resumen_descubrir(mostrados):
                        if isinstance(i.get("ano"), int)),
         "sin_ano": sum(1 for i in mostrados
                        if not isinstance(i.get("ano"), int)),
+        "fuentes": sorted({i.get("fuente", "") for i in mostrados
+                           if i.get("fuente")}),
+        "por_tipo": {t: sum(1 for i in mostrados if i["tipo"] == t)
+                     for t in TIPOS_DESCUBRIR},
+        "por_audio_dialecto": {
+            d: sum(1 for i in mostrados if i["audio_dialecto"] == d)
+            for d in DIALECTOS_AUDIO},
     }
 
 def disponibilidad(titulo):
-    q = titulo.lower()
-    hits = [i for i in cargar_descubrir() if q in i.get("titulo","").lower()]
-    return {"titulo": titulo, "disponible_en_indexer": bool(hits), "resultados": hits,
+    """Búsqueda por título sin acentos y por tokens, con el mismo
+    resumen honesto de /api/descubrir (listos/pendientes/fuentes)."""
+    tokens = _norm(titulo).split()
+    hits = [i for i in cargar_descubrir()
+            if tokens
+            and all(t in _norm(i.get("titulo", "")) for t in tokens)]
+    return {"titulo": titulo, "disponible_en_indexer": bool(hits),
+            "resultados": hits, "resumen": resumen_descubrir(hits),
             "sync": leer_json(SYNC, {})}
 
 def exportar_csv():
@@ -643,8 +738,18 @@ OPENAPI = {
              "type": "object", "properties": {"urls": {
               "type": "array", "items": {"type": "string"}}}}}}},
             "responses": {"200": {"description": "resultados por URL"}}}},
-  "/api/descubrir": {"get": {"summary": "Descubrir en espanol: ?q= (sin acentos) &decada=1930 &estado=listos|pendientes &fuente= ; resumen honesto; solicitar solo con derechos+audio verificados", "responses": {"200": {"description": "OK"}}}},
-  "/api/disponibilidad": {"get": {"summary": "Disponibilidad por titulo (?titulo=)", "responses": {"200": {"description": "OK"}}}},
+  "/api/descubrir": {"get": {"summary": "Descubrir en espanol: ?q= (sin acentos) &decada=1930 &estado=listos|pendientes &fuente= &tipo=pelicula|serie|sin-clasificar &audio=latino|castellano|generico|sin-verificar ; orden listos, audio latino>castellano>generico>sin-verificar; resumen honesto; solicitar solo con derechos+audio verificados",
+           "parameters": [
+            {"name": "q", "in": "query", "schema": {"type": "string"}, "description": "Titulo, sin acentos, por tokens"},
+            {"name": "decada", "in": "query", "schema": {"type": "integer", "example": 1930}},
+            {"name": "estado", "in": "query", "schema": {"type": "string", "enum": ["listos", "pendientes"]}},
+            {"name": "fuente", "in": "query", "schema": {"type": "string"}, "description": "Fuente presente en el catalogo (ej. Internet Archive)"},
+            {"name": "tipo", "in": "query", "schema": {"type": "string", "enum": ["pelicula", "serie", "sin-clasificar"]}, "description": "Solo clasificados como tal; sin tipo explicito = sin-clasificar"},
+            {"name": "audio", "in": "query", "schema": {"type": "string", "enum": ["latino", "castellano", "generico", "sin-verificar"]}, "description": "Dialecto efectivo; sin pista verificada = sin-verificar, subtitulos no cuentan"}],
+           "responses": {"200": {"description": "OK"}}}},
+  "/api/disponibilidad": {"get": {"summary": "Disponibilidad por titulo (?titulo=, sin acentos, por tokens) con resumen honesto listos/pendientes/fuentes_unicas",
+           "parameters": [{"name": "titulo", "in": "query", "required": True, "schema": {"type": "string"}}],
+           "responses": {"200": {"description": "OK"}}}},
   "/api/sync": {"get": {"summary": "Estado sincronizacion tiempo real fuentes->descubrir/Seerr", "responses": {"200": {"description": "OK"}}}},
   "/api/categorias": {"get": {"summary": "Conteo por categoria",
                               "responses": {"200": {"description": "OK"}}}},
@@ -885,7 +990,7 @@ a{{color:var(--acento2);overflow-wrap:anywhere}}.tipo{{display:block;color:var(-
 .badge.ok{{background:#173b2a;color:var(--ok)}}.badge.off{{background:#3d2b18;color:var(--off)}}
 .acciones{{display:flex;flex-wrap:wrap;gap:6px}}.ruta{{padding:10px 0;border-bottom:1px dashed var(--borde)}}details summary{{cursor:pointer;color:var(--acento2);margin-top:6px}}button.mini{{padding:6px 10px;font-size:.82rem;background:var(--panel2);color:var(--texto);border:1px solid var(--borde);text-transform:capitalize}}
 pre{{white-space:pre-wrap;overflow-wrap:anywhere;background:#0d1119;border:1px solid var(--borde);border-radius:14px;padding:14px;color:#cfe3ff}}
-.filtros{{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px;align-items:end;margin:14px 0}}
+.filtros{{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end;margin:14px 0}}
 .filtros label{{display:block;color:var(--suave);font-size:.86rem;margin-bottom:5px}}
 .filtros input,.filtros select{{width:100%;border:1px solid var(--borde);border-radius:12px;background:#0d1119;color:var(--texto);padding:11px 12px;font:inherit}}
 .tarjetas{{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:16px}}
@@ -971,11 +1076,13 @@ def pagina_inventario(q=""):
 <section class="card"><h2>Diagnóstico''', 1)
 
 
-def pagina_descubrir(q="", decada="", estado=""):
-    items = cargar_descubrir(q, decada, estado)
+def pagina_descubrir(q="", decada="", estado="", fuente="",
+                     tipo="", audio=""):
+    items = cargar_descubrir(q, decada, estado, fuente, tipo, audio)
     r = resumen_descubrir(items)
+    catalogo = cargar_descubrir()
     decadas = sorted({(i["ano"] // 10) * 10
-                      for i in cargar_descubrir()
+                      for i in catalogo
                       if isinstance(i.get("ano"), int)}, reverse=True)
     opc_dec = '<option value="">Todas las décadas</option>' + "".join(
         f'<option value="{d}"{" selected" if str(d) == str(decada) else ""}>'
@@ -984,6 +1091,24 @@ def pagina_descubrir(q="", decada="", estado=""):
         f'<option value="{v}"{" selected" if v == estado else ""}>{t}</option>'
         for v, t in (("", "Todos"), ("listos", "Listos (verificados)"),
                      ("pendientes", "Pendientes de verificar")))
+    opc_tipo = "".join(
+        f'<option value="{v}"{" selected" if v == tipo else ""}>{t}</option>'
+        for v, t in (("", "Películas y series"),
+                     ("pelicula", "Películas"), ("serie", "Series"),
+                     ("sin-clasificar", "Sin clasificar")))
+    fuentes_catalogo = sorted({i.get("fuente", "") for i in catalogo
+                               if i.get("fuente")})
+    opc_fuente = '<option value="">Todas las fuentes</option>' + "".join(
+        f'<option value="{html.escape(f, quote=True)}"'
+        f'{" selected" if f == fuente else ""}>{html.escape(f)}</option>'
+        for f in fuentes_catalogo)
+    opc_audio = "".join(
+        f'<option value="{v}"{" selected" if v == audio else ""}>{t}</option>'
+        for v, t in (("", "Todo audio"),
+                     ("latino", "Audio latino"),
+                     ("castellano", "Audio castellano"),
+                     ("generico", "Audio español genérico"),
+                     ("sin-verificar", "Audio sin verificar")))
     tarjetas = ""
     for i in items:
         titulo = html.escape(str(i.get("titulo", "")))
@@ -997,10 +1122,17 @@ def pagina_descubrir(q="", decada="", estado=""):
                      f'title="{html.escape(i["motivo_no_listo"], quote=True)}">'
                      'Solicitar (pendiente verificar)</button>')
             badge = '<span class="badge off">NO LISTO</span>'
+        tipo_txt = {"pelicula": "Película", "serie": "Serie",
+                    "sin-clasificar": "Sin clasificar"}[i["tipo"]]
+        audio_txt = {"latino": "latino", "castellano": "castellano",
+                     "generico": "español genérico",
+                     "sin-verificar": "sin verificar"}[i["audio_dialecto"]]
         tarjetas += (
             f'<article class="tarjeta"><h3>{titulo}</h3>'
-            f'<div class="meta">{ano} · {html.escape(str(i.get("fuente", "")))}'
-            f'<br>Audio: español según metadata, pista sin verificar'
+            f'<div class="meta">{ano} · {tipo_txt} · '
+            f'{html.escape(str(i.get("fuente", "")))}'
+            f'<br>Audio: {audio_txt}'
+            f'{" (pista verificada)" if i["audio_pista_verificada"] else " (metadata, pista sin verificar)"}'
             f'<br>Licencia declarada, derechos sin verificar</div>'
             f'<div>{badge}</div>'
             f'<div class="meta">{html.escape(i["motivo_no_listo"])}</div>'
@@ -1027,6 +1159,12 @@ def pagina_descubrir(q="", decada="", estado=""):
         f'name="decada">{opc_dec}</select></div>'
         f'<div><label for="estado">Estado</label><select id="estado" '
         f'name="estado">{opc_est}</select></div>'
+        f'<div><label for="tipo">Tipo</label><select id="tipo" '
+        f'name="tipo">{opc_tipo}</select></div>'
+        f'<div><label for="fuente">Fuente</label><select id="fuente" '
+        f'name="fuente">{opc_fuente}</select></div>'
+        f'<div><label for="audio">Audio</label><select id="audio" '
+        f'name="audio">{opc_audio}</select></div>'
         '<button type="submit">Buscar</button></form>'
         f'<div class="tarjetas">{tarjetas}</div></section>')
     return pagina().replace(
@@ -1075,7 +1213,9 @@ class Manejador(BaseHTTPRequestHandler):
             items = cargar_descubrir(qs.get("q", [""])[0],
                                      qs.get("decada", [""])[0],
                                      qs.get("estado", [""])[0],
-                                     qs.get("fuente", [""])[0])
+                                     qs.get("fuente", [""])[0],
+                                     qs.get("tipo", [""])[0],
+                                     qs.get("audio", [""])[0])
             self._responder(json.dumps(
                 {"items": items, "resumen": resumen_descubrir(items),
                  "sync": leer_json(SYNC, {})},
@@ -1089,7 +1229,8 @@ class Manejador(BaseHTTPRequestHandler):
             qs = parse_qs(urlparse(self.path).query)
             self._responder(pagina_descubrir(
                 qs.get("q", [""])[0], qs.get("decada", [""])[0],
-                qs.get("estado", [""])[0]))
+                qs.get("estado", [""])[0], qs.get("fuente", [""])[0],
+                qs.get("tipo", [""])[0], qs.get("audio", [""])[0]))
         elif self.path.startswith("/api/inventario"):
             q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
             items = cargar_inventario()
