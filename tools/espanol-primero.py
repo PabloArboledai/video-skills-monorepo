@@ -101,7 +101,9 @@ def opensubtitles_es(item):
                   token=login["token"])
     destino = os.path.join(ARR, item["carpeta"],
                            os.path.splitext(item["video"])[0] + ".es.srt")
-    with urllib.request.urlopen(dl["link"], timeout=120) as x:
+    req = urllib.request.Request(
+        dl["link"], headers={"User-Agent": "CiverPlay v1.0"})
+    with urllib.request.urlopen(req, timeout=120) as x:
         datos = x.read()
     with open(destino, "wb") as fh:
         fh.write(datos)
@@ -161,9 +163,57 @@ def bazarr():
     rc, out = correr(["docker", "ps", "--format",
                       "{{.Names}} {{.Status}} {{.Ports}}"])
     salida["despues"] = [l for l in out.splitlines() if "bazarr" in l]
-    salida["nota"] = ("perfil es + provider OpenSubtitles se configuran "
-                      "en config.yaml con respaldo; ver marcar/bazarr-config")
+    salida["config"] = configurar_bazarr()
     return salida
+
+
+def configurar_bazarr():
+    """Perfil español + OpenSubtitles + Radarr/Sonarr en config.yaml.
+
+    Respaldo previo, valores solo de rutas de llaves/config *arr.
+    Reinicia el contenedor para aplicar. Reversible con el respaldo.
+    """
+    import shutil
+    ruta = ("/var/lib/docker/volumes/civer-media-stack_bazarr_config"
+            "/_data/config/config.yaml")
+    try:
+        import yaml
+    except ImportError:
+        return {"error": "pyyaml no disponible en host"}
+    k = llaves()
+    with open(ruta, encoding="utf-8") as fh:
+        d = yaml.safe_load(fh) or {}
+    shutil.copy2(ruta, ruta + ".bak-20261216-espanol")
+    g = d.setdefault("general", {})
+    g.update({"use_radarr": True, "use_sonarr": True,
+              "enabled_providers": ["opensubtitlescom"],
+              "movie_default_enabled": True, "serie_default_enabled": True,
+              "default_und_audio_lang": "es"})
+    d.setdefault("opensubtitlescom", {}).update(
+        {"username": k["opensubtitles_user"],
+         "password": k["opensubtitles_pass"], "use_hash": True})
+    for app, puerto in (("radarr", 7878), ("sonarr", 8989)):
+        cfg = open(os.path.join(ARR, "config", app, "config.xml")).read()
+        d.setdefault(app, {}).update(
+            {"ip": "host.docker.internal", "port": puerto, "ssl": False,
+             "apikey": re.search(r"<ApiKey>([^<]+)</ApiKey>", cfg).group(1)})
+    with open(ruta, "w", encoding="utf-8") as fh:
+        yaml.safe_dump(d, fh, allow_unicode=True)
+    subprocess.run(["docker", "restart", "civerplay-bazarr"],
+                   capture_output=True, timeout=180)
+    import time
+    http = None
+    for _ in range(30):
+        try:
+            with urllib.request.urlopen("http://127.0.0.1:6767/",
+                                        timeout=10) as x:
+                http = x.status
+                break
+        except Exception:
+            time.sleep(5)
+    return {"perfil_idioma": "es", "provider": "opensubtitlescom",
+            "radarr_sonarr": True, "http_tras_reinicio": http,
+            "respaldo": "config.yaml.bak-20261216-espanol"}
 
 
 def marcar():
