@@ -19,6 +19,9 @@ Uso:
   python3 tools/fuentes-legitimas-caja.py verificar
 """
 import argparse
+import copy
+import gzip
+import threading
 import csv
 import html
 import io
@@ -31,7 +34,7 @@ import unicodedata
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -53,12 +56,28 @@ TOKEN_FILE = os.environ.get(
     os.path.join(RAIZ, "admin-token.txt"))
 
 
+_JSON_CACHE = {}
+_JSON_LOCK = threading.Lock()
+
 def leer_json(ruta, defecto):
+    """JSON con caché por mtime: evita releer/parsear catálogos grandes
+    en cada request (causa del 524 con servidor de un hilo)."""
+    try:
+        mtime = os.path.getmtime(ruta)
+    except Exception:
+        return copy.deepcopy(defecto)
+    with _JSON_LOCK:
+        hit = _JSON_CACHE.get(ruta)
+        if hit and hit[0] == mtime:
+            return copy.deepcopy(hit[1])
     try:
         with open(ruta, encoding="utf-8") as f:
-            return json.load(f)
+            datos = json.load(f)
     except Exception:
-        return defecto
+        return copy.deepcopy(defecto)
+    with _JSON_LOCK:
+        _JSON_CACHE[ruta] = (mtime, datos)
+    return copy.deepcopy(datos)
 
 
 def guardar_json(ruta, datos):
@@ -282,10 +301,7 @@ def ahora():
 
 
 def cargar():
-    if os.path.exists(CATALOGO):
-        with open(CATALOGO, encoding="utf-8") as f:
-            return json.load(f)
-    return {"fuentes": []}
+    return leer_json(CATALOGO, {"fuentes": []})
 
 
 def guardar(datos):
@@ -465,6 +481,7 @@ def diagnostico():
                 meta["categoria"] != "catalogo-mixto":
             f["categoria"] = meta["categoria"]
     grupos = agrupar(fuentes)
+    inventario = cargar_inventario()
     return {
         # conteo honesto: fuentes unicas (dominio raiz) vs rutas
         "fuentes_unicas": len(grupos),
@@ -489,12 +506,12 @@ def diagnostico():
                           "error": f.get("error")} for f in fuentes
                          if f.get("no_contemplar")
                          and not f.get("manual")],
-        "inventario_items": len(cargar_inventario()),
+        "inventario_items": len(inventario),
         "regla_idioma": REGLA_IDIOMA,
         "inventario_listos_audio_espanol": sum(
-            1 for i in cargar_inventario() if i.get("listo")),
+            1 for i in inventario if i.get("listo")),
         "inventario_no_listos_sin_audio_espanol": sum(
-            1 for i in cargar_inventario() if not i.get("listo")),
+            1 for i in inventario if not i.get("listo")),
         # categorias: fuentes unicas por tipo (no rutas infladas)
         "categorias": {c: sum(1 for g in grupos
                                if c in g["categorias"])
@@ -931,18 +948,70 @@ Sitemap: https://fuentes-hp.inea.mx/sitemap.xml
 """
 
 
-def pagina(salida="", cat=""):
+_PAGINA_CACHE = {}
+_PAGINA_LOCK = threading.Lock()
+
+def _sig_archivos(*rutas):
+    sig = []
+    for r in rutas:
+        try:
+            sig.append(os.path.getmtime(r))
+        except Exception:
+            sig.append(0)
+    return tuple(sig)
+
+def _pagina_cache(clave, construir):
+    """Caché de página renderizada 60 s, invalidada por mtime de datos.
+    Sin esto cada visita recalculaba diagnóstico+agrupación de ~1.861
+    fuentes en HP One saturado y Cloudflare devolvía 524."""
+    ahora_mono = time.monotonic()
+    with _PAGINA_LOCK:
+        hit = _PAGINA_CACHE.get(clave)
+        if hit and ahora_mono - hit[0] < 60:
+            return hit[1]
+    html_pagina = construir()
+    with _PAGINA_LOCK:
+        if len(_PAGINA_CACHE) > 64:
+            _PAGINA_CACHE.clear()
+        _PAGINA_CACHE[clave] = (ahora_mono, html_pagina)
+    return html_pagina
+
+def pagina(salida="", cat="", pagina_num=1, por_pagina=50):
+    if salida:
+        return _pagina_sin_cache(salida, cat, pagina_num, por_pagina)
+    clave = ("pagina", cat, pagina_num, por_pagina,
+             _sig_archivos(CATALOGO, INVENTARIO, DISENO, IDIOMA))
+    return _pagina_cache(clave, lambda: _pagina_sin_cache(
+        salida, cat, pagina_num, por_pagina))
+
+def _pagina_sin_cache(salida="", cat="", pagina_num=1, por_pagina=50):
     datos = diagnostico()
     chips = "".join(
         f'<a href="/?cat={c}"><button class="mini" type="button">'
         f'{c} ({datos["categorias"].get(c, 0)})</button></a>'
         for c in CATEGORIAS)
-    filas = ""
+    grupos_todos = []
     for g in agrupar(datos["fuentes"]):
         rutas = [f for f in g["rutas"]
                  if not cat or f.get("categoria") == cat]
         if cat and not rutas:
             continue
+        grupos_todos.append((g, rutas))
+    total_paginas = max(1, (len(grupos_todos) + por_pagina - 1) // por_pagina)
+    pagina_num = min(max(1, pagina_num), total_paginas)
+    ini = (pagina_num - 1) * por_pagina
+    grupos_pagina = grupos_todos[ini:ini + por_pagina]
+    def _link_pag(n, texto):
+        q = f"/?p={n}" + (f"&cat={cat}" if cat else "")
+        return f'<a href="{q}"><button class="mini" type="button">{texto}</button></a>'
+    nav_paginas = ('<nav class="acciones" aria-label="Paginación fuentes">'
+        + (_link_pag(pagina_num - 1, "← Anterior") if pagina_num > 1 else "")
+        + f'<span class="ayuda">Página {pagina_num} de {total_paginas} · '
+          f'{len(grupos_todos)} fuentes · {por_pagina} por página</span>'
+        + (_link_pag(pagina_num + 1, "Siguiente →") if pagina_num < total_paginas else "")
+        + '</nav>')
+    filas = ""
+    for g, rutas in grupos_pagina:
         activa = any(f.get("estado", "activa") == "activa"
                      and f.get("activo") for f in rutas)
         salud = "Activa" if activa else "No contemplar"
@@ -1061,7 +1130,7 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 <p class="ayuda">Conteo honesto: las rutas de un mismo dominio (ej. archive.org/details/…) son <strong>una sola fuente</strong> con varias subcolecciones, no fuentes diferentes. Los filtros cuentan fuentes únicas por tipo.</p></section>
 <section class="card"><h2>Todas las fuentes (agrupadas por dominio raíz)</h2><div class="tabla"><table>
 <thead><tr><th>Fuente (dominio raíz)</th><th>Rutas / subcolecciones</th><th>Estado</th></tr></thead>
-<tbody>{filas}</tbody></table></div></section>
+<tbody>{filas}</tbody></table></div>{nav_paginas}</section>
 <footer>Acceso público para personas, buscadores y asistentes de IA · <a href="/robots.txt">robots.txt</a> · <a href="/api/docs">API Swagger</a> · <a href="/ayuda-cicd">Ayuda CI/CD</a> · <a href="/api/estado">API de estado</a></footer>
 </main></body></html>"""
 
@@ -1104,7 +1173,16 @@ def pagina_inventario(q=""):
 
 
 def pagina_descubrir(q="", decada="", estado="", fuente="",
-                     tipo="", audio=""):
+                     tipo="", audio="", pagina_num=1, por_pagina=60):
+    clave = ("descubrir", q, decada, estado, fuente, tipo, audio,
+             pagina_num, por_pagina,
+             _sig_archivos(CATALOGO, INVENTARIO, DISENO, DESCUBRIR,
+                           CATALOGO_ES))
+    return _pagina_cache(clave, lambda: _pagina_descubrir_sin_cache(
+        q, decada, estado, fuente, tipo, audio, pagina_num, por_pagina))
+
+def _pagina_descubrir_sin_cache(q="", decada="", estado="", fuente="",
+                     tipo="", audio="", pagina_num=1, por_pagina=60):
     items = cargar_descubrir(q, decada, estado, fuente, tipo, audio)
     r = resumen_descubrir(items)
     catalogo = cargar_descubrir()
@@ -1136,8 +1214,11 @@ def pagina_descubrir(q="", decada="", estado="", fuente="",
                      ("castellano", "Audio castellano"),
                      ("generico", "Audio español genérico"),
                      ("sin-verificar", "Audio sin verificar")))
+    total_paginas = max(1, (len(items) + por_pagina - 1) // por_pagina)
+    pagina_num = min(max(1, pagina_num), total_paginas)
+    ini = (pagina_num - 1) * por_pagina
     tarjetas = ""
-    for i in items[:300]:
+    for i in items[ini:ini + por_pagina]:
         titulo = html.escape(str(i.get("titulo", "")))
         ano = i.get("ano") if isinstance(i.get("ano"), int) else "año sin dato"
         if i["solicitar_habilitado"]:
@@ -1193,17 +1274,36 @@ def pagina_descubrir(q="", decada="", estado="", fuente="",
         f'<div><label for="audio">Audio</label><select id="audio" '
         f'name="audio">{opc_audio}</select></div>'
         '<button type="submit">Buscar</button></form>'
-        f'<div class="tarjetas">{tarjetas}</div></section>')
+        f'<p class="ayuda">Página {pagina_num} de {total_paginas} · {por_pagina} por página. '
+        + (f'<a href="/descubrir?p={pagina_num - 1}">← Anterior</a> ' if pagina_num > 1 else '')
+        + (f'<a href="/descubrir?p={pagina_num + 1}">Siguiente →</a>' if pagina_num < total_paginas else '')
+        + f'</p><div class="tarjetas">{tarjetas}</div></section>')
     return pagina().replace(
         "<section class=\"card\"><h2>Diagnóstico",
         seccion + "<section class=\"card\"><h2>Diagnóstico", 1)
 
 class Manejador(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"
+    timeout = 30
+
     def _responder(self, cuerpo, tipo="text/html; charset=utf-8", codigo=200):
         if isinstance(cuerpo, str):
             cuerpo = cuerpo.encode()
+        # gzip: la página admin baja de MBs a decenas de KB en móvil
+        codificacion = None
+        if len(cuerpo) > 1024 and "gzip" in self.headers.get(
+                "Accept-Encoding", ""):
+            cuerpo = gzip.compress(cuerpo, compresslevel=6)
+            codificacion = "gzip"
         self.send_response(codigo)
         self.send_header("Content-Type", tipo)
+        self.send_header("Content-Length", str(len(cuerpo)))
+        if codificacion:
+            self.send_header("Content-Encoding", codificacion)
+            self.send_header("Vary", "Accept-Encoding")
+        if self.command == "GET" and codigo == 200:
+            self.send_header("Cache-Control",
+                             "public, max-age=30, stale-while-revalidate=120")
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods",
                          "GET, POST, PUT, HEAD, OPTIONS")
@@ -1265,7 +1365,9 @@ class Manejador(BaseHTTPRequestHandler):
             self._responder(pagina_descubrir(
                 qs.get("q", [""])[0], qs.get("decada", [""])[0],
                 qs.get("estado", [""])[0], qs.get("fuente", [""])[0],
-                qs.get("tipo", [""])[0], qs.get("audio", [""])[0]))
+                qs.get("tipo", [""])[0], qs.get("audio", [""])[0],
+                pagina_num=int(qs.get("p", ["1"])[0] or 1)
+                if (qs.get("p", ["1"])[0] or "1").isdigit() else 1))
         elif self.path.startswith("/api/inventario"):
             q = parse_qs(urlparse(self.path).query).get("q", [""])[0]
             items = cargar_inventario()
@@ -1356,13 +1458,17 @@ class Manejador(BaseHTTPRequestHandler):
             self._responder(json.dumps(diagnostico(), ensure_ascii=False,
                                        indent=1), "application/json")
         else:
-            cat = parse_qs(urlparse(self.path).query).get("cat", [""])[0]
-            self._responder(pagina(cat=cat))
+            qs = parse_qs(urlparse(self.path).query)
+            cat = qs.get("cat", [""])[0]
+            p = qs.get("p", ["1"])[0] or "1"
+            self._responder(pagina(cat=cat,
+                                   pagina_num=int(p) if p.isdigit() else 1))
 
     def do_HEAD(self):
         # rastreadores/IA usan HEAD: responder como GET sin cuerpo
         self.send_response(200)
         self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", "0")
         self.end_headers()
 
     def do_POST(self):
@@ -1523,7 +1629,10 @@ def main():
 
     if args.cmd == "servir":
         print(f"Caja en http://{args.host}:{args.puerto}/ (Ctrl+C)")
-        HTTPServer((args.host, args.puerto), Manejador).serve_forever()
+        servidor = ThreadingHTTPServer((args.host, args.puerto), Manejador)
+        servidor.daemon_threads = True
+        servidor.request_queue_size = 128
+        servidor.serve_forever()
     elif args.cmd in ("activar", "desactivar", "archivar", "quitar"):
         print(json.dumps(accion(args.url, args.cmd), ensure_ascii=False))
     elif args.cmd == "tests":
