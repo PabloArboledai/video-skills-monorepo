@@ -33,3 +33,15 @@ python3 tools/fuentes-legitimas-caja.py servir --puerto 18798
 2. Desplegar en HP One `~/civerplay-fuentes/` con respaldo previo; watchdog 2 min, auto-healing 15 min.
 3. Verificar público 200 ×5, `/api/tests` ok, Swagger carga. Si falla, revertir al respaldo.
 4. Revivir: `POST /api/admin/auto-sanar`; manual con clic nunca se toca.
+
+## Admin ampliada para agentes externos (Manus, 2026-12-16)
+Sin acceso a servidores, todo por API con `X-Admin-Token`:
+- `GET /api/admin/diagnostico` — diagnóstico + tests + regla idioma
+- `POST /api/admin/fuentes` `{"urls":[...]}` — fuentes en masa
+- `GET /api/admin/inventario` — inventario con idioma y `listo`
+- `POST /api/admin/inventario/idioma` `{"titulo":"...","audio_idioma":"es","audio_espanol":true,"subtitulos_espanol":true}`
+- `POST /api/admin/solicitar` `{"titulo":"...","tipo":"pelicula","ano":1968}` — registra solicitud, devuelve enlace Seerr
+- `GET /api/admin/solicitudes`
+
+**Regla de idioma:** audio en español obligatorio y prioritario; sin
+audio en español nada se marca listo. Subtítulos es = apoyo.

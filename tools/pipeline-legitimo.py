@@ -31,6 +31,8 @@ CATALOGO = [
         "destino": "movies/Night of the Living Dead (1968)/"
                    "Night of the Living Dead (1968).mp4",
         "licencia": "CC publicdomain mark 1.0 (Archive.org)",
+        "audio_idioma": "en", "audio_espanol": False,
+        "subtitulos_espanol": True,
     },
     {
         "tipo": "tv", "app": "sonarr", "port": 8989, "tmdbId": 952,
@@ -40,6 +42,8 @@ CATALOGO = [
         "destino": "series/The Adventures of Ozzie & Harriet (1952)/Season 04/"
                    "The Adventures of Ozzie & Harriet - S04E13 - The Gadget.mkv",
         "licencia": "CC publicdomain mark 1.0 (Archive.org)",
+        "audio_idioma": "en", "audio_espanol": False,
+        "subtitulos_espanol": False,
     },
 ]
 
@@ -96,6 +100,11 @@ def main():
     salida = {"items": []}
     for item in CATALOGO:
         reg = {"titulo": item["titulo"], "licencia": item["licencia"],
+               "audio_idioma": item.get("audio_idioma"),
+               "audio_espanol": bool(item.get("audio_espanol")),
+               "subtitulos_espanol": bool(item.get("subtitulos_espanol")),
+               # Regla Ruben: sin audio espanol NO listo, subs no sustituyen
+               "listo": bool(item.get("audio_espanol")),
                "fuente": "https://archive.org/details/" + item["identifier"]}
         # 1) Titulo monitoreado en Radarr/Sonarr (pedido Seerr ya aprobado)
         _, items = api(item["port"], item["app"],
@@ -148,7 +157,9 @@ def main():
                     break
         else:
             reg["reconocido"] = False
-        reg["estado"] = "ok" if reg.get("reconocido") else "sin-reconocer"
+        reg["estado"] = ("ok" if reg.get("reconocido") and reg["listo"]
+                         else "NO LISTO: sin audio en español"
+                         if reg.get("reconocido") else "sin-reconocer")
         salida["items"].append(reg)
     print(json.dumps(salida, ensure_ascii=False, indent=1))
     return 0 if all(i["estado"] == "ok" for i in salida["items"]) else 1

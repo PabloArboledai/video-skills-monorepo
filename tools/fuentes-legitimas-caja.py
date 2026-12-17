@@ -38,6 +38,11 @@ CATALOGO = os.path.join(RAIZ, "sources", "fuentes-legitimas.json")
 INVENTARIO = os.path.join(RAIZ, "sources", "catalogo-inventario.json")
 DISENO = os.path.join(RAIZ, "sources", "diseno.json")
 CONFIG = os.path.join(RAIZ, "sources", "config.json")
+IDIOMA = os.path.join(RAIZ, "sources", "idioma-inventario.json")
+SOLICITUDES = os.path.join(RAIZ, "sources", "solicitudes.json")
+REGLA_IDIOMA = ("Audio en español obligatorio y prioritario: sin audio "
+                "en español NO se marca listo; los subtítulos en "
+                "español son apoyo, no sustituyen el audio.")
 # Token admin: archivo 600 fuera del repo (solo ruta, nunca valor en git)
 TOKEN_FILE = os.environ.get(
     "FUENTES_ADMIN_TOKEN_FILE",
@@ -458,6 +463,11 @@ def diagnostico():
                          if f.get("no_contemplar")
                          and not f.get("manual")],
         "inventario_items": len(cargar_inventario()),
+        "regla_idioma": REGLA_IDIOMA,
+        "inventario_listos_audio_espanol": sum(
+            1 for i in cargar_inventario() if i.get("listo")),
+        "inventario_no_listos_sin_audio_espanol": sum(
+            1 for i in cargar_inventario() if not i.get("listo")),
         # categorias: fuentes unicas por tipo (no rutas infladas)
         "categorias": {c: sum(1 for g in grupos
                                if c in g["categorias"])
@@ -470,13 +480,26 @@ def diagnostico():
 
 
 def cargar_inventario():
+    items = []
     if os.path.exists(INVENTARIO):
         try:
             with open(INVENTARIO, encoding="utf-8") as fh:
-                return json.load(fh).get("items", [])
+                items = json.load(fh).get("items", [])
         except Exception:
-            return []
-    return []
+            items = []
+    # Marca de idioma: listo SOLO con audio en español (regla Rubén)
+    marcas = {m.get("titulo", "").lower(): m
+              for m in leer_json(IDIOMA, {}).get("items", [])}
+    for i in items:
+        m = marcas.get(str(i.get("titulo", "")).lower(), {})
+        i.setdefault("audio_idioma", m.get("audio_idioma", "sin-verificar"))
+        i.setdefault("audio_espanol", bool(m.get("audio_espanol")))
+        i.setdefault("subtitulos_espanol",
+                     bool(m.get("subtitulos_espanol")))
+        i["listo"] = bool(i.get("audio_espanol"))
+        i["estado_idioma"] = ("listo: audio español" if i["listo"]
+                              else "NO LISTO: sin audio en español")
+    return items
 
 
 def exportar_csv():
@@ -497,7 +520,7 @@ def exportar_csv():
 
 OPENAPI = {
  "openapi": "3.0.0",
- "info": {"title": "CiverPlay Fuentes / Indexers API", "version": "2.0", "contact": {"name": "Agentes CiverPlay", "url": "https://fuentes-hp.inea.mx/api/docs"},
+ "info": {"title": "CiverPlay Fuentes / Indexers API", "version": "2.1", "contact": {"name": "Agentes CiverPlay", "url": "https://fuentes-hp.inea.mx/api/docs"},
           "description": "API publica sin clave para personas y agentes: "
                          "fuentes por categoria, estado, inventario y "
                          "agregar en masa. Sin lista blanca; solo se "
@@ -537,7 +560,19 @@ OPENAPI = {
   "/exportar.json": {"get": {"summary": "Exportar JSON", "tags": ["Exportar"],
                             "responses": {"200": {"description": "JSON"}}}},
   "/exportar.csv": {"get": {"summary": "Exportar CSV", "tags": ["Exportar"],
-                            "responses": {"200": {"description": "CSV"}}}}}}
+                            "responses": {"200": {"description": "CSV"}}}},
+  "/api/admin/diagnostico": {"get": {"summary": "Admin: diagnostico completo + tests + regla idioma (X-Admin-Token)", "tags": ["Admin"],
+                            "responses": {"200": {"description": "OK"}, "401": {"description": "sin token"}}}},
+  "/api/admin/fuentes": {"post": {"summary": "Admin: agregar fuentes en masa {urls:[...]} (X-Admin-Token)", "tags": ["Admin"],
+                            "responses": {"200": {"description": "resultados"}, "401": {"description": "sin token"}}}},
+  "/api/admin/inventario": {"get": {"summary": "Admin: inventario con idioma/listo (X-Admin-Token)", "tags": ["Admin"],
+                            "responses": {"200": {"description": "OK"}}}},
+  "/api/admin/inventario/idioma": {"post": {"summary": "Admin: marcar idioma {titulo,audio_idioma,audio_espanol,subtitulos_espanol}; listo solo audio es", "tags": ["Admin"],
+                            "responses": {"200": {"description": "OK"}}}},
+  "/api/admin/solicitar": {"post": {"summary": "Admin: registrar solicitud {titulo,tipo,ano} sin acceso a servidores; devuelve enlace Seerr", "tags": ["Admin"],
+                            "responses": {"200": {"description": "OK"}}}},
+  "/api/admin/solicitudes": {"get": {"summary": "Admin: listar solicitudes registradas", "tags": ["Admin"],
+                            "responses": {"200": {"description": "OK"}}}}}}
 
 PAGINA_API_DOCS = """<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -557,7 +592,12 @@ curl "https://fuentes-hp.inea.mx/api/fuentes?cat=peliculas"
 curl https://fuentes-hp.inea.mx/api/estado
 curl https://fuentes-hp.inea.mx/api/tests
 curl -X POST https://fuentes-hp.inea.mx/api/fuentes -H "Content-Type: application/json" -d '{"urls":["https://archive.org/"]}'
-curl -X POST https://fuentes-hp.inea.mx/api/admin/auto-sanar -H "X-Admin-Token: $TOKEN"</pre>
+curl -X POST https://fuentes-hp.inea.mx/api/admin/auto-sanar -H "X-Admin-Token: $TOKEN"
+curl https://fuentes-hp.inea.mx/api/admin/diagnostico -H "X-Admin-Token: $TOKEN"
+curl -X POST https://fuentes-hp.inea.mx/api/admin/fuentes -H "X-Admin-Token: $TOKEN" -H "Content-Type: application/json" -d '{"urls":["https://archive.org/"]}'
+curl -X POST https://fuentes-hp.inea.mx/api/admin/solicitar -H "X-Admin-Token: $TOKEN" -H "Content-Type: application/json" -d '{"titulo":"Ejemplo","tipo":"pelicula"}'
+curl -X POST https://fuentes-hp.inea.mx/api/admin/inventario/idioma -H "X-Admin-Token: $TOKEN" -H "Content-Type: application/json" -d '{"titulo":"Ejemplo","audio_idioma":"es","audio_espanol":true}'</pre>
+<p><strong>Regla de idioma:</strong> audio en español obligatorio y prioritario. Sin audio en español un título NO se marca listo; subtítulos en español son apoyo, no sustituyen. Agentes externos (Manus y otros) administran todo por esta API con token, sin acceso a los servidores: fuentes, inventario, solicitar, diagnóstico, diseño y config.</p>
 <h2>CLI (backend)</h2><pre>python3 tools/fuentes-legitimas-caja.py diagnostico
 python3 tools/fuentes-legitimas-caja.py agregar lista.txt
 python3 tools/fuentes-legitimas-caja.py verificar
@@ -580,6 +620,15 @@ def correr_tests():
     ok("inventario", isinstance(cargar_inventario(), list), f"items={d['inventario_items']}")
     ok("admin_sin_token_rechaza", not token_admin_ok(""))
     ok("exportar_csv", exportar_csv().startswith("nombre,url"))
+    ok("regla_idioma_audio_espanol",
+       all(i.get("listo") == bool(i.get("audio_espanol"))
+           for i in cargar_inventario()),
+       "listo solo con audio es")
+    ok("admin_api_ampliada",
+       all(r in OPENAPI["paths"] for r in (
+           "/api/admin/diagnostico", "/api/admin/fuentes",
+           "/api/admin/inventario", "/api/admin/inventario/idioma",
+           "/api/admin/solicitar", "/api/admin/solicitudes")))
     ok("agrupacion_raiz", fuente_raiz(
         "https://archive.org/details/prelinger") == "archive.org"
         and fuente_raiz("https://archive.org/details/classic_tv")
@@ -730,7 +779,7 @@ footer{{color:var(--suave);text-align:center;padding-top:18px}}
 </style></head><body><main>
 <header class="hero"><div class="marca">CiverPlay · Catálogo abierto</div>
 <h1>Fuentes / Indexers</h1>
-<p class="lede">Pega una lista de fuentes. El sistema comprueba si cada una está activa y la registra para aprovecharla en CiverPlay. Las inactivas quedan marcadas «no contemplar».</p>
+<p class="lede"><strong>Audio en español obligatorio:</strong> sin audio en español nada se marca listo; los subtítulos son apoyo. Pega una lista de fuentes. El sistema comprueba si cada una está activa y la registra para aprovecharla en CiverPlay. Las inactivas quedan marcadas «no contemplar».</p>
 <div class="stats"><div class="stat"><b>{datos["fuentes_unicas"]}</b><span>fuentes únicas (dominio raíz)</span></div>
 <div class="stat"><b>{datos["rutas_total"]}</b><span>rutas / subcolecciones</span></div>
 <div class="stat"><b>{datos["activas_unicas"]}</b><span>fuentes activas</span></div>
@@ -779,6 +828,9 @@ def pagina_inventario(q=""):
             "https://jellyseerr-hp.inea.mx/search?query="
             + urllib.request.quote(str(i.get("titulo", ""))), quote=True)
         filas += (f'<tr><td><strong>{titulo}</strong>'
+                  f'<span class="tipo">Audio: {html.escape(str(i.get("audio_idioma","sin-verificar")))}'
+                  f' · {"LISTO" if i.get("listo") else "NO LISTO: sin audio en español"}'
+                  f' · Subtítulos es: {"sí" if i.get("subtitulos_espanol") else "no"}</span>'
                   f'<span class="tipo">{html.escape(str(i.get("ano") or ""))}'
                   f' · {html.escape(i.get("coleccion", ""))}</span></td>'
                   f'<td><a href="{url}">ver en fuente</a></td>'
@@ -806,8 +858,9 @@ class Manejador(BaseHTTPRequestHandler):
         self.send_header("Content-Type", tipo)
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods",
-                         "GET, POST, HEAD, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+                         "GET, POST, PUT, HEAD, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers",
+                         "Content-Type, X-Admin-Token")
         self.end_headers()
         self.wfile.write(cuerpo)
 
@@ -815,8 +868,9 @@ class Manejador(BaseHTTPRequestHandler):
         self.send_response(204)
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods",
-                         "GET, POST, HEAD, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+                         "GET, POST, PUT, HEAD, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers",
+                         "Content-Type, X-Admin-Token")
         self.end_headers()
 
     def do_GET(self):
@@ -849,6 +903,20 @@ class Manejador(BaseHTTPRequestHandler):
             if not token_admin_ok(self.headers.get("X-Admin-Token", "")):
                 self._responder(json.dumps({"error": "token admin requerido"}),
                                 "application/json", 401)
+            elif self.path.startswith("/api/admin/diagnostico"):
+                self._responder(json.dumps(
+                    {"diagnostico": diagnostico(),
+                     "tests": correr_tests(), "regla_idioma": REGLA_IDIOMA},
+                    ensure_ascii=False, indent=1), "application/json")
+            elif self.path.startswith("/api/admin/inventario"):
+                self._responder(json.dumps(
+                    {"regla_idioma": REGLA_IDIOMA,
+                     "items": cargar_inventario()},
+                    ensure_ascii=False, indent=1), "application/json")
+            elif self.path.startswith("/api/admin/solicitudes"):
+                self._responder(json.dumps(
+                    leer_json(SOLICITUDES, {"solicitudes": []}),
+                    ensure_ascii=False, indent=1), "application/json")
             elif self.path.startswith("/api/admin/diseno"):
                 self._responder(json.dumps(leer_json(DISENO, {}),
                                            ensure_ascii=False, indent=1),
@@ -868,6 +936,12 @@ class Manejador(BaseHTTPRequestHandler):
                 self._responder(json.dumps(
                     {"admin": True, "endpoints": [
                         "POST /api/admin/accion", "POST /api/admin/auto-sanar",
+                        "GET /api/admin/diagnostico",
+                        "POST /api/admin/fuentes",
+                        "GET /api/admin/inventario",
+                        "POST /api/admin/inventario/idioma",
+                        "POST /api/admin/solicitar",
+                        "GET /api/admin/solicitudes",
                         "GET|PUT /api/admin/diseno", "GET|PUT /api/admin/config",
                         "GET|PUT /api/admin/codigo"]},
                     ensure_ascii=False, indent=1), "application/json")
@@ -925,10 +999,59 @@ class Manejador(BaseHTTPRequestHandler):
                 obj = json.loads(crudo_total or "{}")
             except Exception:
                 obj = {}
-            if self.path.startswith("/api/admin/accion"):
+            if self.path.startswith("/api/admin/fuentes"):
+                urls = obj.get("urls") or [obj.get("url", "")]
+                res = {"resultados": procesar_lineas(
+                    [u for u in urls if u])}
+            elif self.path.startswith("/api/admin/inventario/idioma"):
+                datos_idioma = leer_json(IDIOMA, {"items": []})
+                marca = {"titulo": obj.get("titulo", ""),
+                         "audio_idioma": obj.get("audio_idioma",
+                                                 "sin-verificar"),
+                         "audio_espanol": bool(obj.get("audio_espanol")),
+                         "subtitulos_espanol": bool(
+                             obj.get("subtitulos_espanol"))}
+                marca["listo"] = marca["audio_espanol"]
+                marca["estado"] = ("listo" if marca["listo"] else
+                                   "NO LISTO: sin audio en español")
+                datos_idioma["items"] = [
+                    m for m in datos_idioma.get("items", [])
+                    if m.get("titulo", "").lower()
+                    != marca["titulo"].lower()] + [marca]
+                datos_idioma["regla"] = REGLA_IDIOMA
+                guardar_json(IDIOMA, datos_idioma)
+                res = marca
+            elif self.path.startswith("/api/admin/solicitar"):
+                titulo = str(obj.get("titulo", "")).strip()
+                datos_sol = leer_json(SOLICITUDES, {"solicitudes": []})
+                sol = {"titulo": titulo, "tipo": obj.get("tipo", "pelicula"),
+                       "ano": obj.get("ano"), "estado": "registrada",
+                       "audio_espanol_obligatorio": True,
+                       "enlace_seerr": "https://jellyseerr-hp.inea.mx"
+                       "/search?query=" + urllib.request.quote(titulo),
+                       "creada": ahora()}
+                datos_sol["solicitudes"] = (
+                    datos_sol.get("solicitudes", []) + [sol])[-500:]
+                guardar_json(SOLICITUDES, datos_sol)
+                res = sol
+            elif self.path.startswith("/api/admin/accion"):
                 res = accion(obj.get("url", ""), obj.get("verbo", ""))
             elif self.path.startswith("/api/admin/auto-sanar"):
                 res = {"resultados": auto_sanar()}
+            elif self.path.startswith("/api/admin/diagnostico"):
+                self._responder(json.dumps(
+                    {"diagnostico": diagnostico(),
+                     "tests": correr_tests(), "regla_idioma": REGLA_IDIOMA},
+                    ensure_ascii=False, indent=1), "application/json")
+            elif self.path.startswith("/api/admin/inventario"):
+                self._responder(json.dumps(
+                    {"regla_idioma": REGLA_IDIOMA,
+                     "items": cargar_inventario()},
+                    ensure_ascii=False, indent=1), "application/json")
+            elif self.path.startswith("/api/admin/solicitudes"):
+                self._responder(json.dumps(
+                    leer_json(SOLICITUDES, {"solicitudes": []}),
+                    ensure_ascii=False, indent=1), "application/json")
             elif self.path.startswith("/api/admin/diseno"):
                 guardar_json(DISENO, obj)
                 res = {"diseno": obj, "estado": "guardado"}
