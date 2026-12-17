@@ -425,8 +425,13 @@ def diagnostico():
     datos = cargar()
     fuentes = datos["fuentes"]
     for f in fuentes:
-        for k, v in meta_de(f["url"]).items():
+        meta = meta_de(f["url"])
+        for k, v in meta.items():
             f.setdefault(k, v)
+        # categoria guardada generica se corrige con la metadata real
+        if f.get("categoria") in (None, "catalogo-mixto") and \
+                meta["categoria"] != "catalogo-mixto":
+            f["categoria"] = meta["categoria"]
     grupos = agrupar(fuentes)
     return {
         # conteo honesto: fuentes unicas (dominio raiz) vs rutas
